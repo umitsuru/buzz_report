@@ -1188,7 +1188,7 @@
     "aspect_ratio": "4:5",
     "format": "I",
     "format_name": "縦長4:5・上下2コマ（ピンク／水色）のカラー漫画比較・20枚",
-    "status": "4:5で作り直し待ち（旧1:1は images/old_1x1）",
+    "status": "全20枚作成済み（4:5・チャッピー）",
     "maker": "claude"
   },
   {
@@ -1202,7 +1202,7 @@
     "aspect_ratio": "4:5",
     "format": "I",
     "format_name": "縦長4:5・上下2コマ（水色／ピンク）のカラー漫画比較・10枚",
-    "status": "4:5で作り直し待ち（旧1:1は images/old_1x1）",
+    "status": "4:5で作り直し中（8:05依頼）",
     "maker": "claude"
   },
   {
