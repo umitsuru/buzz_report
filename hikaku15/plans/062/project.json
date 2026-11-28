@@ -6,9 +6,9 @@
   "created": "2026-11-28",
   "made_by": "Claude",
   "format": "I",
-  "format_name": "正方形1:1・上下2コマ（水色／ピンク）のカラー漫画比較・10枚",
+  "format_name": "縦長4:5・上下2コマ（水色／ピンク）のカラー漫画比較・10枚",
   "image_count": 10,
-  "aspect_ratio": "1:1",
+  "aspect_ratio": "4:5",
   "initial_mode": "wait_for_explicit_generate_command",
   "generator": "チャッピー",
   "bot_instruction": "common.md を読み（生成しない）、参考画像で形式を確認してから、01.md〜10.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全10枚を作る。",
@@ -91,7 +91,7 @@
     {
       "page": 9,
       "label": "9/10",
-      "title": "所要時間",
+      "title": "ノックされたら、秒で寝たふり",
       "file": "09.md"
     },
     {
