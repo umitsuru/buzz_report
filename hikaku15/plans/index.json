@@ -1230,8 +1230,15 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・12枚",
-    "status": "全12枚作成済み（チャッピー）",
-    "maker": "claude"
+    "status": "投稿済み（やまつる 11/29 8:08）",
+    "maker": "claude",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-11-29T08:08:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx10u8xe0h4yqv0754bi5ksm",
+      "text": "デリヘルの送迎先が俺の実家だった"
+    }
   },
   {
     "no": 65,
