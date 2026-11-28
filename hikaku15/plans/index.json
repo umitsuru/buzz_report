@@ -1185,10 +1185,10 @@
     "gafu_id": "No.115",
     "style_name": "大人向けの色っぽいカラー漫画（参考投稿No.115の形式）",
     "pages": 20,
-    "aspect_ratio": "1:1",
+    "aspect_ratio": "4:5",
     "format": "I",
-    "format_name": "正方形1:1・上下2コマ（ピンク／水色）のカラー漫画比較・20枚",
-    "status": "全20枚作成済み（チャッピー）",
+    "format_name": "縦長4:5・上下2コマ（ピンク／水色）のカラー漫画比較・20枚",
+    "status": "4:5で作り直し待ち（旧1:1は images/old_1x1）",
     "maker": "claude"
   },
   {
