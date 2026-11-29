@@ -1286,5 +1286,16 @@
     "format_name": "正方形1:1・実写1枚＋左上のタグ＋下のセリフ・10枚",
     "status": "全10枚作成済み（チャッピー）",
     "maker": "claude"
+  },
+  {
+    "no": 67,
+    "folder": "067",
+    "title": "刺さる人には刺さる名言10選",
+    "created": "2026-11-29",
+    "pages": 10,
+    "aspect_ratio": "1:1",
+    "maker": "grok",
+    "images_only": true,
+    "status": "画像のみ（Grok作）"
   }
 ]
