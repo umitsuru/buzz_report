@@ -32,9 +32,9 @@
   - さわってよいのは `index.json` の `posted.url`・`posted.impressions`・`posted.impressions_at` だけ。ほかの項目、ほかのファイル（common.md、NN.md、project.json、images/、index.html）は変えない。
   - 更新がなければ保存（コミット）しない。保存するときのメッセージは「posted: 表示回数を更新（No.x, No.y）」の形にする。
 
-## Grok作（Grokのボットが画像だけで上げる投稿案）
+## 「その他」タブ（画像だけの投稿案：Grokのボットの画像、Claudeが作った1枚物など）
 
-Grokのボットは、プロンプトなしで、できあがった画像（1〜20枚）だけを投稿案として上げてよい。投稿案ページでは「Grok作」タブ（`?grok`）に並び、`posted` が付くと「投稿済み」タブに移る。
+Grokのボットは、プロンプトなしで、できあがった画像（1〜20枚）だけを投稿案として上げてよい。Claudeが作ったスライド漫画以外の1枚物なども同じ形で上げる。投稿案ページでは「その他」タブ（`?other`）に並び、`posted` が付くと「投稿済み」タブに移る。index.json の `tab` を `"other"` にする（`maker:"grok"` や `images_only:true` でも「その他」に入る）。
 
 1. `index.json` をいちばん新しい状態で読み、`no` の最大値に1を足した番号 N を使う（Claude・ChatGPTの投稿案と同じ通し番号）。保存の直前にもう一度読み、同じ番号が使われていたら番号を付け直す。
 2. フォルダ `hikaku15/plans/NNN/`（3けた、例 `067`）を作り、`images/01.jpg`、`images/02.jpg` … の順で画像を入れる。拡張子は `.jpg`。並び順＝投稿したときの順番。
@@ -55,6 +55,6 @@ Grokのボットは、プロンプトなしで、できあがった画像（1〜
 ```
 4. `index.json` の配列の最後に1件足す。
 ```json
-{"no": 67, "folder": "067", "title": "タイトル", "created": "2026-11-29", "pages": 12, "aspect_ratio": "3:4", "maker": "grok", "images_only": true, "status": "画像のみ（Grok作）"}
+{"no": 67, "folder": "067", "title": "タイトル", "created": "2026-11-29", "pages": 12, "aspect_ratio": "3:4", "maker": "grok", "images_only": true, "tab": "other", "status": "画像のみ（その他）"}
 ```
-5. common.md・NN.md は作らない。ほかの投稿案のファイルは変えない。保存（コミット）のメッセージは「plans: Grok作 No.N タイトル」。
+5. common.md・NN.md は作らない。ほかの投稿案のファイルは変えない。保存（コミット）のメッセージは「plans: その他 No.N タイトル」。

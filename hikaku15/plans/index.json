@@ -1303,7 +1303,8 @@
       "via": "Postiz",
       "postiz_id": "cmx1cbqn00k31mv07m0xkux8q",
       "text": "刺さる人には刺さる名言10選"
-    }
+    },
+    "tab": "other"
   },
   {
     "no": 68,
@@ -1314,7 +1315,8 @@
     "aspect_ratio": "5:4",
     "maker": "grok",
     "images_only": true,
-    "status": "画像のみ（Grok作）"
+    "status": "画像のみ（Grok作）",
+    "tab": "other"
   },
   {
     "no": 69,
@@ -1325,6 +1327,7 @@
     "aspect_ratio": "1:1",
     "maker": "grok",
     "images_only": true,
-    "status": "画像のみ（Grok作）"
+    "status": "画像のみ（Grok作）",
+    "tab": "other"
   }
 ]
