@@ -21,7 +21,8 @@
       "url": "https://x.com/yamatsullu/status/2124022666403176676",
       "impressions": 38994,
       "impressions_at": "2026-11-23T08:56:32+09:00"
-    }
+    },
+    "acc": "やまつる"
   },
   {
     "no": 2,
@@ -46,7 +47,8 @@
       "url": "https://x.com/soratsullu/status/2124668945391026358",
       "impressions": 18114,
       "impressions_at": "2026-11-25T08:51:00+09:00"
-    }
+    },
+    "acc": "そらつる"
   },
   {
     "no": 3,
@@ -71,7 +73,8 @@
       "text": "コメダ珈琲に来る老害夫婦の末路",
       "impressions": 135112,
       "impressions_at": "2026-11-29T20:50:00+09:00"
-    }
+    },
+    "acc": "やまつる"
   },
   {
     "no": 4,
@@ -96,7 +99,8 @@
       "url": "https://x.com/umitsuru_fire/status/2125372429904072979",
       "impressions": 35426,
       "impressions_at": "2026-11-26T20:47:00+09:00"
-    }
+    },
+    "acc": "うみつる"
   },
   {
     "no": 5,
@@ -121,7 +125,8 @@
       "url": "https://x.com/umitsuru_fire/status/2125068103327363582",
       "impressions": 19454,
       "impressions_at": "2026-11-26T08:52:00+09:00"
-    }
+    },
+    "acc": "うみつる"
   },
   {
     "no": 6,
@@ -146,7 +151,8 @@
       "url": "https://x.com/umitsuru_fire/status/2125924234236952756",
       "impressions": 3019845,
       "impressions_at": "2026-11-28T20:50:00+09:00"
-    }
+    },
+    "acc": "うみつる"
   },
   {
     "no": 7,
@@ -161,7 +167,8 @@
     "format_name": "縦長4:5・上下2コマ",
     "status": "2・3・6・11枚目を作り直し待ち（11/22）",
     "cover": "../studio/originals/S-02.jpg",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "どちらでも"
   },
   {
     "no": 8,
@@ -187,7 +194,8 @@
       "url": "https://x.com/yamatsullu/status/2125068209422283253",
       "impressions": 2476471,
       "impressions_at": "2026-11-26T08:52:00+09:00"
-    }
+    },
+    "acc": "やまつる"
   },
   {
     "no": 9,
@@ -214,7 +222,11 @@
       "url": "https://x.com/soratsullu/status/2125577622021111815",
       "impressions": 22261,
       "impressions_at": "2026-11-27T20:54:00+09:00"
-    }
+    },
+    "acc": "そらつる",
+    "similar": [
+      64
+    ]
   },
   {
     "no": 10,
@@ -240,7 +252,11 @@
       "url": "https://x.com/yamatsullu/status/2124357371170275645",
       "impressions": 174937,
       "impressions_at": "2026-11-24T08:50:36+09:00"
-    }
+    },
+    "acc": "やまつる",
+    "similar": [
+      42
+    ]
   },
   {
     "no": 11,
@@ -266,7 +282,8 @@
       "text": "病院でヤバい入院患者10選",
       "impressions": 16606,
       "impressions_at": "2026-11-29T20:50:00+09:00"
-    }
+    },
+    "acc": "そらつる"
   },
   {
     "no": 12,
@@ -290,7 +307,11 @@
       "text": "結婚相談所でヤバい会員20選",
       "impressions": 2182811,
       "impressions_at": "2026-11-24T08:50:36+09:00"
-    }
+    },
+    "acc": "うみつる",
+    "similar": [
+      13
+    ]
   },
   {
     "no": 13,
@@ -317,7 +338,11 @@
       "url": "https://x.com/soratsullu/status/2126520173515378878",
       "impressions": 9913,
       "impressions_at": "2026-11-29T08:50:00+09:00"
-    }
+    },
+    "acc": "そらつる",
+    "similar": [
+      12
+    ]
   },
   {
     "no": 14,
@@ -332,7 +357,8 @@
     "format_name": "LINEのトーク画面・画像ごとに上下をトリミング・15枚",
     "status": "縮尺の指定を追加・画像を全部作り直し待ち（3:2で生成→トリミング）",
     "cover": "./014/ref/01.jpg",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "うみつる"
   },
   {
     "no": 15,
@@ -357,7 +383,8 @@
       "url": "https://x.com/umitsuru_fire/status/2124634162850152925",
       "impressions": 16983082,
       "impressions_at": "2026-11-24T20:50:15+09:00"
-    }
+    },
+    "acc": "うみつる"
   },
   {
     "no": 16,
@@ -382,7 +409,8 @@
       "url": "https://x.com/umitsuru_fire/status/2125178712454840625",
       "impressions": 12698331,
       "impressions_at": "2026-11-26T08:52:00+09:00"
-    }
+    },
+    "acc": "うみつる"
   },
   {
     "no": 17,
@@ -407,7 +435,12 @@
       "url": "https://x.com/yamatsullu/status/2124690293341532291",
       "impressions": 29039,
       "impressions_at": "2026-11-25T08:51:00+09:00"
-    }
+    },
+    "acc": "やまつる",
+    "similar": [
+      18,
+      20
+    ]
   },
   {
     "no": 18,
@@ -432,8 +465,15 @@
       "url": "https://x.com/kazetsullu/status/2126594798513512585",
       "text": "オススメゆる漫画１０選",
       "impressions": 15,
-      "impressions_at": "2026-11-29T20:50:00+09:00"
-    }
+      "impressions_at": "2026-11-29T20:50:00+09:00",
+      "deleted": true,
+      "deleted_at": "2026-11-29",
+      "deleted_note": "アカウントごと削除"
+    },
+    "acc": "かぜつる",
+    "similar": [
+      17
+    ]
   },
   {
     "no": 19,
@@ -448,7 +488,8 @@
     "format_name": "縦長2:3・1枚2コマのブログ漫画・20枚",
     "status": "プロンプト完成・画像未生成",
     "cover": "./019/ref/01.jpg",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "うみつる"
   },
   {
     "no": 20,
@@ -463,7 +504,11 @@
     "format_name": "縦長3:4・タイトル枠＋縦2コマ・1枚1本",
     "status": "プロンプト完成・画像未生成",
     "cover": "./020/ref/01.jpg",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "やまつる",
+    "similar": [
+      17
+    ]
   },
   {
     "no": 21,
@@ -488,7 +533,8 @@
       "url": "https://x.com/yamatsullu/status/2126795977092669828",
       "impressions": 29907,
       "impressions_at": "2026-11-29T20:50:00+09:00"
-    }
+    },
+    "acc": "やまつる"
   },
   {
     "no": 22,
@@ -513,7 +559,8 @@
       "text": "インターフォンの留守録がたまってたので久しぶりに再生してみた…",
       "impressions": 60431,
       "impressions_at": "2026-11-28T20:50:00+09:00"
-    }
+    },
+    "acc": "うみつる"
   },
   {
     "no": 23,
@@ -537,7 +584,8 @@
       "text": "結婚前から、あやかって女と関係があった証拠残ってた",
       "impressions": 240162,
       "impressions_at": "2026-11-25T08:51:00+09:00"
-    }
+    },
+    "acc": "うみつる"
   },
   {
     "no": 24,
@@ -561,7 +609,8 @@
       "text": "不倫した父親の末路",
       "impressions": 93033,
       "impressions_at": "2026-11-25T20:50:00+09:00"
-    }
+    },
+    "acc": "うみつる"
   },
   {
     "no": 25,
@@ -585,7 +634,8 @@
       "text": "↑子どものいない夫婦\n\n↓子ども３人の夫婦",
       "impressions": 88870,
       "impressions_at": "2026-11-25T20:50:00+09:00"
-    }
+    },
+    "acc": "やまつる"
   },
   {
     "no": 26,
@@ -600,7 +650,8 @@
     "format_name": "正方形1:1・着せかえ人形のミニチュア写真風・下に2行の字幕・15枚",
     "status": "プロンプト完成・画像未生成",
     "cover": "../posts/20261123_2124498753810047265/img/01.jpg",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "どちらでも"
   },
   {
     "no": 27,
@@ -615,7 +666,11 @@
     "format_name": "縦長2:3・グレー＋くすんだ水色の女性向け漫画・1枚2〜4コマ・17枚",
     "status": "20枚に作り直し・画像の作り直し待ち（17枚版は images/old_v1）",
     "cover": "../posts/20261122_2124459278681653543/img/04.jpg",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "うみつる",
+    "similar": [
+      43
+    ]
   },
   {
     "no": 28,
@@ -630,7 +685,8 @@
     "format_name": "縦長（2:3で生成）・白黒グレーのトーン漫画・1枚2〜3コマ・40枚",
     "status": "40ページを見開き20枚にまとめた（元の40枚は images/old_40）",
     "cover": "../posts/20261122_2124410166171025623/img/04.jpg",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "うみつる"
   },
   {
     "no": 29,
@@ -655,7 +711,8 @@
       "text": "デート代は、全部きっちり割り勘で",
       "impressions": 1794,
       "impressions_at": "2026-11-29T20:50:00+09:00"
-    }
+    },
+    "acc": "そらつる"
   },
   {
     "no": 30,
@@ -680,7 +737,8 @@
       "url": "https://x.com/umitsuru_fire/status/2126541979970363530",
       "impressions": 2770755,
       "impressions_at": "2026-11-29T20:50:00+09:00"
-    }
+    },
+    "acc": "うみつる"
   },
   {
     "no": 31,
@@ -695,7 +753,8 @@
     "format_name": "正方形1:1・1枚1人の「ヤバい依頼人」図鑑",
     "status": "プロンプト完成・画像未生成",
     "cover": "./031/ref/01.jpg",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "うみつる"
   },
   {
     "no": 32,
@@ -720,7 +779,8 @@
       "url": "https://x.com/umitsuru_fire/status/2125733600909734026",
       "impressions": 7585579,
       "impressions_at": "2026-11-27T20:54:00+09:00"
-    }
+    },
+    "acc": "うみつる"
   },
   {
     "no": 33,
@@ -745,7 +805,8 @@
       "text": "３年ぶりに元カレから深夜のLINEが来た…",
       "impressions": 123258,
       "impressions_at": "2026-11-29T08:50:00+09:00"
-    }
+    },
+    "acc": "うみつる"
   },
   {
     "no": 34,
@@ -761,7 +822,8 @@
     "status": "画像完成（Claudeが描画）",
     "cover": "./034/images/01.jpg",
     "maker": "claude",
-    "timeline_hook": "は息子がすみません"
+    "timeline_hook": "は息子がすみません",
+    "acc": "うみつる"
   },
   {
     "no": 35,
@@ -787,7 +849,8 @@
       "text": "研究の成果がすごかった…",
       "impressions": 132664,
       "impressions_at": "2026-11-28T20:50:00+09:00"
-    }
+    },
+    "acc": "やまつる"
   },
   {
     "no": 36,
@@ -803,7 +866,12 @@
     "status": "画像完成（Claudeが描画）",
     "cover": "./036/images/01.jpg",
     "maker": "claude",
-    "timeline_hook": "ゴム、いらないね！"
+    "timeline_hook": "ゴム、いらないね！",
+    "acc": "やまつる",
+    "similar": [
+      41,
+      72
+    ]
   },
   {
     "no": 37,
@@ -819,7 +887,8 @@
     "status": "全16枚作成済み（チャッピー）",
     "cover": "./037/ref/01.jpg",
     "maker": "claude",
-    "timeline_hook": "俺の方が稼いで"
+    "timeline_hook": "俺の方が稼いで",
+    "acc": "うみつる"
   },
   {
     "no": 38,
@@ -834,7 +903,8 @@
     "format_name": "LINEのトーク画面・画像ごとに上下をトリミング（生成は3:2）・15枚",
     "status": "作り直し待ち（こちら＝女性・相手＝男性に変更。前の画像は images/old_v1）",
     "cover": "./038/ref/01.jpg",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "うみつる"
   },
   {
     "no": 39,
@@ -850,7 +920,8 @@
     "status": "画像完成（Claudeが描画）",
     "cover": "./039/images/01.jpg",
     "maker": "claude",
-    "timeline_hook": "するなら、全部返して"
+    "timeline_hook": "するなら、全部返して",
+    "acc": "うみつる"
   },
   {
     "no": 40,
@@ -866,7 +937,8 @@
     "status": "画像完成（Claudeが描画）",
     "cover": "./040/images/01.jpg",
     "maker": "claude",
-    "timeline_hook": "、シーツびしょびしょ"
+    "timeline_hook": "、シーツびしょびしょ",
+    "acc": "うみつる"
   },
   {
     "no": 41,
@@ -891,7 +963,11 @@
       "text": "夫婦でもこれは許されないよね？",
       "impressions": 559059,
       "impressions_at": "2026-11-29T20:50:00+09:00"
-    }
+    },
+    "acc": "やまつる",
+    "similar": [
+      72
+    ]
   },
   {
     "no": 42,
@@ -906,7 +982,11 @@
     "format_name": "LINEのトーク画面・画像ごとに上下をトリミング（生成は3:2）・15枚",
     "status": "プロンプト完成・画像未生成",
     "cover": "./042/ref/01.jpg",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "やまつる",
+    "similar": [
+      10
+    ]
   },
   {
     "no": 43,
@@ -921,7 +1001,11 @@
     "format_name": "縦長2:3・グレー＋くすんだ水色の女性向け漫画・1枚2〜4コマ・17枚",
     "status": "プロンプト完成・画像未生成",
     "cover": "./027/images/01.jpg",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "うみつる",
+    "similar": [
+      27
+    ]
   },
   {
     "no": 44,
@@ -944,8 +1028,12 @@
       "url": "https://x.com/kazetsullu/status/2126974924354998505",
       "text": "バカにできない「お局さん」ってこれ",
       "impressions": 0,
-      "impressions_at": "2026-11-29T20:50:00+09:00"
-    }
+      "impressions_at": "2026-11-29T20:50:00+09:00",
+      "deleted": true,
+      "deleted_at": "2026-11-29",
+      "deleted_note": "アカウントごと削除"
+    },
+    "acc": "かぜつる"
   },
   {
     "no": 45,
@@ -959,7 +1047,8 @@
     "format": "D",
     "format_name": "正方形1:1・上の帯（番号・年齢・見出し）＋実写の写真＋下の帯（会話とフォロワーの箱）・20枚",
     "status": "プロンプト完成・画像未生成",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "やまつる"
   },
   {
     "no": 46,
@@ -975,7 +1064,8 @@
     "status": "全20枚作成済み（チャッピー）",
     "reference_role": "composition",
     "cover": "../posts/20261127_2125831922010243263/img/01.jpg",
-    "maker": "chatgpt"
+    "maker": "chatgpt",
+    "acc": "やまつる"
   },
   {
     "no": 47,
@@ -990,7 +1080,8 @@
     "format_name": "正方形1:1・実写の写真＋左上のタグ＋下のセリフ1行・20枚",
     "status": "プロンプト完成・画像未生成",
     "maker": "claude",
-    "cover": "../posts/20261127_2126062186980053401/img/01.jpg"
+    "cover": "../posts/20261127_2126062186980053401/img/01.jpg",
+    "acc": "やまつる"
   },
   {
     "no": 48,
@@ -1015,7 +1106,8 @@
       "url": "https://x.com/yamatsullu/status/2126502764884750747",
       "impressions": 5353651,
       "impressions_at": "2026-11-29T20:50:00+09:00"
-    }
+    },
+    "acc": "やまつる"
   },
   {
     "no": 49,
@@ -1030,7 +1122,8 @@
     "format_name": "LINEのトーク画面・画像ごとに上下をトリミング・12枚",
     "status": "画像完成（Claudeが描画）",
     "maker": "claude",
-    "timeline_hook": "藤部長／だーりん、お昼食べた／ハンバーグ、楽しみにしてるよ"
+    "timeline_hook": "藤部長／だーりん、お昼食べた／ハンバーグ、楽しみにしてるよ",
+    "acc": "うみつる"
   },
   {
     "no": 50,
@@ -1054,7 +1147,12 @@
       "url": "https://x.com/umitsuru_fire/status/2126794781208478144",
       "impressions": 1675660,
       "impressions_at": "2026-11-29T20:50:00+09:00"
-    }
+    },
+    "acc": "うみつる",
+    "similar": [
+      58,
+      59
+    ]
   },
   {
     "no": 51,
@@ -1078,7 +1176,8 @@
       "url": "https://x.com/umitsuru_fire/status/2126868877627826350",
       "impressions": 8268140,
       "impressions_at": "2026-11-29T20:50:00+09:00"
-    }
+    },
+    "acc": "うみつる"
   },
   {
     "no": 52,
@@ -1102,7 +1201,8 @@
       "url": "https://x.com/yamatsullu/status/2126665798290735567",
       "impressions": 31286,
       "impressions_at": "2026-11-29T20:50:00+09:00"
-    }
+    },
+    "acc": "やまつる"
   },
   {
     "no": 53,
@@ -1116,7 +1216,8 @@
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
     "status": "全16枚作成済み（チャッピー）",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "うみつる"
   },
   {
     "no": 54,
@@ -1130,7 +1231,8 @@
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・心の声ツッコミ・12枚",
     "status": "全12枚作成済み（チャッピー）",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "どちらでも"
   },
   {
     "no": 55,
@@ -1144,7 +1246,8 @@
     "format": "F",
     "format_name": "正方形1:1・上の見出し＋上下2コマの実写比較（不幸／幸せ）＋自分名義のお金の箱・20枚",
     "status": "全20枚作成済み（チャッピー）",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "やまつる"
   },
   {
     "no": 56,
@@ -1158,7 +1261,8 @@
     "format": "F",
     "format_name": "縦長3:4・上の見出し＋上下2コマの実写比較（ケチ／浪費家）＋セリフ＋貯金の箱・20枚",
     "status": "全20枚作成済み（3:4・チャッピー）",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "やまつる"
   },
   {
     "no": 57,
@@ -1172,7 +1276,8 @@
     "format": "G",
     "format_name": "正方形1:1・実写1枚＋左上のタグ＋下のセリフ・20枚",
     "status": "全20枚作成済み（チャッピー）",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "やまつる"
   },
   {
     "no": 58,
@@ -1186,7 +1291,12 @@
     "format": "H",
     "format_name": "正方形1:1・上下2コマの実写比較＋手書き風の説明・20枚",
     "status": "全20枚作成済み（チャッピー）",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "うみつる",
+    "similar": [
+      50,
+      59
+    ]
   },
   {
     "no": 59,
@@ -1200,7 +1310,12 @@
     "format": "H",
     "format_name": "正方形1:1・上下2コマの実写比較＋手書き風の説明・20枚",
     "status": "全20枚作成済み（チャッピー）",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "うみつる",
+    "similar": [
+      50,
+      58
+    ]
   },
   {
     "no": 60,
@@ -1214,7 +1329,8 @@
     "format": "aruaru_line",
     "format_name": "正方形1:1・ゆるい手描きのあるある・上の手書き見出し＋1枚1場面・18枚",
     "status": "全18枚作成済み（チャッピー）",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "やまつる"
   },
   {
     "no": 61,
@@ -1228,7 +1344,8 @@
     "format": "I",
     "format_name": "縦長3:4・上下2コマ（ピンク／水色）のエロ漫画風カラー比較＋補足の説明・20枚",
     "status": "v2 全20枚作成済み（3:4・チャッピー）",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "やまつる"
   },
   {
     "no": 62,
@@ -1242,7 +1359,8 @@
     "format": "I",
     "format_name": "縦長4:5・上下2コマ（水色／ピンク）のカラー漫画比較・10枚",
     "status": "全10枚作成済み（4:5・チャッピー）",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "うみつる"
   },
   {
     "no": 63,
@@ -1256,7 +1374,8 @@
     "format": "aruaru_line",
     "format_name": "正方形1:1・ゆるい手描きのあるある・上の手書き見出し＋1枚1場面・15枚",
     "status": "全15枚作成済み（チャッピー）",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "やまつる"
   },
   {
     "no": 64,
@@ -1280,7 +1399,11 @@
       "url": "https://x.com/yamatsullu/status/2126815655752069307",
       "impressions": 5530500,
       "impressions_at": "2026-11-29T20:50:00+09:00"
-    }
+    },
+    "acc": "やまつる",
+    "similar": [
+      9
+    ]
   },
   {
     "no": 65,
@@ -1294,7 +1417,8 @@
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
     "status": "全16枚作成済み（チャッピー）",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "やまつる"
   },
   {
     "no": 66,
@@ -1308,7 +1432,8 @@
     "format": "G",
     "format_name": "正方形1:1・実写1枚＋左上のタグ＋下のセリフ・10枚",
     "status": "全10枚作成済み（チャッピー）",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "うみつる"
   },
   {
     "no": 67,
@@ -1330,7 +1455,8 @@
       "impressions": 7202,
       "impressions_at": "2026-11-29T20:50:00+09:00"
     },
-    "tab": "other"
+    "tab": "other",
+    "acc": "そらつる"
   },
   {
     "no": 68,
@@ -1342,7 +1468,8 @@
     "maker": "grok",
     "images_only": true,
     "status": "画像のみ（Grok作）",
-    "tab": "other"
+    "tab": "other",
+    "acc": "そらつる"
   },
   {
     "no": 69,
@@ -1354,7 +1481,8 @@
     "maker": "grok",
     "images_only": true,
     "status": "画像のみ（Grok作）",
-    "tab": "other"
+    "tab": "other",
+    "acc": "そらつる"
   },
   {
     "no": 70,
@@ -1366,7 +1494,8 @@
     "maker": "claude",
     "images_only": true,
     "tab": "other",
-    "status": "画像のみ（その他）"
+    "status": "画像のみ（その他）",
+    "acc": "そらつる"
   },
   {
     "no": 71,
@@ -1377,7 +1506,8 @@
     "aspect_ratio": "1:1",
     "maker": "grok",
     "images_only": true,
-    "status": "画像のみ（Grok作）"
+    "status": "画像のみ（Grok作）",
+    "acc": "そらつる"
   },
   {
     "no": 72,
@@ -1391,6 +1521,10 @@
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・14枚",
     "status": "プロンプト完成・チャッピーで生成待ち",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "やまつる",
+    "similar": [
+      41
+    ]
   }
 ]
