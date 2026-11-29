@@ -643,9 +643,19 @@
     "aspect_ratio": "2:3",
     "format": "story_manga",
     "format_name": "縦長2:3・暖色のカラー漫画・1枚2〜3コマ・15枚",
-    "status": "話を作り直し・画像の作り直し待ち（前の画像は images/old_v2）",
+    "status": "投稿済み",
     "cover": "../posts/20261123_2124616409678557580/img/01.jpg",
-    "maker": "claude"
+    "maker": "claude",
+    "posted": {
+      "account": "そらつる",
+      "at": "2026-11-29T18:35:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx1n7892002eo4072nwa9oza",
+      "url": null,
+      "text": "デート代は、全部きっちり割り勘で",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 30,
