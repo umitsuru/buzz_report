@@ -1,0 +1,36 @@
+{
+  "id": "2126937971479962018",
+  "url": "https://x.com/miniminikawatin/status/2126937971479962018",
+  "own": false,
+  "collected_at": "2026-11-30T07:19:18+09:00",
+  "author": {
+    "name": "みにー",
+    "handle": "@miniminikawatin",
+    "followers": 5046
+  },
+  "posted_at": "2026-11-29T16:15:03+09:00",
+  "metrics": {
+    "views": 16596890,
+    "likes": 119047,
+    "reposts": 3563,
+    "quotes": 2156,
+    "replies": 571,
+    "bookmarks": 10264
+  },
+  "text": "インターン先の忘年会、まじZ世代でごめん笑笑笑笑笑笑笑",
+  "thread": [
+    {
+      "id": "2126937971479962018",
+      "text": "インターン先の忘年会、まじZ世代でごめん笑笑笑笑笑笑笑",
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg"
+      ]
+    }
+  ],
+  "image_count": 3,
+  "top_replies": [],
+  "top_quotes": [],
+  "note": "画像3枚はすべて元投稿1件に添付されている（API の attachments に3件、すべてJPEG。サイズ（px）は 01 801×1253、02 804×1030、03 804×838）。投稿者本人の画像付きセルフリプは検索で見つからなかった。本文は表示部分のみで、API本文末尾の画像リンク https://t.co/JrO2ztkylw は除いた。引用している投稿はない。今回は投稿本体だけを保存し、返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-11-30 07:19頃 JST 時点。動画なし。"
+}
