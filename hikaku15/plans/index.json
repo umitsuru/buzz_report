@@ -1296,7 +1296,14 @@
     "aspect_ratio": "1:1",
     "maker": "grok",
     "images_only": true,
-    "status": "画像のみ（Grok作）"
+    "status": "投稿済み（そらつる 11/29 13:31）",
+    "posted": {
+      "account": "そらつる",
+      "at": "2026-11-29T13:31:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx1cbqn00k31mv07m0xkux8q",
+      "text": "刺さる人には刺さる名言10選"
+    }
   },
   {
     "no": 68,
