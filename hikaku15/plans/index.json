@@ -1494,5 +1494,65 @@
       "no": 130,
       "account": "やまつる"
     }
+  },
+  {
+    "no": 73,
+    "folder": "073",
+    "title": "コンドームメーカーに就職しました。",
+    "created": "2026-11-29",
+    "gafu_id": "No.48",
+    "style_name": "ざらっとした劇画風コメディ（No.51・No.6と同じ主人公）",
+    "pages": 10,
+    "aspect_ratio": "3:4",
+    "format": "A",
+    "format_name": "縦長3:4・1ページ3コマ（No.51と同じ形）",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude",
+    "acc": "うみつる"
+  },
+  {
+    "no": 74,
+    "folder": "074",
+    "title": "コンドームメーカーの営業になりました。",
+    "created": "2026-11-29",
+    "gafu_id": "No.48",
+    "style_name": "ざらっとした劇画風コメディ（No.51・No.6と同じ主人公）",
+    "pages": 10,
+    "aspect_ratio": "3:4",
+    "format": "A",
+    "format_name": "縦長3:4・1ページ3コマ（No.51と同じ形）",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude",
+    "acc": "うみつる"
+  },
+  {
+    "no": 75,
+    "folder": "075",
+    "title": "ドラッグストアのレジのバイト。",
+    "created": "2026-11-29",
+    "gafu_id": "No.48",
+    "style_name": "ざらっとした劇画風コメディ（No.51・No.6と同じ主人公）",
+    "pages": 10,
+    "aspect_ratio": "3:4",
+    "format": "A",
+    "format_name": "縦長3:4・1ページ3コマ（No.51と同じ形）",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude",
+    "acc": "うみつる"
+  },
+  {
+    "no": 76,
+    "folder": "076",
+    "title": "レンタルビデオ屋のバイトの日常。",
+    "created": "2026-11-29",
+    "gafu_id": "No.48",
+    "style_name": "ざらっとした劇画風コメディ（No.51・No.6と同じ主人公）",
+    "pages": 10,
+    "aspect_ratio": "3:4",
+    "format": "A",
+    "format_name": "縦長3:4・1ページ3コマ（No.51と同じ形）",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude",
+    "acc": "うみつる"
   }
 ]

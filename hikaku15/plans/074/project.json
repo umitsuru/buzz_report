@@ -1,0 +1,92 @@
+{
+  "plan_no": 74,
+  "folder": "074",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/074/",
+  "project": "コンドームメーカーの営業になりました。",
+  "created": "2026-11-29",
+  "made_by": "Claude",
+  "format": "A",
+  "format_name": "縦長3:4・1ページ3コマ（No.51と同じ形）",
+  "image_count": 10,
+  "aspect_ratio": "3:4",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.md を読み（生成しない）、参考画像で主人公の顔と画風を確認してから、01.md〜10.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全10枚を作る。",
+  "fiction_notice": "登場人物・会社・店・出来事はすべて架空の創作。登場人物はすべて成人。性的な描写はしない。製品はロゴなしの個包装・無地の箱としてだけ描く。",
+  "series_note": "No.6・No.51・No.73と同じ主人公のシリーズ（開発部→営業部）",
+  "style": {
+    "gafu_id": "No.48",
+    "name": "ざらっとした劇画風コメディ（No.51・No.6と同じ主人公）",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/051/images/01.jpg",
+    "reference_images": [
+      "https://umitsuru.github.io/buzz_report/hikaku15/plans/051/images/01.jpg",
+      "https://umitsuru.github.io/buzz_report/hikaku15/plans/051/images/05.jpg",
+      "https://umitsuru.github.io/buzz_report/hikaku15/plans/051/images/08.jpg",
+      "https://umitsuru.github.io/buzz_report/hikaku15/plans/051/images/10.jpg",
+      "https://umitsuru.github.io/buzz_report/hikaku15/plans/006/images/01.jpg"
+    ],
+    "defined_in": "common.md"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/10",
+      "title": "営業部に異動しました。",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/10",
+      "title": "試供品の段ボール。",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/10",
+      "title": "ドラッグストアの店長。",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/10",
+      "title": "売り場づくり。",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/10",
+      "title": "接待カラオケ。",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/10",
+      "title": "ライバル会社。",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/10",
+      "title": "12月の会議。",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/10",
+      "title": "母、ふたたび。",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/10",
+      "title": "夫の職場のバーベキュー。",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/10",
+      "title": "年末。",
+      "file": "10.md"
+    }
+  ]
+}
