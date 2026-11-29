@@ -1047,8 +1047,15 @@
     "aspect_ratio": "3:4",
     "format": "A",
     "format_name": "縦長3:4・1ページ3コマ（参考投稿No.48の形を縦長に）",
-    "status": "全10枚作成済み（チャッピー）",
-    "maker": "claude"
+    "status": "投稿済み（うみつる 11/29 11:40）",
+    "maker": "claude",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-11-29T11:40:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx18dvve0j3yqv0727iodkjx",
+      "text": "コンドーム工場のバイトあるある"
+    }
   },
   {
     "no": 52,
