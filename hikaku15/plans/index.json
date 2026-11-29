@@ -1372,5 +1372,19 @@
     "maker": "grok",
     "images_only": true,
     "status": "画像のみ（Grok作）"
+  },
+  {
+    "no": 72,
+    "folder": "072",
+    "title": "毎回ゴムつけさせてたのに、妊娠した",
+    "created": "2026-11-29",
+    "gafu_id": "No.112",
+    "style_name": "ゆるい手描き線画のマンガ（No.64と同じ）",
+    "pages": 14,
+    "aspect_ratio": "1:1",
+    "format": "essay_manga",
+    "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・14枚",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude"
   }
 ]
