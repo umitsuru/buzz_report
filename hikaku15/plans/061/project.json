@@ -6,7 +6,7 @@
   "created": "2026-11-28",
   "made_by": "Claude",
   "format": "I",
-  "format_name": "縦長3:4・上下2コマ（ピンク／水色）のカラー漫画比較・20枚",
+  "format_name": "縦長3:4・上下2コマ（ピンク／水色）のエロ漫画風カラー比較＋補足の説明・20枚",
   "image_count": 20,
   "aspect_ratio": "3:4",
   "initial_mode": "wait_for_explicit_generate_command",
@@ -18,12 +18,12 @@
       "no": 115,
       "folder": "hikaku15/posts/20261128_2126445257370050928",
       "title": "セフレがいる生活ってこんな感じですか？",
-      "used_for": "形式と色づかい。人物・文はコピーしない"
+      "used_for": "形式と色づかい"
     }
   ],
   "style": {
     "gafu_id": "No.115",
-    "name": "大人向けの色っぽいカラー漫画（参考投稿No.115の形式）",
+    "name": "エロ漫画風の色っぽいカラー漫画（参考投稿No.115の形式）",
     "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261128_2126445257370050928/img/01.jpg",
     "reference_images": [
       "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261128_2126445257370050928/img/01.jpg",
@@ -65,7 +65,7 @@
     {
       "page": 6,
       "label": "6/20",
-      "title": "名前をまちがえない",
+      "title": "デートの相手",
       "file": "06.md"
     },
     {
@@ -113,7 +113,7 @@
     {
       "page": 14,
       "label": "14/20",
-      "title": "「若いね」が仕事",
+      "title": "「若いね」と言われたら",
       "file": "14.md"
     },
     {
@@ -131,13 +131,13 @@
     {
       "page": 17,
       "label": "17/20",
-      "title": "パパは3人目",
+      "title": "パパは3人",
       "file": "17.md"
     },
     {
       "page": 18,
       "label": "18/20",
-      "title": "28歳「最近は若い子が…」",
+      "title": "28歳、パパからお別れ",
       "file": "18.md"
     },
     {
