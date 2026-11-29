@@ -934,8 +934,18 @@
     "aspect_ratio": "3:2",
     "format": "C",
     "format_name": "横長3:2・1枚絵＋極太の縦書き文字＋コメントのアイコン・20枚",
-    "status": "プロンプト完成・画像未生成",
-    "maker": "claude"
+    "status": "投稿済み",
+    "maker": "claude",
+    "posted": {
+      "account": "かぜつる",
+      "at": "2026-11-29T18:42:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx1ng1r0007jnw07joz4fyx7",
+      "url": null,
+      "text": "バカにできない「お局さん」ってこれ",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 45,
