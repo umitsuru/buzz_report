@@ -31,3 +31,30 @@
   - `url` が null なら、そのアカウントのタイムラインから `posted.at` ごろに `posted.text` を本文にした投稿を探し、見つかったURLを `url` に入れる。
   - さわってよいのは `index.json` の `posted.url`・`posted.impressions`・`posted.impressions_at` だけ。ほかの項目、ほかのファイル（common.md、NN.md、project.json、images/、index.html）は変えない。
   - 更新がなければ保存（コミット）しない。保存するときのメッセージは「posted: 表示回数を更新（No.x, No.y）」の形にする。
+
+## Grok作（Grokのボットが画像だけで上げる投稿案）
+
+Grokのボットは、プロンプトなしで、できあがった画像（1〜20枚）だけを投稿案として上げてよい。投稿案ページでは「Grok作」タブ（`?grok`）に並び、`posted` が付くと「投稿済み」タブに移る。
+
+1. `index.json` をいちばん新しい状態で読み、`no` の最大値に1を足した番号 N を使う（Claude・ChatGPTの投稿案と同じ通し番号）。保存の直前にもう一度読み、同じ番号が使われていたら番号を付け直す。
+2. フォルダ `hikaku15/plans/NNN/`（3けた、例 `067`）を作り、`images/01.jpg`、`images/02.jpg` … の順で画像を入れる。拡張子は `.jpg`。並び順＝投稿したときの順番。
+3. 同じフォルダに `project.json` を置く。
+```json
+{
+  "plan_no": 67,
+  "folder": "067",
+  "project": "タイトル",
+  "created": "2026-11-29",
+  "made_by": "Grok",
+  "images_only": true,
+  "image_count": 12,
+  "aspect_ratio": "3:4",
+  "memo": "どんな投稿か、元にした参考投稿など（なくてもよい）",
+  "post_text_ideas": ["Xに投稿するときの本文の案（なくてもよい）"]
+}
+```
+4. `index.json` の配列の最後に1件足す。
+```json
+{"no": 67, "folder": "067", "title": "タイトル", "created": "2026-11-29", "pages": 12, "aspect_ratio": "3:4", "maker": "grok", "images_only": true, "status": "画像のみ（Grok作）"}
+```
+5. common.md・NN.md は作らない。ほかの投稿案のファイルは変えない。保存（コミット）のメッセージは「plans: Grok作 No.N タイトル」。
