@@ -1329,5 +1329,17 @@
     "images_only": true,
     "status": "画像のみ（Grok作）",
     "tab": "other"
+  },
+  {
+    "no": 70,
+    "folder": "070",
+    "title": "30代女、服と持ち物で属性が見抜ける25人",
+    "created": "2026-11-29",
+    "pages": 1,
+    "aspect_ratio": "3:4",
+    "maker": "claude",
+    "images_only": true,
+    "tab": "other",
+    "status": "画像のみ（その他）"
   }
 ]
