@@ -6,12 +6,12 @@
   "created": "2026-11-28",
   "made_by": "Claude",
   "format": "aruaru_line",
-  "format_name": "正方形1:1・ゆるい手描きのあるある・上の手書き見出し＋1枚1場面・8枚",
-  "image_count": 8,
+  "format_name": "正方形1:1・ゆるい手描きのあるある・上の手書き見出し＋1枚1場面・15枚",
+  "image_count": 15,
   "aspect_ratio": "1:1",
   "initial_mode": "wait_for_explicit_generate_command",
   "generator": "チャッピー",
-  "bot_instruction": "common.md を読み（生成しない）、参考画像で形式を確認してから、01.md〜08.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全8枚を作る。",
+  "bot_instruction": "common.md を読み（生成しない）、参考画像で形式を確認してから、01.md〜15.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全15枚を作る。",
   "fiction_notice": "登場人物はすべて架空の成人（子どもが出る場合は健全に描く）。実在の人物・店・会社とは関係ない創作。性的な絵・露出は描かない。",
   "reference_posts": [
     {
@@ -42,51 +42,93 @@
   "pages": [
     {
       "page": 1,
-      "label": "1/8",
+      "label": "1/15",
       "title": "長くシてない女の見分け方",
       "file": "01.md"
     },
     {
       "page": 2,
-      "label": "2/8",
+      "label": "2/15",
       "title": "女友達とのハグが妙に長い",
       "file": "02.md"
     },
     {
       "page": 3,
-      "label": "3/8",
+      "label": "3/15",
       "title": "美容院のシャンプーで思わず「はぁ…」",
       "file": "03.md"
     },
     {
       "page": 4,
-      "label": "4/8",
+      "label": "4/15",
       "title": "腕が触れただけで背中がぞわっ",
       "file": "04.md"
     },
     {
       "page": 5,
-      "label": "5/8",
+      "label": "5/15",
       "title": "「髪切った？」を一晩中分析する",
       "file": "05.md"
     },
     {
       "page": 6,
-      "label": "6/8",
+      "label": "6/15",
       "title": "恋愛ドラマとマンガがやめられない",
       "file": "06.md"
     },
     {
       "page": 7,
-      "label": "7/8",
+      "label": "7/15",
       "title": "行き場のない気持ちは深夜のネットショッピングへ",
       "file": "07.md"
     },
     {
       "page": 8,
-      "label": "8/8",
+      "title": "抱き枕がどんどん大きくなる",
+      "file": "08.md",
+      "label": "8/15"
+    },
+    {
+      "page": 9,
+      "title": "腕まくりした男性の腕をつい見てしまう",
+      "file": "09.md",
+      "label": "9/15"
+    },
+    {
+      "page": 10,
+      "title": "すれ違った人の柔軟剤の香りで振り返る",
+      "file": "10.md",
+      "label": "10/15"
+    },
+    {
+      "page": 11,
+      "title": "恋愛ドラマのキスシーンでなぜか目をそらす",
+      "file": "11.md",
+      "label": "11/15"
+    },
+    {
+      "page": 12,
+      "title": "新しい下着が増えるのに見せる相手がいない",
+      "file": "12.md",
+      "label": "12/15"
+    },
+    {
+      "page": 13,
+      "title": "友達の恋愛相談だけはプロ級",
+      "file": "13.md",
+      "label": "13/15"
+    },
+    {
+      "page": 14,
+      "title": "占いアプリの恋愛運を毎朝チェック",
+      "file": "14.md",
+      "label": "14/15"
+    },
+    {
+      "page": 15,
+      "label": "15/15",
       "title": "久しぶりの夜は焦らず、ゆっくり",
-      "file": "08.md"
+      "file": "15.md"
     }
   ]
 }
