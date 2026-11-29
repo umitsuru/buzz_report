@@ -168,10 +168,20 @@
     "aspect_ratio": "4:5",
     "format": "上下比較",
     "format_name": "縦長4:5・上下2コマ",
-    "status": "2・3・6・11枚目を作り直し待ち（11/22）",
+    "status": "投稿済み",
     "cover": "../studio/originals/S-02.jpg",
     "maker": "claude",
-    "acc": "どちらでも"
+    "acc": "やまつる",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-11-30T07:50:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx2fmp5b0bgwnw07g3snfhs3",
+      "url": null,
+      "text": "1日ずれるだけで全然違う人生\n↑4月1日生まれ\n↓4月2日生まれ",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 8,
