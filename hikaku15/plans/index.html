@@ -216,6 +216,7 @@ const fmtT=t=>{if(!t)return '';const d=new Date(t);return (d.getMonth()+1)+'/'+d
 // 投稿済みの posted.deleted が true なら、Xから削除済み（グロッキーが確認して付ける）
 const ACC_CLS={'うみつる':'umi','やまつる':'yama','どちらでも':'both','そらつる':'sora','かぜつる':'kaze'};
 function accBadge(p){if(!p.acc)return '';return `<span class="acc ${ACC_CLS[p.acc]||'both'}" title="向いているアカウント">${p.acc==='どちらでも'?'どちらでも':esc(p.acc)+(p.posted?'':'向け')}</span>`}
+function textSrcHTML(p){const s=p.text_src;if(!s)return '';const a=p.posted?p.posted.account:p.acc;const bad=a&&a!=='どちらでも'&&a!==s.account;return `<span class="simw" style="${bad?'':'color:#9ad'}">${bad?'⚠ ':''}元はテキストNo.${s.no}（${esc(s.account)}で投稿）${bad?'：別アカウント':''}</span>`}
 function simHTML(p){if(!p.similar||!p.similar.length)return '';const hit=p.similar.map(n=>plans.find(x=>x.no===n)).filter(Boolean).map(x=>'No.'+x.no+(x.posted?'（'+esc(x.posted.account)+(x.posted.deleted?'・削除済み':'')+'）':''));return hit.length?`<span class="simw">⚠ 似ている：${hit.join('、')}</span>`:''}
 function postedHTML(p){const q=p.posted;if(!q)return '';
   const link=q.url?` <a href="${esc(q.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">ポストを開く</a>`:'';
@@ -229,7 +230,7 @@ function renderList(){
   plansEl.innerHTML = shown.map(p=>`
     <button class="plan ${cur&&cur.no===p.no?'on':''}" data-no="${p.no}">
       <img src="${esc(p.folder)}/images/01.jpg" alt="" style="object-position:${p.format==='LINE'?'left top':'center top'}" loading="lazy" data-fb="${esc(cover(p))}" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb=''}else{this.style.visibility='hidden';this.onerror=null}">
-      <span><b><span class="no">No.${p.no}</span>${accBadge(p)}${makerBadge(p)}${esc(p.title)}</b>${simHTML(p)} <span data-ed="${p.no}">${editorBadges(p.no)}</span>
+      <span><b><span class="no">No.${p.no}</span>${accBadge(p)}${makerBadge(p)}${esc(p.title)}</b>${simHTML(p)}${textSrcHTML(p)} <span data-ed="${p.no}">${editorBadges(p.no)}</span>
       <small>${isOther(p)?`画像のみ・${p.pages}枚・${esc(p.created)}`:`形式${esc(p.format||'')}・${esc(p.gafu_id||p.style_name)}・${p.pages}枚・${esc(p.aspect_ratio)}・${esc(p.created)}`}</small>
       ${p.posted?postedHTML(p):`<small>${esc(p.status||'')} <span class="pill" data-gc="${p.no}"></span></small>`}</span>
     </button>`).join('') || `<p class="msg">${tab==='done'?'投稿済みの投稿案はまだありません。':(tab==='other'?'「その他」の未投稿の投稿案はありません。':'未投稿の投稿案はありません。')}</p>`;
@@ -272,7 +273,7 @@ async function open(no,push){
   const st=styles[cur.gafu_id];
   detail.innerHTML=backBar()+`
   <section class="detail">
-    <div class="dh"><h2><span class="no">No.${cur.no}</span>${accBadge(cur)}${makerBadge(cur)}${esc(cur.title)}</h2>${simHTML(cur)}${postedHTML(cur)}
+    <div class="dh"><h2><span class="no">No.${cur.no}</span>${accBadge(cur)}${makerBadge(cur)}${esc(cur.title)}</h2>${simHTML(cur)}${textSrcHTML(cur)}${postedHTML(cur)}
       <span>画風 <b>${esc(cur.gafu_id||'')}</b> ${esc(cur.style_name)}</span><span>形式<b>${esc(cur.format||'')}</b>（${esc(cur.format_name||(cur.format==='B'?'正方形1枚絵':cur.format==='C'?'1人ずつの人物図鑑1枚絵':'3:4・3コマ'))}）</span><span><b>${esc(cur.aspect_ratio)}</b>・${cur.pages}枚</span><span>${esc(cur.status||'')}</span>
       <span><a href="https://github.com/umitsuru/buzz_report/tree/main/hikaku15/plans/${esc(cur.folder)}" target="_blank" rel="noopener noreferrer">GitHubで開く</a></span></div>
     ${cur.reference_note?`<p class="note">${esc(cur.reference_note)}</p>`:''}
