@@ -10,7 +10,7 @@
   },
   "posted_at": "2026-11-29T11:40:30+09:00",
   "metrics": {
-    "views": 6739348,
+    "views": 8886703,
     "likes": 12326,
     "reposts": 238,
     "quotes": 43,
@@ -90,5 +90,6 @@
     }
   ],
   "top_quotes": [],
-  "note": ""
+  "note": "",
+  "views_updated_at": "2026-11-29T21:39:16+09:00"
 }
