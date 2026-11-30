@@ -1,0 +1,83 @@
+{
+  "plan_no": 82,
+  "folder": "082",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/082/",
+  "project": "新築祝いに観葉植物を贈ったら、親友がフレネミーだった",
+  "created": "2026-11-30",
+  "made_by": "Claude",
+  "format": "LINE",
+  "format_name": "LINEのトーク画面・画像ごとに上下をトリミング（生成は3:2）・6枚",
+  "image_count": 6,
+  "aspect_ratio": "可変（生成は3:2→上下をトリミング）",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "bot_instruction": "common.md を読んで共通設定を理解する（画像は作らない）。01.md から06.md まで順に1枚ずつ、横長3:2で生成し、common.md の【トリミング】の手順で上下の余白を切り取ってから images/NN.jpg に保存する。",
+  "fiction_notice": "登場人物はすべて架空の成人。実在の人物・店・メーカーとは関係ない創作のやりとり。",
+  "reference_posts": [
+    {
+      "no": 120,
+      "folder": "hikaku15/posts/20261129_2126625150313578880",
+      "url": "https://x.com/yuteya__chan/status/2126625150313578880",
+      "title": "史上最強のフレネミー見つけました。",
+      "views": 16706107,
+      "used_for": "型のみ（お祝いを贈った側が責められていく女友達のLINE）"
+    }
+  ],
+  "style": {
+    "gafu_id": "No.60",
+    "ref_post_no": 60,
+    "name": "本物のLINEに近いトーク画面（形式は参考投稿No.60）",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/037/ref/01.jpg",
+    "reference_images": [
+      "https://umitsuru.github.io/buzz_report/hikaku15/plans/037/ref/01.jpg",
+      "https://umitsuru.github.io/buzz_report/hikaku15/plans/037/ref/10.jpg"
+    ],
+    "defined_in": "common.md"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/6",
+      "title": "植物？笑",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/6",
+      "title": "家電がよかった",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/6",
+      "title": "みんなって誰？",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/6",
+      "title": "うち4LDK",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/6",
+      "title": "ちょっと待って",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/6",
+      "title": "鉢はもらっとく",
+      "file": "06.md"
+    }
+  ],
+  "timeline_crop": {
+    "first_message": "新築祝い届いた〜ありがと",
+    "visible_on_timeline": "祝い届いた〜あり",
+    "rule": "1枚目の中央約34％だけが見える"
+  },
+  "history": "2026/11/24作成。2026/11/27、始まりを「朝、家で発熱」から「職場に保育園から電話→どっちが迎えに行くか」に変更（15枚→16枚）",
+  "post_text_ideas": [
+    "史上最悪の新築祝い"
+  ]
+}

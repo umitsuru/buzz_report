@@ -1738,5 +1738,20 @@
     "acc": "うみつる",
     "botsu": true,
     "botsu_at": "2026-11-29"
+  },
+  {
+    "no": 82,
+    "folder": "082",
+    "title": "新築祝いに観葉植物を贈ったら、親友がフレネミーだった",
+    "created": "2026-11-30",
+    "gafu_id": "No.60",
+    "style_name": "本物のLINEに近いトーク画面",
+    "pages": 6,
+    "aspect_ratio": "可変（生成は3:2→上下をトリミング）",
+    "format": "LINE",
+    "format_name": "LINEのトーク画面・6枚",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude",
+    "acc": "うみつる"
   }
 ]
