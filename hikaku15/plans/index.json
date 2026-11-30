@@ -1605,9 +1605,18 @@
     "aspect_ratio": "3:4",
     "format": "A",
     "format_name": "縦長3:4・1ページ3コマ（No.51と同じ形）",
-    "status": "14枚に拡張・6〜9枚目をチャッピーで生成待ち",
+    "status": "投稿済み",
     "maker": "claude",
-    "acc": "うみつる"
+    "acc": "うみつる",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-01T07:55:00+09:00",
+      "via": "Claude in Chrome（No.51の引用）",
+      "url": "https://x.com/umitsuru_fire/status/2127536332276945264",
+      "text": "コンドームメーカーに就職しました。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 74,
