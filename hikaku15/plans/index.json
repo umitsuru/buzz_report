@@ -1765,9 +1765,19 @@
     "aspect_ratio": "1:1",
     "format": "photo",
     "format_name": "正方形1:1・実写・20枚",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "投稿済み",
     "maker": "claude",
-    "acc": "やまつる"
+    "acc": "やまつる",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-01T06:52:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx3szp7m0bn8l607haxrdioo",
+      "url": "",
+      "text": "経験人数が見えるようになった男の末路",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 84,
