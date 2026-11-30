@@ -2,7 +2,7 @@
   "plan_no": 66,
   "folder": "066",
   "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/066/",
-  "project": "夫婦で食い違った「週何回」",
+  "project": "夫婦で食い違った「月何回」",
   "created": "2026-11-28",
   "made_by": "Claude",
   "format": "G",
@@ -19,7 +19,7 @@
         "site": "claude-buzz-text",
         "no": 93,
         "post_id": "n89",
-        "title": "夫婦で食い違った「週何回」",
+        "title": "夫婦で食い違った「月何回」",
         "impressions": 5640000
       }
     }
