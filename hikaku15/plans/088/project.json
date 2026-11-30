@@ -1,0 +1,65 @@
+{
+  "plan_no": 88,
+  "folder": "088",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/088/",
+  "project": "平成男子にも、時差がある",
+  "created": "2026-12-01",
+  "made_by": "Claude",
+  "image_count": 6,
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.md を読み（生成しない）、01.md〜06.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全6枚を作る。",
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/6",
+      "title": "表紙",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/6",
+      "title": "平成は31年ある",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/6",
+      "title": "混ぜると事故る",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/6",
+      "title": "男子は流行に鈍感？",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/6",
+      "title": "地域でも違う",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/6",
+      "title": "完成した平成男子",
+      "file": "06.md"
+    }
+  ],
+  "format": "comic",
+  "format_name": "縦長4:5・カラーの劇画風コミック・6枚",
+  "aspect_ratio": "4:5",
+  "style_name": "カラー劇画風コミック（参考投稿No.117の作り）",
+  "reference_posts": [
+    {
+      "no": 117,
+      "title": "平成にも時差がある（女子高生編）",
+      "views": 422448,
+      "used_for": "型とページの作りのみ"
+    }
+  ],
+  "post_text_ideas": [
+    "平成の男子を集めた「平成男子の集合体」に、なんとなく違和感を覚える人は、たぶんこの感覚。"
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "plan_no": 86,
+  "folder": "086",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/086/",
+  "project": "同棲やめたい瞬間あるある",
+  "created": "2026-12-01",
+  "made_by": "Claude",
+  "image_count": 20,
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.md を読み（生成しない）、01.md〜20.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全20枚を作る。",
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "同棲やめたい瞬間あるある",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "風呂上がりに、洗面所が髪の毛だらけだった時",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "ゲームの大事な場面で「ちょっと来て」と言われた時",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "寝る前に「今日あったこと」を1時間聞かされた時",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "冷蔵庫に「食べないで」の付箋が増えていく時",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "友達を呼んだら、彼女の機嫌が悪くなった時",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "服を脱ぎっぱなしにしただけで、説教が20分続いた時",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "エアコンの温度で、毎晩戦争になる時",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "1人の時間がほしいのに、トイレまで話しかけられた時",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "合鍵を渡したら、実家の母まで来るようになった時",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "トイレの便座が、毎回上がっている時",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "「手伝おうか？」と言われた時",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "洗濯物が、毎回裏返しで出てくる時",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "「何でもいい」と言われて作ったら「これじゃない」と言われた時",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "ソファで寝落ちして、朝まで起きない時",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "私のプリンが、なぜか消えていた時",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "ゴミを出しただけで、家事をやった顔をされた時",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "彼氏のいびきで、毎晩3時に起こされる時",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "2人の結婚の話を出したら、ゲームに戻られた時",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "それでも、寝顔を見たら許してしまう時",
+      "file": "20.md"
+    }
+  ],
+  "format": "essay_manga",
+  "format_name": "正方形1:1・ゆるい手描き線画・20枚",
+  "aspect_ratio": "1:1",
+  "style_name": "ゆるい手描き線画（No.30と同じ）",
+  "reference_posts": [
+    {
+      "no": 112,
+      "title": "離婚したい瞬間あるある",
+      "views": 2783646,
+      "used_for": "型（あるある20枚）"
+    }
+  ],
+  "similar_note": "No.30（離婚したい瞬間あるある、うみつる）と同じ型。同じアカウント（うみつる）で出す",
+  "post_text_ideas": [
+    "同棲やめたい瞬間あるある"
+  ]
+}

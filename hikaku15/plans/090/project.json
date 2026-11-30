@@ -1,0 +1,82 @@
+{
+  "plan_no": 90,
+  "folder": "090",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/090/",
+  "project": "不倫夫が、浮気相手に送るはずの写真を家族LINEに誤爆した",
+  "created": "2026-12-01",
+  "made_by": "Claude",
+  "image_count": 8,
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.md を読み（生成しない）、01.md〜08.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全8枚を作る。",
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/8",
+      "title": "誤爆",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/8",
+      "title": "お父さん？",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/8",
+      "title": "送信取消",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/8",
+      "title": "会社の人と温泉",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/8",
+      "title": "腕時計",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/8",
+      "title": "似てるだけ",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/8",
+      "title": "義母",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/8",
+      "title": "退出",
+      "file": "08.md"
+    }
+  ],
+  "format": "LINE",
+  "format_name": "LINEのトーク画面（グループ）・8枚",
+  "aspect_ratio": "可変（生成は3:2→上下をトリミング）",
+  "style_name": "本物のLINEに近いトーク画面",
+  "gafu_id": "No.60",
+  "style": {
+    "gafu_id": "No.60",
+    "ref_post_no": 60,
+    "name": "本物のLINEに近いトーク画面（形式は参考投稿No.60）",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/037/ref/01.jpg",
+    "reference_images": [
+      "https://umitsuru.github.io/buzz_report/hikaku15/plans/037/ref/01.jpg",
+      "https://umitsuru.github.io/buzz_report/hikaku15/plans/037/ref/10.jpg"
+    ],
+    "defined_in": "common.md"
+  },
+  "fiction_notice": "登場人物はすべて架空の成人。実在の人物・店・ホテルとは関係ない創作のやりとり。",
+  "post_text_ideas": [
+    "不倫夫が、浮気相手に送るはずの写真を家族LINEに誤爆した"
+  ]
+}
