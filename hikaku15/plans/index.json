@@ -1382,12 +1382,22 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
-    "status": "修正版を作り直し中（チャッピー）",
+    "status": "投稿済み",
     "maker": "claude",
     "acc": "うみつる",
     "text_src": {
       "no": 12,
       "account": "うみつる"
+    },
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-11-30T20:28:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx36qpa200b0qa07xvhe57gc",
+      "url": null,
+      "text": "「遠方の結婚式に呼ばれたら出費がハンパない…」",
+      "impressions": null,
+      "impressions_at": null
     }
   },
   {
