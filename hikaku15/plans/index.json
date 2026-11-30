@@ -1601,11 +1601,11 @@
     "created": "2026-11-29",
     "gafu_id": "No.48",
     "style_name": "ざらっとした劇画風コメディ（No.51・No.6と同じ主人公）",
-    "pages": 10,
+    "pages": 14,
     "aspect_ratio": "3:4",
     "format": "A",
     "format_name": "縦長3:4・1ページ3コマ（No.51と同じ形）",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "14枚に拡張・6〜9枚目をチャッピーで生成待ち",
     "maker": "claude",
     "acc": "うみつる"
   },
