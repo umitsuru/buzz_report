@@ -20,7 +20,8 @@
       "line": "今日から、検査係ね",
       "voice": "明るくやさしい60代女性",
       "subtitle": "今日から、検査係ね",
-      "status": "試作：元絵をチャッピーに依頼"
+      "status": "元絵OK（チャッピー）→ Grokで6秒の動画を生成済み（Grokのチャット「Animate Retro Manga Factory Locker Scene」）。動画ファイルの取り込みは未",
+      "grok_chat": "https://grok.com/c/675f5f49-8942-4666-ad08-02a330ee2d76"
     }
   ]
 }
