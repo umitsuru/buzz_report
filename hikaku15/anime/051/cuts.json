@@ -16,7 +16,8 @@
       "image": "images/01.jpg",
       "video": "video/01.md",
       "clip": "clips/01.mp4",
-      "text_in_panel": "（文字なし）"
+      "text_in_panel": "（文字なし）",
+      "status": "元絵OK（元のコマから16:9）"
     },
     {
       "cut": 2,
@@ -30,7 +31,8 @@
       "text_in_panel": "吹き出し「今日から、検査係ね」",
       "speaker": "教育係",
       "subtitle": "今日から、検査係ね",
-      "yomi": "きょうから、けんさがかりね"
+      "yomi": "きょうから、けんさがかりね",
+      "status": "元絵OK（元のコマから16:9）→ Grokで6秒・1920×1088の動画を生成済み（ひらがなのセリフ）。声の確認待ち・取り込みは未"
     },
     {
       "cut": 3,
@@ -341,5 +343,11 @@
       "text_in_panel": "吹き出し「あとね、使用期限っていうのがあって…」と、夫の寝息の「ぐー」"
     }
   ],
-  "method": "元の漫画のコマを切り出し（panels）→ チャッピーが文字を消して16:9に描き足し（images）→ Grokで動画（clips）→ Claudeがつなぐ"
+  "method": "元の漫画のコマを切り出し（panels）→ チャッピーが文字を消して16:9に描き足し（images）→ Grokで動画（clips）→ Claudeがつなぐ",
+  "grok_notes": [
+    "grok.comのチャットに画像を添付し、「Create a new 6-second video ... in the highest quality available」と頼むと動画になる（1920×1088・6秒）。最初の試作は736×384だった",
+    "セリフはひらがな＋ローマ字の読みを添える（「きょうから、けんさがかりね」(kyou kara, kensa-gakari ne)）",
+    "Grokの動画はブラウザからは取り出せない → デスクトップアプリでダウンロードフォルダをつないで受け渡す（方式C）"
+  ],
+  "grok_chat": "https://grok.com/c/675f5f49-8942-4666-ad08-02a330ee2d76"
 }
