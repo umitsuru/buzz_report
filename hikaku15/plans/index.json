@@ -1860,10 +1860,12 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画・20枚",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "ボツ",
     "maker": "claude",
     "acc": "うみつる",
-    "style_name": "ゆるい手描き線画（No.30と同じ）"
+    "style_name": "ゆるい手描き線画（No.30と同じ）",
+    "botsu": true,
+    "botsu_at": "2026-12-01"
   },
   {
     "no": 87,
@@ -1874,10 +1876,12 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画・18枚",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "ボツ",
     "maker": "claude",
     "acc": "どちらでも",
-    "style_name": "ゆるい手描き線画"
+    "style_name": "ゆるい手描き線画",
+    "botsu": true,
+    "botsu_at": "2026-12-01"
   },
   {
     "no": 88,
