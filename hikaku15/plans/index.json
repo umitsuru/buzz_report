@@ -524,13 +524,23 @@
     "aspect_ratio": "3:4",
     "format": "2koma",
     "format_name": "縦長3:4・タイトル枠＋縦2コマ・1枚1本",
-    "status": "プロンプト完成・画像未生成",
+    "status": "投稿済み",
     "cover": "./020/ref/01.jpg",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
       17
-    ]
+    ],
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-01T20:05:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx4laxds04efmw0781y8kft5",
+      "url": "https://x.com/yamatsullu/status/2127720649766404493",
+      "text": "ちょっと大人な２コマ漫画",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 21,
