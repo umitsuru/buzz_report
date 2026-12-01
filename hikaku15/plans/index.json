@@ -1163,10 +1163,20 @@
     "aspect_ratio": "可変",
     "format": "LINE",
     "format_name": "LINEのトーク画面・画像ごとに上下をトリミング・12枚",
-    "status": "画像完成（Claudeが描画）",
+    "status": "投稿済み",
     "maker": "claude",
     "timeline_hook": "藤部長／だーりん、お昼食べた／ハンバーグ、楽しみにしてるよ",
-    "acc": "うみつる"
+    "acc": "うみつる",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-02T06:45:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx4qwf3m01ono407lm2goigk",
+      "url": null,
+      "text": "新婚ほやほやの夫に送るLINEを部長に誤爆してしまった…",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 50,
