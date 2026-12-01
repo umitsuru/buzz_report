@@ -1896,16 +1896,17 @@
   {
     "no": 88,
     "folder": "088",
-    "title": "平成男子にも、時差がある",
+    "title": "ギャルはギャルでも、全然ちがう",
     "created": "2026-12-01",
-    "pages": 6,
+    "pages": 20,
     "aspect_ratio": "4:5",
-    "format": "comic",
-    "format_name": "縦長4:5・カラーの劇画風コミック・6枚",
+    "format": "zukan",
+    "format_name": "縦長4:5・ギャル図鑑（1ページ1人）・20枚",
     "status": "プロンプト完成・チャッピーで生成待ち",
     "maker": "claude",
     "acc": "やまつる",
-    "style_name": "カラー劇画風コミック（参考投稿No.117の作り）"
+    "style_name": "S-24 ポップなギャル雑誌風漫画",
+    "gafu_id": "S-24"
   },
   {
     "no": 89,

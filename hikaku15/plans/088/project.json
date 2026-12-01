@@ -2,64 +2,152 @@
   "plan_no": 88,
   "folder": "088",
   "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/088/",
-  "project": "平成男子にも、時差がある",
+  "project": "ギャルはギャルでも、全然ちがう",
   "created": "2026-12-01",
   "made_by": "Claude",
-  "image_count": 6,
+  "image_count": 20,
   "initial_mode": "wait_for_explicit_generate_command",
   "generator": "チャッピー",
-  "bot_instruction": "common.md を読み（生成しない）、01.md〜06.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全6枚を作る。",
+  "bot_instruction": "common.md を読み（生成しない）、01.md〜20.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全20枚を作る。",
   "pages": [
     {
       "page": 1,
-      "label": "1/6",
+      "label": "1/20",
       "title": "表紙",
       "file": "01.md"
     },
     {
       "page": 2,
-      "label": "2/6",
-      "title": "平成は31年ある",
+      "label": "2/20",
+      "title": "白ギャル",
       "file": "02.md"
     },
     {
       "page": 3,
-      "label": "3/6",
-      "title": "混ぜると事故る",
+      "label": "3/20",
+      "title": "黒ギャル",
       "file": "03.md"
     },
     {
       "page": 4,
-      "label": "4/6",
-      "title": "男子は流行に鈍感？",
+      "label": "4/20",
+      "title": "ヤマンバギャル",
       "file": "04.md"
     },
     {
       "page": 5,
-      "label": "5/6",
-      "title": "地域でも違う",
+      "label": "5/20",
+      "title": "姫ギャル",
       "file": "05.md"
     },
     {
       "page": 6,
-      "label": "6/6",
-      "title": "完成した平成男子",
+      "label": "6/20",
+      "title": "お姉ギャル",
       "file": "06.md"
-    }
-  ],
-  "format": "comic",
-  "format_name": "縦長4:5・カラーの劇画風コミック・6枚",
-  "aspect_ratio": "4:5",
-  "style_name": "カラー劇画風コミック（参考投稿No.117の作り）",
-  "reference_posts": [
+    },
     {
-      "no": 117,
-      "title": "平成にも時差がある（女子高生編）",
-      "views": 422448,
-      "used_for": "型とページの作りのみ"
+      "page": 7,
+      "label": "7/20",
+      "title": "韓国ギャル",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "Y2Kギャル",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "原宿ギャル",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "地元ギャル",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "ここからは中身",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "オタクに優しいギャル",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "ギャルママ",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "ギャル社長",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "パリピギャル",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "元ギャルOL",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "ギャル語だけギャル",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "還暦ギャル",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "全員の共通点",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "まとめ",
+      "file": "20.md"
     }
   ],
+  "format": "zukan",
+  "format_name": "縦長4:5・ギャル図鑑（1ページ1人）・20枚",
+  "aspect_ratio": "4:5",
+  "style_name": "S-24 ポップなギャル雑誌風漫画",
+  "reference_posts": [],
   "post_text_ideas": [
     "平成の男子を集めた「平成男子の集合体」に、なんとなく違和感を覚える人は、たぶんこの感覚。"
-  ]
+  ],
+  "style": {
+    "gafu_id": "S-24",
+    "name": "ポップなギャル雑誌風漫画",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/studio/originals/S-24-v2.jpg"
+  },
+  "fiction_notice": "架空の創作。登場人物はすべて架空の成人。",
+  "history": "2026-12-01：『平成男子にも、時差がある』（6枚）から作り変え。前の版は old_v1_prompts と images/old_v1",
+  "wording_fallback": {
+    "ヤマンバギャル": "平成の伝説ギャル",
+    "黒ギャル": "日焼けギャル"
+  }
 }
