@@ -371,7 +371,8 @@
  "v2": {
   "editor": "anime/assemble2.py",
   "out": "051/out2/",
-  "note": "無言コマ1.3-1.8秒・セリフ尺に合わせて各コマ伸縮、約10秒/ページ。おばちゃん「今日から、検査係ね。」をmultilingual_v2で漢字から再生成(p1_a_obachan_v2)",
+  "note": "無言コマ1.3-1.8秒・セリフ尺に合わせて各コマ伸縮、約10秒/ページ。おばちゃん「今日から、検査係ね。」をmultilingual_v2で漢字から再生成(p1_a_obachan_v2)。本人読み上げ(声変換)版は不採用、v2の声に戻した",
   "total_sec": 45.6
- }
+ },
+ "review_page": "051/review/index.html"
 }

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>No.51 アニメ コマ別チェック</title>
+<style>
+:root{--bg:#f4f1ea;--card:#fff;--ink:#1d1b18;--sub:#6b655c;--line:#e2ddd2;--accent:#ffd400;--warn:#d6402b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;line-height:1.6;padding-bottom:90px}
+header{padding:18px 16px 8px;max-width:1100px;margin:auto}
+h1{font-size:20px;margin:0 0 4px}
+header p{margin:0;color:var(--sub);font-size:13px}
+main{max-width:1100px;margin:auto;padding:0 12px}
+section.page{margin:22px 0 30px}
+.ph{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 4px 10px}
+.ph h2{font-size:18px;margin:0}
+.no{font-family:"Arial Black",sans-serif;background:var(--accent);padding:1px 10px;border-radius:6px;font-size:16px}
+.ph small{color:var(--sub)}
+details.full{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin-bottom:12px}
+details.full summary{cursor:pointer;font-size:14px}
+details.full video{width:100%;margin-top:8px;border-radius:6px;background:#000}
+.cuts{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.cut{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.cut video{width:100%;aspect-ratio:16/9;background:#000;display:block}
+.body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:8px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.top b{font-size:15px}
+.speed{display:flex;gap:4px}
+.speed button{border:1px solid var(--line);background:#fafafa;border-radius:6px;font-size:12px;padding:2px 8px;cursor:pointer}
+.speed button.on{background:var(--ink);color:#fff}
+.meta{font-size:13px;color:var(--sub)}
+.freeze{background:#fde7e3;color:var(--warn);border-radius:6px;padding:4px 8px;font-size:13px;font-weight:600}
+.lines{font-size:14px;margin:0;padding-left:0;list-style:none}
+.lines li{padding:2px 0}
+.lines .i{color:#8a6d00}.lines .n{color:#2b5fa8}
+.refs{display:flex;gap:6px}
+.refs a{flex:1}
+.refs img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.refs span{font-size:11px;color:var(--sub)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{border:1px solid var(--line);background:#fffbe0;border-radius:999px;padding:4px 10px;font-size:13px;cursor:pointer}
+textarea{width:100%;min-height:64px;border:1px solid var(--line);border-radius:8px;padding:8px;font:inherit;font-size:14px;resize:vertical}
+textarea.has{border-color:var(--ink);background:#fffef5}
+.bar{position:fixed;left:0;right:0;bottom:0;background:rgba(29,27,24,.95);color:#fff;padding:10px 14px;display:flex;align-items:center;justify-content:center;gap:12px;z-index:9}
+.bar button{background:var(--accent);color:#111;border:0;border-radius:8px;padding:10px 18px;font-size:15px;font-weight:700;cursor:pointer}
+.bar .ghost{background:transparent;color:#ccc;border:1px solid #666;font-weight:400;font-size:13px;padding:8px 12px}
+#count{font-size:13px;color:#ddd}
+#out{display:none;max-width:1100px;margin:16px auto;padding:0 12px}
+#out textarea{min-height:200px}
+</style>
+</head>
+<body>
+<header>
+<h1><span class="no">No.51</span> アニメ コマ別チェック</h1>
+<p id="sub">各コマの動画を見て、直してほしいところを書いてください。最後に下の「指示をまとめてコピー」を押して、Claudeのチャットに貼り付ければOKです。</p>
+</header>
+<main id="main"></main>
+<div id="out"><p>コピーできなかった場合は、下の文章を長押しでコピーしてください。</p><textarea id="outtext" readonly></textarea></div>
+<div class="bar"><span id="count">指示 0件</span><button id="copy">指示をまとめてコピー</button><button class="ghost" id="clear">全部消す</button></div>
+<script>
+const CHIPS=['カクカクする','動きが不自然','絵が止まって音だけ','もっと短く','もっと長く','セリフのタイミングがずれる','字幕の位置・内容','表情が変','このままでOK'];
+const KEY='anime051_review_v2';
+let notes={};
+try{notes=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){notes={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(notes))}catch(e){}count()}
+function count(){const n=Object.values(notes).filter(v=>v&&v.trim()).length;document.getElementById('count').textContent='指示 '+n+'件'}
+const pad=n=>String(n).padStart(2,'0');
+fetch('cuts.json').then(r=>r.json()).then(d=>{
+  document.getElementById('sub').insertAdjacentHTML('beforeend',' （版：'+d.version+'）');
+  const main=document.getElementById('main');
+  d.pages.forEach(pg=>{
+    const s=document.createElement('section');s.className='page';
+    s.innerHTML=`<div class="ph"><h2>${pg.page}ページ目</h2><small>全体 ${pg.total}秒</small></div>
+    <details class="full"><summary>このページを通しで見る ／ 元のGrok動画</summary>
+      <video src="../out2/page${pad(pg.page)}.mp4" controls playsinline preload="none"></video>
+      <p style="font-size:13px;margin:6px 0 0">元のGrok動画（編集前・効果音のみ）：<a href="../clips/page${pad(pg.page)}_sfx.mp4" target="_blank">開く</a></p>
+    </details><div class="cuts"></div>`;
+    const grid=s.querySelector('.cuts');
+    d.cuts.filter(c=>c.page===pg.page).forEach(c=>{
+      const id='c'+pad(c.cut);
+      const lines=c.lines.length?'<ul class="lines">'+c.lines.map(([t,k])=>`<li class="${k}">${k==='n'?'ナレ：':k==='i'?'心の声：':'セリフ：'}${t}</li>`).join('')+'</ul>':'<div class="meta">セリフなし</div>';
+      const fz=c.freeze>0?`<div class="freeze">最後の約${c.freeze}秒は絵が止まって音だけ（セリフに合わせて引き延ばし）</div>`:'';
+      const el=document.createElement('div');el.className='cut';
+      el.innerHTML=`<video src="clips/${id}.mp4" controls playsinline preload="metadata" loop></video>
+      <div class="body">
+        <div class="top"><b>コマ${c.koma}（通し${c.cut}）</b><div class="speed"><button data-r="1" class="on">等速</button><button data-r="0.5">0.5倍</button></div></div>
+        <div class="meta">長さ ${c.len}秒 ／ ページ内 ${c.start}〜${(c.start+c.len).toFixed(2)}秒</div>
+        ${fz}${lines}
+        <div class="refs"><a href="../panels/${pad(c.cut)}.png" target="_blank"><img src="../panels/${pad(c.cut)}.png" loading="lazy" alt=""><span>元の漫画コマ</span></a><a href="../images/${pad(c.cut)}.jpg" target="_blank"><img src="../images/${pad(c.cut)}.jpg" loading="lazy" alt=""><span>16:9の絵</span></a></div>
+        <div class="chips">${CHIPS.map(t=>`<button>${t}</button>`).join('')}</div>
+        <textarea placeholder="直してほしいこと（例：おばちゃんの手の動きがカクカクする）"></textarea>
+      </div>`;
+      const v=el.querySelector('video'),ta=el.querySelector('textarea');
+      ta.value=notes[id]||'';ta.classList.toggle('has',!!ta.value.trim());
+      ta.addEventListener('input',()=>{notes[id]=ta.value;ta.classList.toggle('has',!!ta.value.trim());save()});
+      el.querySelectorAll('.chips button').forEach(b=>b.onclick=()=>{ta.value=(ta.value.trim()?ta.value.trim()+'、':'')+b.textContent;ta.dispatchEvent(new Event('input'))});
+      el.querySelectorAll('.speed button').forEach(b=>b.onclick=()=>{v.playbackRate=+b.dataset.r;el.querySelectorAll('.speed button').forEach(x=>x.classList.toggle('on',x===b));v.play()});
+      grid.appendChild(el);
+    });
+    main.appendChild(s);
+  });
+  count();
+  window._cuts=d.cuts;window._ver=d.version;
+});
+function buildText(){
+  const rows=(window._cuts||[]).filter(c=>(notes['c'+pad(c.cut)]||'').trim()).map(c=>`・${c.page}ページ目 コマ${c.koma}（通し${c.cut}）：${notes['c'+pad(c.cut)].trim()}`);
+  return rows.length?`No.51アニメ（${window._ver}）の修正指示\n`+rows.join('\n'):'';
+}
+document.getElementById('copy').onclick=async()=>{
+  const t=buildText();if(!t){alert('まだ指示が書かれていません');return}
+  const o=document.getElementById('out'),ot=document.getElementById('outtext');ot.value=t;
+  try{await navigator.clipboard.writeText(t);document.getElementById('copy').textContent='コピーしました ✓';setTimeout(()=>document.getElementById('copy').textContent='指示をまとめてコピー',2000)}
+  catch(e){o.style.display='block';ot.focus();ot.select();o.scrollIntoView({behavior:'smooth'})}
+};
+document.getElementById('clear').onclick=()=>{if(!confirm('書いた指示を全部消しますか？'))return;notes={};save();document.querySelectorAll('.cut textarea').forEach(t=>{t.value='';t.classList.remove('has')})};
+</script>
+</body>
+</html>
