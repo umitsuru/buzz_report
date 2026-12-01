@@ -343,7 +343,7 @@
       "text_in_panel": "吹き出し「あとね、使用期限っていうのがあって…」と、夫の寝息の「ぐー」"
     }
   ],
-  "method": "元の漫画のコマを切り出し（panels）→ チャッピーが文字を消して16:9に描き足し（images）→ Grokで動画（clips）→ Claudeがつなぐ",
+  "method": "元のコマ（panels）→チャッピーで16:9（images）→Grokで1ページ1本・12秒・声なし効果音のみ（clips/pageNN_sfx.mp4）→ElevenLabsでセリフ（voice/）→assemble.pyで合成・字幕（out/pageNN.mp4）→つなぐ（out/051_anime_p1-4.mp4）",
   "grok_notes": [
     "grok.comのチャットに画像を添付し、「Create a new 6-second video ... in the highest quality available」と頼むと動画になる（1920×1088・6秒）。最初の試作は736×384だった",
     "セリフはひらがな＋ローマ字の読みを添える（「きょうから、けんさがかりね」(kyou kara, kensa-gakari ne)）",
@@ -351,5 +351,21 @@
     "1ページ＝1本の試作：images/01〜03を添付し「3枚を順にキーフレーム（最初・途中・最後）にして1本、12〜15秒、16:9、いちばん高い画質で」と頼むと、15秒・1280×720の動画になった（Grokのチャット「Create 12-15s retro manga video with 3 keyframes」）"
   ],
   "grok_chat": "https://grok.com/c/675f5f49-8942-4666-ad08-02a330ee2d76",
-  "plan_page_video": "1ページ＝1本（上中下の3コマを最初・途中・最後の場面に）×10本をつなぐ案を試作中"
+  "plan_page_video": "1ページ＝1本（上中下の3コマを最初・途中・最後の場面に）×10本をつなぐ案を試作中",
+  "voices": {
+    "教育係のおばちゃん": "Chieko – Warm, Witty Grandma (xE6NbKmUvY3BhBzNAYsV)",
+    "主人公（心の声）": "Honoka - Clear & Composed (5I5dvUIAoHkJi5p41hL1)",
+    "ナレーション": "Sakura - 日本語ナレーション (uWBQlb1gDVB4pLNUh1nU)",
+    "パートA": "Aiko (qtZU80V9mb7jMTtOMfcs)",
+    "パートB": "Chihiro (Ol5Qb9bUqOrBVYTa8Sa1)",
+    "model": "eleven_v4",
+    "elevenlabs_flow": "LK2doydfXnpeFCJlWkgu"
+  },
+  "status": "1〜4ページ完成（64秒）。5〜10ページは未",
+  "grok_chats": {
+    "1": "https://grok.com/c/33e42e72-e367-4c92-82fd-94ba2c3dcc6e",
+    "2": "https://grok.com/c/282816d3-3bb8-405a-8fbf-266be71dfd2c",
+    "3": "https://grok.com/c/bc07c96b-5e90-4a0a-bda2-5eff72fbeea3",
+    "4": "https://grok.com/c/30f746d4-c7b1-4812-a8b3-5ab99b891139"
+  }
 }
