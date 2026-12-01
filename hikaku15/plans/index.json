@@ -1089,9 +1089,19 @@
     "aspect_ratio": "1:1",
     "format": "D",
     "format_name": "正方形1:1・上の帯（番号・年齢・見出し）＋実写の写真＋下の帯（会話とフォロワーの箱）・20枚",
-    "status": "プロンプト完成・画像未生成",
+    "status": "投稿済み",
     "maker": "claude",
-    "acc": "やまつる"
+    "acc": "やまつる",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-02T06:50:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx4rc9qh005smp07qb7vp8er",
+      "url": null,
+      "text": "Xで食っていけると思った男の末路。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 46,
