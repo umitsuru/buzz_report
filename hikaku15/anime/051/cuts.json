@@ -347,7 +347,9 @@
   "grok_notes": [
     "grok.comのチャットに画像を添付し、「Create a new 6-second video ... in the highest quality available」と頼むと動画になる（1920×1088・6秒）。最初の試作は736×384だった",
     "セリフはひらがな＋ローマ字の読みを添える（「きょうから、けんさがかりね」(kyou kara, kensa-gakari ne)）",
-    "Grokの動画はブラウザからは取り出せない → デスクトップアプリでダウンロードフォルダをつないで受け渡す（方式C）"
+    "Grokの動画はブラウザからは取り出せない → デスクトップアプリでダウンロードフォルダをつないで受け渡す（方式C）",
+    "1ページ＝1本の試作：images/01〜03を添付し「3枚を順にキーフレーム（最初・途中・最後）にして1本、12〜15秒、16:9、いちばん高い画質で」と頼むと、15秒・1280×720の動画になった（Grokのチャット「Create 12-15s retro manga video with 3 keyframes」）"
   ],
-  "grok_chat": "https://grok.com/c/675f5f49-8942-4666-ad08-02a330ee2d76"
+  "grok_chat": "https://grok.com/c/675f5f49-8942-4666-ad08-02a330ee2d76",
+  "plan_page_video": "1ページ＝1本（上中下の3コマを最初・途中・最後の場面に）×10本をつなぐ案を試作中"
 }
