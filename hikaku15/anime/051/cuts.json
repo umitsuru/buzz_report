@@ -1,0 +1,26 @@
+{
+  "no": 51,
+  "title": "コンドーム工場のバイトの日常。（アニメ版）",
+  "aspect": "16:9",
+  "cuts_total": 30,
+  "image_maker": "チャッピー",
+  "video_maker": "Grok Imagine",
+  "editor": "Claude（ffmpegでつなぐ・字幕）",
+  "cuts": [
+    {
+      "cut": 2,
+      "page": 1,
+      "panel": "中段",
+      "frame": "frames/02.md",
+      "video": "video/02.md",
+      "image": "images/02.jpg",
+      "clip": "clips/02.mp4",
+      "seconds": 6,
+      "speaker": "教育係のおばちゃん",
+      "line": "今日から、検査係ね",
+      "voice": "明るくやさしい60代女性",
+      "subtitle": "今日から、検査係ね",
+      "status": "試作：元絵をチャッピーに依頼"
+    }
+  ]
+}
