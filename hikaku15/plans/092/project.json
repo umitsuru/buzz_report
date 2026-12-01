@@ -2,7 +2,7 @@
   "plan_no": 92,
   "folder": "092",
   "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/092/",
-  "project": "経験人数が見えるようになった女の末路（実写版）",
+  "project": "経験人数が見えるようになったナースの末路（実写版）",
   "created": "2026-12-01",
   "made_by": "Claude",
   "format": "photo",
@@ -49,13 +49,13 @@
     {
       "page": 4,
       "label": "4/20",
-      "title": "営業のエース",
+      "title": "若手の外科医",
       "file": "04.md"
     },
     {
       "page": 5,
       "label": "5/20",
-      "title": "草食系の後輩",
+      "title": "気弱な研修医",
       "file": "05.md"
     },
     {
@@ -67,7 +67,7 @@
     {
       "page": 7,
       "label": "7/20",
-      "title": "お局様",
+      "title": "看護師長",
       "file": "07.md"
     },
     {
@@ -121,13 +121,13 @@
     {
       "page": 16,
       "label": "16/20",
-      "title": "犯人探し",
+      "title": "相手は誰？",
       "file": "16.md"
     },
     {
       "page": 17,
       "label": "17/20",
-      "title": "犯人",
+      "title": "相手",
       "file": "17.md"
     },
     {
@@ -150,10 +150,10 @@
     }
   ],
   "post_text_ideas": [
-    "経験人数が見えるようになった女の末路"
+    "経験人数が見えるようになったナースの末路"
   ],
   "similar": [
     83
   ],
-  "similar_note": "No.83（男の末路、やまつるで投稿済み）の女性版。同じアカウント（やまつる）で出す"
+  "similar_note": "No.83（男の末路、やまつるで投稿済み）の女性版（ナース版）。同じアカウント（やまつる）で出す"
 }
