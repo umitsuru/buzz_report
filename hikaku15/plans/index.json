@@ -1759,9 +1759,19 @@
     "aspect_ratio": "可変（生成は3:2→上下をトリミング）",
     "format": "LINE",
     "format_name": "LINEのトーク画面・6枚",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "投稿済み",
     "maker": "claude",
-    "acc": "うみつる"
+    "acc": "うみつる",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-01T12:22:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx44sidi0gs9lp07xpr0ggl2",
+      "url": "https://x.com/umitsuru_fire/status/2127604293024854294",
+      "text": "新築祝い贈ったら、完全にフレネミーだと確信した",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 83,
