@@ -1401,9 +1401,19 @@
     "aspect_ratio": "1:1",
     "format": "aruaru_line",
     "format_name": "正方形1:1・ゆるい手描きのあるある・上の手書き見出し＋1枚1場面・18枚",
-    "status": "全18枚作成済み（チャッピー）",
+    "status": "投稿済み",
     "maker": "claude",
-    "acc": "やまつる"
+    "acc": "やまつる",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-02T22:14:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx65d9ul03r3qe07yjousckf",
+      "url": "https://x.com/yamatsullu/status/2128115654041423957",
+      "text": "お互い初めての恋人あるある",
+      "impressions": 242,
+      "impressions_at": "2026-12-02T22:16:00+09:00"
+    }
   },
   {
     "no": 61,
