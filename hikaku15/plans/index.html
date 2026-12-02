@@ -225,19 +225,30 @@ function simHTML(p){if(!p.similar||!p.similar.length)return '';const hit=p.simil
 function postedHTML(p){const q=p.posted;if(!q)return '';
   const link=q.url?` <a href="${esc(q.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">ポストを開く</a>`:'';
   return `<span class="posted"><b>投稿済み</b>${q.deleted?'<span class="deleted">削除済み</span>':''}${esc(q.account||'')}・${fmtT(q.at)}<span class="imp">表示 ${fmtN(q.impressions)}</span>${q.impressions_at?`<span style="color:#999">（${fmtT(q.impressions_at)}時点）</span>`:''}${link}</span>`}
+let MILL=/[?&]m=1\b/.test(location.search);
 function renderList(){
   const done=plans.filter(p=>p.posted).length;
   const nd=document.getElementById('nav-done'),nt=document.getElementById('nav-todo');
   // 一覧では画像を調べない（開いたことのある投稿案だけ、おぼえている枚数を出す）
   setTimeout(()=>plans.forEach(p=>{const g=imgSaved(p),el=document.querySelector(`[data-gc="${p.no}"]`);if(el){if(!g){el.textContent='';return}const n=g.filter(Boolean).length;el.textContent='画像 '+n+'/'+p.pages;el.classList.toggle('full',n===p.pages)}}));
-  const shown = plans.filter(p=>tab==='botsu'?!!p.botsu:(p.botsu?false:(tab==='done'?!!p.posted:(tab==='other'?(!p.posted&&isOther(p)):(!p.posted&&!isOther(p)))))).sort((a,b)=>tab==='done'?String(b.posted.at).localeCompare(String(a.posted.at)):b.no-a.no);
+  let shown = plans.filter(p=>tab==='botsu'?!!p.botsu:(p.botsu?false:(tab==='done'?!!p.posted:(tab==='other'?(!p.posted&&isOther(p)):(!p.posted&&!isOther(p)))))).sort((a,b)=>tab==='done'?String(b.posted.at).localeCompare(String(a.posted.at)):b.no-a.no);
+  // 投稿済みタブ：「100万以上」で、表示回数100万以上だけを多い順に並べる（?posted&m=1）
+  const pt=document.getElementById('ptabs');
+  if(tab==='done'){
+    const imp=p=>+(p.posted&&p.posted.impressions)||0;
+    const nBig=shown.filter(p=>imp(p)>=1e6).length;
+    pt.hidden=false;
+    pt.innerHTML=`<button data-m="0" class="${MILL?'':'on'}">新しい順（${shown.length}）</button><button data-m="1" class="${MILL?'on':''}">100万以上（${nBig}）</button>`;
+    pt.onclick=e=>{const b=e.target.closest('[data-m]');if(!b)return;MILL=b.dataset.m==='1';history.replaceState(null,'',MILL?'./?posted&m=1':'./?posted');renderList()};
+    if(MILL)shown=shown.filter(p=>imp(p)>=1e6).sort((a,b)=>imp(b)-imp(a));
+  } else pt.hidden=true;
   plansEl.innerHTML = shown.map(p=>`
     <button class="plan ${cur&&cur.no===p.no?'on':''}" data-no="${p.no}">
       <img src="${esc(p.folder)}/images/01.jpg" alt="" style="object-position:${p.format==='LINE'?'left top':'center top'}" loading="lazy" data-fb="${esc(cover(p))}" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb=''}else{this.style.visibility='hidden';this.onerror=null}">
       <span><b><span class="no">No.${p.no}</span>${accBadge(p)}${makerBadge(p)}${esc(p.title)}</b>${simHTML(p)}${textSrcHTML(p)} <span data-ed="${p.no}">${editorBadges(p.no)}</span>
       <small>${isOther(p)?`画像のみ・${p.pages}枚・${esc(p.created)}`:`形式${esc(p.format||'')}・${esc(p.gafu_id||p.style_name)}・${p.pages}枚・${esc(p.aspect_ratio)}・${esc(p.created)}`}</small>
       ${p.posted?postedHTML(p):`<small>${esc(p.status||'')} <span class="pill" data-gc="${p.no}"></span></small>`}</span>
-    </button>`).join('') || `<p class="msg">${tab==='botsu'?'ボツにした投稿案はありません。':tab==='done'?'投稿済みの投稿案はまだありません。':(tab==='other'?'「その他」の未投稿の投稿案はありません。':'未投稿の投稿案はありません。')}</p>`;
+    </button>`).join('') || `<p class="msg">${tab==='botsu'?'ボツにした投稿案はありません。':tab==='done'?''+(MILL?'表示回数100万以上の投稿はまだありません。':'投稿済みの投稿案はまだありません。')+'':(tab==='other'?'「その他」の未投稿の投稿案はありません。':'未投稿の投稿案はありません。')}</p>`;
 }
 
 function command(from, to){
