@@ -508,10 +508,20 @@
     "aspect_ratio": "2:3",
     "format": "story2",
     "format_name": "縦長2:3・1枚2コマのブログ漫画・20枚",
-    "status": "プロンプト完成・画像未生成",
+    "status": "投稿済み",
     "cover": "./019/ref/01.jpg",
     "maker": "claude",
-    "acc": "うみつる"
+    "acc": "うみつる",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-02T22:01:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx64wvos03lwqe07fqrno4pq",
+      "url": "https://x.com/umitsuru_fire/status/2128113524845007227",
+      "text": "結婚相手の理想が高い女の末路",
+      "impressions": 102,
+      "impressions_at": "2026-12-02T22:08:00+09:00"
+    }
   },
   {
     "no": 20,
