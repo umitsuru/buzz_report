@@ -1,0 +1,144 @@
+{
+  "plan_no": 93,
+  "folder": "093",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/093/",
+  "project": "「一生親友だよ」と誓い合った女二人の末路",
+  "created": "2026-12-02",
+  "format": "story_age",
+  "format_name": "縦長2:3・暖色のカラー漫画・年齢ラベル＋下の帯・20枚",
+  "image_count": 20,
+  "aspect_ratio": "2:3",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "bot_instruction": "common.md を読み（生成しない）、ref/ の参考画像で画風を確認し、01.md〜20.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全20枚を作る。",
+  "fiction_notice": "架空の創作。",
+  "reference_posts": [
+    "No.147（構成の型：年齢ごとの末路20枚）"
+  ],
+  "style": {
+    "gafu_id": "plan-029",
+    "name": "暖色のカラー漫画（投稿案No.29と同じ雰囲気）",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/093/ref/029_01.jpg"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "15歳｜入学式の日、となりの席で誓い合った",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "15歳｜お弁当も、帰り道も、いつも一緒",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "16歳｜彼氏ができたのも、同じ週",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "17歳｜デートは、いつもダブルデート",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "18歳｜本当は、あやはもっと上の大学に行けた",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "19歳｜大学でも、ずっと足並みをそろえた",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "22歳｜就職で、初めて別々の道へ",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "25歳｜毎週の電話。でも、話が少しずつかみ合わない",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "27歳｜先に結婚したのは、みさき",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "29歳｜あやも結婚。でも、二次会に親友はいなかった",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "31歳｜会えば、子どもの話ばかり",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "33歳｜何気ないひとことが、胸に刺さった",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "35歳｜初めての大げんか",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "38歳｜連絡は、年賀状だけになった",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "45歳｜どっちが幸せ、ってわけじゃない",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "52歳｜子育てが終わって、ふと思い出した",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "52歳｜17年ぶりの電話",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "53歳｜話し始めたら、止まらなかった",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "60歳｜還暦の記念に、二人旅",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "70歳｜「一生親友だよ」は、ちゃんと本当になった",
+      "file": "20.md"
+    }
+  ]
+}

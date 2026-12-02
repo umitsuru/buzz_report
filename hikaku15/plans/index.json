@@ -2001,5 +2001,21 @@
     "similar": [
       83
     ]
+  },
+  {
+    "no": 93,
+    "folder": "093",
+    "title": "「一生親友だよ」と誓い合った女二人の末路",
+    "created": "2026-12-02",
+    "gafu_id": "plan-029",
+    "style_name": "暖色のカラー漫画（投稿案No.29と同じ雰囲気）",
+    "pages": 20,
+    "aspect_ratio": "2:3",
+    "format": "story_age",
+    "format_name": "縦長2:3・暖色のカラー漫画・年齢ラベル＋下の帯・20枚",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude",
+    "acc": "うみつる",
+    "cover": "093/ref/029_01.jpg"
   }
 ]
