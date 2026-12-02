@@ -2130,5 +2130,24 @@
       "impressions": 207,
       "impressions_at": "2026-12-03T07:08:00+09:00"
     }
+  },
+  {
+    "no": 98,
+    "folder": "098",
+    "title": "送った嬢が、兄の婚約者だった（20枚版）",
+    "created": "2026-12-03",
+    "gafu_id": "No.112",
+    "style_name": "ゆるい手描き線画のマンガ（No.64と同じ）",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "essay_manga",
+    "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・20枚",
+    "status": "10枚流用済み・残り10枚をチャッピーで生成待ち",
+    "maker": "claude",
+    "acc": "やまつる",
+    "similar": [
+      95,
+      64
+    ]
   }
 ]

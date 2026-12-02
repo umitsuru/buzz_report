@@ -1,0 +1,160 @@
+{
+  "plan_no": 98,
+  "folder": "098",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/098/",
+  "project": "送った嬢が、兄の婚約者だった（20枚版）",
+  "created": "2026-12-03",
+  "made_by": "Claude",
+  "format": "essay_manga",
+  "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・20枚",
+  "image_count": 20,
+  "aspect_ratio": "1:1",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.md を読み（生成しない）、4・5・6・11・12・13・14・15・17・19枚目の md を読んで1枚ずつ生成し、images/NN.jpg に保存する（ほかの10枚はNo.95の画像を流用済み）。",
+  "fiction_notice": "登場人物はすべて架空の成人（子どもが出る場合は健全に描く）。実在の人物・店・会社とは関係ない創作。性的な絵・露出は描かない。",
+  "reference_posts": [
+    {
+      "plan": 95,
+      "note": "No.95（12枚）の20枚版"
+    },
+    {
+      "plan": 64,
+      "note": "No.64（889万表示）の別エピソード"
+    }
+  ],
+  "style": {
+    "gafu_id": "No.112",
+    "name": "ゆるい手描き線画のマンガ（No.30・No.53と同じ）",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/02.jpg",
+    "reference_images": [
+      "https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/02.jpg",
+      "https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/11.jpg",
+      "https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/13.jpg"
+    ],
+    "defined_in": "common.md"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "送迎ドライバーの頃",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "来月、結婚するんです",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "何も知らないんです",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "偶然ですね",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "最後の出勤",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "会ってからのお楽しみ",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "両家の顔合わせ",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "はじめまして、ゆいです",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "固まる2人",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "はじめまして",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "お仕事は？",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "送迎を、少し",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "俺は何も見てない",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "兄貴を泣かせたら",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "息が合うよな",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "弟のスピーチ",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "お仕事おつかれさま",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "1年後",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "運転は人に任せる",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "送り慣れてるよ",
+      "file": "20.md"
+    }
+  ],
+  "history": "2026-12-03：No.95（12枚）を残したまま、8枚足した20枚版として作成。1〜3・7〜10・16・18・20枚目はNo.95の画像を流用（ページ番号だけ描き直し）。4・13枚目は吹き出しの順番を直して作り直し"
+}
