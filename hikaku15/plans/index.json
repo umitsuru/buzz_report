@@ -798,10 +798,20 @@
     "aspect_ratio": "1:1",
     "format": "C",
     "format_name": "正方形1:1・1枚1人の「ヤバい依頼人」図鑑",
-    "status": "プロンプト完成・画像未生成",
+    "status": "投稿済み",
     "cover": "./031/ref/01.jpg",
     "maker": "claude",
-    "acc": "うみつる"
+    "acc": "そらつる",
+    "posted": {
+      "account": "そらつる",
+      "at": "2026-12-02T22:37:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx6683fy047eqe07ze1x903s",
+      "url": "https://x.com/soratsullu/status/2128121718707290142",
+      "text": "弁護士事務所でヤバい依頼人17選",
+      "impressions": 94,
+      "impressions_at": "2026-12-02T22:40:00+09:00"
+    }
   },
   {
     "no": 32,
