@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-11-29T14:00:16+09:00",
   "metrics": {
-    "views": 5460611,
-    "likes": 7634,
-    "reposts": null,
+    "views": 5463154,
+    "likes": 7628,
+    "reposts": 291,
     "quotes": 129,
-    "replies": 71,
-    "bookmarks": 1282
+    "replies": 70,
+    "bookmarks": 1266
   },
   "text": "Z世代の欠勤理由が面白過ぎるwwwww https://t.co/XdBghjBlRZ",
   "thread": [
@@ -101,5 +101,6 @@
       "likes": 2
     }
   ],
-  "note": "表示回数は200万以上（X API の impression_count）。1投稿に画像10枚。"
+  "note": "表示回数は200万以上（X API の impression_count）。1投稿に画像10枚。",
+  "views_updated_at": "2026-12-03T08:09:13+09:00"
 }

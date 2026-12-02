@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-11-29T16:15:03+09:00",
   "metrics": {
-    "views": 29478735,
-    "likes": 119047,
-    "reposts": 3563,
-    "quotes": 2156,
-    "replies": 571,
-    "bookmarks": 10264
+    "views": 29562258,
+    "likes": 169654,
+    "reposts": 5597,
+    "quotes": 3263,
+    "replies": 970,
+    "bookmarks": 14425
   },
   "text": "インターン先の忘年会、まじZ世代でごめん笑笑笑笑笑笑笑",
   "thread": [
@@ -33,5 +33,5 @@
   "top_replies": [],
   "top_quotes": [],
   "note": "画像3枚はすべて元投稿1件に添付されている（API の attachments に3件、すべてJPEG。サイズ（px）は 01 801×1253、02 804×1030、03 804×838）。投稿者本人の画像付きセルフリプは検索で見つからなかった。本文は表示部分のみで、API本文末尾の画像リンク https://t.co/JrO2ztkylw は除いた。引用している投稿はない。今回は投稿本体だけを保存し、返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-11-30 07:19頃 JST 時点。動画なし。",
-  "views_updated_at": "2026-12-02T08:05:00+09:00"
+  "views_updated_at": "2026-12-03T08:09:13+09:00"
 }

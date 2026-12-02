@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-11-30T10:00:00+09:00",
   "metrics": {
-    "views": 6566271,
+    "views": 6591403,
     "likes": 6165,
-    "reposts": null,
+    "reposts": 152,
     "quotes": 36,
     "replies": 21,
-    "bookmarks": 1136
+    "bookmarks": 1128
   },
   "text": "上司にTeams誤爆。 https://t.co/RTJkCPgeA7 https://t.co/sYF5onMuUD",
   "thread": [
@@ -147,5 +147,5 @@
     }
   ],
   "note": "表示回数は200万以上（X API の impression_count）。1投稿に画像20枚。",
-  "views_updated_at": "2026-12-02T09:39:19+09:00"
+  "views_updated_at": "2026-12-03T08:09:13+09:00"
 }

@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-11-29T15:38:30+09:00",
   "metrics": {
-    "views": 1752414,
-    "likes": 8958,
-    "reposts": 260,
-    "quotes": 6,
-    "replies": 32,
-    "bookmarks": 1843
+    "views": 1770117,
+    "likes": 23286,
+    "reposts": 599,
+    "quotes": 14,
+    "replies": 55,
+    "bookmarks": 4366
   },
   "text": "こたつと姉と母と…弟",
   "thread": [
@@ -34,5 +34,5 @@
   "top_replies": [],
   "top_quotes": [],
   "note": "画像4枚はすべて元投稿1件に添付されている（API の attachments に4件、すべてJPEG。サイズ（px）は 01 1630×2268、02 1630×2268、03 1630×2268、04 1630×2268）。投稿者本人の画像付きセルフリプは検索で見つからなかった。本文は表示部分のみで、API本文末尾の画像リンク https://t.co/fxyJUgCIff は除いた。引用している投稿はない。今回は投稿本体だけを保存し、返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-11-29 20:17頃 JST 時点。動画なし。",
-  "views_updated_at": "2026-12-01T09:32:52+09:00"
+  "views_updated_at": "2026-12-03T08:09:13+09:00"
 }
