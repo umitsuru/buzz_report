@@ -1731,9 +1731,20 @@
     "aspect_ratio": "3:4",
     "format": "A",
     "format_name": "縦長3:4・1ページ3コマ（No.51と同じ形）",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "投稿済み",
     "maker": "claude",
-    "acc": "うみつる"
+    "acc": "うみつる",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-03T06:53:00+09:00",
+      "via": "Chrome（引用）",
+      "postiz_id": null,
+      "url": "https://x.com/umitsuru_fire/status/2128245818125893683",
+      "text": "レンタルビデオ屋のバイトあるある",
+      "quote_of": "https://x.com/umitsuru_fire/status/2127536332276945264",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 77,
