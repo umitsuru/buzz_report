@@ -1136,7 +1136,7 @@
     "aspect_ratio": "1:1",
     "format": "D",
     "format_name": "正方形1:1・年齢＋見出し＋生活資金で追う20枚の末路漫画",
-    "status": "全20枚作成済み（チャッピー）",
+    "status": "全20枚作成済み（19・20枚目作り直し済み）",
     "reference_role": "composition",
     "cover": "../posts/20261127_2125831922010243263/img/01.jpg",
     "maker": "chatgpt",
@@ -2024,7 +2024,7 @@
     "aspect_ratio": "2:3",
     "format": "story_age",
     "format_name": "縦長2:3・暖色のカラー漫画・年齢ラベル＋下の帯・20枚",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "全20枚作成済み（チャッピー・チェック済み）",
     "maker": "claude",
     "acc": "うみつる",
     "cover": "093/ref/029_01.jpg"
