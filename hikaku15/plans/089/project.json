@@ -61,7 +61,7 @@
     {
       "page": 9,
       "label": "9/20",
-      "title": "メールの返信",
+      "title": "休みの日の電話",
       "file": "09.md"
     },
     {
@@ -127,12 +127,12 @@
     {
       "page": 20,
       "label": "20/20",
-      "title": "アメリカの会社に転職した日本人",
+      "title": "エレベーターで2人きり",
       "file": "20.md"
     }
   ],
   "format": "compare_comic",
-  "format_name": "正方形1:1・上下比較のカラーのデフォルメ漫画・20枚",
+  "format_name": "正方形1:1・上下比較のヘタウマ真顔漫画（S-14）・20枚",
   "aspect_ratio": "1:1",
   "style_name": "カラーのデフォルメ漫画（参考投稿No.119の作り）",
   "reference_posts": [
@@ -145,5 +145,11 @@
   ],
   "post_text_ideas": [
     "日本とアメリカの上司の違い20選"
-  ]
+  ],
+  "style": {
+    "gafu_id": "S-14",
+    "name": "ヘタウマ真顔漫画",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/studio/originals/S-14.jpg"
+  },
+  "history": "2026-12-02：9枚目（メールの返信）と20枚目（アメリカの会社に転職した日本人）を差し替え、画風をS-14に変更。前の版は old_v1_prompts と images/old_v1"
 }
