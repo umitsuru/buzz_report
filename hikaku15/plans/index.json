@@ -2103,12 +2103,22 @@
     "aspect_ratio": "1:1",
     "format": "compare",
     "format_name": "正方形1:1・上下比較（日本／アメリカ）・手描き風カラー・説明の帯つき・20枚",
-    "status": "全20枚作成済み（チェック済み）",
+    "status": "投稿済み",
     "maker": "claude",
     "acc": "やまつる",
     "cover": "097/ref/149_01.jpg",
     "similar": [
       96
-    ]
+    ],
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-03T07:05:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx6ocrz300p6mo06amqaxda9",
+      "url": "https://x.com/yamatsullu/status/2128249875779248422",
+      "text": "↑🇯🇵のヤリマソ\n↓🇺🇸のヤリマソ",
+      "impressions": 207,
+      "impressions_at": "2026-12-03T07:08:00+09:00"
+    }
   }
 ]
