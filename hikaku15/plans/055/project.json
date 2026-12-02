@@ -35,122 +35,123 @@
     {
       "page": 1,
       "label": "1/20",
-      "title": "玉の輿",
+      "title": "玉の輿で寿退社",
       "file": "01.md"
     },
     {
       "page": 2,
       "label": "2/20",
-      "title": "新居",
+      "title": "タワマンと一軒家",
       "file": "02.md"
     },
     {
       "page": 3,
       "label": "3/20",
-      "title": "お財布",
+      "title": "家族カードと家族口座",
       "file": "03.md"
     },
     {
       "page": 4,
       "label": "4/20",
-      "title": "ママ友",
+      "title": "マウント合戦と気の合うママ友",
       "file": "04.md"
     },
     {
       "page": 5,
       "label": "5/20",
-      "title": "夫の口ぐせ",
+      "title": "「誰のおかげ」と「ありがとう」",
       "file": "05.md"
     },
     {
       "page": 6,
       "label": "6/20",
-      "title": "きれいでいたい",
+      "title": "美容医療とウォーキング",
       "file": "06.md"
     },
     {
       "page": 7,
       "label": "7/20",
-      "title": "お受験",
+      "title": "塾漬けと虫取り",
       "file": "07.md"
     },
     {
       "page": 8,
       "label": "8/20",
-      "title": "帰りが遅い",
+      "title": "香水のにおいと夜の晩酌",
       "file": "08.md"
     },
     {
       "page": 9,
       "label": "9/20",
-      "title": "SNS",
+      "title": "SNSと思い出のアルバム",
       "file": "09.md"
     },
     {
       "page": 10,
       "label": "10/20",
-      "title": "見つけたもの",
+      "title": "ホテルの領収書と夫からの手紙",
       "file": "10.md"
     },
     {
       "page": 11,
       "label": "11/20",
-      "title": "問い詰めた夜",
+      "title": "「出ていけ」と「がんばれ」",
       "file": "11.md"
     },
     {
       "page": 12,
       "label": "12/20",
-      "title": "離婚",
+      "title": "離婚調停とパン教室",
       "file": "12.md"
     },
     {
       "page": 13,
       "label": "13/20",
-      "title": "子どもは",
+      "title": "月1回の面会と「ママのパン」",
       "file": "13.md"
     },
     {
       "page": 14,
       "label": "14/20",
-      "title": "売る",
+      "title": "バッグの買取と生徒10人",
       "file": "14.md"
     },
     {
       "page": 15,
       "label": "15/20",
-      "title": "仕事探し",
+      "title": "ブランク12年と自分名義の貯金",
       "file": "15.md"
     },
     {
       "page": 16,
       "label": "16/20",
-      "title": "働く",
+      "title": "スーパーの品出しと自分のパン屋",
       "file": "16.md"
     },
     {
       "page": 17,
       "label": "17/20",
-      "title": "再会",
+      "title": "隠れる再会と常連さん",
       "file": "17.md"
     },
     {
       "page": 18,
       "label": "18/20",
-      "title": "知らせ",
+      "title": "元夫の再婚と温泉旅行",
       "file": "18.md"
     },
     {
       "page": 19,
       "label": "19/20",
-      "title": "誕生日",
+      "title": "ひとりのケーキとサプライズ",
       "file": "19.md"
     },
     {
       "page": 20,
       "label": "20/20",
-      "title": "結婚から20年",
+      "title": "昔の結婚指輪と家族写真",
       "file": "20.md"
     }
-  ]
+  ],
+  "history": "2026-12-02：上の帯を上下の対比になる見出しに変更（手元で文字差し替え。元画像は images/raw）"
 }
