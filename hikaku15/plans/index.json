@@ -2080,5 +2080,24 @@
     "maker": "claude",
     "acc": "うみつる",
     "cover": "096/ref/149_01.jpg"
+  },
+  {
+    "no": 97,
+    "folder": "097",
+    "title": "日本のやりまんとアメリカのやりまん",
+    "created": "2026-12-02",
+    "gafu_id": "No.149",
+    "style_name": "あたたかい手描き風カラー（参考投稿No.149）",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "compare",
+    "format_name": "正方形1:1・上下比較（日本／アメリカ）・手描き風カラー・説明の帯つき・20枚",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude",
+    "acc": "やまつる",
+    "cover": "097/ref/149_01.jpg",
+    "similar": [
+      96
+    ]
   }
 ]
