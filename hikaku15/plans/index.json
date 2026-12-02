@@ -1587,8 +1587,18 @@
     "maker": "claude",
     "images_only": true,
     "tab": "other",
-    "status": "画像のみ（その他）",
-    "acc": "そらつる"
+    "status": "投稿済み",
+    "acc": "うみつる",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-02T12:46:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx5l2wn80dskk407wbo4ux1o",
+      "url": "https://x.com/umitsuru_fire/status/2127972645689753600",
+      "text": "30代女のファッション別　属性早見表",
+      "impressions": 171,
+      "impressions_at": "2026-12-02T12:47:00+09:00"
+    }
   },
   {
     "no": 71,
