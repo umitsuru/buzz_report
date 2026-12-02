@@ -1655,7 +1655,7 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・17枚",
-    "status": "12〜17枚目をチャッピーで作り直し中",
+    "status": "全17枚作成済み（チェック済み）",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
@@ -1959,7 +1959,7 @@
     "aspect_ratio": "1:1",
     "format": "compare_comic",
     "format_name": "正方形1:1・上下比較のヘタウマ真顔漫画（S-14）・20枚",
-    "status": "プロンプト完成・チャッピーで生成待ち（S-14で作り直し）",
+    "status": "全20枚作成済み（S-14・チェック済み）",
     "maker": "claude",
     "acc": "やまつる",
     "style_name": "ヘタウマ真顔漫画（S-14）",
@@ -2040,7 +2040,7 @@
     "aspect_ratio": "3:4",
     "format": "2koma",
     "format_name": "縦長3:4・タイトル枠＋縦2コマ・1枚1本・10枚",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "全10枚作成済み（チェック済み）",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
