@@ -910,7 +910,7 @@
     "aspect_ratio": "可変",
     "format": "LINE",
     "format_name": "LINEのトーク画面・画像ごとに上下をトリミング（生成は3:2）・11枚",
-    "status": "画像完成（Claudeが描画）",
+    "status": "ボツ",
     "cover": "./036/images/01.jpg",
     "maker": "claude",
     "timeline_hook": "ゴム、いらないね！",
@@ -918,7 +918,9 @@
     "similar": [
       41,
       72
-    ]
+    ],
+    "botsu": true,
+    "botsu_at": "2026-12-02"
   },
   {
     "no": 37,
@@ -1961,10 +1963,12 @@
     "aspect_ratio": "可変（生成は3:2→上下をトリミング）",
     "format": "LINE",
     "format_name": "LINEのトーク画面（グループ）・8枚",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "ボツ",
     "maker": "claude",
     "acc": "うみつる",
-    "style_name": "本物のLINEに近いトーク画面"
+    "style_name": "本物のLINEに近いトーク画面",
+    "botsu": true,
+    "botsu_at": "2026-12-02"
   },
   {
     "no": 91,
