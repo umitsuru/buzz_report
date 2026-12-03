@@ -5,9 +5,9 @@
   "project": "「一生親友だよ」と誓い合った女二人の末路",
   "created": "2026-12-02",
   "format": "story_age",
-  "format_name": "縦長2:3・暖色のカラー漫画・年齢ラベル＋下の帯・20枚",
+  "format_name": "縦長3:4・暖色のカラー漫画・年齢ラベル＋下の帯・20枚",
   "image_count": 20,
-  "aspect_ratio": "2:3",
+  "aspect_ratio": "3:4",
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "common.md を読み（生成しない）、ref/ の参考画像で画風を確認し、01.md〜20.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全20枚を作る。",
   "fiction_notice": "架空の創作。",
@@ -77,7 +77,7 @@
     {
       "page": 10,
       "label": "10/20",
-      "title": "29歳｜あやも結婚。でも、二次会に親友はいなかった",
+      "title": "29歳｜あやの結婚式。みさきは子どもを抱いて来てくれた",
       "file": "10.md"
     },
     {
@@ -140,5 +140,6 @@
       "title": "70歳｜「一生親友だよ」は、ちゃんと本当になった",
       "file": "20.md"
     }
-  ]
+  ],
+  "history": "2026-12-03：縦長3:4に変更、頭の上に名前を追加、3枚目のセリフ・10枚目の場面を変更して全20枚作り直し（前の版は old_v1_prompts・images/old_v1）"
 }

@@ -2075,10 +2075,10 @@
     "gafu_id": "plan-029",
     "style_name": "暖色のカラー漫画（投稿案No.29と同じ雰囲気）",
     "pages": 20,
-    "aspect_ratio": "2:3",
+    "aspect_ratio": "3:4",
     "format": "story_age",
-    "format_name": "縦長2:3・暖色のカラー漫画・年齢ラベル＋下の帯・20枚",
-    "status": "全20枚作成済み（チャッピー・チェック済み）",
+    "format_name": "縦長3:4・暖色のカラー漫画・年齢ラベル＋下の帯・20枚",
+    "status": "3:4で全20枚作り直し中",
     "maker": "claude",
     "acc": "うみつる",
     "cover": "093/ref/029_01.jpg"
