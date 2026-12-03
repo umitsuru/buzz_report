@@ -28,14 +28,13 @@ CUTS = {
  18: (None, [('p6_c_narr', '誰も、信じてくれない。', 'n')]),
  19: (2.0, []), 20: (1.8, []),
  21: (None, [('p7_a_inner', '（…うちのラインの）', 'i'), ('p7_b_narr', '売り場で、品質管理してしまう。', 'n')]),
- 22: (None, [('p8_a_mom', 'どこの工場で働いてるの？', 'd')]),
+ 22: (None, [('p8_a_mom_v2', 'どこの工場で働いてるの？', 'd')]),
  23: (None, [('p8_b_honoka', '…ゴム製品の', 'd')]),
- 24: (None, [('p8_c_mom', '長靴？', 'd'), ('p8_d_honoka', '…まあ、そんな感じ', 'd'), ('p8_e_narr', '嘘は、ついていない。', 'n')]),
+ 24: (None, [('p8_c_mom_v2', '長靴？', 'd'), ('p8_d_honoka', '…まあ、そんな感じ', 'd'), ('p8_e_narr', '嘘は、ついていない。', 'n')]),
  25: (1.8, []), 26: (None, [('p9_a_obachan_v4', 'うちの製品はね、何も起きないのが一番の成功なのよ', 'd')]),
  27: (None, [('p9_b_narr', '深い。たぶん。', 'n')]),
  28: (None, [('p10_a_husband', 'これって、破れたりしない？', 'd')]),
- 29: (None, [('p10_b_honoka', ['まず、全部の製品に電気を流す検査があって', '型にかぶせて、ぬるま湯につけて', '穴があったら、自動ではじかれるの',
-                              'あと破裂試験。18リットル入らないと不合格', '灯油のポリタンク1個分ね', 'だから財布に入れっぱなしとかが一番ダメで…'], 'd')]),
+ 29: (None, [('p10_b_honoka_rush', [('まず、全部の製品に電気を流す検査があって', 0.16, 3.84), ('型にかぶせて、ぬるま湯につけて', 3.84, 6.19), ('穴があったら、自動ではじかれるの', 6.36, 7.96), ('あと破裂試験。18リットル入らないと不合格', 7.96, 10.52), ('灯油のポリタンク1個分ね', 10.75, 11.82), ('だから財布に入れっぱなしとかが一番ダメで…', 11.82, 13.52)], 'd')]),
  30: (None, [('p10_c_honoka', 'あとね、使用期限っていうのがあって…', 'd'), ('p10_d_narr', '説明しすぎて、今夜も何も起きなかった。', 'n')]),
 }
 PAUSE = {30: {1: 1.2}}   # cut30: 夫の寝息を聞かせる間
@@ -61,6 +60,8 @@ Style: n,Noto Sans CJK JP,40,&H0000E1FF,&H000000FF,&H00000000,&H64000000,1,0,0,0
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 '''
 
+MINSLOW = {29: 0.6}
+
 def build_cut(n):
     silent, lines = CUTS[n]
     items = []; t = LEAD
@@ -76,13 +77,16 @@ def build_cut(n):
     else:
         src, s0 = OLD_SRC[n]; src = W + src
     D = dur(src) - s0 - 0.05
-    slow = min(max(L / D, 1.0), MAXSLOW)
+    slow = min(max(L / D, MINSLOW.get(n, 1.0)), MAXSLOW)   # 29は早回しで全部使う
     freeze = max(0.0, L - D * slow)
     vf = (f'[0:v]trim={s0:.3f}:{s0 + D:.3f},setpts=(PTS-STARTPTS)*{slow:.4f},scale=1280:720,fps=24,setsar=1,'
           f'tpad=stop_mode=clone:stop_duration={freeze + 0.1:.3f},trim=0:{L:.3f}')
     ass = ASS_HEAD
     for f, st, d, sub, k in items:
-        if isinstance(sub, list):   # 長いセリフを文字数で分ける
+        if isinstance(sub, list) and sub and isinstance(sub[0], tuple):   # 音声の中の時刻つき
+            for s_, a_, b_ in sub:
+                ass += f'Dialogue: 0,{ts(st + a_ / TEMPO[k])},{ts(st + b_ / TEMPO[k] + 0.1)},{k},,0,0,0,,{s_}\n'
+        elif isinstance(sub, list):   # 長いセリフを文字数で分ける
             tot = sum(len(s) for s in sub); x = st
             for s in sub:
                 dd = d * len(s) / tot
@@ -102,7 +106,7 @@ def build_cut(n):
             '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', out]
     subprocess.run(cmd, check=True)
     return dict(cut=n, page=(n - 1) // 3 + 1, koma=(n - 1) % 3 + 1, len=round(L, 2), slow=round(slow, 3), freeze=round(freeze, 2),
-                src=os.path.basename(src), lines=[[s if isinstance(s, str) else '／'.join(s), k] for _, _, _, s, k in items])
+                src=os.path.basename(src), lines=[[s if isinstance(s, str) else '／'.join(x[0] if isinstance(x, tuple) else x for x in s), k] for _, _, _, s, k in items])
 
 def concat(files, out, crf=22):
     lst = OUT + 'list.txt'

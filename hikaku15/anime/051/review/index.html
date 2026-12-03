@@ -60,7 +60,7 @@ textarea.has{border-color:var(--ink);background:#fffef5}
 <div class="bar"><span id="count">指示 0件</span><button id="copy">指示をまとめてコピー</button><button class="ghost" id="clear">全部消す</button></div>
 <script>
 const CHIPS=['カクカクする','動きが不自然','絵が止まって音だけ','もっと短く','もっと長く','セリフのタイミングがずれる','字幕の位置・内容','表情が変','このままでOK'];
-const KEY='anime051_review_v3';
+const KEY='anime051_review_v4';
 let notes={};
 try{notes=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){notes={}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(notes))}catch(e){}count()}

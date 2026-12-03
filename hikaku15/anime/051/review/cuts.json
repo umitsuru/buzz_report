@@ -1,5 +1,5 @@
 {
- "version": "v3",
+ "version": "v4",
  "pages": [
   {
    "page": 1,
@@ -31,7 +31,7 @@
   },
   {
    "page": 8,
-   "total": 10.28
+   "total": 9.91
   },
   {
    "page": 9,
@@ -39,7 +39,7 @@
   },
   {
    "page": 10,
-   "total": 27.12
+   "total": 24.9
   }
  ],
  "cuts": [
@@ -335,7 +335,7 @@
    "page": 8,
    "koma": 1,
    "start": 0,
-   "len": 2.69,
+   "len": 2.49,
    "freeze": 0.0,
    "lines": [
     [
@@ -348,7 +348,7 @@
    "cut": 23,
    "page": 8,
    "koma": 2,
-   "start": 2.69,
+   "start": 2.49,
    "len": 2.02,
    "freeze": 0.0,
    "lines": [
@@ -362,8 +362,8 @@
    "cut": 24,
    "page": 8,
    "koma": 3,
-   "start": 4.71,
-   "len": 5.57,
+   "start": 4.51,
+   "len": 5.4,
    "freeze": 0.0,
    "lines": [
     [
@@ -436,7 +436,7 @@
    "page": 10,
    "koma": 2,
    "start": 3.06,
-   "len": 15.73,
+   "len": 13.51,
    "freeze": 0.0,
    "lines": [
     [
@@ -449,7 +449,7 @@
    "cut": 30,
    "page": 10,
    "koma": 3,
-   "start": 18.79,
+   "start": 16.57,
    "len": 8.33,
    "freeze": 0.0,
    "lines": [
