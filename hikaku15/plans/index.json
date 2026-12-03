@@ -1744,9 +1744,11 @@
     "aspect_ratio": "3:4",
     "format": "A",
     "format_name": "縦長3:4・1ページ3コマ（No.51と同じ形）",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "ボツ",
     "maker": "claude",
-    "acc": "うみつる"
+    "acc": "うみつる",
+    "botsu": true,
+    "botsu_at": "2026-12-03"
   },
   {
     "no": 75,
@@ -1759,9 +1761,11 @@
     "aspect_ratio": "3:4",
     "format": "A",
     "format_name": "縦長3:4・1ページ3コマ（No.51と同じ形）",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "ボツ",
     "maker": "claude",
-    "acc": "うみつる"
+    "acc": "うみつる",
+    "botsu": true,
+    "botsu_at": "2026-12-03"
   },
   {
     "no": 76,
@@ -1938,9 +1942,11 @@
     "aspect_ratio": "3:4",
     "format": "A",
     "format_name": "縦長3:4・1ページ3コマ（No.51と同じ形）",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "ボツ",
     "maker": "claude",
-    "acc": "うみつる"
+    "acc": "うみつる",
+    "botsu": true,
+    "botsu_at": "2026-12-03"
   },
   {
     "no": 85,
@@ -1953,9 +1959,11 @@
     "aspect_ratio": "3:4",
     "format": "A",
     "format_name": "縦長3:4・1ページ3コマ（No.51と同じ形）",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "ボツ",
     "maker": "claude",
-    "acc": "うみつる"
+    "acc": "うみつる",
+    "botsu": true,
+    "botsu_at": "2026-12-03"
   },
   {
     "no": 86,
