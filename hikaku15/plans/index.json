@@ -1176,10 +1176,20 @@
     "aspect_ratio": "1:1",
     "format": "E",
     "format_name": "正方形1:1・実写の写真＋左上のタグ＋下のセリフ1行・20枚",
-    "status": "プロンプト完成・画像未生成",
+    "status": "投稿済み",
     "maker": "claude",
     "cover": "../posts/20261127_2126062186980053401/img/01.jpg",
-    "acc": "やまつる"
+    "acc": "やまつる",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-03T20:54:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx7hyl5v04saqe078rjfeawg",
+      "url": "https://x.com/yamatsullu/status/2128458052776948159",
+      "text": "子供の教育に厳しすぎた両親の末路",
+      "impressions": 492,
+      "impressions_at": "2026-12-03T20:59:00+09:00"
+    }
   },
   {
     "no": 48,
