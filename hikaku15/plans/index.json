@@ -1698,7 +1698,7 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・17枚",
-    "status": "全17枚作成済み（チェック済み）",
+    "status": "投稿済み",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
@@ -1707,6 +1707,16 @@
     "text_src": {
       "no": 130,
       "account": "やまつる"
+    },
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-04T07:47:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx85b0vk0gteqe07l938s88i",
+      "url": "https://x.com/yamatsullu/status/2128622440045576256",
+      "text": "毎回ゴムつけさせてたのに、妊娠した",
+      "impressions": 413,
+      "impressions_at": "2026-12-04T07:52:00+09:00"
     }
   },
   {
