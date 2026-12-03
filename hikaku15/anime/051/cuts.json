@@ -386,6 +386,7 @@
    "主人公のセリフ": "Honoka"
   },
   "total_sec": 122.1,
-  "grok_urls": "video/grok_urls.txt"
+  "grok_urls": "video/grok_urls.txt",
+  "tts_model": "eleven_v4（全セリフ。2026/12/03 おばちゃんのmultilingual_v2分もv4に統一）"
  }
 }
