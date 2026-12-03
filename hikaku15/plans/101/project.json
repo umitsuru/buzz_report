@@ -1,0 +1,142 @@
+{
+  "plan_no": 101,
+  "folder": "101",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/101/",
+  "project": "カード会社から電話。昨夜のご利用は、ご本人様ですか？",
+  "created": "2026-12-03",
+  "made_by": "Claude",
+  "format": "essay_manga",
+  "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
+  "image_count": 16,
+  "aspect_ratio": "1:1",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.md を読み（生成しない）、参考画像で画風を確認してから、01.md〜16.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全16枚を作る。",
+  "fiction_notice": "登場人物はすべて架空。性的な描写はしない。",
+  "reference_posts": [
+    {
+      "post_no": 112,
+      "folder": "hikaku15/posts/20261128_2126541979970363530",
+      "title": "離婚したい瞬間あるある",
+      "author": "@umitsuru_fire",
+      "used_for": "画風（投稿案No.30の画像）"
+    },
+    {
+      "plan": 53,
+      "note": "同じ型（外からの電話で夫が追い詰められる）の別エピソード"
+    }
+  ],
+  "style": {
+    "gafu_id": "No.112",
+    "name": "ゆるい手描き線画のマンガ（参考投稿No.112＝投稿案No.30と同じ）",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/02.jpg",
+    "reference_images": [
+      "https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/02.jpg",
+      "https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/11.jpg",
+      "https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/13.jpg"
+    ],
+    "defined_in": "common.md"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/16",
+      "title": "知らない番号",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/16",
+      "title": "不正利用の疑い",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/16",
+      "title": "スピーカーにする",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/16",
+      "title": "昨夜23時",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/16",
+      "title": "固まる",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/16",
+      "title": "出張で",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/16",
+      "title": "2名様",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/16",
+      "title": "となりに座る妻",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/16",
+      "title": "警察に届け出",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/16",
+      "title": "板ばさみ",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/16",
+      "title": "沈黙",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/16",
+      "title": "私が使いました",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/16",
+      "title": "確認が取れました",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/16",
+      "title": "よかったね",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/16",
+      "title": "私が頼んだの",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/16",
+      "title": "ご利用は計画的に",
+      "file": "16.md"
+    }
+  ],
+  "history": "2026-12-03：No.53（警察から電話）と同じ型の別エピソードとして作成",
+  "wording_fallback": {
+    "ホテル": "断られたら「宿泊施設」"
+  }
+}
