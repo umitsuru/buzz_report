@@ -2239,7 +2239,27 @@
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
-      53
+      53,
+      102
+    ]
+  },
+  {
+    "no": 102,
+    "folder": "102",
+    "title": "レストランから予約確認の電話。プレートのお名前は「まゆ様」で？",
+    "created": "2026-12-03",
+    "gafu_id": "No.112",
+    "style_name": "ゆるい手描き線画のマンガ（No.53と同じ）",
+    "pages": 16,
+    "aspect_ratio": "1:1",
+    "format": "essay_manga",
+    "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude",
+    "acc": "うみつる",
+    "similar": [
+      53,
+      101
     ]
   }
 ]
