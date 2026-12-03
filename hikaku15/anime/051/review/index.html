@@ -60,7 +60,7 @@ textarea.has{border-color:var(--ink);background:#fffef5}
 <div class="bar"><span id="count">指示 0件</span><button id="copy">指示をまとめてコピー</button><button class="ghost" id="clear">全部消す</button></div>
 <script>
 const CHIPS=['カクカクする','動きが不自然','絵が止まって音だけ','もっと短く','もっと長く','セリフのタイミングがずれる','字幕の位置・内容','表情が変','このままでOK'];
-const KEY='anime051_review_v2';
+const KEY='anime051_review_v3';
 let notes={};
 try{notes=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){notes={}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(notes))}catch(e){}count()}
@@ -72,9 +72,9 @@ fetch('cuts.json').then(r=>r.json()).then(d=>{
   d.pages.forEach(pg=>{
     const s=document.createElement('section');s.className='page';
     s.innerHTML=`<div class="ph"><h2>${pg.page}ページ目</h2><small>全体 ${pg.total}秒</small></div>
-    <details class="full"><summary>このページを通しで見る ／ 元のGrok動画</summary>
-      <video src="../out2/page${pad(pg.page)}.mp4" controls playsinline preload="none"></video>
-      <p style="font-size:13px;margin:6px 0 0">元のGrok動画（編集前・効果音のみ）：<a href="../clips/page${pad(pg.page)}_sfx.mp4" target="_blank">開く</a></p>
+    <details class="full"><summary>このページを通しで見る</summary>
+      <video src="../out3/page${pad(pg.page)}.mp4" controls playsinline preload="none"></video>
+      <p style="font-size:13px;margin:6px 0 0">コマごとの元動画はGrokで1コマずつ作成（効果音のみ）</p>
     </details><div class="cuts"></div>`;
     const grid=s.querySelector('.cuts');
     d.cuts.filter(c=>c.page===pg.page).forEach(c=>{

@@ -361,7 +361,7 @@
   "model": "eleven_v4",
   "elevenlabs_flow": "LK2doydfXnpeFCJlWkgu"
  },
- "status": "1〜4ページ完成（64秒）。5〜10ページは未",
+ "status": "全10ページ v3 完成（約2分2秒）",
  "grok_chats": {
   "1": "https://grok.com/c/33e42e72-e367-4c92-82fd-94ba2c3dcc6e",
   "2": "https://grok.com/c/282816d3-3bb8-405a-8fbf-266be71dfd2c",
@@ -374,5 +374,18 @@
   "note": "無言コマ1.3-1.8秒・セリフ尺に合わせて各コマ伸縮、約10秒/ページ。おばちゃん「今日から、検査係ね。」をmultilingual_v2で漢字から再生成(p1_a_obachan_v2)。本人読み上げ(声変換)版は不採用、v2の声に戻した",
   "total_sec": 45.6
  },
- "review_page": "051/review/index.html"
+ "review_page": "051/review/index.html",
+ "v3": {
+  "editor": "anime/assemble3.py",
+  "out": "051/out3/",
+  "method": "1コマ=1本のGrok動画（効果音のみ・6秒、29は10秒×2、30は10秒）をセリフの長さに合わせて切る（静止なし）。セリフはElevenLabs",
+  "voices_added": {
+   "友達": "Ayaka (dp4HJlekKt0HZFHL2jQg)",
+   "母": "Kyon (wM86Ix3LyzfKQdu5I09U)",
+   "夫": "Sora (0DKQe6CbOAAyTJMXIsbh)",
+   "主人公のセリフ": "Honoka"
+  },
+  "total_sec": 122.1,
+  "grok_urls": "video/grok_urls.txt"
+ }
 }
