@@ -1418,13 +1418,23 @@
     "aspect_ratio": "1:1",
     "format": "H",
     "format_name": "正方形1:1・上下2コマの実写比較＋手書き風の説明・20枚",
-    "status": "全20枚作成済み（9・18枚目作り直し済み）",
+    "status": "投稿済み",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
       50,
       59
-    ]
+    ],
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-04T08:21:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx86iz060h4yqe07rjr8ubh4",
+      "url": "https://x.com/umitsuru_fire/status/2128631110284255701",
+      "text": "↑付き合いたてのセッ久\n↓結婚１０年目のセッ久",
+      "impressions": 490,
+      "impressions_at": "2026-12-04T08:26:00+09:00"
+    }
   },
   {
     "no": 59,
