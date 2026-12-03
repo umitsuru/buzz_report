@@ -13,7 +13,7 @@ MAXSLOW = 1.25
 
 # cut: (silent_len or None, [(voice, subtitle, kind), ...], {'pause_before': {idx: sec}})
 CUTS = {
- 1: (1.3, []), 2: (None, [('p1_a_obachan_v2', '今日から、検査係ね', 'd')]),
+ 1: (1.3, []), 2: (None, [('p1_a_obachan_tanto', '今日から、検査の担当ね', 'd')]),
  3: (None, [('p1_b_inner', '（検査…まさか、試すのか）', 'i'), ('p1_c_narr', '想像だけが、先走る。', 'n')]),
  4: (1.5, []), 5: (None, [('p2_a_obachan', '1個残らず、電気を流して穴を探すのよ', 'd')]),
  6: (None, [('p2_b_inner', '（人間の出番、ゼロ）', 'i'), ('p2_c_narr', '試すのは、人じゃなくて機械。', 'n')]),
