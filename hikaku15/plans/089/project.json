@@ -49,85 +49,85 @@
     {
       "page": 7,
       "label": "7/20",
-      "title": "意見はある？",
+      "title": "エレベーターで2人きり",
       "file": "07.md"
     },
     {
       "page": 8,
       "label": "8/20",
-      "title": "部下が成果を出した！",
+      "title": "意見はある？",
       "file": "08.md"
     },
     {
       "page": 9,
       "label": "9/20",
-      "title": "休みの日の電話",
+      "title": "部下が成果を出した！",
       "file": "09.md"
     },
     {
       "page": 10,
       "label": "10/20",
-      "title": "上司の呼び方",
+      "title": "休みの日の電話",
       "file": "10.md"
     },
     {
       "page": 11,
       "label": "11/20",
-      "title": "会社の服装",
+      "title": "上司の呼び方",
       "file": "11.md"
     },
     {
       "page": 12,
       "label": "12/20",
-      "title": "給料を上げてほしい",
+      "title": "会社の服装",
       "file": "12.md"
     },
     {
       "page": 13,
       "label": "13/20",
-      "title": "子どもが熱を出した！",
+      "title": "給料を上げてほしい",
       "file": "13.md"
     },
     {
       "page": 14,
       "label": "14/20",
-      "title": "お昼ごはん",
+      "title": "子どもが熱を出した！",
       "file": "14.md"
     },
     {
       "page": 15,
       "label": "15/20",
-      "title": "上司の誕生日",
+      "title": "お昼ごはん",
       "file": "15.md"
     },
     {
       "page": 16,
       "label": "16/20",
-      "title": "転職したいと伝えた",
+      "title": "上司の誕生日",
       "file": "16.md"
     },
     {
       "page": 17,
       "label": "17/20",
-      "title": "日曜の夜",
+      "title": "転職したいと伝えた",
       "file": "17.md"
     },
     {
       "page": 18,
       "label": "18/20",
-      "title": "取引先を怒らせた！",
+      "title": "日曜の夜",
       "file": "18.md"
     },
     {
       "page": 19,
       "label": "19/20",
-      "title": "退職の日",
+      "title": "取引先を怒らせた！",
       "file": "19.md"
     },
     {
       "page": 20,
       "label": "20/20",
-      "title": "エレベーターで2人きり",
+      "title": "退職の日",
       "file": "20.md"
     }
   ],
@@ -151,5 +151,5 @@
     "name": "ヘタウマ真顔漫画",
     "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/studio/originals/S-14.jpg"
   },
-  "history": "2026-12-02：9枚目（メールの返信）と20枚目（アメリカの会社に転職した日本人）を差し替え、画風をS-14に変更。前の版は old_v1_prompts と images/old_v1"
+  "history": "2026-12-02：9枚目（メールの返信）と20枚目（アメリカの会社に転職した日本人）を差し替え、画風をS-14に変更。前の版は old_v1_prompts と images/old_v1。2026-12-04：20枚目（エレベーターで2人きり）を7枚目に移動（ページ番号は手元で描き直し。元の並びは images/old_order・old_order_prompts）"
 }

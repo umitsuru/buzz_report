@@ -1,0 +1,155 @@
+{
+  "plan_no": 89,
+  "folder": "089",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/089/",
+  "project": "日本とアメリカの上司の違い20選",
+  "created": "2026-12-01",
+  "made_by": "Claude",
+  "image_count": 20,
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.md を読み（生成しない）、01.md〜20.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全20枚を作る。",
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "部下が5分遅刻した！",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "定時になった！",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "有給を取りたい！",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "飲み会のお誘い",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "部下がミスをした！",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "会議で決めること",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "意見はある？",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "部下が成果を出した！",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "休みの日の電話",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "上司の呼び方",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "会社の服装",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "給料を上げてほしい",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "子どもが熱を出した！",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "お昼ごはん",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "上司の誕生日",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "転職したいと伝えた",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "日曜の夜",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "取引先を怒らせた！",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "退職の日",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "エレベーターで2人きり",
+      "file": "20.md"
+    }
+  ],
+  "format": "compare_comic",
+  "format_name": "正方形1:1・上下比較のヘタウマ真顔漫画（S-14）・20枚",
+  "aspect_ratio": "1:1",
+  "style_name": "カラーのデフォルメ漫画（参考投稿No.119の作り）",
+  "reference_posts": [
+    {
+      "no": 119,
+      "title": "日本とアメリカのクレーム対応の違い20選",
+      "views": 2960812,
+      "used_for": "型とページの作りのみ"
+    }
+  ],
+  "post_text_ideas": [
+    "日本とアメリカの上司の違い20選"
+  ],
+  "style": {
+    "gafu_id": "S-14",
+    "name": "ヘタウマ真顔漫画",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/studio/originals/S-14.jpg"
+  },
+  "history": "2026-12-02：9枚目（メールの返信）と20枚目（アメリカの会社に転職した日本人）を差し替え、画風をS-14に変更。前の版は old_v1_prompts と images/old_v1"
+}
