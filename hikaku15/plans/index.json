@@ -2112,12 +2112,14 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・12枚",
-    "status": "全12枚作成済み（チェック済み）",
+    "status": "ボツ",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
       64
-    ]
+    ],
+    "botsu": true,
+    "botsu_at": "2026-12-03"
   },
   {
     "no": 96,
@@ -2130,10 +2132,12 @@
     "aspect_ratio": "1:1",
     "format": "photo",
     "format_name": "正方形1:1・実写・上下比較（日本／アメリカ）・説明の帯つき・20枚",
-    "status": "全20枚作成済み（チェック済み）",
+    "status": "ボツ",
     "maker": "claude",
     "acc": "うみつる",
-    "cover": "096/ref/149_01.jpg"
+    "cover": "096/ref/149_01.jpg",
+    "botsu": true,
+    "botsu_at": "2026-12-03"
   },
   {
     "no": 97,
