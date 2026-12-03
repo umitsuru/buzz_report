@@ -2186,5 +2186,18 @@
       95,
       64
     ]
+  },
+  {
+    "no": 99,
+    "folder": "099",
+    "title": "国別のラブホテル",
+    "created": "2026-12-03",
+    "pages": 10,
+    "aspect_ratio": "3:4",
+    "maker": "grok",
+    "images_only": true,
+    "tab": "other",
+    "status": "画像のみ（その他）",
+    "acc": "やまつる"
   }
 ]
