@@ -99,7 +99,7 @@ def build_cut(n):
     fc += f'{ins}amix=inputs={len(items) + 1}:duration=first:normalize=0,aresample=48000,loudnorm=I=-16:TP=-1.5[a]'
     out = OUT + f'c{n:02d}.mp4'
     cmd += ['-filter_complex', fc, '-map', '[v]', '-map', '[a]', '-t', f'{L:.3f}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20',
-            '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', out]
+            '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', out]
     subprocess.run(cmd, check=True)
     return dict(cut=n, page=(n - 1) // 3 + 1, koma=(n - 1) % 3 + 1, len=round(L, 2), slow=round(slow, 3), freeze=round(freeze, 2),
                 src=os.path.basename(src), lines=[[s if isinstance(s, str) else '／'.join(s), k] for _, _, _, s, k in items])
