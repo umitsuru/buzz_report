@@ -10,7 +10,7 @@
   },
   "posted_at": "2026-11-30T05:50:00+09:00",
   "metrics": {
-    "views": 18745425,
+    "views": 18805033,
     "likes": 1789,
     "reposts": 104,
     "quotes": 6,
@@ -121,5 +121,5 @@
     }
   ],
   "note": "表示回数は200万以上（X API の impression_count）。1投稿に画像18枚。",
-  "views_updated_at": "2026-12-03T08:09:13+09:00"
+  "views_updated_at": "2026-12-04T08:05:00+09:00"
 }
