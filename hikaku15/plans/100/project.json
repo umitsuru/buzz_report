@@ -1,0 +1,156 @@
+{
+  "plan_no": 100,
+  "folder": "100",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/100/",
+  "project": "高級旅館の、絶対に言えない裏話20選",
+  "created": "2026-12-03",
+  "made_by": "Claude",
+  "format": "aruaru",
+  "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
+  "image_count": 20,
+  "aspect_ratio": "1:1",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.md を読み（生成しない）、ref/ の参考画像で形式を確認し、01.md〜20.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全20枚を作る。",
+  "fiction_notice": "架空の創作。登場人物はすべて架空の成人。実在の旅館・人物とは無関係。性的な描写・露出なし。",
+  "reference_posts": [
+    {
+      "no": 174,
+      "folder": "hikaku15/posts/20261203_2127991462768021693",
+      "title": "ラブホテル従業員の嫌な瞬間20選。",
+      "views": 5240067,
+      "used_for": "正方形の1枚絵＋主人公の従業員＋吹き出しの20枚の形式"
+    }
+  ],
+  "style": {
+    "gafu_id": "plan-046",
+    "name": "つやっぽい大人向け青年漫画（投稿案No.46と同じ系統）",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/100/ref/174_01.jpg"
+  },
+  "wording_fallback": {
+    "お忍び": "断られたら「こっそりお泊まり」",
+    "不倫": "画像の中には出さない"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "宿帳の名字",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "指輪の跡",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "心付けが多すぎる",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "毎月来るあの人",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "布団はひと組",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "今夜は、あの方が",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "先に入る秘書",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "時間差チェックイン",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "バラの露天風呂",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "床の間のカラオケ",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "呼び鈴の連打",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "「おい、ねえちゃん」",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "謎の乾杯パーティー",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "浴衣の替え5枚",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "指輪の忘れ物",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "奥様からの電話",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "本物の奥様",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "領収書は会社名で",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "翌月、家族で",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "一番大事なこと",
+      "file": "20.md"
+    }
+  ]
+}

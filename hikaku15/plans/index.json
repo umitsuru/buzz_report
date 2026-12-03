@@ -2199,5 +2199,21 @@
     "tab": "other",
     "status": "画像のみ（その他）",
     "acc": "やまつる"
+  },
+  {
+    "no": 100,
+    "folder": "100",
+    "title": "高級旅館の、絶対に言えない裏話20選",
+    "created": "2026-12-03",
+    "gafu_id": "plan-046",
+    "style_name": "つやっぽい大人向け青年漫画",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "aruaru",
+    "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude",
+    "acc": "やまつる",
+    "cover": "100/ref/174_01.jpg"
   }
 ]
