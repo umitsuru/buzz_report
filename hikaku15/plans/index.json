@@ -876,11 +876,21 @@
     "aspect_ratio": "可変",
     "format": "LINE",
     "format_name": "LINEのトーク画面（ダークモード：黒い背景）・画像ごとに上下をトリミング（生成は3:2）・12枚",
-    "status": "画像完成（Claudeが描画）",
+    "status": "投稿済み",
     "cover": "./034/images/01.jpg",
     "maker": "claude",
     "timeline_hook": "は息子がすみません",
-    "acc": "うみつる"
+    "acc": "うみつる",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-03T12:36:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx706pye07twoa07znmq2fle",
+      "url": "https://x.com/umitsuru_fire/status/2128332711609708619",
+      "text": "マチアプの男の「酒癖が悪い」は、そっちだった…",
+      "impressions": 480,
+      "impressions_at": "2026-12-03T12:39:00+09:00"
+    }
   },
   {
     "no": 35,
@@ -943,21 +953,24 @@
     "aspect_ratio": "可変",
     "format": "LINE",
     "format_name": "LINEのトーク画面・画像ごとに上下をトリミング（生成は3:2）・16枚",
-    "status": "投稿済み",
+    "status": "全16枚作成済み（チャッピー）",
     "cover": "./037/ref/01.jpg",
     "maker": "claude",
     "timeline_hook": "俺の方が稼いで",
     "acc": "うみつる",
-    "posted": {
-      "account": "うみつる",
-      "at": "2026-12-03T12:15:00+09:00",
-      "via": "Postiz",
-      "postiz_id": "cmx6r83j503rgmo06cv34f0ou",
-      "url": "https://x.com/umitsuru_fire/status/2128327263225552942",
-      "text": "娘が発熱で保育園から電話あるある",
-      "impressions": 700,
-      "impressions_at": "2026-12-03T12:21:00+09:00"
-    }
+    "history_posts": [
+      {
+        "account": "うみつる",
+        "at": "2026-12-03T12:15:00+09:00",
+        "via": "Postiz",
+        "postiz_id": "cmx6r83j503rgmo06cv34f0ou",
+        "url": "https://x.com/umitsuru_fire/status/2128327263225552942",
+        "text": "娘が発熱で保育園から電話あるある",
+        "impressions": 700,
+        "impressions_at": "2026-12-03T12:21:00+09:00",
+        "deleted_at": "2026-12-03"
+      }
+    ]
   },
   {
     "no": 38,
