@@ -1418,7 +1418,7 @@
     "aspect_ratio": "1:1",
     "format": "H",
     "format_name": "正方形1:1・上下2コマの実写比較＋手書き風の説明・20枚",
-    "status": "全20枚作成済み（チャッピー）",
+    "status": "全20枚作成済み（9・18枚目作り直し済み）",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
@@ -2078,7 +2078,7 @@
     "aspect_ratio": "3:4",
     "format": "story_age",
     "format_name": "縦長3:4・暖色のカラー漫画・年齢ラベル＋下の帯・20枚",
-    "status": "3:4で全20枚作り直し中",
+    "status": "全20枚作成済み（3:4・名前入り・チェック済み）",
     "maker": "claude",
     "acc": "うみつる",
     "cover": "093/ref/029_01.jpg"
@@ -2094,7 +2094,7 @@
     "aspect_ratio": "3:4",
     "format": "2koma",
     "format_name": "縦長3:4・タイトル枠＋縦2コマ・1枚1本・12枚",
-    "status": "2・7・10・11・12枚目をチャッピーで作り直し中",
+    "status": "全12枚作成済み（チェック済み）",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
