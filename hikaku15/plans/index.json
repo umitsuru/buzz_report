@@ -2251,8 +2251,11 @@
     "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
     "status": "1・2・5・12枚目を作り直し中",
     "maker": "claude",
-    "acc": "やまつる",
-    "cover": "100/ref/174_01.jpg"
+    "acc": "うみつる",
+    "cover": "100/ref/174_01.jpg",
+    "similar": [
+      107
+    ]
   },
   {
     "no": 101,
@@ -2380,12 +2383,22 @@
     "aspect_ratio": "1:1",
     "format": "aruaru",
     "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-    "status": "指示文完成（画像待ち）",
+    "status": "投稿済み",
     "maker": "claude",
-    "acc": "やまつる",
+    "acc": "うみつる",
     "cover": "100/ref/174_01.jpg",
     "similar": [
       100
-    ]
+    ],
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-05T07:40+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx9khm5g0e4gle07mf0upqqs",
+      "url": "https://x.com/umitsuru_fire/status/2128983191620845816",
+      "text": "高級旅館の従業員が絶対言えない裏話",
+      "impressions": null,
+      "impressions_at": null
+    }
   }
 ]
