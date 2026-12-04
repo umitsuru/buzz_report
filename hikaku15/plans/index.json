@@ -2352,5 +2352,21 @@
     "status": "指示文完成（画像待ち）",
     "maker": "claude",
     "acc": "やまつる"
+  },
+  {
+    "no": 106,
+    "folder": "106",
+    "title": "別れて1年の元カレが、まだ私のサブスクをタダ見してた話。",
+    "created": "2026-12-04",
+    "gafu_id": "No.112",
+    "style_name": "ゆるい手描き線画のマンガ（No.53と同じ）",
+    "pages": 16,
+    "aspect_ratio": "1:1",
+    "format": "essay_manga",
+    "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
+    "status": "指示文完成（画像待ち）",
+    "maker": "claude",
+    "acc": "うみつる",
+    "text_src": "テキストDB D184をアレンジ"
   }
 ]
