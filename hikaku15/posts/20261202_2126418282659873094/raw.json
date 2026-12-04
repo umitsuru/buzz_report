@@ -10,13 +10,13 @@
   },
   "posted_at": "2026-11-28T05:50:00+09:00",
   "metrics": {
-    "views": 10918742,
-    "likes": 12885,
+    "views": 10920757,
+    "likes": 12881,
     "reposts": 780,
     "quotes": 121,
     "replies": 153,
-    "bookmarks": 1741,
-    "views_updated_at": "2026-12-03T13:04:10+09:00"
+    "bookmarks": 1739,
+    "views_updated_at": "2026-12-04T13:10:00+09:00"
   },
   "text": "妻に誤爆LINE。 https://t.co/bLlvUxtAAo",
   "thread": [
@@ -113,5 +113,5 @@
     }
   ],
   "note": "表示回数は200万以上（X API の impression_count）。1投稿に画像20枚。",
-  "views_updated_at": "2026-12-04T08:06:00+09:00"
+  "views_updated_at": "2026-12-04T13:10:00+09:00"
 }
