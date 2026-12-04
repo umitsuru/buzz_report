@@ -2316,5 +2316,26 @@
     "status": "指示文完成（画像待ち）",
     "maker": "claude",
     "acc": "やまつる"
+  },
+  {
+    "no": 104,
+    "folder": "104",
+    "title": "電車で缶コーヒーをかけてきた男が、逃げようとした話。",
+    "created": "2026-12-04",
+    "gafu_id": "No.112",
+    "style_name": "ゆるい手描き線画のマンガ（No.53と同じ）",
+    "pages": 17,
+    "aspect_ratio": "1:1",
+    "format": "essay_manga",
+    "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・17枚",
+    "status": "指示文完成（画像待ち）",
+    "maker": "claude",
+    "acc": "うみつる",
+    "similar": [
+      53,
+      101,
+      102
+    ],
+    "text_src": "テキストDB D190をアレンジ"
   }
 ]
