@@ -1,0 +1,131 @@
+{
+  "plan_no": 103,
+  "folder": "103",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/103/",
+  "project": "ギャップ男女まとめ（社会人編）",
+  "created": "2026-12-04",
+  "made_by": "Claude",
+  "image_count": 15,
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.md を読み（生成しない）、ref/ の参考画像で雰囲気を確認し、01.md〜15.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全15枚を作る。",
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/15",
+      "title": "煩悩を断ったはずの美坊主",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/15",
+      "title": "煩悩のかたまりギャル",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/15",
+      "title": "毎晩、煩悩に完敗してます",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/15",
+      "title": "全身タトゥーの強面彫り師",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/15",
+      "title": "ふわふわ保育士",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/15",
+      "title": "主導権は、保育士にあります",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/15",
+      "title": "女を泣かせてそうなバーテンダー",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/15",
+      "title": "地味メガネの図書館司書",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/15",
+      "title": "主導権は、完全に司書です",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/15",
+      "title": "女に興味ゼロの筋肉トレーナー",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/15",
+      "title": "甘党ゆるふわOL",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/15",
+      "title": "彼女の前では、大型犬です",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/15",
+      "title": "無気力な深夜コンビニ店員",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/15",
+      "title": "鬼のバリキャリ部長",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/15",
+      "title": "家では、立場が逆です",
+      "file": "15.md"
+    }
+  ],
+  "format": "gap_trio",
+  "format_name": "縦長3:4・ギャップ男女（男→女→2人きり）3枚1組×5組・15枚",
+  "aspect_ratio": "3:4",
+  "style_name": "少女漫画の線＋青年漫画の色気（モノクロ＋1色）",
+  "reference_posts": [
+    {
+      "no": 201,
+      "id": "20261204_2128775145653428422",
+      "use": "3枚1組の構成と雰囲気の参考"
+    }
+  ],
+  "style": {
+    "gafu_id": "No.201",
+    "name": "少女漫画の線＋青年漫画の色気（モノクロ＋1色）",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/103/ref/ref1.jpg",
+    "reference_images": [
+      "https://umitsuru.github.io/buzz_report/hikaku15/plans/103/ref/ref1.jpg",
+      "https://umitsuru.github.io/buzz_report/hikaku15/plans/103/ref/ref2.jpg",
+      "https://umitsuru.github.io/buzz_report/hikaku15/plans/103/ref/ref3.jpg"
+    ]
+  },
+  "fiction_notice": "架空の創作。登場人物はすべて架空の成人。",
+  "wording_fallback": {
+    "煩悩": "迷い",
+    "色気がダダもれ": "雰囲気がある",
+    "だっこ": "ぎゅってして"
+  }
+}
