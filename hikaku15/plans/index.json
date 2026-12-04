@@ -2337,5 +2337,20 @@
       102
     ],
     "text_src": "テキストDB D190をアレンジ"
+  },
+  {
+    "no": 105,
+    "folder": "105",
+    "title": "理想の幼馴染 VS 実際の幼馴染",
+    "created": "2026-12-04",
+    "gafu_id": "No.192",
+    "style_name": "すっきりした線のモノクロ・ラブコメ漫画（参考No.192の雰囲気）",
+    "pages": 20,
+    "aspect_ratio": "2:3",
+    "format": "ideal_vs_real",
+    "format_name": "縦長2:3・上下2コマの比較マンガ（理想／実際）・モノクロ・20枚",
+    "status": "指示文完成（画像待ち）",
+    "maker": "claude",
+    "acc": "やまつる"
   }
 ]
