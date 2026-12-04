@@ -2249,7 +2249,7 @@
     "aspect_ratio": "1:1",
     "format": "aruaru",
     "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-    "status": "全20枚作成済み（チェック済み）",
+    "status": "1・2・5・12枚目を作り直し中",
     "maker": "claude",
     "acc": "やまつる",
     "cover": "100/ref/174_01.jpg"
@@ -2368,5 +2368,24 @@
     "maker": "claude",
     "acc": "うみつる",
     "text_src": "テキストDB D184をアレンジ"
+  },
+  {
+    "no": 107,
+    "folder": "107",
+    "title": "高級旅館の、絶対に言えない裏話20選（うみつる版）",
+    "created": "2026-12-04",
+    "gafu_id": "plan-046",
+    "style_name": "つやっぽい大人向け青年漫画",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "aruaru",
+    "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
+    "status": "指示文完成（画像待ち）",
+    "maker": "claude",
+    "acc": "やまつる",
+    "cover": "100/ref/174_01.jpg",
+    "similar": [
+      100
+    ]
   }
 ]
