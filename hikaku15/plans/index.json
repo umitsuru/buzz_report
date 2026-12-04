@@ -2225,8 +2225,16 @@
     "maker": "grok",
     "images_only": true,
     "tab": "other",
-    "status": "画像のみ（その他）",
-    "acc": "やまつる"
+    "status": "投稿済み",
+    "acc": "やまつる",
+    "posted": {
+      "account": "そらつる",
+      "at": "2026-12-04T12:40+09:00",
+      "via": "postiz",
+      "postiz_id": "cmx8frr250k0kqe0720dkaj4p",
+      "url": "https://x.com/soratsullu/status/2128696257086398730",
+      "text": "国別でラブホテルを並べてみた。"
+    }
   },
   {
     "no": 100,
