@@ -1159,11 +1159,21 @@
     "aspect_ratio": "1:1",
     "format": "D",
     "format_name": "正方形1:1・年齢＋見出し＋生活資金で追う20枚の末路漫画",
-    "status": "全20枚作成済み（19・20枚目作り直し済み）",
+    "status": "投稿済み",
     "reference_role": "composition",
     "cover": "../posts/20261127_2125831922010243263/img/01.jpg",
     "maker": "chatgpt",
-    "acc": "やまつる"
+    "acc": "やまつる",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-05T08:14+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmx9lpoj80fx1pg07mvz8jcpg",
+      "url": "https://x.com/yamatsullu/status/2128991725834121667",
+      "text": "小説で食っていけると思った女の末路",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 47,
@@ -2352,7 +2362,7 @@
     "aspect_ratio": "2:3",
     "format": "ideal_vs_real",
     "format_name": "縦長2:3・上下2コマの比較マンガ（理想／実際）・モノクロ・20枚",
-    "status": "指示文完成（画像待ち）",
+    "status": "全20枚作成済み（3・7枚目の手を修正、帯の1行目を削除）",
     "maker": "claude",
     "acc": "やまつる"
   },
