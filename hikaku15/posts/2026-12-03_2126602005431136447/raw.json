@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-11-28T18:00:03+09:00",
   "metrics": {
-    "views": 3795574,
-    "likes": 27553,
+    "views": 3796548,
+    "likes": 27646,
     "reposts": 1591,
     "quotes": 48,
     "replies": 65,
-    "bookmarks": 4146
+    "bookmarks": 4155
   },
   "text": "オタク君見てる～？　まとめ https://t.co/vsDFWmlPyA",
   "thread": [
@@ -105,5 +105,5 @@
     }
   ],
   "note": "表示回数は200万以上（X API の impression_count）。1投稿に画像13枚。セルフリプに画像なし。返信・引用は取得できた範囲（返信は関連度順の最大25件から）。",
-  "views_updated_at": "2026-12-04T08:05:00+09:00"
+  "views_updated_at": "2026-12-04T19:00:00+09:00"
 }

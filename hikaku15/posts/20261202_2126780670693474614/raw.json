@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-11-29T05:50:00+09:00",
   "metrics": {
-    "views": 3992507,
+    "views": 3993758,
     "likes": 2848,
     "reposts": null,
     "quotes": 1,
     "replies": 81,
-    "bookmarks": 364
+    "bookmarks": 360
   },
   "text": "夫が鬼嫁に送った一枚の写真。\nLINEしたら誤爆した。\n\nそして…鬼嫁は決意した。 https://t.co/BenqqoG5Q4",
   "thread": [
@@ -117,5 +117,5 @@
     }
   ],
   "note": "表示回数は200万以上（X API の impression_count）。1投稿に画像20枚。",
-  "views_updated_at": "2026-12-04T08:06:00+09:00"
+  "views_updated_at": "2026-12-04T19:00:00+09:00"
 }
