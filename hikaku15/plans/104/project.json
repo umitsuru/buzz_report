@@ -6,12 +6,12 @@
   "created": "2026-12-04",
   "made_by": "Claude",
   "format": "essay_manga",
-  "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・17枚",
-  "image_count": 17,
+  "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
+  "image_count": 16,
   "aspect_ratio": "1:1",
   "initial_mode": "wait_for_explicit_generate_command",
   "generator": "チャッピー",
-  "bot_instruction": "common.md を読み（生成しない）、参考画像で画風を確認してから、01.md〜17.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全17枚を作る。",
+  "bot_instruction": "common.md を読み（生成しない）、参考画像で画風を確認してから、01.md〜16.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全16枚を作る。",
   "fiction_notice": "登場人物はすべて架空。性的な描写はしない。",
   "text_src": "テキストのバズ投稿DB D190（満員電車の化粧でファンデーションが付いた話）の型を借り、男女・出来事・セリフ・オチを作り直し",
   "reference_posts": [
@@ -38,105 +38,99 @@
   "pages": [
     {
       "page": 1,
-      "label": "1/17",
+      "label": "1/16",
       "title": "缶コーヒーの男",
       "file": "01.md"
     },
     {
       "page": 2,
-      "label": "2/17",
+      "label": "2/16",
       "title": "こぼさないでよ",
       "file": "02.md"
     },
     {
       "page": 3,
-      "label": "3/17",
+      "label": "3/16",
       "title": "揺れる",
       "file": "03.md"
     },
     {
       "page": 4,
-      "label": "4/17",
+      "label": "4/16",
       "title": "全部かかった",
       "file": "04.md"
     },
     {
       "page": 5,
-      "label": "5/17",
+      "label": "5/16",
       "title": "昇進のごほうび",
       "file": "05.md"
     },
     {
       "page": 6,
-      "label": "6/17",
+      "label": "6/16",
       "title": "すいませーん",
       "file": "06.md"
     },
     {
       "page": 7,
-      "label": "7/17",
+      "label": "7/16",
       "title": "黒い服着てれば",
       "file": "07.md"
     },
     {
       "page": 8,
-      "label": "8/17",
+      "label": "8/16",
       "title": "ダッシュ",
       "file": "08.md"
     },
     {
       "page": 9,
-      "label": "9/17",
+      "label": "9/16",
       "title": "おばちゃん",
       "file": "09.md"
     },
     {
       "page": 10,
-      "label": "10/17",
+      "label": "10/16",
       "title": "しょうがなくないですか",
       "file": "10.md"
     },
     {
       "page": 11,
-      "label": "11/17",
+      "label": "11/16",
       "title": "つり革は",
       "file": "11.md"
     },
     {
       "page": 12,
-      "label": "12/17",
+      "label": "12/16",
       "title": "お客様のご都合",
       "file": "12.md"
     },
     {
       "page": 13,
-      "label": "13/17",
+      "label": "13/16",
       "title": "上司から電話",
       "file": "13.md"
     },
     {
       "page": 14,
-      "label": "14/17",
+      "label": "14/16",
       "title": "白石部長ですよね",
       "file": "14.md"
     },
     {
       "page": 15,
-      "label": "15/17",
-      "title": "名刺",
+      "label": "15/16",
+      "title": "名刺（驚いた顔と同じ1枚）",
       "file": "15.md"
     },
     {
       "page": 16,
-      "label": "16/17",
-      "title": "え？",
-      "file": "16.md"
-    },
-    {
-      "page": 17,
-      "label": "17/17",
+      "label": "16/16",
       "title": "後日",
-      "file": "17.md"
+      "file": "16.md"
     }
   ]
 }
