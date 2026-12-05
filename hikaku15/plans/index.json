@@ -2501,5 +2501,19 @@
     "similar": [
       27
     ]
+  },
+  {
+    "no": 112,
+    "folder": "112",
+    "title": "女を捨てた女の末路",
+    "created": "2026-12-05",
+    "gafu_id": "No.208",
+    "style_name": "水彩風のあたたかいカラー漫画",
+    "pages": 17,
+    "aspect_ratio": "3:4",
+    "format": "story_age",
+    "format_name": "縦長3:4・水彩風のあたたかいカラー漫画・年齢ラベル＋下の帯（2行）・17枚",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude"
   }
 ]

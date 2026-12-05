@@ -1,0 +1,126 @@
+{
+  "plan_no": 112,
+  "folder": "112",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/112/",
+  "project": "女を捨てた女の末路",
+  "created": "2026-12-05",
+  "format": "story_age",
+  "format_name": "縦長3:4・水彩風のあたたかいカラー漫画・年齢ラベル＋下の帯（2行）・17枚",
+  "image_count": 17,
+  "aspect_ratio": "3:4",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "bot_instruction": "common.md を読み（生成しない）、ref/ の参考画像で画風とレイアウトを確認し、01.md〜17.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全17枚を作る。",
+  "fiction_notice": "架空の創作。",
+  "reference_posts": [
+    "No.208（構成の型：「〇〇と決めた女の末路」年齢ごとの17枚）"
+  ],
+  "style": {
+    "gafu_id": "No.208",
+    "name": "水彩風のあたたかいカラー漫画",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/112/ref/208_01.jpg"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/17",
+      "title": "17歳｜「かわいい」というだけで、居場所をなくす",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/17",
+      "title": "18歳｜卒業式の朝、「女」を捨てると決める",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/17",
+      "title": "20歳｜ジャージとすっぴんで、初めての自由を手に入れる",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/17",
+      "title": "24歳｜職場で言われ始める、「もったいない」",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/17",
+      "title": "27歳｜母にまで、「もったいない」と言われる",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/17",
+      "title": "30歳｜浮いたお金と時間で、仕事を思い切り楽しむ",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/17",
+      "title": "33歳｜初めて言われた、「そのままが好き」",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/17",
+      "title": "35歳｜ジャージのままで、恋人ができる",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/17",
+      "title": "37歳｜「ちゃんとして」の一言で、何かがずれ始める",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/17",
+      "title": "39歳｜彼の視線の先に、知らない好みがあった",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/17",
+      "title": "41歳｜「そのままが好き」が、嘘になる",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/17",
+      "title": "41歳｜一番言われたくない人に、「もったいない」と言われる",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/17",
+      "title": "46歳｜「女」を捨てた先で、誰かの憧れになる",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/17",
+      "title": "50歳｜33年ぶりに、親友に謝られる",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/17",
+      "title": "55歳｜誰のためでもない口紅を、初めて買う",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/17",
+      "title": "62歳｜「もったいない」と言われた顔で、思い切り笑う",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/17",
+      "title": "72歳｜\"女らしさ\"は、誰のためのものなんだろうか…。",
+      "file": "17.md"
+    }
+  ]
+}
