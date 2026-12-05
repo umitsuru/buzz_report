@@ -2259,13 +2259,15 @@
     "aspect_ratio": "1:1",
     "format": "aruaru",
     "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-    "status": "1・2・5・12枚目を作り直し中",
+    "status": "ボツ",
     "maker": "claude",
     "acc": "うみつる",
     "cover": "100/ref/174_01.jpg",
     "similar": [
       107
-    ]
+    ],
+    "botsu": true,
+    "botsu_at": "2026-12-05"
   },
   {
     "no": 101,
@@ -2364,7 +2366,10 @@
     "format_name": "縦長2:3・上下2コマの比較マンガ（理想／実際）・モノクロ・20枚",
     "status": "全20枚作成済み（3・7枚目の手を修正、帯の1行目を削除）",
     "maker": "claude",
-    "acc": "やまつる"
+    "acc": "やまつる",
+    "similar": [
+      108
+    ]
   },
   {
     "no": 106,
@@ -2410,5 +2415,23 @@
       "impressions": 17125,
       "impressions_at": "2026-12-05T09:00:00+09:00"
     }
+  },
+  {
+    "no": 108,
+    "folder": "108",
+    "title": "理想の幼馴染 VS 実際の幼馴染（カラー版）",
+    "created": "2026-12-05",
+    "gafu_id": "No.192",
+    "style_name": "すっきりした線のフルカラー・ラブコメ漫画",
+    "pages": 20,
+    "aspect_ratio": "2:3",
+    "format": "ideal_vs_real",
+    "format_name": "縦長2:3・上下2コマの比較マンガ（理想／実際）・フルカラー・20枚",
+    "status": "指示文完成（画像待ち）",
+    "maker": "claude",
+    "acc": "やまつる",
+    "similar": [
+      105
+    ]
   }
 ]
