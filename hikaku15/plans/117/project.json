@@ -1,0 +1,146 @@
+{
+  "plan_no": 117,
+  "folder": "117",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/117/",
+  "project": "お金持ちと結婚して専業主婦になった女の末路（漫画版）",
+  "created": "2026-12-05",
+  "made_by": "Claude",
+  "format": "hikaku",
+  "format_name": "縦長3:4・上下比較・つやっぽい大人向け青年漫画（No.46の画風）・20枚",
+  "image_count": 20,
+  "aspect_ratio": "3:4",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.md を読み（生成しない）、ref/046_*.jpg で画風、ref/055_03.jpg でレイアウトを確認し、01.md〜20.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全20枚を作る。",
+  "fiction_notice": "架空の創作。性的な描写・露出なし。子どもは健全に描く。",
+  "reference_posts": [
+    "投稿案No.55（実写版）の話をそのまま使い、画風と比率だけ変えた別バージョン"
+  ],
+  "style": {
+    "gafu_id": "plan-046",
+    "name": "つやっぽい大人向け青年漫画（投稿案No.46と同じ）",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/117/ref/046_01.jpg"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "玉の輿で寿退社",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "タワマンと一軒家",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "家族カードと家族口座",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "マウント合戦と気の合うママ友",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "「誰のおかげ」と「ありがとう」",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "美容医療とウォーキング",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "塾漬けと虫取り",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "香水のにおいと夜の晩酌",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "SNSと思い出のアルバム",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "ホテルの領収書と夫からの手紙",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "「出ていけ」と「がんばれ」",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "離婚調停とパン教室",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "月1回の面会と「ママのパン」",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "バッグの買取と生徒10人",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "ブランク12年と自分名義の貯金",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "スーパーの品出しと自分のパン屋",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "隠れる再会と常連さん",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "元夫の再婚と温泉旅行",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "ひとりのケーキとサプライズ",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "昔の結婚指輪と家族写真",
+      "file": "20.md"
+    }
+  ]
+}

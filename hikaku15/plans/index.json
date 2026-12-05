@@ -2598,5 +2598,22 @@
     "similar": [
       107
     ]
+  },
+  {
+    "no": 117,
+    "folder": "117",
+    "title": "お金持ちと結婚して専業主婦になった女の末路（漫画版）",
+    "created": "2026-12-05",
+    "gafu_id": "plan-046",
+    "style_name": "つやっぽい大人向け青年漫画（No.46の画風）",
+    "pages": 20,
+    "aspect_ratio": "3:4",
+    "format": "hikaku",
+    "format_name": "縦長3:4・上下比較・つやっぽい大人向け青年漫画（No.46の画風）・20枚",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude",
+    "similar": [
+      55
+    ]
   }
 ]
