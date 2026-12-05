@@ -2364,12 +2364,14 @@
     "aspect_ratio": "2:3",
     "format": "ideal_vs_real",
     "format_name": "縦長2:3・上下2コマの比較マンガ（理想／実際）・モノクロ・20枚",
-    "status": "全20枚作成済み（3・7枚目の手を修正、帯の1行目を削除）",
+    "status": "ボツ",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
       108
-    ]
+    ],
+    "botsu": true,
+    "botsu_at": "2026-12-05"
   },
   {
     "no": 106,
