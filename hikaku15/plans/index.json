@@ -2523,7 +2523,7 @@
     "aspect_ratio": "3:4",
     "format": "story_age",
     "format_name": "縦長3:4・つやっぽい大人向け青年漫画（No.107の画風）・年齢ラベル＋下の帯（2行）・17枚",
-    "status": "No.107の画風で作り直し中（前の水彩風は images/old_v1）",
+    "status": "全17枚作成済み（No.107の画風で作り直し・チェック済み）",
     "maker": "claude"
   },
   {
@@ -2556,12 +2556,13 @@
     "aspect_ratio": "1:1",
     "format": "aruaru",
     "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "全20枚作成済み（チャッピー・チェック済み）",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
       107
-    ]
+    ],
+    "cover": "114/images/01.jpg"
   },
   {
     "no": 115,
@@ -2574,12 +2575,13 @@
     "aspect_ratio": "1:1",
     "format": "aruaru",
     "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "全20枚作成済み（チャッピー・チェック済み）",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
       107
-    ]
+    ],
+    "cover": "115/images/01.jpg"
   },
   {
     "no": 116,
