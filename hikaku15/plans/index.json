@@ -715,7 +715,10 @@
     "status": "20枚に作り直し・画像の作り直し待ち（17枚版は images/old_v1）",
     "cover": "../posts/20261122_2124459278681653543/img/04.jpg",
     "maker": "claude",
-    "acc": "うみつる"
+    "acc": "うみつる",
+    "similar": [
+      111
+    ]
   },
   {
     "no": 28,
@@ -2480,5 +2483,23 @@
     "status": "全20枚作成済み（チェック済み）",
     "maker": "claude",
     "acc": "やまつる"
+  },
+  {
+    "no": 111,
+    "folder": "111",
+    "title": "同じ課の、既婚者同士（バーの奥の席）",
+    "created": "2026-12-05",
+    "gafu_id": "No.73",
+    "style_name": "グレー＋くすんだ水色の女性向け漫画（普通のChatGPT）",
+    "pages": 20,
+    "aspect_ratio": "2:3",
+    "format": "story_manga",
+    "format_name": "縦長2:3・グレー＋くすんだ水色の女性向け漫画・1枚2〜4コマ・17枚",
+    "status": "普通のChatGPTで作成中",
+    "maker": "claude",
+    "acc": "うみつる",
+    "similar": [
+      27
+    ]
   }
 ]
