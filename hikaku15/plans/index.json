@@ -2525,7 +2525,8 @@
     "format": "story_age",
     "format_name": "縦長3:4・つやっぽい大人向け青年漫画（No.107の画風）・年齢ラベル＋下の帯（2行）・17枚",
     "status": "全17枚作成済み（刈り上げベリーショート版・チェック済み）",
-    "maker": "claude"
+    "maker": "claude",
+    "acc": "うみつる"
   },
   {
     "no": 113,
@@ -2617,9 +2618,11 @@
     "status": "全20枚作成済み（チャッピー・チェック済み）",
     "maker": "claude",
     "similar": [
-      55
+      55,
+      109
     ],
-    "cover": "117/images/01.jpg"
+    "cover": "117/images/01.jpg",
+    "acc": "やまつる"
   },
   {
     "no": 118,
@@ -2635,9 +2638,11 @@
     "status": "全14枚作成済み（チャッピー・チェック済み）",
     "maker": "claude",
     "text_src": {
-      "no": 8
+      "no": 8,
+      "account": "うみつる"
     },
-    "cover": "118/images/01.jpg"
+    "cover": "118/images/01.jpg",
+    "acc": "うみつる"
   },
   {
     "no": 119,
@@ -2653,9 +2658,11 @@
     "status": "全16枚作成済み（チャッピー・チェック済み）",
     "maker": "claude",
     "text_src": {
-      "no": 24
+      "no": 24,
+      "account": "やまつる"
     },
-    "cover": "119/images/01.jpg"
+    "cover": "119/images/01.jpg",
+    "acc": "やまつる"
   },
   {
     "no": 120,
@@ -2671,9 +2678,11 @@
     "status": "全18枚作成済み（チャッピー・チェック済み）",
     "maker": "claude",
     "text_src": {
-      "no": 21
+      "no": 21,
+      "account": "うみつる"
     },
-    "cover": "120/images/01.jpg"
+    "cover": "120/images/01.jpg",
+    "acc": "うみつる"
   },
   {
     "no": 121,
@@ -2689,9 +2698,11 @@
     "status": "全15枚作成済み（チャッピー・チェック済み）",
     "maker": "claude",
     "text_src": {
-      "no": 22
+      "no": 22,
+      "account": "そらつる"
     },
-    "cover": "121/images/01.jpg"
+    "cover": "121/images/01.jpg",
+    "acc": "そらつる"
   },
   {
     "no": 122,
@@ -2707,9 +2718,11 @@
     "status": "全18枚作成済み（チャッピー・チェック済み）",
     "maker": "claude",
     "text_src": {
-      "no": 25
+      "no": 25,
+      "account": "やまつる"
     },
-    "cover": "122/images/01.jpg"
+    "cover": "122/images/01.jpg",
+    "acc": "やまつる"
   },
   {
     "no": 123,
@@ -2724,7 +2737,8 @@
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
     "status": "全16枚作成済み（チャッピー・チェック済み）",
     "maker": "claude",
-    "cover": "123/images/01.jpg"
+    "cover": "123/images/01.jpg",
+    "acc": "やまつる"
   },
   {
     "no": 124,
@@ -2739,7 +2753,8 @@
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・15枚",
     "status": "全15枚作成済み（チャッピー・チェック済み）",
     "maker": "claude",
-    "cover": "124/images/01.jpg"
+    "cover": "124/images/01.jpg",
+    "acc": "うみつる"
   },
   {
     "no": 125,
@@ -2754,6 +2769,7 @@
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
     "status": "全16枚作成済み（チャッピー・チェック済み）",
     "maker": "claude",
-    "cover": "125/images/01.jpg"
+    "cover": "125/images/01.jpg",
+    "acc": "うみつる"
   }
 ]
