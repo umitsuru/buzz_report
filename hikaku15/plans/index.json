@@ -2427,12 +2427,22 @@
     "aspect_ratio": "2:3",
     "format": "ideal_vs_real",
     "format_name": "縦長2:3・上下2コマの比較マンガ（理想／実際）・フルカラー・20枚",
-    "status": "指示文完成（画像待ち）",
+    "status": "投稿済み",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
       105
-    ]
+    ],
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-05T14:57+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxa03d3600ocmr07lg1c5gov",
+      "url": "https://x.com/yamatsullu/status/2129093045702262992",
+      "text": "↑理想の幼馴染\n↓現実の幼馴染",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 109,
