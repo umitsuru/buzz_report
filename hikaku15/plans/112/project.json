@@ -5,19 +5,19 @@
   "project": "女を捨てた女の末路",
   "created": "2026-12-05",
   "format": "story_age",
-  "format_name": "縦長3:4・水彩風のあたたかいカラー漫画・年齢ラベル＋下の帯（2行）・17枚",
+  "format_name": "縦長3:4・つやっぽい大人向け青年漫画（No.107の画風）・年齢ラベル＋下の帯（2行）・17枚",
   "image_count": 17,
   "aspect_ratio": "3:4",
   "initial_mode": "wait_for_explicit_generate_command",
-  "bot_instruction": "common.md を読み（生成しない）、ref/ の参考画像で画風とレイアウトを確認し、01.md〜17.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全17枚を作る。",
+  "bot_instruction": "common.md を読み（生成しない）、ref/107_*.jpg で画風、ref/208_*.jpg でレイアウトを確認し、01.md〜17.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全17枚を作る。",
   "fiction_notice": "架空の創作。",
   "reference_posts": [
     "No.208（構成の型：「〇〇と決めた女の末路」年齢ごとの17枚）"
   ],
   "style": {
-    "gafu_id": "No.208",
-    "name": "水彩風のあたたかいカラー漫画",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/112/ref/208_01.jpg"
+    "gafu_id": "plan-046",
+    "name": "つやっぽい大人向け青年漫画（投稿案No.107と同じ）",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/112/ref/107_01.jpg"
   },
   "pages": [
     {
