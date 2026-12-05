@@ -2506,7 +2506,7 @@
     "aspect_ratio": "2:3",
     "format": "story_manga",
     "format_name": "縦長2:3・グレー＋くすんだ水色の女性向け漫画・1枚2〜4コマ・17枚",
-    "status": "構成を直して作り直し中（オチ：車の中で夫と妻が見ていた。前の版は images/old_v1）",
+    "status": "全20枚作成済み（普通のChatGPT・構成を直した版・チェック済み）",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
@@ -2524,7 +2524,7 @@
     "aspect_ratio": "3:4",
     "format": "story_age",
     "format_name": "縦長3:4・つやっぽい大人向け青年漫画（No.107の画風）・年齢ラベル＋下の帯（2行）・17枚",
-    "status": "2〜17枚目を作り直し中（刈り上げのベリーショート・丸メガネ・色気のない服。前の版は images/old_v2）",
+    "status": "全17枚作成済み（刈り上げベリーショート版・チェック済み）",
     "maker": "claude"
   },
   {
