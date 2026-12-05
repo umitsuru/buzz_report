@@ -2515,5 +2515,77 @@
     "format_name": "縦長3:4・水彩風のあたたかいカラー漫画・年齢ラベル＋下の帯（2行）・17枚",
     "status": "プロンプト完成・チャッピーで生成待ち",
     "maker": "claude"
+  },
+  {
+    "no": 113,
+    "folder": "113",
+    "title": "タワマンのコンシェルジュが、絶対に言えない裏話20選",
+    "created": "2026-12-05",
+    "gafu_id": "plan-046",
+    "style_name": "つやっぽい大人向け青年漫画",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "aruaru",
+    "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude",
+    "acc": "うみつる",
+    "similar": [
+      107
+    ]
+  },
+  {
+    "no": 114,
+    "folder": "114",
+    "title": "結婚式場のプランナーが、絶対に言えない裏話20選",
+    "created": "2026-12-05",
+    "gafu_id": "plan-046",
+    "style_name": "つやっぽい大人向け青年漫画",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "aruaru",
+    "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude",
+    "acc": "うみつる",
+    "similar": [
+      107
+    ]
+  },
+  {
+    "no": 115,
+    "folder": "115",
+    "title": "高級ジュエリー店の店員が、絶対に言えない裏話20選",
+    "created": "2026-12-05",
+    "gafu_id": "plan-046",
+    "style_name": "つやっぽい大人向け青年漫画",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "aruaru",
+    "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude",
+    "acc": "うみつる",
+    "similar": [
+      107
+    ]
+  },
+  {
+    "no": 116,
+    "folder": "116",
+    "title": "銀座の高級クラブの会計係が、絶対に言えない裏話20選",
+    "created": "2026-12-05",
+    "gafu_id": "plan-046",
+    "style_name": "つやっぽい大人向け青年漫画",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "aruaru",
+    "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude",
+    "acc": "うみつる",
+    "similar": [
+      107
+    ]
   }
 ]

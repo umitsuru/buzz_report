@@ -1,0 +1,153 @@
+{
+  "plan_no": 116,
+  "folder": "116",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/116/",
+  "project": "銀座の高級クラブの会計係が、絶対に言えない裏話20選",
+  "created": "2026-12-05",
+  "made_by": "Claude",
+  "format": "aruaru",
+  "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
+  "image_count": 20,
+  "aspect_ratio": "1:1",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.md を読み（生成しない）、ref/ の参考画像でうみつるの顔と形式を確認し、01.md〜20.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全20枚を作る。",
+  "fiction_notice": "架空の創作。登場人物はすべて架空の成人。実在の店・人物とは無関係。性的な描写・露出なし。",
+  "reference_posts": [
+    {
+      "no": 174,
+      "used_for": "正方形の1枚絵＋主人公の従業員＋吹き出しの20枚の形式"
+    },
+    "投稿案No.107（職場を替えた別バージョン）"
+  ],
+  "style": {
+    "gafu_id": "plan-046",
+    "name": "つやっぽい大人向け青年漫画（投稿案No.107と同じ）",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/116/ref/107_01.jpg"
+  },
+  "wording_fallback": {
+    "不倫": "画像の中には出さない"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "魔法の領収書",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "ボトルの名札",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "部下の前でだけ",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "社長と専務",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "「俺だけだよな？」",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "奥の席のあの方",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "秘書の下見",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "シャンパンタワー",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "名刺の肩書",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "お説教の常連",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "「娘と同い年か」",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "父と息子",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "店への電話",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "奥様のご来店",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "奥様のお会計",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "来月回しの回収",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "経費が通らない月",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "残されたボトル",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "翌年",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "一番大事なこと",
+      "file": "20.md"
+    }
+  ]
+}
