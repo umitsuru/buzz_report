@@ -722,7 +722,7 @@
     "aspect_ratio": "2:3",
     "format": "story_manga",
     "format_name": "縦長2:3・グレー＋くすんだ水色の女性向け漫画・1枚2〜4コマ・17枚",
-    "status": "20枚に作り直し・画像の作り直し待ち（17枚版は images/old_v1）",
+    "status": "全20枚あり（作り直し後の版かは未確認。17枚版は images/old_v1）",
     "cover": "../posts/20261122_2124459278681653543/img/04.jpg",
     "maker": "claude",
     "acc": "うみつる",
@@ -996,7 +996,7 @@
     "aspect_ratio": "可変",
     "format": "LINE",
     "format_name": "LINEのトーク画面・画像ごとに上下をトリミング（生成は3:2）・15枚",
-    "status": "作り直し待ち（こちら＝女性・相手＝男性に変更。前の画像は images/old_v1）",
+    "status": "全15枚あり（こちら＝女性・相手＝男性に直した版かは未確認。前の画像は images/old_v1）",
     "cover": "./038/ref/01.jpg",
     "maker": "claude",
     "acc": "うみつる"
@@ -2095,7 +2095,7 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画・16枚",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "全16枚作成済み（チャッピー）",
     "maker": "claude",
     "acc": "うみつる",
     "style_name": "ゆるい手描き線画（No.30と同じ）"
@@ -2111,7 +2111,7 @@
     "aspect_ratio": "1:1",
     "format": "photo",
     "format_name": "正方形1:1・実写・20枚",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "全20枚作成済み（チャッピー）",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
@@ -2397,7 +2397,7 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
-    "status": "指示文完成（画像待ち）",
+    "status": "全16枚作成済み",
     "maker": "claude",
     "acc": "うみつる",
     "text_src": "テキストDB D184をアレンジ"
