@@ -2524,9 +2524,19 @@
     "aspect_ratio": "3:4",
     "format": "story_age",
     "format_name": "縦長3:4・つやっぽい大人向け青年漫画（No.107の画風）・年齢ラベル＋下の帯（2行）・17枚",
-    "status": "全17枚作成済み（刈り上げベリーショート版・チェック済み）",
+    "status": "投稿済み",
     "maker": "claude",
-    "acc": "うみつる"
+    "acc": "やまつる",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-06T08:10+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxb0zs1b0efumr07y36n3txf",
+      "url": "https://x.com/yamatsullu/status/2129353010874589687",
+      "text": "女を捨てた女の末路",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 113,
