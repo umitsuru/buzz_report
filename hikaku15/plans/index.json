@@ -2548,7 +2548,7 @@
     "aspect_ratio": "1:1",
     "format": "aruaru",
     "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-    "status": "全20枚作成済み（チャッピー・チェック済み）",
+    "status": "全20枚作成済み・下に状況説明のテロップ（2行）を追加済み（テロップなしの版は images/old_v1）",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
