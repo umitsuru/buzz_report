@@ -2612,10 +2612,11 @@
     "aspect_ratio": "3:4",
     "format": "hikaku",
     "format_name": "縦長3:4・上下比較・つやっぽい大人向け青年漫画（No.46の画風）・20枚",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "全20枚作成済み（チャッピー・チェック済み）",
     "maker": "claude",
     "similar": [
       55
-    ]
+    ],
+    "cover": "117/images/01.jpg"
   }
 ]
