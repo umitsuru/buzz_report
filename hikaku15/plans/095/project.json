@@ -6,8 +6,8 @@
   "created": "2026-12-02",
   "made_by": "Claude",
   "format": "essay_manga",
-  "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・12枚",
-  "image_count": 12,
+  "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・13枚",
+  "image_count": 13,
   "aspect_ratio": "1:1",
   "initial_mode": "wait_for_explicit_generate_command",
   "generator": "チャッピー",
@@ -33,75 +33,82 @@
   "pages": [
     {
       "page": 1,
-      "label": "1/12",
+      "label": "1/13",
       "title": "デリヘルの送迎ドライバーをしていた頃の話",
       "file": "01.md"
     },
     {
       "page": 2,
-      "label": "2/12",
+      "label": "2/13",
       "title": "ドライバーさん、私、来月結婚するんです",
       "file": "02.md"
     },
     {
       "page": 3,
-      "label": "3/12",
+      "label": "3/13",
       "title": "彼、まじめな会社員で。何も知らないんです",
       "file": "03.md"
     },
     {
       "page": 4,
-      "label": "4/12",
+      "label": "4/13",
       "title": "俺も来月、兄貴の結婚式なんだ",
       "file": "04.md"
     },
     {
       "page": 5,
-      "label": "5/12",
+      "label": "5/13",
       "title": "翌週、両家の顔合わせ",
       "file": "05.md"
     },
     {
       "page": 6,
-      "label": "6/12",
+      "label": "6/13",
       "title": "はじめまして、ゆいです",
       "file": "06.md"
     },
     {
       "page": 7,
-      "label": "7/12",
+      "label": "7/13",
       "title": "",
       "file": "07.md"
     },
     {
       "page": 8,
-      "label": "8/12",
+      "label": "8/13",
       "title": "は、はじめまして",
       "file": "08.md"
     },
     {
       "page": 9,
-      "label": "9/12",
+      "label": "9/13",
       "title": "お兄さんには…",
       "file": "09.md"
     },
     {
       "page": 10,
-      "label": "10/12",
+      "label": "10/13",
       "title": "結婚式で、弟としてスピーチした",
       "file": "10.md"
     },
     {
       "page": 11,
-      "label": "11/12",
+      "label": "11/13",
       "title": "1年後、兄の家に呼ばれた",
       "file": "11.md"
     },
     {
       "page": 12,
-      "label": "12/12",
-      "title": "ゆいを駅まで送ってやってくれ",
+      "label": "12/13",
+      "title": "妻の用事",
       "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/13",
+      "title": "ゆいを駅まで送ってやってくれ",
+      "file": "13.md"
     }
-  ]
+  ],
+  "history": "2026-12-05：12枚目に「ゆいの用事＋兄はお酒」を足して13枚に。前の12枚目は13枚目へ（ページ番号だけ直した）。旧版は images/old_v1"
 }
