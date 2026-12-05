@@ -2497,7 +2497,7 @@
   {
     "no": 111,
     "folder": "111",
-    "title": "同じ課の、既婚者同士（バーの奥の席）",
+    "title": "同じ課の、既婚者同士（ホテルの前で）",
     "created": "2026-12-05",
     "gafu_id": "No.73",
     "style_name": "グレー＋くすんだ水色の女性向け漫画（普通のChatGPT）",
@@ -2505,7 +2505,7 @@
     "aspect_ratio": "2:3",
     "format": "story_manga",
     "format_name": "縦長2:3・グレー＋くすんだ水色の女性向け漫画・1枚2〜4コマ・17枚",
-    "status": "全20枚作成済み（普通のChatGPT・チェック済み）",
+    "status": "構成を直して作り直し中（オチ：車の中で夫と妻が見ていた。前の版は images/old_v1）",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
