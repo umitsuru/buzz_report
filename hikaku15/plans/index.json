@@ -2620,5 +2620,132 @@
       55
     ],
     "cover": "117/images/01.jpg"
+  },
+  {
+    "no": 118,
+    "folder": "118",
+    "title": "「俺の休みの日くらい、ゆっくりさせてよ」と旦那に言われた",
+    "created": "2026-12-05",
+    "gafu_id": "No.112",
+    "style_name": "ゆるい手描き線画のマンガ（No.101・No.72と同じ）",
+    "pages": 14,
+    "aspect_ratio": "1:1",
+    "format": "essay_manga",
+    "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・14枚",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude",
+    "text_src": {
+      "no": 8
+    }
+  },
+  {
+    "no": 119,
+    "folder": "119",
+    "title": "同棲を解消したら、折半で買った家電を「全部置いていって」と言われた",
+    "created": "2026-12-05",
+    "gafu_id": "No.112",
+    "style_name": "ゆるい手描き線画のマンガ（No.101・No.72と同じ）",
+    "pages": 16,
+    "aspect_ratio": "1:1",
+    "format": "essay_manga",
+    "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude",
+    "text_src": {
+      "no": 24
+    }
+  },
+  {
+    "no": 120,
+    "folder": "120",
+    "title": "これって私がケチなんですか？独身の私だけが出し続ける「お祝い」",
+    "created": "2026-12-05",
+    "gafu_id": "No.112",
+    "style_name": "ゆるい手描き線画のマンガ（No.101・No.72と同じ）",
+    "pages": 18,
+    "aspect_ratio": "1:1",
+    "format": "essay_manga",
+    "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・18枚",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude",
+    "text_src": {
+      "no": 21
+    }
+  },
+  {
+    "no": 121,
+    "folder": "121",
+    "title": "歌舞伎町で3年連続No.1だった子は、客のLINEを一度も返さなかった",
+    "created": "2026-12-05",
+    "gafu_id": "No.112",
+    "style_name": "ゆるい手描き線画のマンガ（No.101・No.72と同じ）",
+    "pages": 15,
+    "aspect_ratio": "1:1",
+    "format": "essay_manga",
+    "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・15枚",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude",
+    "text_src": {
+      "no": 22
+    }
+  },
+  {
+    "no": 122,
+    "folder": "122",
+    "title": "あだ名は「売れ残り狙いのおじ」。いつも1セットで帰る客の話",
+    "created": "2026-12-05",
+    "gafu_id": "No.112",
+    "style_name": "ゆるい手描き線画のマンガ（No.101・No.72と同じ）",
+    "pages": 18,
+    "aspect_ratio": "1:1",
+    "format": "essay_manga",
+    "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・18枚",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude",
+    "text_src": {
+      "no": 25
+    }
+  },
+  {
+    "no": 123,
+    "folder": "123",
+    "title": "入社3日目の新人が「辞めたいです」。部長の返事が、予想外だった",
+    "created": "2026-12-05",
+    "gafu_id": "No.112",
+    "style_name": "ゆるい手描き線画のマンガ（No.101・No.72と同じ）",
+    "pages": 16,
+    "aspect_ratio": "1:1",
+    "format": "essay_manga",
+    "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude"
+  },
+  {
+    "no": 124,
+    "folder": "124",
+    "title": "毎週金曜、水割りを2杯頼んで、1杯は飲まずに帰るお客さんがいた",
+    "created": "2026-12-05",
+    "gafu_id": "No.112",
+    "style_name": "ゆるい手描き線画のマンガ（No.101・No.72と同じ）",
+    "pages": 15,
+    "aspect_ratio": "1:1",
+    "format": "essay_manga",
+    "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・15枚",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude"
+  },
+  {
+    "no": 125,
+    "folder": "125",
+    "title": "毎回車を出してるのに、ガソリン代を頼んだら「ケチ」と言われた",
+    "created": "2026-12-05",
+    "gafu_id": "No.112",
+    "style_name": "ゆるい手描き線画のマンガ（No.101・No.72と同じ）",
+    "pages": 16,
+    "aspect_ratio": "1:1",
+    "format": "essay_manga",
+    "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
+    "status": "プロンプト完成・チャッピーで生成待ち",
+    "maker": "claude"
   }
 ]

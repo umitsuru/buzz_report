@@ -1,0 +1,135 @@
+{
+  "plan_no": 120,
+  "folder": "120",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/120/",
+  "project": "これって私がケチなんですか？独身の私だけが出し続ける「お祝い」",
+  "created": "2026-12-05",
+  "made_by": "Claude",
+  "format": "essay_manga",
+  "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・18枚",
+  "image_count": 18,
+  "aspect_ratio": "1:1",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.md を読み（生成しない）、参考画像で画風を確認し、01.md〜18.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全18枚を作る。",
+  "fiction_notice": "架空の創作。性的な描写・露出なし。",
+  "reference_posts": [
+    "投稿案No.101・No.72（画風と形式）",
+    "テキスト投稿ラボNo.21をスライド化"
+  ],
+  "style": {
+    "gafu_id": "No.112",
+    "name": "ゆるい手描き線画のマンガ（No.101・No.72と同じ）",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/101/images/02.jpg"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/18",
+      "title": "これって、私がケチなんですか？",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/18",
+      "title": "仲良し5人グループで、独身は私だけ。",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/18",
+      "title": "この8年で、結婚祝い4回、出産祝い6回。",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/18",
+      "title": "毎回1万円ずつ。合計10万円。",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/18",
+      "title": "先週、3人目の出産祝いの集金LINEが来た。",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/18",
+      "title": "ごめん、今回はパスさせてほしい",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/18",
+      "title": "幹事の子から、個別にLINEが来た。",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/18",
+      "title": "損得で言ったら、私はずっと出すだけの側だよ",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/18",
+      "title": "あなたが結婚したら、みんなでちゃんと出すよ",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/18",
+      "title": "しなかったら？",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/18",
+      "title": "誕生日は、毎年みんなで祝ってるじゃん",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/18",
+      "title": "3人目だって、命がけで産むんだよ",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/18",
+      "title": "それは本当に分かってる。だから、お祝いの言葉は送る",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/18",
+      "title": "お金を出さないお祝いって、何？",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/18",
+      "title": "「いつか返ってくる」が前提のお祝いって、何？",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/18",
+      "title": "そんなこと言ってないじゃん",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/18",
+      "title": "翌月、赤ちゃんの写真が届いた。そのすぐ上に、「今回は3人なの",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/18",
+      "title": "私も「おめでとう！」のスタンプを送った。",
+      "file": "18.md"
+    }
+  ]
+}

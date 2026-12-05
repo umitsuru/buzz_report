@@ -1,0 +1,135 @@
+{
+  "plan_no": 122,
+  "folder": "122",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/122/",
+  "project": "あだ名は「売れ残り狙いのおじ」。いつも1セットで帰る客の話",
+  "created": "2026-12-05",
+  "made_by": "Claude",
+  "format": "essay_manga",
+  "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・18枚",
+  "image_count": 18,
+  "aspect_ratio": "1:1",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.md を読み（生成しない）、参考画像で画風を確認し、01.md〜18.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全18枚を作る。",
+  "fiction_notice": "架空の創作。性的な描写・露出なし。",
+  "reference_posts": [
+    "投稿案No.101・No.72（画風と形式）",
+    "テキスト投稿ラボNo.25をスライド化"
+  ],
+  "style": {
+    "gafu_id": "No.112",
+    "name": "ゆるい手描き線画のマンガ（No.101・No.72と同じ）",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/101/images/02.jpg"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/18",
+      "title": "歌舞伎町でキャバ嬢をしていた、友達の話。",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/18",
+      "title": "月2回来る、50代のお客さんがいた。",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/18",
+      "title": "シャンパンは入れず、いつも1セット。",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/18",
+      "title": "そして必ず、ボーイさんに聞く。",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/18",
+      "title": "裏のあだ名は「売れ残り狙いのおじ」。",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/18",
+      "title": "友達も呼ばれた日、正直ムッとした。",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/18",
+      "title": "ある日、店長に言われた。",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/18",
+      "title": "あの人、20年前はこの店のボーイだったんだよ",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/18",
+      "title": "その頃の店では、指名ゼロが続く子は、シフトを減らされていた。",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/18",
+      "title": "ある夜、1週間ゼロが続いた女の子が、更衣室で泣きながら荷物を",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/18",
+      "title": "彼は何も言えなかった。その子は、次の日から来なくなった。",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/18",
+      "title": "いま彼は、客として来ている。",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/18",
+      "title": "俺、金持ちじゃないから。ゼロの子に1回指名つけるくらいしかで",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/18",
+      "title": "1セットで帰るのにも、理由があった。",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/18",
+      "title": "長居したら、その子が他のお客さんに呼ばれるチャンスがなくなる",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/18",
+      "title": "友達は、ムッとした自分が一番恥ずかしかったって。",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/18",
+      "title": "あの人が来た夜は、ゼロで帰る子が、毎回1人減っていたのに。",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/18",
+      "title": "今日も、1セット。",
+      "file": "18.md"
+    }
+  ]
+}
