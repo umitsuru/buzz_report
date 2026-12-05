@@ -722,13 +722,15 @@
     "aspect_ratio": "2:3",
     "format": "story_manga",
     "format_name": "縦長2:3・グレー＋くすんだ水色の女性向け漫画・1枚2〜4コマ・17枚",
-    "status": "全20枚あり（作り直し後の版かは未確認。17枚版は images/old_v1）",
+    "status": "ボツ",
     "cover": "../posts/20261122_2124459278681653543/img/04.jpg",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
       111
-    ]
+    ],
+    "botsu": true,
+    "botsu_at": "2026-12-06"
   },
   {
     "no": 28,
@@ -2111,12 +2113,14 @@
     "aspect_ratio": "1:1",
     "format": "photo",
     "format_name": "正方形1:1・実写・20枚",
-    "status": "全20枚作成済み（チャッピー）",
+    "status": "ボツ",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
       83
-    ]
+    ],
+    "botsu": true,
+    "botsu_at": "2026-12-06"
   },
   {
     "no": 93,
@@ -2129,10 +2133,20 @@
     "aspect_ratio": "3:4",
     "format": "story_age",
     "format_name": "縦長3:4・暖色のカラー漫画・年齢ラベル＋下の帯・20枚",
-    "status": "全20枚作成済み（3:4・名前入り・チェック済み）",
+    "status": "投稿済み",
     "maker": "claude",
     "acc": "うみつる",
-    "cover": "093/ref/029_01.jpg"
+    "cover": "093/ref/029_01.jpg",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-06T08:44+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxb27a9v0eaxl207zxyd2hce",
+      "url": "https://x.com/umitsuru_fire/status/2129361562548785364",
+      "text": "「一生親友だよ」と誓い合った女二人の末路",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 94,
