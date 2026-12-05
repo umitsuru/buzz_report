@@ -2722,8 +2722,9 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
-    "status": "プロンプト完成・チャッピーで生成待ち",
-    "maker": "claude"
+    "status": "全16枚作成済み（チャッピー・チェック済み）",
+    "maker": "claude",
+    "cover": "123/images/01.jpg"
   },
   {
     "no": 124,
@@ -2736,8 +2737,9 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・15枚",
-    "status": "プロンプト完成・チャッピーで生成待ち",
-    "maker": "claude"
+    "status": "全15枚作成済み（チャッピー・チェック済み）",
+    "maker": "claude",
+    "cover": "124/images/01.jpg"
   },
   {
     "no": 125,
@@ -2750,7 +2752,8 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
-    "status": "プロンプト完成・チャッピーで生成待ち",
-    "maker": "claude"
+    "status": "全16枚作成済み（チャッピー・チェック済み）",
+    "maker": "claude",
+    "cover": "125/images/01.jpg"
   }
 ]
