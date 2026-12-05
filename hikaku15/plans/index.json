@@ -2463,5 +2463,20 @@
     ],
     "botsu": true,
     "botsu_at": "2026-12-05"
+  },
+  {
+    "no": 110,
+    "folder": "110",
+    "title": "クラスで1番かわいい女と、2番目にかわいい女の末路",
+    "created": "2026-12-05",
+    "gafu_id": "No.204",
+    "style_name": "カラーのアニメ調イラスト（参考No.204の雰囲気）",
+    "pages": 20,
+    "aspect_ratio": "3:4",
+    "format": "matsuro_updown",
+    "format_name": "縦長3:4・上下2コマの比較（1番／2番）・年齢の札＋説明文・カラーのアニメ調・20枚",
+    "status": "指示文完成（画像待ち）",
+    "maker": "claude",
+    "acc": "やまつる"
   }
 ]
