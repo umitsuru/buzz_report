@@ -2146,7 +2146,7 @@
     "aspect_ratio": "3:4",
     "format": "2koma",
     "format_name": "縦長3:4・タイトル枠＋縦2コマ・1枚1本・20枚",
-    "status": "20本に増やして作成中（11・12枚目を新しいネタに差し替え、13〜20枚目を追加。前の11・12は images/old_v12）",
+    "status": "全20枚作成済み（20本版・チャッピー・チェック済み）",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
@@ -2632,11 +2632,12 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・14枚",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "全14枚作成済み（チャッピー・チェック済み）",
     "maker": "claude",
     "text_src": {
       "no": 8
-    }
+    },
+    "cover": "118/images/01.jpg"
   },
   {
     "no": 119,
@@ -2649,11 +2650,12 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "全16枚作成済み（チャッピー・チェック済み）",
     "maker": "claude",
     "text_src": {
       "no": 24
-    }
+    },
+    "cover": "119/images/01.jpg"
   },
   {
     "no": 120,
@@ -2666,11 +2668,12 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・18枚",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "全18枚作成済み（チャッピー・チェック済み）",
     "maker": "claude",
     "text_src": {
       "no": 21
-    }
+    },
+    "cover": "120/images/01.jpg"
   },
   {
     "no": 121,
@@ -2683,11 +2686,12 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・15枚",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "全15枚作成済み（チャッピー・チェック済み）",
     "maker": "claude",
     "text_src": {
       "no": 22
-    }
+    },
+    "cover": "121/images/01.jpg"
   },
   {
     "no": 122,
@@ -2700,11 +2704,12 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・18枚",
-    "status": "プロンプト完成・チャッピーで生成待ち",
+    "status": "全18枚作成済み（チャッピー・チェック済み）",
     "maker": "claude",
     "text_src": {
       "no": 25
-    }
+    },
+    "cover": "122/images/01.jpg"
   },
   {
     "no": 123,
