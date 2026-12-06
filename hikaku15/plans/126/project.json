@@ -1,0 +1,145 @@
+{
+  "plan_no": 126,
+  "folder": "126",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/126/",
+  "project": "1人の男を片想いし続けた女の末路",
+  "created": "2026-12-06",
+  "format": "story_age",
+  "format_name": "縦長3:4・つやっぽい大人向け青年漫画（No.107の画風）・年齢ラベル＋下の帯（2行）・20枚",
+  "image_count": 20,
+  "aspect_ratio": "3:4",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "bot_instruction": "common.md を読み（生成しない）、ref/107_*.jpg で画風、ref/112_*.jpg でレイアウトを確認し、01.md〜20.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全20枚を作る。",
+  "fiction_notice": "架空の創作。",
+  "reference_posts": [
+    "投稿案No.112「女を捨てた女の末路」（自分のバズ投稿）の別パターン",
+    "No.208（構成の型）"
+  ],
+  "style": {
+    "gafu_id": "plan-046",
+    "name": "つやっぽい大人向け青年漫画（投稿案No.107と同じ）",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/126/ref/107_01.jpg"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "15歳｜消しゴム半分で、恋に落ちる",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "18歳｜「好き」の2文字が、言えなかった",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "22歳｜彼に彼女ができて、笑って「おめでとう」と言う",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "25歳｜目の前の人を、断ってしまう",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "28歳｜好きな人の結婚式で、受付をする",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "28歳｜「幼なじみ」という名前の、席に座る",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "30歳｜母にも、あきれられる",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "33歳｜彼の幸せを、引き出しにしまう",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "36歳｜期待してしまう自分が、いやになる",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "38歳｜「いい奴」のまま、23年がたった",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "40歳｜25年分を、やっと口に出す",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "40歳｜一番言われたくない人に、言われる",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "42歳｜初めて、彼の誘いを断る",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "45歳｜恋のかわりに、仕事が残った",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "50歳｜35年ぶりに、彼をちゃんと見る",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "50歳｜好きだったのは、思い出のほうだった",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "55歳｜30年前に断った人が、まだ待っていた",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "60歳｜遅すぎた相手と、ゆっくり歩く",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "68歳｜最後まで、理由は言わない",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "72歳｜\"報われない恋\"は、無駄だったんだろうか…。",
+      "file": "20.md"
+    }
+  ]
+}
