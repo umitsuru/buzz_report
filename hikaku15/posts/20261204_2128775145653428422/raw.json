@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-12-04T17:55:20+09:00",
   "metrics": {
-    "views": 3875902,
-    "likes": 16993,
-    "reposts": 625,
-    "quotes": 49,
-    "replies": 5,
-    "bookmarks": 3314
+    "views": 3938816,
+    "likes": 67741,
+    "reposts": 2547,
+    "quotes": 194,
+    "replies": 20,
+    "bookmarks": 12186
   },
   "text": "ギャップ男女まとめ",
   "thread": [
@@ -39,5 +39,5 @@
   "top_replies": [],
   "top_quotes": [],
   "note": "画像9枚はすべて元投稿1件に添付されている（API の attachments に9件、すべてJPEG。サイズ（px）は 01.jpg 1416×2048, 02.jpg 1416×2048, 03.jpg 1416×2048, 04.jpg 1640×2048, 05.jpg 1640×2048, 06.jpg 1640×2048, 07.jpg 1416×2048, 08.jpg 1416×2048, 09.jpg 1416×2048）。投稿者本人の画像付きセルフリプは検索で見つからなかった。本文は表示部分のみで、API本文末尾の画像リンク https://t.co/iRJFMxKG6T は除いた（display_text_range と lang はAPI応答に含まれていなかった。本文は日本語）。引用している投稿はない。今回は投稿本体だけを保存し、返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-04 21:45頃 JST 時点。動画なし。",
-  "views_updated_at": "2026-12-06T09:33:08+09:00"
+  "views_updated_at": "2026-12-07T08:01:34+09:00"
 }

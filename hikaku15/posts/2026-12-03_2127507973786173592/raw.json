@@ -10,13 +10,13 @@
   },
   "posted_at": "2026-12-01T06:00:02+09:00",
   "metrics": {
-    "views": 2623698,
-    "likes": 3077,
-    "reposts": 190,
+    "views": 2641205,
+    "likes": 3071,
+    "reposts": 185,
     "quotes": 24,
-    "replies": 57,
-    "bookmarks": 938,
-    "views_updated_at": "2026-12-03T13:04:10+09:00"
+    "replies": 59,
+    "bookmarks": 943,
+    "views_updated_at": "2026-12-07T08:01:34+09:00"
   },
   "text": "同じ女性の人生。\n「年の差婚」上か下かでここまで変わる。\n\n↑ 20歳年上\n↓ 10歳年下 https://t.co/iJOI8hjbQS https://t.co/VxmNCRqafw",
   "thread": [
@@ -103,5 +103,5 @@
     }
   ],
   "note": "表示回数は200万以上（X API の impression_count）。1投稿に画像10枚。セルフリプに画像なし。返信・引用は取得できた範囲（返信は関連度順の最大25件から）。引用リポストの形式（引用元の画像は含めない）。",
-  "views_updated_at": "2026-12-04T08:04:00+09:00"
+  "views_updated_at": "2026-12-07T08:01:34+09:00"
 }
