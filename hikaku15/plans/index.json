@@ -2979,7 +2979,18 @@
     "maker": "user",
     "images_only": true,
     "tab": "other",
-    "status": "画像のみ（ユーザー作成・2枚）",
-    "cover": "images/01.jpg"
+    "status": "投稿済み",
+    "cover": "images/01.jpg",
+    "acc": "うみつる",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-06T20:46+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxbrp3vh0m5cmr070yexwe2q",
+      "url": "https://x.com/umitsuru_fire/status/2129542980453245220",
+      "text": "この主婦の復讐方法がヤバい…",
+      "impressions": null,
+      "impressions_at": null
+    }
   }
 ]
