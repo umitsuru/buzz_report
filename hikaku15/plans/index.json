@@ -2955,5 +2955,18 @@
     "format_name": "正方形1:1・実写＋国名ラベル・20枚",
     "status": "指示文完成・普通のChatGPTで作成予定（No.128のあと）",
     "maker": "claude"
+  },
+  {
+    "no": 133,
+    "folder": "133",
+    "title": "血液型が全員違う4人でルームシェアした末路",
+    "created": "2026-12-06",
+    "style_name": "つやっぽい大人向けカラー漫画",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "blood4",
+    "format_name": "正方形1:1・4分割の比較マンガ（A型／B型／O型／AB型）・つやっぽい大人向けカラー漫画・20枚",
+    "status": "指示文完成・チャッピーに画像依頼中",
+    "maker": "claude"
   }
 ]

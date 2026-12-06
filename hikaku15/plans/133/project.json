@@ -1,0 +1,139 @@
+{
+  "plan_no": 133,
+  "folder": "133",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/133/",
+  "project": "血液型が全員違う4人でルームシェアした末路",
+  "created": "2026-12-06",
+  "format": "blood4",
+  "format_name": "正方形1:1・4分割の比較マンガ（A型／B型／O型／AB型）・つやっぽい大人向けカラー漫画・20枚",
+  "image_count": 20,
+  "aspect_ratio": "1:1",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "bot_instruction": "common.md を読み（生成しない）、01.md〜20.md を1枚ずつ正方形1:1で生成して images/NN.jpg に保存する。全20枚。",
+  "fiction_notice": "架空の創作。血液型と性格の関連を示すものではない。",
+  "reference_posts": [
+    "No.224（血液型が全員違う4人で旅行した末路）"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "入居初日",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "家のルール",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "冷蔵庫の中",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "朝7時半の洗面所",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "ゴミ出しの朝",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "流しの洗い物",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "お風呂の順番",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "洗濯物",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "電気代の請求",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "深夜1時",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "彼氏を呼びたい",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "B型が風邪をひいた",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "虫が出た",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "プリンが消えた",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "掃除当番",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "エアコンの温度",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "休日の朝9時",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "A型の誕生日",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "家賃の振込日",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "2年後、更新の時期",
+      "file": "20.md"
+    }
+  ]
+}
