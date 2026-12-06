@@ -2998,7 +2998,18 @@
   "format": "blood4",
   "format_name": "縦長4:5・4分割の比較マンガ（長女／次女／末っ子／一人っ子）・つやっぽい大人向けカラー漫画・20枚",
   "status": "全20枚作成済み（普通のChatGPT・縦長4:5版・チェック済み）",
-  "maker": "claude"
+  "maker": "claude",
+  "posted": {
+   "account": "うみつる",
+   "at": "2026-12-07T08:17:00+09:00",
+   "via": "Postiz（今すぐ）",
+   "postiz_id": "cmxcgp70l091eo307tcrcr48a",
+   "url": null,
+   "text": "長女・次女・末っ子・一人っ子でルームシェアした末路",
+   "impressions": null,
+   "impressions_at": null
+  },
+  "acc": "うみつる"
  },
  {
   "no": 134,
