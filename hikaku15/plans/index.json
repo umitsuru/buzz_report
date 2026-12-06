@@ -2835,5 +2835,24 @@
     "similar": [
       112
     ]
+  },
+  {
+    "no": 127,
+    "folder": "127",
+    "title": "「終わったら、大事な話がある」と夫に言われた",
+    "created": "2026-12-06",
+    "gafu_id": "No.112",
+    "style_name": "ゆるい手描き線画のマンガ（No.72・No.101・No.118と同じ）",
+    "pages": 16,
+    "aspect_ratio": "1:1",
+    "format": "essay_manga",
+    "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
+    "status": "指示文完成（画像はチャッピーに依頼中）",
+    "maker": "claude",
+    "text_src": {
+      "no": 335,
+      "account": "うみつる"
+    },
+    "acc": "うみつる"
   }
 ]
