@@ -1,0 +1,145 @@
+{
+  "plan_no": 143,
+  "folder": "143",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/143/",
+  "project": "超一流サッカー選手の妻になった女の末路",
+  "created": "2026-12-06",
+  "format": "story_age",
+  "format_name": "縦長3:4・つやっぽい大人向け青年漫画（No.107の画風）・年齢ラベル＋下の帯（2行）・20枚",
+  "image_count": 20,
+  "aspect_ratio": "3:4",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "bot_instruction": "common.md を読み（生成しない）、ref/107_*.jpg で画風、ref/112_*.jpg でレイアウトを確認し、01.md〜20.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全20枚を作る。",
+  "fiction_notice": "架空の創作。登場人物・団体はすべて架空。",
+  "reference_posts": [
+    "投稿案No.112「女を捨てた女の末路」（自分のバズ投稿）の別パターン",
+    "参考No.226（めずらしい人生の末路）"
+  ],
+  "style": {
+    "gafu_id": "plan-046",
+    "name": "つやっぽい大人向け青年漫画（投稿案No.107と同じ）",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/143/ref/107_01.jpg"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "22歳｜最初の質問は かんでしまった",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "24歳｜プロポーズの言葉は 支えてほしいだった",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "25歳｜結婚した日から 名前が奥様になった",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "26歳｜夫の移籍で仕事を辞め 言葉の通じない街に来た",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "27歳｜広すぎる家で テレビの中の夫を見ていた",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "28歳｜毎日8品 1グラム単位の料理をつくった",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "29歳｜夫が負けると 私の料理がたたかれた",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "30歳｜出産の日も 夫はピッチの上にいた",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "31歳｜妻たちの世界にも 序列があった",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "32歳｜夫の裏切りを 雑誌の広告で知った",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "32歳｜あやまったのは 夫ではなく私だった",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "33歳｜許せないまま 誰より大きな声で泣いた",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "35歳｜夫のひざが 音を立ててこわれた",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "36歳｜世界のエースを 3歩ずつ歩かせた",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "37歳｜ありがとうは 引退の日にやっと届いた",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "38歳｜スターが家に帰ってきたら ただの人だった",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "40歳｜1グラム単位の15年が 財産だと気づいた",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "42歳｜初めて夫の名前なしで 呼ばれた",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "45歳｜夫は妻の料理を 自慢する人になった",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "50歳｜一流選手の妻だった女は 自分の名前で呼ばれるようになった",
+      "file": "20.md"
+    }
+  ]
+}

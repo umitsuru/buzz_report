@@ -1,0 +1,145 @@
+{
+  "plan_no": 141,
+  "folder": "141",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/141/",
+  "project": "顔に大きなやけどの跡がある女の末路",
+  "created": "2026-12-06",
+  "format": "story_age",
+  "format_name": "縦長3:4・つやっぽい大人向け青年漫画（No.107の画風）・年齢ラベル＋下の帯（2行）・20枚",
+  "image_count": 20,
+  "aspect_ratio": "3:4",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "bot_instruction": "common.md を読み（生成しない）、ref/107_*.jpg で画風、ref/112_*.jpg でレイアウトを確認し、01.md〜20.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全20枚を作る。",
+  "fiction_notice": "架空の創作。登場人物・団体はすべて架空。",
+  "reference_posts": [
+    "投稿案No.112「女を捨てた女の末路」（自分のバズ投稿）の別パターン",
+    "参考No.226（めずらしい人生の末路）"
+  ],
+  "style": {
+    "gafu_id": "plan-046",
+    "name": "つやっぽい大人向け青年漫画（投稿案No.107と同じ）",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/141/ref/107_01.jpg"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "5歳｜5歳の冬 顔に消えない地図ができた",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "8歳｜質問はいつも 顔から始まった",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "13歳｜前髪とマスクが 制服の一部になった",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "16歳｜卒業アルバムに 正面の顔は1枚もない",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "18歳｜18歳で 魔法を見つけた",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "20歳｜美しさを売る世界は 私を入れてくれなかった",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "22歳｜跡をつくる仕事なら 誰にも負けなかった",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "24歳｜初めて自分から 前髪を上げた",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "26歳｜8歳のときと同じ質問を 26歳でもされた",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "27歳｜好きな人は 私の顔ではなく母親を選んだ",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "29歳｜隠すか見せるかを 自分で選べる技術を学んだ",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "31歳｜あの日の自分と 同じ顔の子が来た",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "33歳｜跡のある人のための店を 開いた",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "35歳｜35歳で初めて 世界に顔を見せた",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "37歳｜届いた言葉は 悪口より ありがとうが多かった",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "40歳｜顔の全部を好きと言う人が 現れた",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "42歳｜娘が最初にさわったのは 私のほおだった",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "47歳｜40年かけて地図は 花になった",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "50歳｜鏡から逃げた少女は 人前に立つ人になった",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "55歳｜跡を隠して生きた女は 隠さない顔で人を照らした",
+      "file": "20.md"
+    }
+  ]
+}
