@@ -1,0 +1,145 @@
+{
+  "plan_no": 136,
+  "folder": "136",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/136/",
+  "project": "「お金しか信用できない」と信じた女の末路",
+  "created": "2026-12-06",
+  "format": "story_age",
+  "format_name": "縦長3:4・つやっぽい大人向け青年漫画（No.107の画風）・年齢ラベル＋下の帯（2行）・20枚",
+  "image_count": 20,
+  "aspect_ratio": "3:4",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "bot_instruction": "common.md を読み（生成しない）、ref/107_*.jpg で画風、ref/112_*.jpg でレイアウトを確認し、01.md〜20.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全20枚を作る。",
+  "fiction_notice": "架空の創作。登場人物・団体はすべて架空。",
+  "reference_posts": [
+    "投稿案No.112「女を捨てた女の末路」（自分のバズ投稿）の別パターン",
+    "参考No.226（めずらしい人生の末路）"
+  ],
+  "style": {
+    "gafu_id": "plan-046",
+    "name": "つやっぽい大人向け青年漫画（投稿案No.107と同じ）",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/136/ref/107_01.jpg"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "8歳｜毎月25日は 知らない男が来る日だった",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "10歳｜父は出ていった 千円札だけが残った",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "15歳｜友だちは500円で うそをついた",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "18歳｜人は裏切る 通帳の数字は裏切らない",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "22歳｜同期の輪より 1200円を選んだ",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "25歳｜恋人の笑顔も 金額に見えた",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "27歳｜プロポーズへの返事は 質問だった",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "28歳｜引きとめる言葉より 家賃の計算が先に出た",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "30歳｜30歳の誕生日を 通帳と祝った",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "33歳｜最後の友だちの結婚式に 最低額を包んだ",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "36歳｜母が欲しがったものは 通帳に入っていなかった",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "38歳｜数字だけが 毎日話しかけてくれた",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "40歳｜1億円たまった夜 報告する相手がいなかった",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "42歳｜お金がたまると 親戚が増えた",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "45歳｜愛の言葉も 査定してしまう",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "48歳｜母の缶には 私の結婚資金が入っていた",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "50歳｜1億円あっても おかゆは出てこなかった",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "52歳｜生まれて初めて 値段のないものをもらった",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "55歳｜お金を出すだけでなく 手を出すことを覚えた",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "60歳｜お金しか信じなかった女は お金で買えないものをもらった",
+      "file": "20.md"
+    }
+  ]
+}
