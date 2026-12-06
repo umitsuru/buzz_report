@@ -706,7 +706,7 @@
     "aspect_ratio": "3:4",
     "format": "doll_photo",
     "format_name": "縦長3:4・着せかえ人形のミニチュア写真風・下に2行の字幕・20枚",
-    "status": "全20枚作成済み（主人公をうみつるの人形版に作り直し・チェック済み。前の版は images/old_v5）",
+    "status": "全20枚作成済み（うみつる人形版・9枚目を直し済み）",
     "cover": "026/images/01.jpg",
     "maker": "claude",
     "acc": "どちらでも"
@@ -2440,7 +2440,7 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・14枚",
-    "status": "14枚に組み直し中（2枚目と9枚目をチャッピーで作り直し。前の版は images/old_v1）",
+    "status": "全14枚作成済み（組み直し版・チェック済み）",
     "maker": "claude",
     "acc": "うみつる",
     "text_src": "テキストDB D184をアレンジ"
@@ -2844,7 +2844,7 @@
     "aspect_ratio": "3:4",
     "format": "story_age",
     "format_name": "縦長3:4・つやっぽい大人向け青年漫画（No.107の画風）・年齢ラベル＋下の帯（2行）・20枚",
-    "status": "構成を一部変更して直し中（1・2・4・9・14・20枚目をチャッピーで作り直し。前の版は images/old_v2）",
+    "status": "全20枚作成済み（構成を直した版・チェック済み。前の版は images/old_v2）",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
