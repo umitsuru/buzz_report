@@ -2051,15 +2051,15 @@
     "folder": "088",
     "title": "ギャルはギャルでも、全然ちがう",
     "created": "2026-12-01",
-    "pages": 19,
-    "aspect_ratio": "4:5",
-    "format": "zukan",
-    "format_name": "縦長4:5・ギャル図鑑（1ページ1人）・19枚",
-    "status": "画像完成（チェック済み）",
+    "pages": 20,
+    "aspect_ratio": "3:4",
+    "format": "zukan_photo",
+    "format_name": "縦長3:4・実写・ギャル3人組の図鑑・20枚",
+    "status": "実写・3人組・20枚に差し替え。普通のChatGPTで作成中（前の版は images/old_v2）",
     "maker": "claude",
     "acc": "やまつる",
-    "style_name": "S-24 ポップなギャル雑誌風漫画",
-    "gafu_id": "S-24"
+    "style_name": "実写（普通のChatGPT）",
+    "gafu_id": ""
   },
   {
     "no": 89,
