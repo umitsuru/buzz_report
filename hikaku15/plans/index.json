@@ -1425,7 +1425,7 @@
     "aspect_ratio": "3:4",
     "format": "story_age",
     "format_name": "縦長3:4・つやっぽい大人向け青年漫画（No.107の画風）・年齢ラベル＋貯金の札＋下の帯（2行）・20枚",
-    "status": "漫画版に作り直し（指示文完成・チャッピーに依頼予定。前の実写版は images/old_v3）",
+    "status": "全20枚作成済み（漫画版・チェック済み。前の実写版は images/old_v3）",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
@@ -2934,7 +2934,7 @@
     "aspect_ratio": "1:1",
     "format": "aruaru",
     "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-    "status": "指示文完成・チャッピーに依頼予定（順番待ち）",
+    "status": "全20枚作成済み（テロップ付き・チェック済み）",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
