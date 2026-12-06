@@ -169,7 +169,7 @@ const lbShow=()=>{const im=document.getElementById('lbi');im.src=lbSet[lbI];docu
 function lbOpen(set,i){lbSet=set;lbI=i;lbShow();document.getElementById('lb').classList.add('open')}
 function lbClose(){document.getElementById('lb').classList.remove('open');document.getElementById('lbi').src=''}
 // だれが作った投稿案か（index.json の maker。書かれていなければ ChatGPT のボットが作ったものとみなす）
-function makerBadge(p){const m=(p.maker||'chatgpt');if(m==='grok')return '<span class="mk grok" title="Grokのボットが画像だけで作成">Grok</span>';const c='<span class="mk claude" title="Claudeが作成">Claude</span>',g='<span class="mk chatgpt" title="ChatGPTが作成">ChatGPT</span>';if(m==='claude')return c;if(m==='chatgpt')return g;return g+'<span style="font-size:11px;color:#888;margin-right:4px">→</span>'+c}
+function makerBadge(p){const m=(p.maker||'chatgpt');if(m==='grok')return '<span class="mk grok" title="Grokのボットが画像だけで作成">Grok</span>';if(m==='user')return '<span class="mk" style="background:#555;color:#fff" title="本人が作成した画像">本人</span>';const c='<span class="mk claude" title="Claudeが作成">Claude</span>',g='<span class="mk chatgpt" title="ChatGPTが作成">ChatGPT</span>';if(m==='claude')return c;if(m==='chatgpt')return g;return g+'<span style="font-size:11px;color:#888;margin-right:4px">→</span>'+c}
 function cover(p){if(p.cover)return p.cover.replace(/^\.\.\//,'../');const s=styles[p.gafu_id];return s&&s.cover?'../studio/'+s.cover:''}
 
 
@@ -305,7 +305,7 @@ async function open(no,push){
       <div class="posts" id="xposts"></div>
       <p class="note">ChatGPTのボットが images/01.jpg〜 に保存すると、ここに並びます。Xには4枚ずつのスレッドで投稿します。</p>
     </div>
-    ${imgOnly?`<div class="box"><h3>この投稿案について</h3><p class="note">${cur.maker==='grok'?'Grokのボットが':(cur.maker==='claude'?'Claudeが':'')}画像だけをアップロードした投稿案です（プロンプトはありません）。${esc(cur.memo||proj.memo||'')}</p></div>`:''}
+    ${imgOnly?`<div class="box"><h3>この投稿案について</h3><p class="note">${cur.maker==='grok'?'Grokのボットが':(cur.maker==='claude'?'Claudeが':(cur.maker==='user'?'本人が':''))}画像だけをアップロードした投稿案です（プロンプトはありません）。${esc(cur.memo||proj.memo||'')}</p></div>`:''}
     <div class="box" ${imgOnly?'hidden':''}>
       <h3>ChatGPTのボットへの指示を作る</h3>
       <div class="range">

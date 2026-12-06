@@ -2968,5 +2968,18 @@
     "format_name": "正方形1:1・4分割の比較マンガ（長女／次女／末っ子／一人っ子）・つやっぽい大人向けカラー漫画・20枚",
     "status": "全20枚作成済み（長女・次女・末っ子・一人っ子版・チェック済み。血液型版は images/old_v1）",
     "maker": "claude"
+  },
+  {
+    "no": 134,
+    "folder": "134",
+    "title": "新聞の投書（夫のカーナビに「自宅2」／家計簿に貼った夫の領収書）",
+    "created": "2026-12-06",
+    "pages": 2,
+    "aspect_ratio": "1:1",
+    "maker": "user",
+    "images_only": true,
+    "tab": "other",
+    "status": "画像のみ（ユーザー作成・2枚）",
+    "cover": "images/01.jpg"
   }
 ]
