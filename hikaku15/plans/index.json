@@ -2055,11 +2055,12 @@
     "aspect_ratio": "3:4",
     "format": "zukan_photo",
     "format_name": "縦長3:4・実写・ギャル3人組の図鑑・20枚",
-    "status": "実写・3人組・20枚に差し替え。普通のChatGPTで作成中（前の版は images/old_v2）",
+    "status": "全20枚作成済み（実写・普通のChatGPT・チェック済み。2・14・18枚目は露出やロゴが気になる）",
     "maker": "claude",
     "acc": "やまつる",
     "style_name": "実写（普通のChatGPT）",
-    "gafu_id": ""
+    "gafu_id": "",
+    "cover": "088/images/01.jpg"
   },
   {
     "no": 89,
@@ -2374,7 +2375,7 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
-    "status": "全16枚作成済み（15枚目に名刺と驚きをまとめた版・チェック済み）",
+    "status": "全16枚作成済み（15枚目は劇画調・チェック済み）",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
