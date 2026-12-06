@@ -18,6 +18,8 @@
   .site-nav{display:flex;gap:6px;flex-wrap:wrap}
   .site-nav a{padding:6px 14px;border-radius:999px;border:1px solid #333;background:#151515;color:#ccc;text-decoration:none;font-size:13px}
   .site-nav a.on{background:#e6e6e6;color:#000;border-color:#e6e6e6;font-weight:700}
+  .site-nav a.hl{background:#ffd400;color:#111;border-color:#ffd400;font-weight:900}
+  .site-nav a.hl.on{background:#ffd400;color:#111;box-shadow:0 0 0 2px #fff inset,0 0 0 2px #ffd400}
   @media (max-width:480px){.site-nav{gap:4px;flex-wrap:nowrap}.site-nav a{padding:6px 9px;font-size:12px;white-space:nowrap}}
   .jump{display:flex;gap:6px;flex-wrap:wrap;padding:0 0 10px}
   .jump a{font-size:13px;color:#aaa}
@@ -68,11 +70,11 @@
     <h1>スライド投稿ラボ</h1>
     <nav class="site-nav" aria-label="サイト内">
       <a href="../">参考投稿</a>
-      <a href="./" class="on">画風カタログ</a>
-      <a href="../plans/">投稿案</a>
+      <a href="../plans/" class="hl">投稿案</a>
       <a href="../plans/?other">その他</a>
-      <a href="../plans/?posted">投稿済み</a>
+      <a href="../plans/?posted">投稿済</a>
       <a href="../plans/?botsu">ボツ</a>
+      <a href="./" class="on">画風参考</a>
     </nav>
   </div>
   <div class="wrap jump"><a href="#originals">オリジナル画風（全10種）</a>・<a href="#posts">集めた投稿の画風</a></div>

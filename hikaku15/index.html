@@ -19,6 +19,8 @@
   .site-nav{display:flex;gap:6px;flex-wrap:wrap}
   .site-nav a{padding:6px 14px;border-radius:999px;border:1px solid #333;background:#151515;color:#ccc;text-decoration:none;font-size:13px}
   .site-nav a.on{background:#e6e6e6;color:#000;border-color:#e6e6e6;font-weight:700}
+  .site-nav a.hl{background:#ffd400;color:#111;border-color:#ffd400;font-weight:900}
+  .site-nav a.hl.on{background:#ffd400;color:#111;box-shadow:0 0 0 2px #fff inset,0 0 0 2px #ffd400}
   @media (max-width:480px){.site-nav{gap:4px;flex-wrap:nowrap}.site-nav a{padding:6px 9px;font-size:12px;white-space:nowrap}}
   .bar{display:flex;flex-wrap:wrap;gap:8px;padding:0 0 12px}
   .bar button{background:#151515;color:#ccc;border:1px solid #333;border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
@@ -74,11 +76,11 @@
       <h1>スライド投稿ラボ</h1>
       <nav class="site-nav" aria-label="サイト内">
         <a href="./" class="on">参考投稿</a>
-        <a href="./studio/">画風カタログ</a>
-        <a href="./plans/">投稿案</a>
+        <a href="./plans/" class="hl">投稿案</a>
         <a href="./plans/?other">その他</a>
-        <a href="./plans/?posted">投稿済み</a>
+        <a href="./plans/?posted">投稿済</a>
         <a href="./plans/?botsu">ボツ</a>
+        <a href="./studio/">画風参考</a>
       </nav>
       <div class="links">
         <a href="https://github.com/umitsuru/buzz_report/blob/main/hikaku15/catalog.md" target="_blank" rel="noopener noreferrer">一覧と傾向</a>
