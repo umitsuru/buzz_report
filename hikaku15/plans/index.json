@@ -2099,7 +2099,15 @@
   "maker": "claude",
   "acc": "やまつる",
   "style_name": "ヘタウマ真顔漫画（S-14）",
-  "gafu_id": "S-14"
+  "gafu_id": "S-14",
+  "posted": {
+   "account": "yamatsullu",
+   "at": "2026-12-07T07:10:00+09:00",
+   "via": "postiz",
+   "postiz_id": "cmxbvqq6v01cupf08onf1t5yg",
+   "text": "日本とアメリカの上司の違い20選",
+   "scheduled": true
+  }
  },
  {
   "no": 90,
@@ -2964,7 +2972,16 @@
   "format": "world_photo",
   "format_name": "正方形1:1・実写＋国名ラベル・20枚",
   "status": "全20枚作成済み（国名ラベル入り・チェック済み）",
-  "maker": "claude"
+  "maker": "claude",
+  "posted": {
+   "account": "umitsuru_fire",
+   "at": "2026-12-07T06:50:00+09:00",
+   "via": "postiz",
+   "postiz_id": "cmxbvqq5s01ctpf083jmyx4dl",
+   "text": "世界の「愛してる」のサイン",
+   "scheduled": true
+  },
+  "acc": "うみつる"
  },
  {
   "no": 133,
