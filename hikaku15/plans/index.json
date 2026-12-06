@@ -2070,11 +2070,21 @@
     "aspect_ratio": "3:4",
     "format": "zukan_photo",
     "format_name": "縦長3:4・実写・ギャル3人組の図鑑・20枚",
-    "status": "全20枚作成済み（実写・見た目のちがう3人組・特徴を調べ直した版）・チェック済み",
+    "status": "投稿済み",
     "maker": "claude",
     "acc": "やまつる",
     "style_name": "実写（普通のChatGPT）",
-    "gafu_id": ""
+    "gafu_id": "",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-06T21:07+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxbsoys60046pd07fgvdv450",
+      "url": "https://x.com/yamatsullu/status/2129548212960731199",
+      "text": "どのギャルが好き？",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 89,
