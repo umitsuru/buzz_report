@@ -2877,5 +2877,24 @@
     "format_name": "縦長3:4・文字なし19枚＋名言の文字スライド1枚",
     "status": "指示文完成・普通のChatGPTで画像作成中",
     "maker": "claude"
+  },
+  {
+    "no": 129,
+    "folder": "129",
+    "title": "人のものしか愛せない女の末路",
+    "created": "2026-12-06",
+    "gafu_id": "plan-046",
+    "style_name": "つやっぽい大人向け青年漫画（No.107の画風）",
+    "pages": 20,
+    "aspect_ratio": "3:4",
+    "format": "story_age",
+    "format_name": "縦長3:4・つやっぽい大人向け青年漫画（No.107の画風）・年齢ラベル＋下の帯（2行）・20枚",
+    "status": "指示文完成・チャッピーに画像依頼中",
+    "maker": "claude",
+    "acc": "やまつる",
+    "similar": [
+      112,
+      126
+    ]
   }
 ]
