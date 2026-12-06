@@ -2997,7 +2997,7 @@
   "aspect_ratio": "4:5",
   "format": "blood4",
   "format_name": "縦長4:5・4分割の比較マンガ（長女／次女／末っ子／一人っ子）・つやっぽい大人向けカラー漫画・20枚",
-  "status": "普通のChatGPTで縦長4:5に作り直し中（前の正方形版は images/old_v2）",
+  "status": "全20枚作成済み（普通のChatGPT・縦長4:5版・チェック済み）",
   "maker": "claude"
  },
  {
@@ -3055,7 +3055,7 @@
   "aspect_ratio": "3:4",
   "format": "story_age",
   "format_name": "縦長3:4・つやっぽい大人向け青年漫画（No.107の画風）・年齢ラベル＋下の帯（2行）・20枚",
-  "status": "指示文完成・画像待ち（チャッピーに依頼）",
+  "status": "全20枚作成済み（チャッピー・チェック済み）",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
