@@ -707,7 +707,7 @@
     "format": "doll_photo",
     "format_name": "正方形1:1・着せかえ人形のミニチュア写真風・下に2行の字幕・13枚",
     "status": "全13枚作成済み（新しい版・チャッピー・チェック済み）",
-    "cover": "../posts/20261123_2124498753810047265/img/01.jpg",
+    "cover": "026/images/01.jpg",
     "maker": "claude",
     "acc": "どちらでも"
   },
@@ -2679,7 +2679,7 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
-    "status": "全16枚作成済み（チャッピー・チェック済み）",
+    "status": "11枚目のセリフを直して作り直し中（前の11枚目は images/old_v1）",
     "maker": "claude",
     "text_src": {
       "no": 24,
