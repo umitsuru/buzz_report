@@ -1,0 +1,105 @@
+{
+  "plan_no": 26,
+  "folder": "026",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/026/",
+  "project": "一人でも生きていける女の末路",
+  "created": "2026-11-23",
+  "made_by": "Claude",
+  "format": "doll_photo",
+  "format_name": "正方形1:1・着せかえ人形のミニチュア写真風・下に2行の字幕・13枚",
+  "image_count": 13,
+  "aspect_ratio": "1:1",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "bot_instruction": "common.md を読んで共通設定を理解する（画像は作らない）。参考画像（参考投稿No.86）で写真の雰囲気と字幕の入れ方を確認したあと（人形そのものは似せない）、01.md から13.md まで順に1枚ずつ、正方形1:1で生成する。",
+  "history": "2026/11/23作成。同日、2枚目を「ベッドで朝食（納豆ごはん）」に、14枚目を「付き合ってもない後輩にハグして引かれる」に変更 2026/11/25、2枚目を削除して全14枚に（番号を詰め、画像のページ番号もn/14に描き直し。前の画像は images/old_v2） 2026/12/05、テーマを「一人でも生きていける女の末路」に変えて全13枚に書き直し（images/ の14枚は旧版「海外ドラマを見すぎた30歳」の画像。新しい版の画像はまだない）",
+  "fiction_notice": "主人公はオリジナルの人形。市販の有名な人形やキャラクターに似せない。実在の人物・作品・会社とは関係ない。",
+  "reference_posts": [
+    "参考投稿No.86（20261123_2124498753810047265）の構成と写真の雰囲気"
+  ],
+  "style": {
+    "gafu_id": "No.86",
+    "name": "着せかえ人形のミニチュア写真風（オリジナルの人形）",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261123_2124498753810047265/img/01.jpg",
+    "defined_in": "common.md"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/13",
+      "title": "背中のファスナーは、ドアノブで上げる",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/13",
+      "title": "電球交換は、椅子＋ゴミ箱",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/13",
+      "title": "ふたが開かない日は、ゴム手袋",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/13",
+      "title": "虫が出たら、完全武装",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/13",
+      "title": "組み立て家具、毎回ネジが余る",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/13",
+      "title": "Lサイズは、3日に分ける",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/13",
+      "title": "風邪の日は、先に買いだめ",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/13",
+      "title": "ご褒美は、ひざが出るお風呂",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/13",
+      "title": "旅の写真は、ぜんぶ自撮り",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/13",
+      "title": "誕生日は、自分で歌う",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/13",
+      "title": "40歳、マンションを自分で買う",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/13",
+      "title": "60歳、友だちが戻ってきた",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/13",
+      "title": "70歳、電球はまだ自分で替える",
+      "file": "13.md"
+    }
+  ]
+}
