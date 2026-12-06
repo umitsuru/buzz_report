@@ -1,0 +1,145 @@
+{
+  "plan_no": 139,
+  "folder": "139",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/139/",
+  "project": "憧れの歌劇団に入団した女の末路",
+  "created": "2026-12-06",
+  "format": "story_age",
+  "format_name": "縦長3:4・つやっぽい大人向け青年漫画（No.107の画風）・年齢ラベル＋下の帯（2行）・20枚",
+  "image_count": 20,
+  "aspect_ratio": "3:4",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "bot_instruction": "common.md を読み（生成しない）、ref/107_*.jpg で画風、ref/112_*.jpg でレイアウトを確認し、01.md〜20.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全20枚を作る。",
+  "fiction_notice": "架空の創作。登場人物・団体はすべて架空。",
+  "reference_posts": [
+    "投稿案No.112「女を捨てた女の末路」（自分のバズ投稿）の別パターン",
+    "参考No.226（めずらしい人生の末路）"
+  ],
+  "style": {
+    "gafu_id": "plan-046",
+    "name": "つやっぽい大人向け青年漫画（投稿案No.107と同じ）",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/139/ref/107_01.jpg"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "10歳｜10歳の夏 人生が決まった",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "15歳｜放課後は全部 レッスンに消えた",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "17歳｜倍率20倍の門が 開いた",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "17歳｜夢の世界の入口は そうじから始まった",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "19歳｜初舞台は 40人の中の1人だった",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "21歳｜同期が主役になった日 私の役に名前はなかった",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "23歳｜努力では届かないものが あると知った",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "25歳｜いちばん大事な時期に 足首がこわれた",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "26歳｜取りそこねた役は 二度と回ってこなかった",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "28歳｜3000人の客席に 私だけを見る人がいた",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "30歳｜同期がトップに立った日 私はそのうしろにいた",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "32歳｜真ん中でなくても 拍手はもらえた",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "34歳｜夢を終わらせる日を 自分で決めた",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "35歳｜18年いた夢の世界を おりた",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "36歳｜舞台をおりたら 18年はただの空白だった",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "38歳｜1通の手紙の人に 10年後に会えた",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "45歳｜舞台の立ち方を 町の人に教えはじめた",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "50歳｜50歳で 自分の劇団をつくった",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "55歳｜幕が開く前の いちばん長い5秒",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "55歳｜大劇場の真ん中に立てなかった女は 小さな舞台の真ん中で笑った",
+      "file": "20.md"
+    }
+  ]
+}
