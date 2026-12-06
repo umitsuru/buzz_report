@@ -1398,9 +1398,11 @@
     "aspect_ratio": "1:1",
     "format": "F",
     "format_name": "正方形1:1・上の見出し＋上下2コマの実写比較（不幸／幸せ）＋自分名義のお金の箱・20枚",
-    "status": "全20枚作成済み（チャッピー）",
+    "status": "ボツ",
     "maker": "claude",
-    "acc": "やまつる"
+    "acc": "やまつる",
+    "botsu": true,
+    "botsu_at": "2026-12-06"
   },
   {
     "no": 56,
@@ -2641,7 +2643,6 @@
     "status": "全20枚作成済み（チャッピー・チェック済み）",
     "maker": "claude",
     "similar": [
-      55,
       109
     ],
     "cover": "117/images/01.jpg",
