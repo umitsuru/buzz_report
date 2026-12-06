@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-11-26T18:00:03+09:00",
   "metrics": {
-    "views": 6613827,
-    "likes": 117241,
-    "reposts": 6815,
+    "views": 6628355,
+    "likes": 117278,
+    "reposts": 6821,
     "quotes": 289,
-    "replies": 173,
-    "bookmarks": 14316
+    "replies": 172,
+    "bookmarks": 14289
   },
   "text": "吸血鬼の父と娘 https://t.co/AN491crI9g",
   "thread": [
@@ -108,5 +108,5 @@
     }
   ],
   "note": "表示回数は200万以上（X API の impression_count）。1投稿に画像16枚。セルフリプに画像なし。返信・引用は取得できた範囲（返信は関連度順の最大25件から）。",
-  "views_updated_at": "2026-12-03T08:09:13+09:00"
+  "views_updated_at": "2026-12-06T19:05:00+09:00"
 }
