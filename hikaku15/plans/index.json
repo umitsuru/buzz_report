@@ -706,8 +706,8 @@
     "aspect_ratio": "3:4",
     "format": "doll_photo",
     "format_name": "縦長3:4・着せかえ人形のミニチュア写真風・下に2行の字幕・20枚",
-    "status": "3:4・20枚に作り直し中（前の13枚は images/old_v3）",
-    "cover": "../posts/20261123_2124498753810047265/img/01.jpg",
+    "status": "全20枚作成済み（3:4・20枚版・チャッピー・チェック済み）",
+    "cover": "026/images/01.jpg",
     "maker": "claude",
     "acc": "どちらでも"
   },
@@ -2681,7 +2681,7 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
-    "status": "11枚目のセリフを直して作り直し中（前の11枚目は images/old_v1）",
+    "status": "全16枚作成済み（11・15・16枚目を直した版・チェック済み）",
     "maker": "claude",
     "text_src": {
       "no": 24,
@@ -2793,7 +2793,7 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・18枚",
-    "status": "話を作り直して18枚に（指示文のみ。画像はまだ。前の版は images/old_v1）",
+    "status": "全18枚作成済み（運転はいつも私版・チャッピー・チェック済み）",
     "maker": "claude",
     "cover": "125/images/01.jpg",
     "acc": "うみつる"
