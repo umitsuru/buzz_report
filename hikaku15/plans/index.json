@@ -2942,5 +2942,18 @@
       113,
       115
     ]
+  },
+  {
+    "no": 132,
+    "folder": "132",
+    "title": "世界の「愛してる」のサイン",
+    "created": "2026-12-06",
+    "style_name": "実写（旅行スナップ風）＋国名ラベル",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "world_photo",
+    "format_name": "正方形1:1・実写＋国名ラベル・20枚",
+    "status": "指示文完成・普通のChatGPTで作成予定（No.128のあと）",
+    "maker": "claude"
   }
 ]
