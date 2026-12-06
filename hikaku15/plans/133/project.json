@@ -2,7 +2,7 @@
   "plan_no": 133,
   "folder": "133",
   "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/133/",
-  "project": "血液型が全員違う4人でルームシェアした末路",
+  "project": "長女・次女・末っ子・一人っ子でルームシェアした末路",
   "created": "2026-12-06",
   "format": "blood4",
   "format_name": "正方形1:1・4分割の比較マンガ（A型／B型／O型／AB型）・つやっぽい大人向けカラー漫画・20枚",
@@ -10,7 +10,7 @@
   "aspect_ratio": "1:1",
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "common.md を読み（生成しない）、01.md〜20.md を1枚ずつ正方形1:1で生成して images/NN.jpg に保存する。全20枚。",
-  "fiction_notice": "架空の創作。血液型と性格の関連を示すものではない。",
+  "fiction_notice": "架空の創作。生まれ順と性格の関連を示すものではない。",
   "reference_posts": [
     "No.224（血液型が全員違う4人で旅行した末路）"
   ],
@@ -84,7 +84,7 @@
     {
       "page": 12,
       "label": "12/20",
-      "title": "B型が風邪をひいた",
+      "title": "次女が風邪をひいた",
       "file": "12.md"
     },
     {
@@ -120,7 +120,7 @@
     {
       "page": 18,
       "label": "18/20",
-      "title": "A型の誕生日",
+      "title": "長女の誕生日",
       "file": "18.md"
     },
     {
