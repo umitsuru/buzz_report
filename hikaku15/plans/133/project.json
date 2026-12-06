@@ -5,11 +5,11 @@
   "project": "長女・次女・末っ子・一人っ子でルームシェアした末路",
   "created": "2026-12-06",
   "format": "blood4",
-  "format_name": "正方形1:1・4分割の比較マンガ（A型／B型／O型／AB型）・つやっぽい大人向けカラー漫画・20枚",
+  "format_name": "縦長4:5・4分割の比較マンガ（A型／B型／O型／AB型）・つやっぽい大人向けカラー漫画・20枚",
   "image_count": 20,
-  "aspect_ratio": "1:1",
+  "aspect_ratio": "4:5",
   "initial_mode": "wait_for_explicit_generate_command",
-  "bot_instruction": "common.md を読み（生成しない）、01.md〜20.md を1枚ずつ正方形1:1で生成して images/NN.jpg に保存する。全20枚。",
+  "bot_instruction": "普通のChatGPTで作る。チャッピーは保存だけ。",
   "fiction_notice": "架空の創作。生まれ順と性格の関連を示すものではない。",
   "reference_posts": [
     "No.224（血液型が全員違う4人で旅行した末路）"
