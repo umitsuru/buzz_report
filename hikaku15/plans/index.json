@@ -3264,5 +3264,23 @@
    126,
    129
   ]
+ },
+ {
+  "no": 145,
+  "folder": "145",
+  "title": "日本とアメリカの夫婦の違い20選",
+  "created": "2026-12-07",
+  "pages": 20,
+  "aspect_ratio": "1:1",
+  "format": "compare_comic",
+  "format_name": "正方形1:1・上下比較のヘタウマ真顔漫画（S-14）・20枚",
+  "status": "指示文完成・画像待ち（チャッピーに依頼）",
+  "maker": "claude",
+  "acc": "やまつる",
+  "style_name": "ヘタウマ真顔漫画（S-14）",
+  "gafu_id": "S-14",
+  "similar": [
+   89
+  ]
  }
 ]
