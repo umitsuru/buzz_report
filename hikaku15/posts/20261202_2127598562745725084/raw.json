@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-12-01T12:00:00+09:00",
   "metrics": {
-    "views": 17351373,
-    "likes": 15714,
+    "views": 17361113,
+    "likes": 15711,
     "reposts": 302,
     "quotes": 41,
     "replies": 105,
-    "bookmarks": 2276
+    "bookmarks": 2273
   },
   "text": "メルカリで返金を求めたら誤爆 https://t.co/DYYHrrFE2m https://t.co/KtqonRA4rV",
   "thread": [
@@ -110,5 +110,5 @@
     }
   ],
   "note": "表示回数は200万以上（X API の impression_count）。1投稿に画像18枚。",
-  "views_updated_at": "2026-12-07T08:01:34+09:00"
+  "views_updated_at": "2026-12-08T08:09:52+09:00"
 }
