@@ -2,12 +2,12 @@
   "plan_no": 123,
   "folder": "123",
   "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/123/",
-  "project": "入社3日目の新人が「辞めたいです」。部長の返事が、予想外だった",
+  "project": "入社3か月目の新人が「辞めたいです」。部長の返事が、予想外だった",
   "created": "2026-12-05",
   "made_by": "Claude",
   "format": "essay_manga",
   "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
-  "image_count": 16,
+  "image_count": 18,
   "aspect_ratio": "1:1",
   "initial_mode": "wait_for_explicit_generate_command",
   "generator": "チャッピー",
@@ -25,99 +25,111 @@
   "pages": [
     {
       "page": 1,
-      "label": "1/16",
-      "title": "入社3日目の朝。部長の席に行った。",
+      "label": "1/18",
+      "title": "入社3か月目の朝。部長の席に行った。",
       "file": "01.md"
     },
     {
       "page": 2,
-      "label": "2/16",
-      "title": "3日目か",
+      "label": "2/18",
+      "title": "3か月か",
       "file": "02.md"
     },
     {
       "page": 3,
-      "label": "3/16",
+      "label": "3/18",
       "title": "怒鳴られる…",
       "file": "03.md"
     },
     {
       "page": 4,
-      "label": "4/16",
+      "label": "4/18",
       "title": "わかった。最後に昼飯だけ付き合え",
       "file": "04.md"
     },
     {
       "page": 5,
-      "label": "5/16",
+      "label": "5/18",
       "title": "連れて行かれたのは、会社の裏の定食屋だった。",
       "file": "05.md"
     },
     {
       "page": 6,
-      "label": "6/16",
+      "label": "6/18",
       "title": "で、何がいやだった？",
       "file": "06.md"
     },
     {
       "page": 7,
-      "label": "7/16",
-      "title": "質問すると「見て覚えろ」って言われて。何をすればいいか、わか",
+      "label": "7/18",
+      "title": "質問すると「見て覚えろ」って言われて。何をすれば",
       "file": "07.md"
     },
     {
       "page": 8,
-      "label": "8/16",
+      "label": "8/18",
       "title": "席で何してた？",
       "file": "08.md"
     },
     {
       "page": 9,
-      "label": "9/16",
+      "label": "9/18",
       "title": "そうか。そりゃ辞めたくなるな",
       "file": "09.md"
     },
     {
       "page": 10,
-      "label": "10/16",
+      "label": "10/18",
       "title": "…怒らないんですか",
       "file": "10.md"
     },
     {
       "page": 11,
-      "label": "11/16",
-      "title": "俺も入社3日目に、辞表を書いたからな",
+      "label": "11/18",
+      "title": "俺も入社3か月目に、辞表を書いたからな",
       "file": "11.md"
     },
     {
       "page": 12,
-      "label": "12/16",
-      "title": "会社に戻ると、部長は机のいちばん下の引き出しを開けた。",
+      "label": "12/18",
+      "title": "会社に戻ると、部長は机のいちばん下の引き出しを開",
       "file": "12.md"
     },
     {
       "page": 13,
-      "label": "13/16",
+      "label": "13/18",
       "title": "30年、出しそびれてる",
       "file": "13.md"
     },
     {
       "page": 14,
-      "label": "14/16",
-      "title": "お前のは1か月、俺が預かる。1か月たっても同じなら、一緒に出",
+      "label": "14/18",
+      "title": "お前のは1か月、俺が預かる。1か月たっても同じな",
       "file": "14.md"
     },
     {
       "page": 15,
-      "label": "15/16",
+      "label": "15/18",
       "title": "次の日から、教育係は部長になった。",
       "file": "15.md"
     },
     {
       "page": 16,
-      "label": "16/16",
-      "title": "あれから5年。俺の辞表は、まだ部長の引き出しに入っている。",
+      "label": "16/18",
+      "title": "営業回りにも、毎日ついてきた。",
       "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/18",
+      "title": "失敗した日は、また定食屋に連れて行かれた。",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/18",
+      "title": "あれから5年。俺の辞表は、まだ部長の引き出しに入",
+      "file": "18.md"
     }
   ]
 }
