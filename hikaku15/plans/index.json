@@ -2974,7 +2974,7 @@
   "aspect_ratio": "1:1",
   "format": "aruaru",
   "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-  "status": "全20枚作成済み（修正版・チャッピー・名札と心の声の直し・チェック済み）",
+  "status": "全20枚作成済み（普通のChatGPT版・1行テロップ入り・チェック済み。チャッピー版は images/old_v2）",
   "maker": "claude",
   "acc": "うみつる",
   "similar": [
