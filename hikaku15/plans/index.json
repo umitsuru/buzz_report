@@ -3178,12 +3178,22 @@
   "format_name": "縦長3:4・つやっぽい大人向け青年漫画（No.107の画風）・年齢ラベル＋下の帯（2行）・20枚",
   "status": "全20枚作成済み（チャッピー・チェック済み）",
   "maker": "claude",
-  "acc": "うみつる",
+  "acc": "やまつる",
   "similar": [
    112,
    126,
    129
-  ]
+  ],
+  "posted": {
+   "account": "やまつる",
+   "at": "2026-12-07T20:15:00+09:00",
+   "via": "Postiz（今すぐ）",
+   "postiz_id": "cmxd6cg8600h2qj07ryce0c5u",
+   "url": null,
+   "text": "顔に大きなやけどの跡がある女の末路",
+   "impressions": null,
+   "impressions_at": null
+  }
  },
  {
   "no": 142,
