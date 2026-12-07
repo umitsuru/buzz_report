@@ -1001,7 +1001,14 @@
   "status": "全15枚あり（こちら＝女性・相手＝男性に直した版かは未確認。前の画像は images/old_v1）",
   "cover": "./038/ref/01.jpg",
   "maker": "claude",
-  "acc": "うみつる"
+  "acc": "うみつる",
+  "posted": {
+   "account": "うみつる",
+   "at": "2026-12-08T06:52:00+09:00",
+   "via": "Postiz（今から投稿）",
+   "postiz_id": "cmxdt2vv1079kmp07rsas9yza",
+   "text": "ペットカメラを設置したら、あり得ないものが映ってた…"
+  }
  },
  {
   "no": 39,
