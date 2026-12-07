@@ -3282,5 +3282,24 @@
   "similar": [
    89
   ]
+ },
+ {
+  "no": 146,
+  "folder": "146",
+  "title": "ゴルフ場のキャディーが、絶対に言えない裏話20選",
+  "created": "2026-12-08",
+  "gafu_id": "plan-046",
+  "style_name": "つやっぽい大人向け青年漫画",
+  "pages": 20,
+  "aspect_ratio": "1:1",
+  "format": "aruaru",
+  "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
+  "status": "指示文完成・画像待ち（普通のChatGPTで深夜に作成）",
+  "maker": "claude",
+  "acc": "うみつる",
+  "similar": [
+   131,
+   107
+  ]
  }
 ]
