@@ -1620,7 +1620,8 @@
   ],
   "img_gen": "chappy",
   "img_gen_src": "記録（チャット）",
-  "img_gen_note": "スライド投稿ルームでチャッピーに20枚を依頼"
+  "img_gen_note": "スライド投稿ルームでチャッピーに20枚を依頼",
+  "botsu": true
  },
  {
   "no": 57,
@@ -1781,11 +1782,11 @@
   "created": "2026-11-28",
   "gafu_id": "No.114",
   "style_name": "ゆるい手描きのあるある（参考投稿No.114に近い雰囲気）",
-  "pages": 15,
+  "pages": 20,
   "aspect_ratio": "1:1",
   "format": "aruaru_line",
-  "format_name": "正方形1:1・ゆるい手描きのあるある・上の手書き見出し＋1枚1場面・15枚",
-  "status": "全15枚作成済み（チャッピー）",
+  "format_name": "正方形1:1・ゆるい手描きのあるある・上の手書き見出し＋1枚1場面・20枚",
+  "status": "20枚に作り直し中（男性から見てわかるサインに変更・チャッピー）。前の15枚は images/old_v1",
   "maker": "claude",
   "acc": "やまつる",
   "text_src": {
