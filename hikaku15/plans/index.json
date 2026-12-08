@@ -709,7 +709,14 @@
   "status": "全20枚作成済み（うみつる人形版・9枚目を直し済み）",
   "cover": "026/images/01.jpg",
   "maker": "claude",
-  "acc": "どちらでも"
+  "acc": "どちらでも",
+  "posted": {
+   "account": "うみつる",
+   "at": "2026-12-08T20:42:00+09:00",
+   "via": "Postiz（今から投稿）",
+   "postiz_id": "cmxemq48w00q1qu07snv71xtu",
+   "text": "1人でも生きていける女の末路"
+  }
  },
  {
   "no": 27,
