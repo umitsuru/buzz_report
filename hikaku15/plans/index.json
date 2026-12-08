@@ -3769,5 +3769,24 @@
   "img_gen": "chatgpt",
   "img_gen_src": "記録",
   "img_gen_note": "一覧の状態：全20枚作成済み（ChatGPT版・テロップ入り・チェック済み）"
+ },
+ {
+  "no": 147,
+  "folder": "147",
+  "title": "新幹線で、私の指定席に知らない男が座っていた話。",
+  "created": "2026-12-08",
+  "gafu_id": "No.112",
+  "style_name": "ゆるい手描き線画のマンガ（No.53と同じ）",
+  "pages": 16,
+  "aspect_ratio": "1:1",
+  "format": "essay_manga",
+  "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
+  "status": "指示文完成・画像待ち（チャッピーに依頼）",
+  "maker": "claude",
+  "acc": "うみつる",
+  "similar": [
+   104
+  ],
+  "text_src": "オリジナル"
  }
 ]
