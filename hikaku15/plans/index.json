@@ -3391,7 +3391,8 @@
     ],
     "img_gen": "chappy",
     "img_gen_src": "記録（チャット）",
-    "img_gen_note": "スライド投稿ルームでチャッピーに20枚を依頼"
+    "img_gen_note": "スライド投稿ルームでチャッピーに20枚を依頼",
+    "botsu": true
   },
   {
     "no": 130,
@@ -3548,7 +3549,8 @@
     ],
     "img_gen": "chappy",
     "img_gen_src": "記録（チャット）",
-    "img_gen_note": "まとめてチャッピーに依頼（作り直した枚の作り手は未確認）"
+    "img_gen_note": "まとめてチャッピーに依頼（作り直した枚の作り手は未確認）",
+    "botsu": true
   },
   {
     "no": 136,
@@ -3571,7 +3573,8 @@
     ],
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "一覧の状態：チャッピー"
+    "img_gen_note": "一覧の状態：チャッピー",
+    "botsu": true
   },
   {
     "no": 138,
@@ -3617,7 +3620,8 @@
     ],
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "一覧の状態：チャッピー"
+    "img_gen_note": "一覧の状態：チャッピー",
+    "botsu": true
   },
   {
     "no": 141,
@@ -3673,7 +3677,8 @@
     ],
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "一覧の状態：チャッピー"
+    "img_gen_note": "一覧の状態：チャッピー",
+    "botsu": true
   },
   {
     "no": 143,
@@ -3719,7 +3724,8 @@
     ],
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "一覧の状態：全20枚作成済み（ゲス版・普通のChatGPT・チェック済み）"
+    "img_gen_note": "一覧の状態：全20枚作成済み（ゲス版・普通のChatGPT・チェック済み）",
+    "botsu": true
   },
   {
     "no": 139,
@@ -3742,7 +3748,8 @@
     ],
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "一覧の状態：全20枚作成済み（下積みから退団までに作り直し・ChatGPT版・チェック済み）"
+    "img_gen_note": "一覧の状態：全20枚作成済み（下積みから退団までに作り直し・ChatGPT版・チェック済み）",
+    "botsu": true
   },
   {
     "no": 144,
