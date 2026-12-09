@@ -3875,7 +3875,7 @@
     "aspect_ratio": "3:4",
     "format": "A",
     "format_name": "縦長3:4・1ページ3コマ（No.51・No.76と同じ形）",
-    "status": "あるある10枚版に作り直し中（チャッピーの順番待ち）。前の20枚版は images/old_v1",
+    "status": "あるある10枚版をチャッピーが作成中（12/9 23:10に依頼）。前の20枚版は images/old_v1",
     "maker": "claude",
     "similar": [
       76,
@@ -3957,7 +3957,7 @@
     "aspect_ratio": "1:1",
     "format": "matsuro",
     "format_name": "正方形1:1・1枚絵＋吹き出し・ヘタウマ真顔漫画（S-14）・20枚",
-    "status": "チャッピーが作成中（12/9 22:45に依頼）",
+    "status": "全20枚作成済み（チャッピー版・チェック済み）",
     "maker": "claude",
     "similar": [
       89,
