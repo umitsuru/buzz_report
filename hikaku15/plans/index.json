@@ -3964,5 +3964,25 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで作成"
+  },
+  {
+    "no": 154,
+    "folder": "154",
+    "title": "ギャップ男女まとめ（社会人編2）",
+    "created": "2026-12-09",
+    "gafu_id": "No.201",
+    "style_name": "少女漫画の線＋青年漫画の色気（モノクロ＋1色）",
+    "pages": 15,
+    "aspect_ratio": "3:4",
+    "format": "gap_trio",
+    "format_name": "縦長3:4・ギャップ男女（男→女→2人きり）3枚1組×5組・15枚",
+    "status": "指示文のみ（画像は12/10の夜中に普通のChatGPTで作成予定）",
+    "maker": "claude",
+    "similar": [
+      103
+    ],
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_gen_note": "普通のChatGPTで作成"
   }
 ]
