@@ -3857,7 +3857,7 @@
     "aspect_ratio": "4:5",
     "format": "henken",
     "format_name": "縦長4:5・実写ふうの写真＋見出し＋3行の偏見・20枚",
-    "status": "全20枚作成済み（普通のChatGPTの写真＋文字はClaude・チェック済み）",
+    "status": "全20枚作成済み（1枚目＝19組の一覧、スーパー系カップルは削除・元の版は images/old_v1）",
     "maker": "claude",
     "similar": [],
     "img_gen": "chatgpt",
