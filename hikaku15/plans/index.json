@@ -3838,5 +3838,23 @@
       104
     ],
     "text_src": "オリジナル"
+  },
+  {
+    "no": 148,
+    "folder": "148",
+    "title": "カップルに対する偏見",
+    "created": "2026-12-09",
+    "gafu_id": "photo",
+    "style_name": "実写ふうの写真＋白い背景の文字",
+    "pages": 20,
+    "aspect_ratio": "4:5",
+    "format": "henken",
+    "format_name": "縦長4:5・実写ふうの写真＋見出し＋3行の偏見・20枚",
+    "status": "指示文のみ（画像は12/10 0時から普通のChatGPTで作成予定）",
+    "maker": "claude",
+    "similar": [],
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_gen_note": "写真は普通のChatGPT、文字はClaudeがプログラムで重ねる"
   }
 ]
