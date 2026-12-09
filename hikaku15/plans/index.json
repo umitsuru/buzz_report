@@ -3857,7 +3857,7 @@
     "aspect_ratio": "4:5",
     "format": "henken",
     "format_name": "縦長4:5・実写ふうの写真＋見出し＋3行の偏見・20枚",
-    "status": "写真20枚できた。文字を重ねる作業中（12/10 1時）",
+    "status": "全20枚作成済み（普通のChatGPTの写真＋文字はClaude・チェック済み）",
     "maker": "claude",
     "similar": [],
     "img_gen": "chatgpt",
@@ -3978,7 +3978,7 @@
     "aspect_ratio": "3:4",
     "format": "gap_trio",
     "format_name": "縦長3:4・ギャップ男女（男→女→2人きり）3枚1組×5組・15枚",
-    "status": "指示文のみ（画像は12/10の夜中に普通のChatGPTで作成予定）",
+    "status": "普通のChatGPTで作成中（12/10 1時開始）",
     "maker": "claude",
     "similar": [
       103
