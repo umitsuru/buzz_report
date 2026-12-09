@@ -3856,5 +3856,25 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "写真は普通のChatGPT、文字はClaudeがプログラムで重ねる"
+  },
+  {
+    "no": 149,
+    "folder": "149",
+    "title": "レンタル彼女の事務所で働いてみた",
+    "created": "2026-12-09",
+    "gafu_id": "ref-286",
+    "style_name": "丸い目のコミカルな大人向けカラー漫画",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "A",
+    "format_name": "正方形1:1・1〜3コマ・丸い目のコミカルな大人向けカラー漫画・20枚",
+    "status": "チャッピーに全20枚を依頼中（12/9 22時）",
+    "maker": "claude",
+    "similar": [
+      1
+    ],
+    "img_gen": "chappy",
+    "img_gen_src": "記録",
+    "img_gen_note": "チャッピーで作成"
   }
 ]

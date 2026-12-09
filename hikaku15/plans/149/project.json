@@ -1,0 +1,152 @@
+{
+  "plan_no": 149,
+  "folder": "149",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/149/",
+  "project": "レンタル彼女の事務所で働いてみた",
+  "created": "2026-12-09",
+  "made_by": "Claude",
+  "format": "A",
+  "format_name": "正方形1:1・1〜3コマ・丸い目のコミカルな大人向けカラー漫画・20枚",
+  "image_count": 20,
+  "aspect_ratio": "1:1",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.md を読み（生成しない）、ref の4枚でコマ割り・見出しの札・吹き出しの形を確認し、01.md〜20.md を1枚ずつ正方形1:1で生成して images/NN.jpg に保存する。全20枚（1枚目から20枚目まで、途中で止めずにすべて）。",
+  "fiction_notice": "架空の創作。登場人物はすべて架空の成人。実在の店・人物とは無関係。性的な描写・露出なし。",
+  "reference_posts": [
+    {
+      "no": 286,
+      "used_for": "「働いてみた」の流れ（求人→初出勤→観察→トラブル→1か月後→最後の一言）と、コマ割り・見出しの札の形"
+    }
+  ],
+  "style": {
+    "gafu_id": "ref-286",
+    "name": "丸い目のコミカルな大人向けカラー漫画",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/149/ref/286_07.png"
+  },
+  "wording_fallback": {
+    "レンタル彼女": "デート代行サービス"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "表紙",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "1ヶ月前",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "初出勤",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "注文書",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "送り出し",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "親に紹介したい人",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "元カノと同じ服の人",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "反省会だけしたい人",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "追加料金",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "3回目の人",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "帰ってきたキャスト",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "人気1位の理由",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "花束",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "本気です",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "固まる",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "所長の規約",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "所長の本音",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "温度差",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "1ヶ月後",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "最後の予約",
+      "file": "20.md"
+    }
+  ]
+}
