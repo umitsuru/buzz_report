@@ -3876,5 +3876,65 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで作成"
+  },
+  {
+    "no": 150,
+    "folder": "150",
+    "title": "部下が突然辞める理由がこれ。",
+    "created": "2026-12-09",
+    "gafu_id": "ref-285",
+    "style_name": "上下2枚の実写ふうの写真",
+    "pages": 20,
+    "aspect_ratio": "2:3",
+    "format": "memory_compare",
+    "format_name": "縦長2:3・上下2枚の実写ふうの写真（2人の記憶の比較）・20枚",
+    "status": "指示文のみ（No.149のあとにチャッピーへ依頼予定）",
+    "maker": "claude",
+    "similar": [
+      66
+    ],
+    "img_gen": "chappy",
+    "img_gen_src": "記録",
+    "img_gen_note": "チャッピーで作成"
+  },
+  {
+    "no": 151,
+    "folder": "151",
+    "title": "夫が家に帰らなくなる理由がこれ。",
+    "created": "2026-12-09",
+    "gafu_id": "ref-285",
+    "style_name": "上下2枚の実写ふうの写真",
+    "pages": 20,
+    "aspect_ratio": "2:3",
+    "format": "memory_compare",
+    "format_name": "縦長2:3・上下2枚の実写ふうの写真（2人の記憶の比較）・20枚",
+    "status": "指示文のみ（No.149のあとにチャッピーへ依頼予定）",
+    "maker": "claude",
+    "similar": [
+      66
+    ],
+    "img_gen": "chappy",
+    "img_gen_src": "記録",
+    "img_gen_note": "チャッピーで作成"
+  },
+  {
+    "no": 152,
+    "folder": "152",
+    "title": "娘が実家に帰らなくなる理由がこれ。",
+    "created": "2026-12-09",
+    "gafu_id": "ref-285",
+    "style_name": "上下2枚の実写ふうの写真",
+    "pages": 20,
+    "aspect_ratio": "2:3",
+    "format": "memory_compare",
+    "format_name": "縦長2:3・上下2枚の実写ふうの写真（2人の記憶の比較）・20枚",
+    "status": "指示文のみ（No.149のあとにチャッピーへ依頼予定）",
+    "maker": "claude",
+    "similar": [
+      66
+    ],
+    "img_gen": "chappy",
+    "img_gen_src": "記録",
+    "img_gen_note": "チャッピーで作成"
   }
 ]

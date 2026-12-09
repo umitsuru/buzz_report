@@ -1,0 +1,189 @@
+{
+  "plan_no": 150,
+  "folder": "150",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/150/",
+  "project": "部下が突然辞める理由がこれ。",
+  "created": "2026-12-09",
+  "made_by": "Claude",
+  "format": "memory_compare",
+  "format_name": "縦長2:3・上下2枚の実写ふうの写真（2人の記憶の比較）・20枚",
+  "image_count": 20,
+  "aspect_ratio": "2:3",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.md を読み（生成しない）、01.md〜20.md を1つずつ読んで、1ページ1枚ずつ縦長2:3で作り、images/NN.jpg に保存する。写真は生成し、見出し・札・白い1行はプログラムで正確に重ねる。全20枚（1枚目から20枚目まで、途中で止めずにすべて）。",
+  "fiction_notice": "架空の創作。登場人物はすべて架空。実在の人物・会社とは無関係。性的な描写なし。",
+  "reference_posts": [
+    {
+      "no": 285,
+      "used_for": "同じ出来事を2人の記憶で上下に並べる20枚の形"
+    }
+  ],
+  "style": {
+    "gafu_id": "ref-285",
+    "name": "上下2枚の実写ふうの写真",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261209_2130495159662182792/img/01.jpg"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "今日",
+      "file": "01.md",
+      "upper": "「なんで急に…」",
+      "lower": "急じゃない"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "5年前 入社初日",
+      "file": "02.md",
+      "upper": "「何でも聞いてくれ」",
+      "lower": "その言葉を信じた"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "質問",
+      "file": "03.md",
+      "upper": "「それ、前にも言ったよね？」",
+      "lower": "この日 聞くのをやめた"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "歓迎会",
+      "file": "04.md",
+      "upper": "朝まで語り合った",
+      "lower": "タクシー代は自腹だった"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "初めての企画",
+      "file": "05.md",
+      "upper": "「俺が若いころはな」",
+      "lower": "30分 ずっと昔話だった"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "手柄",
+      "file": "06.md",
+      "upper": "部長にほめられた",
+      "lower": "資料を作ったのは私"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "ミス",
+      "file": "07.md",
+      "upper": "みんなの前で指導した",
+      "lower": "みんなの前でどなられた"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "残業",
+      "file": "08.md",
+      "upper": "「若いうちは苦労しろ」",
+      "lower": "上司は18時に帰った"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "有休",
+      "file": "09.md",
+      "upper": "「みんな我慢してるから」",
+      "lower": "祖母の見舞いに行けなかった"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "休日",
+      "file": "10.md",
+      "upper": "軽い連絡のつもりだった",
+      "lower": "日曜の夜に電話が鳴る"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "評価面談",
+      "file": "11.md",
+      "upper": "「期待してるよ」",
+      "lower": "給料は3年同じ"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "相談",
+      "file": "12.md",
+      "upper": "「で、結論は？」",
+      "lower": "この日 話すのをやめた"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "飲み会",
+      "file": "13.md",
+      "upper": "「最近の若いのは付き合い悪いな」",
+      "lower": "行くと説教 行かないと悪口"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "後輩の退職",
+      "file": "14.md",
+      "upper": "「あいつは根性がなかった」",
+      "lower": "次は私の番だと思った"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "ありがとう",
+      "file": "15.md",
+      "upper": "言わなくても伝わっている",
+      "lower": "5年 一度も聞いていない"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "半年前",
+      "file": "16.md",
+      "upper": "最近おとなしくなったと思った",
+      "lower": "転職サイトに登録した"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "先月",
+      "file": "17.md",
+      "upper": "何も気づかなかった",
+      "lower": "内定はもう出ている"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "引き止める",
+      "file": "18.md",
+      "upper": "「悪いところは直すから」",
+      "lower": "5年 待った"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "最終日",
+      "file": "19.md",
+      "upper": "「いつでも戻ってこいよ」",
+      "lower": "戻る予定はない"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "1か月後",
+      "file": "20.md",
+      "upper": "あの資料の場所がわからない",
+      "lower": "やっと定時で帰れた"
+    }
+  ]
+}

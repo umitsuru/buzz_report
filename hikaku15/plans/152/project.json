@@ -1,0 +1,189 @@
+{
+  "plan_no": 152,
+  "folder": "152",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/152/",
+  "project": "娘が実家に帰らなくなる理由がこれ。",
+  "created": "2026-12-09",
+  "made_by": "Claude",
+  "format": "memory_compare",
+  "format_name": "縦長2:3・上下2枚の実写ふうの写真（2人の記憶の比較）・20枚",
+  "image_count": 20,
+  "aspect_ratio": "2:3",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.md を読み（生成しない）、01.md〜20.md を1つずつ読んで、1ページ1枚ずつ縦長2:3で作り、images/NN.jpg に保存する。写真は生成し、見出し・札・白い1行はプログラムで正確に重ねる。全20枚（1枚目から20枚目まで、途中で止めずにすべて）。",
+  "fiction_notice": "架空の創作。登場人物はすべて架空。実在の人物・会社とは無関係。性的な描写なし。",
+  "reference_posts": [
+    {
+      "no": 285,
+      "used_for": "同じ出来事を2人の記憶で上下に並べる20枚の形"
+    }
+  ],
+  "style": {
+    "gafu_id": "ref-285",
+    "name": "上下2枚の実写ふうの写真",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261209_2130495159662182792/img/01.jpg"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "今日",
+      "file": "01.md",
+      "upper": "「お正月くらい帰ってきなさい」",
+      "lower": "帰らないと決めている"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "テスト",
+      "file": "02.md",
+      "upper": "「次は100点ね」",
+      "lower": "95点だった"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "習い事",
+      "file": "03.md",
+      "upper": "「あなたがやりたいって言ったのよ」",
+      "lower": "言った覚えがない"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "友だち",
+      "file": "04.md",
+      "upper": "「あの子とは遊ばないで」",
+      "lower": "いちばんの友だちだった"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "お兄ちゃん",
+      "file": "05.md",
+      "upper": "「男の子だから仕方ないの」",
+      "lower": "皿を洗うのはいつも私"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "日記",
+      "file": "06.md",
+      "upper": "心配だっただけ",
+      "lower": "机の引き出しに鍵をつけた"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "服",
+      "file": "07.md",
+      "upper": "「そんな服、みっともない」",
+      "lower": "おこづかいを貯めて買った"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "作文で賞",
+      "file": "08.md",
+      "upper": "「調子に乗らないの」",
+      "lower": "ほめてほしかった"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "進路",
+      "file": "09.md",
+      "upper": "「あなたのためを思って」",
+      "lower": "行きたい学校は言えなかった"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "合格発表",
+      "file": "10.md",
+      "upper": "「お母さんのおかげね」",
+      "lower": "勉強したのは私"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "一人暮らし",
+      "file": "11.md",
+      "upper": "「どうせすぐ帰ってくるわよ」",
+      "lower": "やっと息ができた"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "毎晩の電話",
+      "file": "12.md",
+      "upper": "声が聞きたかっただけ",
+      "lower": "出ないと10回鳴る"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "就職",
+      "file": "13.md",
+      "upper": "「そんな会社、聞いたことない」",
+      "lower": "内定の日に泣いた"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "恋人を紹介",
+      "file": "14.md",
+      "upper": "「もっといい人がいるでしょ」",
+      "lower": "二度と連れて行かなかった"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "親せきの前",
+      "file": "15.md",
+      "upper": "冗談のつもりだった",
+      "lower": "「この子は何をやってもだめで」"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "結婚",
+      "file": "16.md",
+      "upper": "「孫はまだ？」",
+      "lower": "この日 電話に出るのをやめた"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "相談",
+      "file": "17.md",
+      "upper": "「お母さんのほうが大変だった」",
+      "lower": "最後まで聞いてもらえなかった"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "ごめんね",
+      "file": "18.md",
+      "upper": "親が子に謝る必要はない",
+      "lower": "30年 一度も聞いていない"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "去年のお正月",
+      "file": "19.md",
+      "upper": "「誰のおかげで大きくなったの」",
+      "lower": "2時間で帰った"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "今年のお正月",
+      "file": "20.md",
+      "upper": "「育て方は間違ってなかった」",
+      "lower": "自分の家が いちばん静か"
+    }
+  ]
+}

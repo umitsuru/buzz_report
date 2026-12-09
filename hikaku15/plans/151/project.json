@@ -1,0 +1,189 @@
+{
+  "plan_no": 151,
+  "folder": "151",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/151/",
+  "project": "夫が家に帰らなくなる理由がこれ。",
+  "created": "2026-12-09",
+  "made_by": "Claude",
+  "format": "memory_compare",
+  "format_name": "縦長2:3・上下2枚の実写ふうの写真（2人の記憶の比較）・20枚",
+  "image_count": 20,
+  "aspect_ratio": "2:3",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.md を読み（生成しない）、01.md〜20.md を1つずつ読んで、1ページ1枚ずつ縦長2:3で作り、images/NN.jpg に保存する。写真は生成し、見出し・札・白い1行はプログラムで正確に重ねる。全20枚（1枚目から20枚目まで、途中で止めずにすべて）。",
+  "fiction_notice": "架空の創作。登場人物はすべて架空。実在の人物・会社とは無関係。性的な描写なし。",
+  "reference_posts": [
+    {
+      "no": 285,
+      "used_for": "同じ出来事を2人の記憶で上下に並べる20枚の形"
+    }
+  ],
+  "style": {
+    "gafu_id": "ref-285",
+    "name": "上下2枚の実写ふうの写真",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261209_2130495159662182792/img/01.jpg"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "今日",
+      "file": "01.md",
+      "upper": "「最近、帰りが遅いね」",
+      "lower": "駅前で1時間つぶしている"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "15年前 プロポーズ",
+      "file": "02.md",
+      "upper": "「幸せにしてね」",
+      "lower": "一生かけて守ると決めた"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "給料日",
+      "file": "03.md",
+      "upper": "「え、これだけ？」",
+      "lower": "この一言は 一生忘れない"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "おこづかい",
+      "file": "04.md",
+      "upper": "「うちは普通だよ」",
+      "lower": "昼は毎日 おにぎり1個"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "昇進した日",
+      "file": "05.md",
+      "upper": "「で、手取りはいくら増えるの？」",
+      "lower": "おめでとうは無かった"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "家事",
+      "file": "06.md",
+      "upper": "「やり方がちがう」",
+      "lower": "この日 手伝うのをやめた"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "育児",
+      "file": "07.md",
+      "upper": "「あなたは何もしてない」",
+      "lower": "夜中のミルクは 数に入らない"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "休日",
+      "file": "08.md",
+      "upper": "「家にいても邪魔」",
+      "lower": "図書館で夕方まで過ごした"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "趣味",
+      "file": "09.md",
+      "upper": "「いい年して、そんな物」",
+      "lower": "20年集めた物を捨てられた"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "夫の実家",
+      "file": "10.md",
+      "upper": "「あなたの親、苦手」",
+      "lower": "10年 帰省していない"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "ママ友の前",
+      "file": "11.md",
+      "upper": "冗談のつもりだった",
+      "lower": "「うちの旦那、稼ぎ悪くて」"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "熱を出した日",
+      "file": "12.md",
+      "upper": "「うつさないでよ」",
+      "lower": "ソファで一人で寝た"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "誕生日",
+      "file": "13.md",
+      "upper": "忙しくて忘れていた",
+      "lower": "コンビニのケーキを車で食べた"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "相談",
+      "file": "14.md",
+      "upper": "「男のくせに弱音？」",
+      "lower": "この日 話すのをやめた"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "子どもの前",
+      "file": "15.md",
+      "upper": "「パパみたいになっちゃだめよ」",
+      "lower": "子どもが目を合わせなくなった"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "残業",
+      "file": "16.md",
+      "upper": "「どうせ飲んでるんでしょ」",
+      "lower": "会社がいちばん静か"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "ありがとう",
+      "file": "17.md",
+      "upper": "言わなくても伝わっている",
+      "lower": "15年 一度も聞いていない"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "スマホ",
+      "file": "18.md",
+      "upper": "見るのは妻の権利",
+      "lower": "帰り道にロックを変えた"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "昨日",
+      "file": "19.md",
+      "upper": "「なんで何も言わないの？」",
+      "lower": "言う言葉は もう使い切った"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "今夜",
+      "file": "20.md",
+      "upper": "夕飯が冷めていく",
+      "lower": "車の中が いちばん落ち着く"
+    }
+  ]
+}
