@@ -3943,5 +3943,26 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで作成"
+  },
+  {
+    "no": 153,
+    "folder": "153",
+    "title": "介護事業所で貧困ビジネスを始めた男の末路",
+    "created": "2026-12-09",
+    "gafu_id": "S-14",
+    "style_name": "ヘタウマ真顔漫画（S-14）",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "matsuro",
+    "format_name": "正方形1:1・1枚絵＋吹き出し・ヘタウマ真顔漫画（S-14）・20枚",
+    "status": "チャッピーに全20枚を依頼（No.149の次）",
+    "maker": "claude",
+    "similar": [
+      89,
+      145
+    ],
+    "img_gen": "chappy",
+    "img_gen_src": "記録",
+    "img_gen_note": "チャッピーで作成"
   }
 ]
