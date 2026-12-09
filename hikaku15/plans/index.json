@@ -3832,7 +3832,14 @@
     ],
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "一覧の状態：全20枚作成済み（ChatGPT版・テロップ入り・チェック済み）"
+    "img_gen_note": "一覧の状態：全20枚作成済み（ChatGPT版・テロップ入り・チェック済み）",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-10T08:38:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxgrqvrp0c39ls07xv5lbrua",
+      "text": "ゴルフ場のキャディが、絶対に言えない裏話"
+    }
   },
   {
     "no": 147,
@@ -3992,7 +3999,7 @@
     "aspect_ratio": "3:4",
     "format": "gap_trio",
     "format_name": "縦長3:4・ギャップ男女（男→女→2人きり）3枚1組×5組・15枚",
-    "status": "全15枚作成済み（普通のChatGPT版・チェック済み）",
+    "status": "全15枚作成済み（普通のChatGPT版・チェック済み）。12/10 9・12・15枚目を「性格が逆になる」案に作り直し（前の版は images/old_v1）",
     "maker": "claude",
     "similar": [
       103
