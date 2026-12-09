@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-12-08T18:15:14+09:00",
   "metrics": {
-    "views": 2500219,
-    "likes": 4896,
-    "reposts": 282,
-    "quotes": 38,
-    "replies": 62,
-    "bookmarks": 670
+    "views": 2725327,
+    "likes": 5817,
+    "reposts": 338,
+    "quotes": 45,
+    "replies": 67,
+    "bookmarks": 792
   },
   "text": "バブル時代の女が令和で暮らした末路",
   "thread": [
@@ -112,5 +112,5 @@
     }
   ],
   "note": "画像20枚はすべて元投稿1件に添付されている（API の attachments に20件）。投稿者本人の画像付きセルフリプは見つからなかった。本文は表示部分のみで、API本文末尾の画像リンクは除いた（lang は ja）。引用している投稿はない。動画なし。",
-  "views_updated_at": "2026-12-09T09:39:21+09:00"
+  "views_updated_at": "2026-12-09T13:12:22+09:00"
 }
