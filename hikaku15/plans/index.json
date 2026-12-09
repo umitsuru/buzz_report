@@ -3917,7 +3917,7 @@
     "aspect_ratio": "2:3",
     "format": "memory_compare",
     "format_name": "縦長2:3・上下2枚の実写ふうの写真（2人の記憶の比較）・20枚",
-    "status": "チャッピーが作成中（12/10 0:03に依頼）",
+    "status": "全20枚作成済み（チャッピー版・チェック済み）",
     "maker": "claude",
     "similar": [
       66
@@ -3937,7 +3937,7 @@
     "aspect_ratio": "2:3",
     "format": "memory_compare",
     "format_name": "縦長2:3・上下2枚の実写ふうの写真（2人の記憶の比較）・20枚",
-    "status": "指示文のみ（No.149のあとにチャッピーへ依頼予定）",
+    "status": "チャッピーが作成中（12/10 0:33に依頼）",
     "maker": "claude",
     "similar": [
       66
