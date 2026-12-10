@@ -6,12 +6,12 @@
   "created": "2026-12-09",
   "made_by": "Claude",
   "format": "memory_compare",
-  "format_name": "縦長2:3・上下2枚の実写ふうの写真（2人の記憶の比較）・20枚",
+  "format_name": "縦長2:3・上下2コマのカラーイラスト（No.245の画風・2人の記憶の比較）・20枚",
   "image_count": 20,
   "aspect_ratio": "2:3",
   "initial_mode": "wait_for_explicit_generate_command",
   "generator": "チャッピー",
-  "bot_instruction": "common.md を読み（生成しない）、01.md〜20.md を1つずつ読んで、1ページ1枚ずつ縦長2:3で作り、images/NN.jpg に保存する。写真は生成し、見出し・札・白い1行はプログラムで正確に重ねる。全20枚（1枚目から20枚目まで、途中で止めずにすべて）。",
+  "bot_instruction": "common.md を読み（生成しない）、ref の3枚で画風と帯の文字の見せ方を確認し、01.md〜20.md を1つずつ読んで、1ページ1枚ずつ縦長2:3で作る。絵は生成し、見出しと帯の文はプログラムで正確に重ねる。images/NN.jpg に保存。全20枚。前の版は images/old_v2 にあるので触らない。",
   "fiction_notice": "架空の創作。登場人物はすべて架空。実在の人物・会社とは無関係。性的な描写なし。",
   "reference_posts": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "style": {
-    "gafu_id": "ref-285",
-    "name": "上下2枚の実写ふうの写真",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261209_2130495159662182792/img/01.jpg"
+    "gafu_id": "No.245",
+    "name": "細い線のセミリアルなカラーイラスト（参考投稿No.245の画風）",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/150/ref/245_02.jpg"
   },
   "pages": [
     {
