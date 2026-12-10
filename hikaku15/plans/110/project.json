@@ -149,8 +149,9 @@
     {
       "page": 20,
       "label": "38歳",
-      "title": "それぞれの人生",
-      "file": "20.md"
+      "title": "38歳｜初めての乾杯",
+      "file": "20.md",
+      "aspect_ratio": "3:2"
     }
   ]
 }
