@@ -3960,14 +3960,14 @@
     "aspect_ratio": "2:3",
     "format": "memory_compare",
     "format_name": "縦長2:3・上下2コマのカラーイラスト（No.245の画風・2人の記憶の比較）・20枚",
-    "status": "No.245の画風・新しいデザインで作り直し中（チャッピー）。写真版は images/old_v2",
+    "status": "全20枚作成済み（12/10 No.245ふうのカラーイラスト・新デザインに作り直し・チャッピー版・チェック済み）。写真版は images/old_v2",
     "maker": "claude",
     "similar": [
       66
     ],
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "チャッピーで作成"
+    "img_gen_note": "チャッピーで作成（12/10 カラーイラスト版）"
   },
   {
     "no": 151,
