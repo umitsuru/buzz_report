@@ -4041,7 +4041,7 @@
     "aspect_ratio": "3:4",
     "format": "gap_trio",
     "format_name": "縦長3:4・ギャップ男女（男→女→2人きり）3枚1組×5組・15枚",
-    "status": "全15枚作成済み（普通のChatGPT版・チェック済み）。12/10 9・12・15枚目を「性格が逆になる」案に作り直し（前の版は images/old_v1）",
+    "status": "全15枚作成済み（普通のChatGPT版・チェック済み）。12/10 9・12・15枚目を「性格が逆になる」案に作り直し（前の版は images/old_v1）。12/10 3枚目を作り直し（格闘家の髪型・手。前の版は images/old_v2）",
     "maker": "claude",
     "similar": [
       103
@@ -4081,12 +4081,15 @@
     "title": "2コマ漫画20本（大人のネタ編・第3弾）",
     "created": "2026-12-10",
     "pages": 20,
-    "status": "指示文のみ（チャッピーの順番待ち）",
+    "status": "全20枚作成済み（チャッピー版・チェック済み。9枚目の「1組」の数字だけClaudeが手直し、前の版は images/old_v1）",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
       20,
       94
-    ]
+    ],
+    "img_gen": "chappy",
+    "img_gen_src": "記録",
+    "img_gen_note": "チャッピーで作成"
   }
 ]
