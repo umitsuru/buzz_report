@@ -3895,7 +3895,14 @@
     "similar": [],
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "写真は普通のChatGPT、文字はClaudeがプログラムで重ねる"
+    "img_gen_note": "写真は普通のChatGPT、文字はClaudeがプログラムで重ねる",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-10T12:20:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxgzp94q0f8zls07vjngcwj1",
+      "text": "カップルに対する偏見"
+    }
   },
   {
     "no": 149,
