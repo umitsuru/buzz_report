@@ -6,7 +6,7 @@
   "created": "2026-12-10",
   "made_by": "Claude",
   "format": "2koma",
-  "format_name": "縦長3:4・タイトル枠＋縦2コマ・1枚1本・10枚",
+  "format_name": "縦長3:4・タイトル枠＋縦2コマ・1枚1本・20枚",
   "image_count": 20,
   "aspect_ratio": "3:4",
   "initial_mode": "wait_for_explicit_generate_command",
