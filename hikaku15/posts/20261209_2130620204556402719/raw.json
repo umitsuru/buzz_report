@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-12-09T20:06:56+09:00",
   "metrics": {
-    "views": 3195171,
-    "likes": 26772,
-    "reposts": 1523,
-    "quotes": 257,
-    "replies": 39,
-    "bookmarks": 4392
+    "views": 5669968,
+    "likes": 71408,
+    "reposts": 4563,
+    "quotes": 639,
+    "replies": 123,
+    "bookmarks": 11501
   },
   "text": "NHK短歌入選作まとめ（2024〜2026）\n\n#NHK短歌 #短歌",
   "thread": [
@@ -45,5 +45,5 @@
   "top_replies": [],
   "top_quotes": [],
   "note": "画像15枚はすべて元投稿1件に添付されている（API の attachments に15件、すべてJPEG。サイズ（px）は 01.jpg 1437×828, 02.jpg 1451×828, 03.jpg 1361×800, 04.jpg 2048×1170, 05.jpg 2048×1152, 06.jpg 2048×1152, 07.jpg 2048×1153, 08.jpg 1469×828, 09.jpg 1485×828, 10.jpg 2048×1152, 11.jpg 2048×1152, 12.jpg 2048×1152, 13.jpg 2048×1149, 14.jpg 2048×1152, 15.jpg 2048×1152）。投稿者本人の画像付きセルフリプは検索で見つからなかった（次ページも result_count 0）。本文は表示部分のみで、API本文末尾の画像リンク https://t.co/01jldPnUAI は除いた（display_text_range は [0,34]、lang は ja）。引用している投稿はない。今回は投稿本体だけを保存し、返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-10 06:18頃 JST 時点。動画なし。",
-  "views_updated_at": "2026-12-10T09:44:01+09:00"
+  "views_updated_at": "2026-12-10T18:59:35+09:00"
 }
