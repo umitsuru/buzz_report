@@ -4049,5 +4049,25 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "普通のChatGPTで作成"
+  },
+  {
+    "no": 155,
+    "folder": "155",
+    "title": "ナースが、絶対に言えない裏話20選",
+    "created": "2026-12-10",
+    "gafu_id": "plan-046",
+    "style_name": "つやっぽい大人向け青年漫画",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "aruaru",
+    "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
+    "status": "指示文のみ（画像は12/11の0時から普通のChatGPTで作成予定）",
+    "maker": "claude",
+    "acc": "うみつる",
+    "similar": [
+      146,
+      131,
+      107
+    ]
   }
 ]
