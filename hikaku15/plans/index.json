@@ -216,7 +216,7 @@
     "format": "上下比較",
     "format_name": "縦長3:4・上段平成／下段令和・16枚",
     "status": "16枚に変更・名前入り札を追加・画像を全部作り直し待ち（11/22）",
-    "cover": "../posts/20261121_2123886600761520325/img/01.png",
+    "cover": "../refkeep/20261121_2123886600761520325/img/01.png",
     "reference_role": "composition",
     "maker": "chatgpt+claude",
     "posted": {
@@ -723,7 +723,7 @@
     "format": "story_square",
     "format_name": "正方形1:1・実写ドラマ風・左上に番号と場所と時刻・セリフ1つ・20枚",
     "status": "プロンプト完成・画像未生成",
-    "cover": "../posts/20261123_2124714284735426902/img/04.jpg",
+    "cover": "../refkeep/20261123_2124714284735426902/img/04.jpg",
     "maker": "claude",
     "posted": {
       "account": "うみつる",
@@ -751,7 +751,7 @@
     "format": "hikaku_square",
     "format_name": "正方形1:1・年齢の見出し＋上下2段の比較・20枚",
     "status": "プロンプト完成・画像未生成",
-    "cover": "../posts/20261123_2124247730747002968/img/02.jpg",
+    "cover": "../refkeep/20261123_2124247730747002968/img/02.jpg",
     "maker": "claude",
     "posted": {
       "account": "やまつる",
@@ -811,7 +811,7 @@
     "format": "story_manga",
     "format_name": "縦長2:3・グレー＋くすんだ水色の女性向け漫画・1枚2〜4コマ・17枚",
     "status": "ボツ",
-    "cover": "../posts/20261122_2124459278681653543/img/04.jpg",
+    "cover": "../refkeep/20261122_2124459278681653543/img/04.jpg",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
@@ -835,7 +835,7 @@
     "format": "story_manga",
     "format_name": "縦長（2:3で生成）・白黒グレーのトーン漫画・1枚2〜3コマ・40枚",
     "status": "ボツ",
-    "cover": "../posts/20261122_2124410166171025623/img/04.jpg",
+    "cover": "../refkeep/20261122_2124410166171025623/img/04.jpg",
     "maker": "claude",
     "acc": "うみつる",
     "botsu": true,
@@ -856,7 +856,7 @@
     "format": "story_manga",
     "format_name": "縦長2:3・暖色のカラー漫画・1枚2〜3コマ・15枚",
     "status": "投稿済み",
-    "cover": "../posts/20261123_2124616409678557580/img/01.jpg",
+    "cover": "../refkeep/20261123_2124616409678557580/img/01.jpg",
     "maker": "claude",
     "posted": {
       "account": "そらつる",
@@ -885,7 +885,7 @@
     "format": "aruaru_line",
     "format_name": "縦長4:5・江戸風の和紙イラスト・夫編9＋妻編10・20枚",
     "status": "画風No.90で全20枚作成済み",
-    "cover": "../posts/20261123_2124790070326829557/thumb/01.jpg",
+    "cover": "../refkeep/20261123_2124790070326829557/thumb/01.jpg",
     "maker": "claude",
     "posted": {
       "account": "うみつる",
@@ -943,7 +943,7 @@
     "format": "x_dm",
     "format_name": "XのDM風スクショ・縦長2:3・11枚",
     "status": "投稿済み",
-    "cover": "../posts/20261124_2124846821587800542/thumb/01.jpg",
+    "cover": "../refkeep/20261124_2124846821587800542/thumb/01.jpg",
     "maker": "claude",
     "posted": {
       "account": "うみつる",
@@ -1341,7 +1341,7 @@
     "format_name": "正方形1:1・年齢＋見出し＋生活資金で追う20枚の末路漫画",
     "status": "投稿済み",
     "reference_role": "composition",
-    "cover": "../posts/20261127_2125831922010243263/img/01.jpg",
+    "cover": "../refkeep/20261127_2125831922010243263/img/01.jpg",
     "maker": "chatgpt",
     "acc": "やまつる",
     "posted": {

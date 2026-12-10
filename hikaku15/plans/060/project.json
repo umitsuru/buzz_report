@@ -16,7 +16,7 @@
   "reference_posts": [
     {
       "no": 114,
-      "folder": "hikaku15/posts/20261128_2126624894330786137",
+      "folder": "hikaku15/refkeep/20261128_2126624894330786137",
       "title": "気にしいあるある",
       "used_for": "形式と画風。人物・文はコピーしない"
     }
@@ -24,10 +24,10 @@
   "style": {
     "gafu_id": "No.114",
     "name": "ゆるい手描きのあるある（参考投稿No.114に近い雰囲気）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261128_2126624894330786137/img/01.jpg",
+    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/refkeep/20261128_2126624894330786137/img/01.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261128_2126624894330786137/img/01.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261128_2126624894330786137/img/05.jpg"
+      "https://umitsuru.github.io/buzz_report/hikaku15/refkeep/20261128_2126624894330786137/img/01.jpg",
+      "https://umitsuru.github.io/buzz_report/hikaku15/refkeep/20261128_2126624894330786137/img/05.jpg"
     ],
     "defined_in": "common.md"
   },
