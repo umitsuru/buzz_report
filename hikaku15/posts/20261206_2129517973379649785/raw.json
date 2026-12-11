@@ -10,12 +10,13 @@
   },
   "posted_at": "2026-12-06T19:07:04+09:00",
   "metrics": {
-    "views": 1287990,
-    "likes": 45632,
-    "reposts": 1550,
+    "views": 1288677,
+    "likes": 45623,
+    "reposts": 1552,
     "quotes": 177,
-    "replies": 29,
-    "bookmarks": 1312
+    "replies": 28,
+    "bookmarks": 1311,
+    "views_updated_at": "2026-12-11T13:05:00+09:00"
   },
   "text": "コンビニで最高だった出来事",
   "thread": [
@@ -41,5 +42,5 @@
   "top_replies": [],
   "top_quotes": [],
   "note": "画像5枚のうち、元投稿に3枚（01〜03）、投稿者本人のセルフリプ（2129798413898469486、本文「ピザまんもおいしかったです‼️\nピザまんを食べながら作ったLINEスタンプも見てください🐼🍕」、2026-12-07T13:41:26+09:00 投稿）に2枚（04〜05）が添付されている。すべてJPEG。サイズ（px）は 01.jpg 1500×1500, 02.jpg 1500×1500, 03.jpg 500×500, 04.jpg 1179×1277, 05.jpg 1179×1269。画像付きのセルフリプはこの1件だけだった。本文は表示部分のみで、API本文末尾の画像リンク https://t.co/zX3wEHgoCb は除いた（get_posts_by_id と conversation 検索のいずれも display_text_range と lang は返ってこなかった）。セルフリプ本文も末尾の画像リンク https://t.co/xJN7GaX3to https://t.co/nz3qqkZsFK は除いた。引用している投稿はない。metrics は元投稿の数字で、セルフリプの数字は使っていない。今回は投稿本体だけを保存し、返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-07 23:44頃 JST 時点。動画なし。",
-  "views_updated_at": "2026-12-10T18:59:35+09:00"
+  "views_updated_at": "2026-12-11T13:05:00+09:00"
 }

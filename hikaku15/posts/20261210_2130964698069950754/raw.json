@@ -10,12 +10,13 @@
   },
   "posted_at": "2026-12-10T18:55:50+09:00",
   "metrics": {
-    "views": 2454851,
-    "likes": 1287,
-    "reposts": 72,
-    "quotes": 17,
-    "replies": 31,
-    "bookmarks": 239
+    "views": 2593843,
+    "likes": 3489,
+    "reposts": 139,
+    "quotes": 47,
+    "replies": 57,
+    "bookmarks": 625,
+    "views_updated_at": "2026-12-11T13:05:00+09:00"
   },
   "text": "夫40歳\n妻20歳\n\n歳の差婚のリアル",
   "thread": [
@@ -50,5 +51,5 @@
   "top_replies": [],
   "top_quotes": [],
   "note": "画像20枚はすべて元投稿1件に添付されている（API の attachments に20件、すべてJPEG。サイズ（px）は 01.jpg 1254×1254, 02.jpg 1254×1254, 03.jpg 1254×1254, 04.jpg 627×627, 05.jpg 1254×1254, 06.jpg 627×627, 07.jpg 627×627, 08.jpg 627×627, 09.jpg 627×627, 10.jpg 1254×1254, 11.jpg 627×627, 12.jpg 627×627, 13.jpg 627×627, 14.jpg 627×627, 15.jpg 627×627, 16.jpg 1254×1254, 17.jpg 1254×1254, 18.jpg 627×627, 19.jpg 1254×1254, 20.jpg 1254×1254）。投稿者本人の画像付きセルフリプは検索で見つからなかった（次ページも result_count 0）。本文は表示部分のみで、API本文末尾の画像リンク https://t.co/XWSDNenZ7A は除いた（display_text_range は [0,19]、lang は ja）。引用している投稿はない。今回は投稿本体だけを保存し、返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-10 22:41頃 JST 時点。動画なし。",
-  "views_updated_at": "2026-12-11T09:33:21+09:00"
+  "views_updated_at": "2026-12-11T13:05:00+09:00"
 }
