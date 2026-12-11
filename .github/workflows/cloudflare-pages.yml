@@ -1,0 +1,46 @@
+name: Cloudflare Pages に公開
+# サイト（buzz_report）を Cloudflare Pages に公開する。
+# 変わったファイルだけを送るので、2回目からは数分で終わる。
+# old_v（古い版）・raw（文字なしの写真）・25MB超のファイルは公開しない（GitHubには残る）。
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["hikaku15 thumbnails"]
+    types: [completed]
+  workflow_dispatch:
+concurrency:
+  group: cloudflare-pages
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      CLOUDFLARE_ACCOUNT_ID: 27e463d1ba707a02661291390bdaccce
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      PROJECT: buzz-report
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          ref: main
+      - name: 公開するファイルを集める
+        run: |
+          mkdir -p _site
+          rsync -a --prune-empty-dirs \
+            --exclude '.git/' --exclude '.github/' --exclude '.agents/' --exclude '_site/' \
+            --exclude 'old_v*/' --exclude 'raw/' \
+            --max-size=24m \
+            ./ _site/
+          echo "ファイル数: $(find _site -type f | wc -l)"
+          du -sh _site
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: プロジェクトがなければ作る
+        run: npx -y wrangler@4 pages project create "$PROJECT" --production-branch=main || true
+      - name: Cloudflare Pages に送る
+        run: npx -y wrangler@4 pages deploy _site --project-name="$PROJECT" --branch=main --commit-dirty=true
