@@ -4178,12 +4178,15 @@
     "aspect_ratio": "1:1",
     "format": "S14_story",
     "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
-    "status": "チャッピーが作成中（12/12 0:07に依頼）",
+    "status": "全20枚作成済み（チャッピー版・チェック済み）",
     "maker": "claude",
     "acc": "どちらでも",
     "similar": [
       128
-    ]
+    ],
+    "img_gen": "chappy",
+    "img_gen_src": "記録",
+    "img_gen_note": "チャッピーで作成"
   },
   {
     "no": 159,
