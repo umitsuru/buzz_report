@@ -4157,7 +4157,7 @@
     "aspect_ratio": "4:5",
     "format": "henken",
     "format_name": "縦長4:5・実写ふうの写真＋見出し＋3行の偏見・20枚",
-    "status": "普通のChatGPTで写真を作成中（12/11 23:30〜）",
+    "status": "全20枚作成済み（写真は普通のChatGPT、文字はClaude・チェック済み）",
     "acc": "どちらでも",
     "maker": "claude",
     "similar": [
