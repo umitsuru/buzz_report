@@ -4166,5 +4166,23 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "写真は普通のChatGPT、文字はClaudeがプログラムで重ねる"
+  },
+  {
+    "no": 158,
+    "folder": "158",
+    "title": "夏目漱石「こころ」を3分で読む（ゆるい絵で）",
+    "created": "2026-12-11",
+    "gafu_id": "S-14",
+    "style_name": "ヘタウマ真顔漫画",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "S14_story",
+    "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
+    "status": "指示文のみ（チャッピーの順番待ち：No.110の作り直しのあと）",
+    "maker": "claude",
+    "acc": "どちらでも",
+    "similar": [
+      128
+    ]
   }
 ]
