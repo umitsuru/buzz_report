@@ -4199,7 +4199,7 @@
     "aspect_ratio": "1:1",
     "format": "aruaru",
     "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-    "status": "指示文のみ（普通のChatGPTの順番待ち）",
+    "status": "全20枚作成済み（普通のChatGPT版・テロップ入り・チェック済み）",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
@@ -4207,7 +4207,10 @@
       155,
       131,
       107
-    ]
+    ],
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_gen_note": "普通のChatGPTで作成、下のテロップはClaude"
   },
   {
     "no": 160,
@@ -4220,7 +4223,7 @@
     "aspect_ratio": "1:1",
     "format": "aruaru",
     "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-    "status": "指示文のみ（普通のChatGPTの順番待ち）",
+    "status": "普通のChatGPTで作成中（12/12 0:45〜）",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
