@@ -10,13 +10,13 @@
   },
   "posted_at": "2026-12-04T19:20:33+09:00",
   "metrics": {
-    "views": 1751932,
-    "likes": 8042,
+    "views": 1752091,
+    "likes": 8040,
     "reposts": 465,
     "quotes": 168,
     "replies": 137,
     "bookmarks": 462,
-    "views_updated_at": "2026-12-11T13:05:00+09:00"
+    "views_updated_at": "2026-12-11T19:00:00+09:00"
   },
   "text": "お義姉さんが人格変わりすぎてて恐怖。",
   "thread": [
@@ -96,5 +96,5 @@
     }
   ],
   "note": "100万台。画像3枚はすべて元投稿に添付（APIのattachments）。セルフリプの画像は見つからず。top_replies は返信の取得サンプル（最大25件）内のいいね順。",
-  "views_updated_at": "2026-12-11T13:05:00+09:00"
+  "views_updated_at": "2026-12-11T19:00:00+09:00"
 }

@@ -10,13 +10,13 @@
   },
   "posted_at": "2026-12-08T12:10:00+09:00",
   "metrics": {
-    "views": 1705782,
-    "likes": 3528,
-    "reposts": 274,
+    "views": 1706859,
+    "likes": 3529,
+    "reposts": 273,
     "quotes": 68,
     "replies": 32,
     "bookmarks": 994,
-    "views_updated_at": "2026-12-11T13:05:00+09:00"
+    "views_updated_at": "2026-12-11T19:00:00+09:00"
   },
   "text": "快活CLUB\n\n←初心者　　　　　　常連→",
   "thread": [
@@ -113,5 +113,5 @@
     }
   ],
   "note": "100万台。画像20枚はすべて元投稿に添付（APIのattachments）。セルフリプの画像は見つからず。top_replies は返信の取得サンプル（最大25件）内のいいね順。APIが返す画像は最大20枚まで。",
-  "views_updated_at": "2026-12-11T13:05:00+09:00"
+  "views_updated_at": "2026-12-11T19:00:00+09:00"
 }

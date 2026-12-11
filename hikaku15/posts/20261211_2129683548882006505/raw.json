@@ -10,13 +10,13 @@
   },
   "posted_at": "2026-12-07T06:05:00+09:00",
   "metrics": {
-    "views": 1834282,
-    "likes": 3417,
+    "views": 1834441,
+    "likes": 3418,
     "reposts": 265,
     "quotes": 42,
     "replies": 45,
-    "bookmarks": 1194,
-    "views_updated_at": "2026-12-11T13:05:00+09:00"
+    "bookmarks": 1193,
+    "views_updated_at": "2026-12-11T19:00:00+09:00"
   },
   "text": "絶対敵に回してはいけない社員20選",
   "thread": [
@@ -113,5 +113,5 @@
     }
   ],
   "note": "100万台。画像20枚はすべて元投稿に添付（APIのattachments）。セルフリプの画像は見つからず。top_replies は返信の取得サンプル（最大25件）内のいいね順。APIが返す画像は最大20枚まで。",
-  "views_updated_at": "2026-12-11T13:05:00+09:00"
+  "views_updated_at": "2026-12-11T19:00:00+09:00"
 }

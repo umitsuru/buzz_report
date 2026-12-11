@@ -10,13 +10,13 @@
   },
   "posted_at": "2026-12-09T12:30:31+09:00",
   "metrics": {
-    "views": 1619061,
-    "likes": 10143,
+    "views": 1623333,
+    "likes": 10150,
     "reposts": 292,
     "quotes": 30,
     "replies": 36,
-    "bookmarks": 758,
-    "views_updated_at": "2026-12-11T13:05:00+09:00"
+    "bookmarks": 760,
+    "views_updated_at": "2026-12-11T19:00:00+09:00"
   },
   "text": "【緊急で投稿してます】\n\nまさかの不倫女からDMが来た笑\nそしていい子だった笑\n今は共闘する事になりました笑",
   "thread": [
@@ -95,5 +95,5 @@
     }
   ],
   "note": "100万台。画像2枚はすべて元投稿に添付（APIのattachments）。セルフリプの画像は見つからず。top_replies は返信の取得サンプル（最大25件）内のいいね順。",
-  "views_updated_at": "2026-12-11T13:05:00+09:00"
+  "views_updated_at": "2026-12-11T19:00:00+09:00"
 }

@@ -10,13 +10,13 @@
   },
   "posted_at": "2026-12-10T06:55:27+09:00",
   "metrics": {
-    "views": 1780452,
-    "likes": 4801,
-    "reposts": 384,
+    "views": 1793951,
+    "likes": 4818,
+    "reposts": 386,
     "quotes": 66,
     "replies": 124,
-    "bookmarks": 1404,
-    "views_updated_at": "2026-12-11T13:05:00+09:00"
+    "bookmarks": 1407,
+    "views_updated_at": "2026-12-11T19:00:00+09:00"
   },
   "text": "その国で生まれた物だけで街を作ってみた。",
   "thread": [
@@ -113,5 +113,5 @@
     }
   ],
   "note": "100万台。画像20枚はすべて元投稿に添付（APIのattachments）。セルフリプの画像は見つからず。top_replies は返信の取得サンプル（最大25件）内のいいね順。APIが返す画像は最大20枚まで。",
-  "views_updated_at": "2026-12-11T13:05:00+09:00"
+  "views_updated_at": "2026-12-11T19:00:00+09:00"
 }
