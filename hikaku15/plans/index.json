@@ -4184,5 +4184,47 @@
     "similar": [
       128
     ]
+  },
+  {
+    "no": 159,
+    "folder": "159",
+    "title": "パチンコ店のスタッフが、絶対に言えない裏話20選",
+    "created": "2026-12-11",
+    "gafu_id": "plan-046",
+    "style_name": "つやっぽい大人向け青年漫画",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "aruaru",
+    "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
+    "status": "指示文のみ（普通のChatGPTの順番待ち）",
+    "maker": "claude",
+    "acc": "うみつる",
+    "similar": [
+      146,
+      155,
+      131,
+      107
+    ]
+  },
+  {
+    "no": 160,
+    "folder": "160",
+    "title": "葬儀場のスタッフが、絶対に言えない裏話20選",
+    "created": "2026-12-11",
+    "gafu_id": "plan-046",
+    "style_name": "つやっぽい大人向け青年漫画",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "aruaru",
+    "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
+    "status": "指示文のみ（普通のChatGPTの順番待ち）",
+    "maker": "claude",
+    "acc": "うみつる",
+    "similar": [
+      146,
+      155,
+      131,
+      107
+    ]
   }
 ]
