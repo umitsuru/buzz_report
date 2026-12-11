@@ -9,3 +9,13 @@
 ## 上下比較15枚データベース（スライド投稿ラボ）
 
 `hikaku15/` は「上下で比べる15枚の画像シリーズ」の参考投稿と投稿案の置き場です。集め方と保存形式は [hikaku15/README.md](hikaku15/README.md) です。
+
+## 検索エンジンに載せない（2026/12/11〜）
+
+このサイトは検索エンジンに載せません。**新しくHTMLのページを作るときは、`<head>` の中に必ず次の1行を入れてください。**
+
+```html
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+```
+
+`robots.txt`（全部の見回りを断る設定）も置いてあります。消さないでください。
