@@ -4145,5 +4145,26 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで作成"
+  },
+  {
+    "no": 157,
+    "folder": "157",
+    "title": "好きなアーティストに対する偏見",
+    "created": "2026-12-11",
+    "gafu_id": "photo",
+    "style_name": "実写ふうの写真＋白い背景の文字",
+    "pages": 20,
+    "aspect_ratio": "4:5",
+    "format": "henken",
+    "format_name": "縦長4:5・実写ふうの写真＋見出し＋3行の偏見・20枚",
+    "status": "普通のChatGPTで写真を作成中（12/11 23:30〜）",
+    "acc": "どちらでも",
+    "maker": "claude",
+    "similar": [
+      148
+    ],
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_gen_note": "写真は普通のChatGPT、文字はClaudeがプログラムで重ねる"
   }
 ]
