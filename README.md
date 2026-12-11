@@ -2,6 +2,8 @@
 
 トップページ（`/`）は、スライド投稿ラボの投稿案ページ（`hikaku15/plans/`）へ転送します。
 
+**サイトの公開先（2026/12/11〜）**：Cloudflare Pages（https://buzz-report.pages.dev/ ）。main に保存されるたびに `.github/workflows/cloudflare-pages.yml` が自動で公開します（変わったファイルだけ送る）。`old_v*`（古い版）・`raw/`（文字なしの写真）・25MB超のファイルは公開しません（GitHubには残ります）。GitHub Pages（umitsuru.github.io/buzz_report/）も当面そのまま動いています。
+
 ## 最新トレンド画像投稿（終了）
 
 `trends/`（Xの画像トレンドを毎日6時・19時にまとめるページ）は、2026/12/11で終了し、フォルダを削除しました。**`trends/` を作ったり更新したりしないでください。** 過去の中身はGitHubの履歴に残っています。
@@ -18,4 +20,4 @@
 <meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
 ```
 
-`robots.txt`（全部の見回りを断る設定）も置いてあります。消さないでください。
+`robots.txt`（全部の見回りを断る設定）と `_headers`（Cloudflareで全ファイルに「検索に載せない」を付ける設定）も置いてあります。消さないでください。
