@@ -1,18 +1,21 @@
 # No.161 写真（images/raw/NN.jpg＝正方形の中に上下2枚）に見出しと文を重ねる。使い方: python3 compose161.py [ページ番号…]
 import sys,json
+import numpy as np
 from PIL import Image,ImageDraw,ImageFont
 D='/home/claude/buzz_report/hikaku15/plans/161'
 pg=json.load(open(D+'/project.json'))['pages']
 B='/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc';M='/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc'
 W,H=1080,1350;PW,PH=1010,470
-def fit(im):
+def fit(im,b=0.5):
     w,h=im.size;r=PW/PH
     if w/h>r: nw=int(h*r);im=im.crop(((w-nw)//2,0,(w-nw)//2+nw,h))
-    else: nh=int(w/r);t=(h-nh)//2;im=im.crop((0,t,w,t+nh))
+    else: nh=int(w/r);t=int((h-nh)*b);im=im.crop((0,t,w,t+nh))
     return im.resize((PW,PH),Image.LANCZOS)
 for i in [int(a) for a in sys.argv[1:]] or range(1,len(pg)+1):
     p=pg[i-1];raw=Image.open(f'{D}/images/raw/{i:02d}.jpg').convert('RGB');w,h=raw.size
-    top=fit(raw.crop((0,0,w,h//2-2)));bot=fit(raw.crop((0,h//2+2,w,h)))
+    a=np.asarray(raw.convert('L').resize((200,h)),float);dy=np.abs(a[1:]-a[:-1]).mean(1)
+    lo,hi=int(h*.38),int(h*.72);cut=lo+int(dy[lo:hi].argmax())+1   # 上下の写真の境目をさがす
+    top=fit(raw.crop((0,0,w,cut-3)),0.04);bot=fit(raw.crop((0,cut+3,w,h)));print(i,round(cut/h,3))
     out=Image.new('RGB',(W,H),(250,247,242));d=ImageDraw.Draw(out)
     fs=58
     while ImageFont.truetype(B,fs,index=0).getlength(p['title'])>620: fs-=2
