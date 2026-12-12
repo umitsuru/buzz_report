@@ -4318,7 +4318,18 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "写真は普通のChatGPT、文字はClaudeがプログラムで重ねる",
-    "cover": "162/images/01.jpg"
+    "cover": "162/images/01.jpg",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-12T14:25:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxjz0ohs0jrwno07flme5lnk",
+      "url": null,
+      "text": "乗っている車で人の印象は変わる。\n↑本人が思っている自分\n↓周りから見たあなた",
+      "impressions": null,
+      "impressions_at": null
+    },
+    "acc": "やまつる"
   },
   {
     "no": 163,
@@ -4425,11 +4436,15 @@
     "aspect_ratio": "2:3",
     "format": "story_manga",
     "format_name": "縦長2:3・1枚絵のギャグ漫画（フラットカラー）・札＋縦書きの吹き出し・20枚",
-    "status": "画像を作成中（チャッピー）",
+    "status": "全20枚作成済み（チャッピー）・チェック済み。1枚目の棚のフィギュアを描き直し中",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
       57
-    ]
+    ],
+    "img_gen": "chappy",
+    "img_gen_src": "記録",
+    "img_gen_note": "チャッピーが20枚を作成",
+    "cover": "167/images/01.jpg"
   }
 ]
