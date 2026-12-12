@@ -1,0 +1,189 @@
+{
+  "plan_no": 166,
+  "folder": "166",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/166/",
+  "project": "身につけているメガネのブランドに対する本音",
+  "created": "2026-12-12",
+  "made_by": "Gemini",
+  "format": "honne",
+  "format_name": "縦長4:5・実写ふうの写真2枚（本人が思ってる自分／周りから見たあなた）・20枚",
+  "image_count": 20,
+  "aspect_ratio": "4:5",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "普通のChatGPT（写真だけ）＋Claude（文字）",
+  "bot_instruction": "普通のChatGPTで、01.md〜20.md の写真（文字なし・正方形の中に上下2枚）を1枚ずつ全20枚作り、images/raw/NN.jpg に保存する。見出しと文はClaudeがプログラムで重ねて images/NN.jpg にする。",
+  "fiction_notice": "架空の創作。写っている人物はすべて架空の成人。実在の店・人物とは無関係。性的な描写・露出なし。",
+  "reference_posts": [
+    {
+      "no": 329,
+      "used_for": "名前＋上下2枚の写真＋2つの文の形"
+    }
+  ],
+  "style": {
+    "gafu_id": "photo",
+    "name": "実写ふうの写真＋白い背景の文字",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/162/ref/329_01.jpg"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "JINS",
+      "file": "01.md",
+      "self": "コスパと実用性で選ぶ、賢い大人。",
+      "others": "レンズの汚れに気づいてない人。"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "Zoff",
+      "file": "02.md",
+      "self": "軽さとトレンド感を両立する、こなれた選択。",
+      "others": "JINSとどっちで買ったか、だいたい見分けがつかない。"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "眼鏡市場",
+      "file": "03.md",
+      "self": "品質とアフターサービス重視の、堅実派。",
+      "others": "家族みんなのメガネも、たぶんここで買ってる人。"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "OWNDAYS",
+      "file": "04.md",
+      "self": "大手とはひと味ちがう、センスのいい選択。",
+      "others": "ショッピングモールでつい立ち寄った人。"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "金子眼鏡",
+      "file": "05.md",
+      "self": "鯖江の職人の技がわかる、本物志向の大人。",
+      "others": "聞いてないのに「これ鯖江なんだよね」と教えてくれる人。"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "白山眼鏡店",
+      "file": "06.md",
+      "self": "流行に流されない、文化系のおしゃれ上級者。",
+      "others": "カフェでずっとノートPCを開いてる人。"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "999.9（フォーナインズ）",
+      "file": "07.md",
+      "self": "かけ心地に妥協しない、仕事ができる大人。",
+      "others": "メガネの話を始めると、いちばん長くなる人。"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "Ray-Ban",
+      "file": "08.md",
+      "self": "王道のかっこよさ。映画のワンシーンみたい。",
+      "others": "室内に入っても、なかなか外さない人。"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "MOSCOT",
+      "file": "09.md",
+      "self": "ニューヨークの空気をまとう、知的なおしゃれ。",
+      "others": "太めの黒ぶちで、だいたいみんな同じ顔に見える。"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "OLIVER PEOPLES",
+      "file": "10.md",
+      "self": "主張しすぎない、上品なヴィンテージ感。",
+      "others": "値段を聞いて、ちょっと引くやつ。"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "EYEVAN",
+      "file": "11.md",
+      "self": "わかる人にだけわかればいい、繊細なデザイン。",
+      "others": "店員さんにすすめられるがまま買った感がある。"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "TOM FORD",
+      "file": "12.md",
+      "self": "色気と成功のオーラ。大人の余裕。",
+      "others": "なぜか少しだけ横顔を見せがちな人。"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "GUCCI",
+      "file": "13.md",
+      "self": "ハイブランドをさらっと掛けこなす、華やかな自分。",
+      "others": "メガネより、値札のほうを先に想像してしまう。"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "CHANEL",
+      "file": "14.md",
+      "self": "品格とエレガンスをまとう、大人の女性。",
+      "others": "外したあと、テーブルの真ん中にきれいに置く人。"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "OAKLEY",
+      "file": "15.md",
+      "self": "機能美を極めた、アクティブなアスリート。",
+      "others": "休日のイオンでも、なぜか戦闘態勢の人。"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "CHROME HEARTS",
+      "file": "16.md",
+      "self": "覚悟と財力がないと掛けられない、孤高の存在。",
+      "others": "メガネだけで軽自動車が買えそうな圧がある。"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "A.D.S.R.",
+      "file": "17.md",
+      "self": "音楽とストリートが似合う、今どきの感性。",
+      "others": "うすい色のレンズで、夜もそのまま歩いてる人。"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "BJ CLASSIC",
+      "file": "18.md",
+      "self": "クラシックを知る、落ち着いた大人のこだわり。",
+      "others": "芸能人がかけてたモデルを調べて買った人。"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "ブルーライトカット眼鏡（度なし）",
+      "file": "19.md",
+      "self": "目をいたわる、デキるビジネスパーソン。",
+      "others": "画面より、レンズの青い反射が気になって話が入ってこない。"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "100均の老眼鏡",
+      "file": "20.md",
+      "self": "読めればいい。見栄を張らない達人の境地。",
+      "others": "家のあちこちに5本くらい転がってる人。"
+    }
+  ]
+}
