@@ -4536,46 +4536,38 @@
     "folder": "170",
     "title": "男を沼らせる女のタイプ別・特徴まとめ",
     "created": "2026-12-12",
-    "gafu_id": "ref-339",
-    "style_name": "文字びっしりの特徴まとめ（デフォルメ人物）",
+    "gafu_id": "original",
+    "style_name": "女性ファッション誌の恋愛特集ページ×スクラップカルテ風。雑誌の切り抜きと付箋・チ",
     "pages": 9,
     "aspect_ratio": "4:5",
     "format": "matome",
     "format_name": "縦長4:5・黒い帯＋デフォルメ人物＋大小の文字びっしり・9枚",
-    "status": "全9枚作成済み（チャッピー）・チェック済み",
+    "status": "デザインを変えて作り直し中（チャッピー）。前の版は images/old_v1",
     "maker": "gemini",
     "acc": "どちらでも",
     "similar": [
       171,
       172
-    ],
-    "img_gen": "chappy",
-    "img_gen_src": "記録",
-    "img_gen_note": "チャッピーがイラストを描き、文字はプログラムで組んだ",
-    "cover": "170/images/01.jpg"
+    ]
   },
   {
     "no": 171,
     "folder": "171",
     "title": "全世代の「女の恋愛」まとめ",
     "created": "2026-12-12",
-    "gafu_id": "ref-339",
-    "style_name": "文字びっしりの特徴まとめ（デフォルメ人物）",
+    "gafu_id": "original",
+    "style_name": "メッセージアプリのトーク画面風（その世代の女のグループトークを、のぞき見している",
     "pages": 9,
     "aspect_ratio": "4:5",
     "format": "matome",
     "format_name": "縦長4:5・黒い帯＋デフォルメ人物＋大小の文字びっしり・9枚",
-    "status": "全9枚作成済み（チャッピー）・チェック済み",
+    "status": "デザインを変えて作り直し中（チャッピー）。前の版は images/old_v1",
     "maker": "claude",
     "acc": "どちらでも",
     "similar": [
       170,
       172
-    ],
-    "img_gen": "chappy",
-    "img_gen_src": "記録",
-    "img_gen_note": "チャッピーがイラストを描き、文字はプログラムで組んだ",
-    "cover": "171/images/01.jpg"
+    ]
   },
   {
     "no": 172,
