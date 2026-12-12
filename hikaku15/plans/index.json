@@ -4708,5 +4708,43 @@
     "img_gen_src": "記録",
     "img_gen_note": "絵は普通のChatGPT、下の帯の文字はClaudeがプログラムで追加",
     "cover": "175/images/01.jpg"
+  },
+  {
+    "gafu_id": "No.201",
+    "style_name": "少女漫画の線＋青年漫画の色気（モノクロ＋1色）",
+    "pages": 15,
+    "aspect_ratio": "3:4",
+    "format": "gap_trio",
+    "format_name": "縦長3:4・ギャップ男女（男→女→2人きり）3枚1組×5組・15枚",
+    "no": 178,
+    "folder": "178",
+    "title": "ギャップ男女まとめ（社会人編3）",
+    "created": "2026-12-13",
+    "status": "指示文のみ（画像はまだ）",
+    "maker": "claude",
+    "acc": "うみつる",
+    "similar": [
+      103,
+      154
+    ]
+  },
+  {
+    "gafu_id": "No.201",
+    "style_name": "少女漫画の線＋青年漫画の色気（モノクロ＋1色）",
+    "pages": 15,
+    "aspect_ratio": "3:4",
+    "format": "gap_trio",
+    "format_name": "縦長3:4・ギャップ男女（男→女→2人きり）3枚1組×5組・15枚",
+    "no": 177,
+    "folder": "177",
+    "title": "ギャップ男女まとめ（社会人編3）",
+    "created": "2026-12-13",
+    "status": "指示文のみ（画像はまだ）",
+    "maker": "gemini",
+    "acc": "うみつる",
+    "similar": [
+      103,
+      154
+    ]
   }
 ]
