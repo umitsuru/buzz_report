@@ -1,0 +1,189 @@
+{
+ "plan_no": 162,
+ "folder": "162",
+ "base_url": "https://buzz-report.pages.dev/hikaku15/plans/162/",
+ "project": "乗ってる車に対する本音",
+ "created": "2026-12-12",
+ "made_by": "Claude",
+ "format": "honne",
+ "format_name": "縦長4:5・実写ふうの写真2枚（本人が思ってる自分／周りから見たあなた）・20枚",
+ "image_count": 20,
+ "aspect_ratio": "4:5",
+ "initial_mode": "wait_for_explicit_generate_command",
+ "generator": "普通のChatGPT（写真だけ）＋Claude（文字）",
+ "bot_instruction": "普通のChatGPTで、01.md〜20.md の写真（文字なし・正方形の中に上下2枚）を1枚ずつ全20枚作り、images/raw/NN.jpg に保存する。見出しと文はClaudeがプログラムで重ねて images/NN.jpg にする。",
+ "fiction_notice": "架空の創作。写っている人物はすべて架空の成人。実在の店・人物とは無関係。性的な描写・露出なし。",
+ "reference_posts": [
+  {
+   "no": 329,
+   "used_for": "名前＋上下2枚の写真＋2つの文の形"
+  }
+ ],
+ "style": {
+  "gafu_id": "photo",
+  "name": "実写ふうの写真＋白い背景の文字",
+  "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/162/ref/329_01.jpg"
+ },
+ "pages": [
+  {
+   "page": 1,
+   "label": "1/20",
+   "title": "アルファード",
+   "file": "01.md",
+   "self": "家族のために、いちばんいい車を選んだ。",
+   "others": "うしろにつかれると、少し緊張する車。"
+  },
+  {
+   "page": 2,
+   "label": "2/20",
+   "title": "プリウス",
+   "file": "02.md",
+   "self": "燃費を考えるのが、賢い大人。",
+   "others": "なぜか少し警戒される車。"
+  },
+  {
+   "page": 3,
+   "label": "3/20",
+   "title": "N-BOX",
+   "file": "03.md",
+   "self": "軽でじゅうぶん。むしろ広い。",
+   "others": "日本でいちばんよく見る車。"
+  },
+  {
+   "page": 4,
+   "label": "4/20",
+   "title": "ジムニー",
+   "file": "04.md",
+   "self": "道なき道を行ける、自由な男。",
+   "others": "走っているのは、だいたい舗装された道。"
+  },
+  {
+   "page": 5,
+   "label": "5/20",
+   "title": "ハイエース",
+   "file": "05.md",
+   "self": "仕事も遊びも、これ1台。",
+   "others": "職人さんか、サーファーか、どちらか。"
+  },
+  {
+   "page": 6,
+   "label": "6/20",
+   "title": "軽トラ",
+   "file": "06.md",
+   "self": "結局、これがいちばん便利。",
+   "others": "田舎では最強の車。"
+  },
+  {
+   "page": 7,
+   "label": "7/20",
+   "title": "テスラ",
+   "file": "07.md",
+   "self": "未来を先に生きている。",
+   "others": "充電の話が長い人。"
+  },
+  {
+   "page": 8,
+   "label": "8/20",
+   "title": "レクサス",
+   "file": "08.md",
+   "self": "成功した大人のたしなみ。",
+   "others": "車の名前を聞くと、必ずブランド名で答える人。"
+  },
+  {
+   "page": 9,
+   "label": "9/20",
+   "title": "ゲレンデ",
+   "file": "09.md",
+   "self": "男のロマンを手に入れた。",
+   "others": "都内の細い道で困っている人。"
+  },
+  {
+   "page": 10,
+   "label": "10/20",
+   "title": "BMW",
+   "file": "10.md",
+   "self": "走りにこだわる、大人の選択。",
+   "others": "運転がうまいと自分で言う人。"
+  },
+  {
+   "page": 11,
+   "label": "11/20",
+   "title": "ポルシェ",
+   "file": "11.md",
+   "self": "夢をかなえた自分へのごほうび。",
+   "others": "乗り降りのとき、腰がつらそうな人。"
+  },
+  {
+   "page": 12,
+   "label": "12/20",
+   "title": "フェラーリ",
+   "file": "12.md",
+   "self": "人生の成功の証。",
+   "others": "コンビニの段差の前で止まっている人。"
+  },
+  {
+   "page": 13,
+   "label": "13/20",
+   "title": "ランドクルーザー",
+   "file": "13.md",
+   "self": "どこへでも行ける、本物の車。",
+   "others": "盗まれないか、いつも心配している人。"
+  },
+  {
+   "page": 14,
+   "label": "14/20",
+   "title": "ハスラー",
+   "file": "14.md",
+   "self": "遊び心のある、おしゃれな軽。",
+   "others": "色で選んだことがわかる人。"
+  },
+  {
+   "page": 15,
+   "label": "15/20",
+   "title": "ヤリス",
+   "file": "15.md",
+   "self": "コンパクトで経済的。賢い選択。",
+   "others": "レンタカーだと思われている人。"
+  },
+  {
+   "page": 16,
+   "label": "16/20",
+   "title": "セレナ",
+   "file": "16.md",
+   "self": "家族みんなが乗れる、いいパパの車。",
+   "others": "スライドドアから、子どもの荷物があふれてくる車。"
+  },
+  {
+   "page": 17,
+   "label": "17/20",
+   "title": "ロードスター",
+   "file": "17.md",
+   "self": "屋根を開けて走る。それが人生の楽しみ。",
+   "others": "真夏と真冬は、屋根を閉めている人。"
+  },
+  {
+   "page": 18,
+   "label": "18/20",
+   "title": "MINI",
+   "file": "18.md",
+   "self": "人とかぶらない、おしゃれな車。",
+   "others": "街でしょっちゅうすれ違う車。"
+  },
+  {
+   "page": 19,
+   "label": "19/20",
+   "title": "ボルボ",
+   "file": "19.md",
+   "self": "安全と北欧デザインを選ぶ、知的な自分。",
+   "others": "「安全だから」を3回は聞かされる人。"
+  },
+  {
+   "page": 20,
+   "label": "20/20",
+   "title": "カーシェア",
+   "file": "20.md",
+   "self": "車は持たない。必要なときだけ借りる。",
+   "others": "雨の日だけ「乗せて」と言ってくる人。"
+  }
+ ]
+}
