@@ -10,13 +10,13 @@
   },
   "posted_at": "2026-12-07T18:00:01+09:00",
   "metrics": {
-    "views": 1741907,
-    "likes": 19171,
+    "views": 1743443,
+    "likes": 19181,
     "reposts": 1789,
     "quotes": 96,
     "replies": 76,
-    "bookmarks": 2019,
-    "views_updated_at": "2026-12-11T19:00:00+09:00"
+    "bookmarks": 2016,
+    "views_updated_at": "2026-12-12T12:57:22+09:00"
   },
   "text": "メガスターミー漫画　まとめ",
   "thread": [
@@ -103,5 +103,5 @@
     }
   ],
   "note": "100万台。画像10枚はすべて元投稿に添付（APIのattachments）。セルフリプの画像は見つからず。top_replies は返信の取得サンプル（最大25件）内のいいね順。",
-  "views_updated_at": "2026-12-11T19:00:00+09:00"
+  "views_updated_at": "2026-12-12T12:57:22+09:00"
 }

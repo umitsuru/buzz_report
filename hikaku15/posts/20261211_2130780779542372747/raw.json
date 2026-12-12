@@ -10,13 +10,13 @@
   },
   "posted_at": "2026-12-10T06:45:00+09:00",
   "metrics": {
-    "views": 1739267,
-    "likes": 2651,
-    "reposts": 149,
-    "quotes": 126,
+    "views": 1755302,
+    "likes": 2654,
+    "reposts": 147,
+    "quotes": 127,
     "replies": 12,
-    "bookmarks": 986,
-    "views_updated_at": "2026-12-12T08:05:00+09:00"
+    "bookmarks": 985,
+    "views_updated_at": "2026-12-12T12:57:22+09:00"
   },
   "text": "ディズニーのカチューシャで女の性格バレる…",
   "thread": [
@@ -103,5 +103,5 @@
     }
   ],
   "note": "100万台。画像10枚はすべて元投稿に添付（APIのattachments）。セルフリプの画像は見つからず。top_replies は返信の取得サンプル（最大25件）内のいいね順。",
-  "views_updated_at": "2026-12-11T21:31:02+09:00"
+  "views_updated_at": "2026-12-12T12:57:22+09:00"
 }

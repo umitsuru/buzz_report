@@ -10,13 +10,13 @@
   },
   "posted_at": "2026-12-11T16:51:54+09:00",
   "metrics": {
-    "views": 2512678,
-    "likes": 17797,
-    "reposts": 464,
-    "quotes": 59,
-    "replies": 21,
-    "bookmarks": 1135,
-    "views_updated_at": "2026-12-12T09:32:16+09:00"
+    "views": 2885805,
+    "likes": 25168,
+    "reposts": 730,
+    "quotes": 81,
+    "replies": 24,
+    "bookmarks": 1575,
+    "views_updated_at": "2026-12-12T12:57:22+09:00"
   },
   "text": "1歳児連れ、初海外で受けた洗礼",
   "thread": [
@@ -76,5 +76,6 @@
   "image_count": 34,
   "top_replies": [],
   "top_quotes": [],
-  "note": "画像は元投稿に20枚（01〜20.jpg、すべてJPEG、2048×2048）、投稿者本人のセルフリプ 2131317314029273235（2026-12-11 18:17 JST、元投稿への返信）に1枚（21.jpg、JPEG、1023×1507）、さらにそのセルフリプ 2131342135689658786（2026-12-11 19:55 JST、直前のセルフリプへの返信、in_reply_to_user_id は本人）に13枚（22〜34.jpg、JPEG、1639×2048）。セルフリプ検索の次ページは result_count 0。セルフリプ1枚目（21.jpg）は「子連れ海外旅行で帰国危機?!」「真船佳奈」と書かれた書籍の表紙風の画像で、本文は Amazon のリンク（https://t.co/p6j8KsCG9k → https://www.amazon.co.jp/dp/B0CNLWLHW4）。2つ目のセルフリプの13枚はケアンズ旅行記の漫画で、本文に Amazon のリンク（https://t.co/3eluXvlFG0 → https://read.amazon.co.jp/manga/B0GL9DDJMG）がある。本文は表示部分のみ。元投稿の末尾の画像リンク https://t.co/C9adKZicVI は除いた（display_text_range は [0,15]、lang は ja）。セルフリプの本文は display_text_range（[0,53] と [0,83]）どおりで、末尾の画像リンクだけを除き、表示範囲内の Amazon リンクは残した。引用している投稿はない。今回は投稿本体と本人のセルフリプだけを保存し、他人の返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-12 07:49頃 JST 時点。動画なし。"
+  "note": "画像は元投稿に20枚（01〜20.jpg、すべてJPEG、2048×2048）、投稿者本人のセルフリプ 2131317314029273235（2026-12-11 18:17 JST、元投稿への返信）に1枚（21.jpg、JPEG、1023×1507）、さらにそのセルフリプ 2131342135689658786（2026-12-11 19:55 JST、直前のセルフリプへの返信、in_reply_to_user_id は本人）に13枚（22〜34.jpg、JPEG、1639×2048）。セルフリプ検索の次ページは result_count 0。セルフリプ1枚目（21.jpg）は「子連れ海外旅行で帰国危機?!」「真船佳奈」と書かれた書籍の表紙風の画像で、本文は Amazon のリンク（https://t.co/p6j8KsCG9k → https://www.amazon.co.jp/dp/B0CNLWLHW4）。2つ目のセルフリプの13枚はケアンズ旅行記の漫画で、本文に Amazon のリンク（https://t.co/3eluXvlFG0 → https://read.amazon.co.jp/manga/B0GL9DDJMG）がある。本文は表示部分のみ。元投稿の末尾の画像リンク https://t.co/C9adKZicVI は除いた（display_text_range は [0,15]、lang は ja）。セルフリプの本文は display_text_range（[0,53] と [0,83]）どおりで、末尾の画像リンクだけを除き、表示範囲内の Amazon リンクは残した。引用している投稿はない。今回は投稿本体と本人のセルフリプだけを保存し、他人の返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-12 07:49頃 JST 時点。動画なし。",
+  "views_updated_at": "2026-12-12T12:57:22+09:00"
 }
