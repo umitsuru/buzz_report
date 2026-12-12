@@ -4308,4 +4308,26 @@
 
   {"no": 163, "folder": "163", "title": "持ってるブランド物に対する本音（女性編）", "created": "2026-12-12", "gafu_id": "photo", "style_name": "実写ふうの写真＋白い背景の文字", "pages": 20, "aspect_ratio": "4:5", "format": "honne", "format_name": "縦長4:5・実写ふうの写真2枚（本人が思ってる自分／周りから見たあなた）・20枚", "status": "指示文のみ（画像はまだ）", "maker": "muse", "acc": "やまつる", "similar": [161, 162, 157]}
 
+  ,
+  {
+    "no": 164,
+    "folder": "164",
+    "title": "着てる服に対する本音（女性編・別案）",
+    "created": "2026-12-12",
+    "gafu_id": "photo",
+    "style_name": "実写風写真＋白い文字欄（本人と周囲の上下比較）",
+    "pages": 20,
+    "aspect_ratio": "4:5",
+    "format": "honne",
+    "format_name": "縦長4:5・実写風の上下2枚写真＋本人と周囲の本音・20枚",
+    "status": "指示文のみ（全20枚・画像はまだ）",
+    "maker": "chatgpt",
+    "acc": "やまつる",
+    "similar": [
+      161,
+      162,
+      163,
+      157
+    ]
+  }
 ]
