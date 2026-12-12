@@ -4331,14 +4331,18 @@
     "aspect_ratio": "4:5",
     "format": "honne",
     "format_name": "縦長4:5・実写ふうの写真2枚（本人が思ってる自分／周りから見たあなた）・20枚",
-    "status": "指示文のみ（画像はまだ）",
+    "status": "全20枚作成済み（写真は普通のChatGPT、文字はClaude・チェック済み）。4・17枚目は写真を作り直し中（ブランド特有のデザインが写っていたため）",
     "maker": "muse",
     "acc": "やまつる",
     "similar": [
       161,
       162,
       157
-    ]
+    ],
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_gen_note": "写真は普通のChatGPT（Mitsuruが作成し images/raw に保存）、文字はClaudeがプログラムで重ねる（plans/_tools/compose163.py）",
+    "cover": "163/images/01.jpg"
   },
   {
     "no": 164,
