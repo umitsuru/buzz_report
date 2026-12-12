@@ -1,0 +1,150 @@
+{
+ "plan_no": 167,
+ "folder": "167",
+ "base_url": "https://buzz-report.pages.dev/hikaku15/plans/167/",
+ "project": "ミニマリストな男の末路（ギャグ漫画版）",
+ "created": "2026-12-12",
+ "made_by": "Claude",
+ "format": "story_manga",
+ "format_name": "縦長2:3・1枚絵のギャグ漫画（フラットカラー）・札＋縦書きの吹き出し・20枚",
+ "image_count": 20,
+ "aspect_ratio": "2:3",
+ "initial_mode": "wait_for_explicit_generate_command",
+ "generator": "チャッピー",
+ "bot_instruction": "common.md を読み、01.md〜20.md を1枚ずつ全20枚作って images/NN.jpg に保存する。",
+ "fiction_notice": "架空の創作。登場人物・店・会社はすべて架空。性的な描写・露出なし。",
+ "reference_posts": [
+  {
+   "no": 341,
+   "used_for": "画風（フラットカラーのギャグ漫画）"
+  }
+ ],
+ "source_plan": 57,
+ "style": {
+  "gafu_id": "No.341",
+  "name": "ゆるいフラットカラーのギャグ漫画",
+  "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/167/ref/341_01.jpg"
+ },
+ "pages": [
+  {
+   "page": 1,
+   "label": "1/20",
+   "title": "25歳 一人暮らし",
+   "file": "01.md"
+  },
+  {
+   "page": 2,
+   "label": "2/20",
+   "title": "29歳 結婚して、新居へ引っ越し",
+   "file": "02.md"
+  },
+  {
+   "page": 3,
+   "label": "3/20",
+   "title": "31歳 ある夜、ミニマリストに目覚める",
+   "file": "03.md"
+  },
+  {
+   "page": 4,
+   "label": "4/20",
+   "title": "大掃除",
+   "file": "04.md"
+  },
+  {
+   "page": 5,
+   "label": "5/20",
+   "title": "リビング",
+   "file": "05.md"
+  },
+  {
+   "page": 6,
+   "label": "6/20",
+   "title": "キッチン",
+   "file": "06.md"
+  },
+  {
+   "page": 7,
+   "label": "7/20",
+   "title": "クローゼット",
+   "file": "07.md"
+  },
+  {
+   "page": 8,
+   "label": "8/20",
+   "title": "夫婦げんか",
+   "file": "08.md"
+  },
+  {
+   "page": 9,
+   "label": "9/20",
+   "title": "33歳 妊娠",
+   "file": "09.md"
+  },
+  {
+   "page": 10,
+   "label": "10/20",
+   "title": "出産後",
+   "file": "10.md"
+  },
+  {
+   "page": 11,
+   "label": "11/20",
+   "title": "義母の訪問",
+   "file": "11.md"
+  },
+  {
+   "page": 12,
+   "label": "12/20",
+   "title": "深夜",
+   "file": "12.md"
+  },
+  {
+   "page": 13,
+   "label": "13/20",
+   "title": "息子 3歳",
+   "file": "13.md"
+  },
+  {
+   "page": 14,
+   "label": "14/20",
+   "title": "ゴミ置き場",
+   "file": "14.md"
+  },
+  {
+   "page": 15,
+   "label": "15/20",
+   "title": "話し合い",
+   "file": "15.md"
+  },
+  {
+   "page": 16,
+   "label": "16/20",
+   "title": "38歳 週末",
+   "file": "16.md"
+  },
+  {
+   "page": 17,
+   "label": "17/20",
+   "title": "冷蔵庫",
+   "file": "17.md"
+  },
+  {
+   "page": 18,
+   "label": "18/20",
+   "title": "アルバム",
+   "file": "18.md"
+  },
+  {
+   "page": 19,
+   "label": "19/20",
+   "title": "41歳 息子とフィギュアにハマる",
+   "file": "19.md"
+  },
+  {
+   "page": 20,
+   "label": "20/20",
+   "title": "43歳 大掃除の日",
+   "file": "20.md"
+  }
+ ]
+}

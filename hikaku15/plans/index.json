@@ -1659,7 +1659,10 @@
     "acc": "やまつる",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "一覧の状態：チャッピー"
+    "img_gen_note": "一覧の状態：チャッピー",
+    "similar": [
+      167
+    ]
   },
   {
     "no": 58,
@@ -1756,12 +1759,14 @@
     "aspect_ratio": "3:4",
     "format": "I",
     "format_name": "縦長3:4・上下2コマ（ピンク／水色）のエロ漫画風カラー比較＋補足の説明・20枚",
-    "status": "v2 全20枚作成済み（3:4・チャッピー）",
+    "status": "ボツ",
     "maker": "claude",
     "acc": "やまつる",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "一覧の状態：チャッピー"
+    "img_gen_note": "一覧の状態：チャッピー",
+    "botsu": true,
+    "botsu_at": "2026-12-12"
   },
   {
     "no": 62,
@@ -4403,6 +4408,24 @@
       163,
       164,
       157
+    ]
+  },
+  {
+    "no": 167,
+    "folder": "167",
+    "title": "ミニマリストな男の末路（ギャグ漫画版）",
+    "created": "2026-12-12",
+    "gafu_id": "No.341",
+    "style_name": "ゆるいフラットカラーのギャグ漫画（参考投稿No.341の画風）",
+    "pages": 20,
+    "aspect_ratio": "2:3",
+    "format": "story_manga",
+    "format_name": "縦長2:3・1枚絵のギャグ漫画（フラットカラー）・札＋縦書きの吹き出し・20枚",
+    "status": "画像を作成中（チャッピー）",
+    "maker": "claude",
+    "acc": "やまつる",
+    "similar": [
+      57
     ]
   }
 ]
