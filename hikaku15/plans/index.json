@@ -4444,7 +4444,7 @@
     "aspect_ratio": "4:5",
     "format": "honne",
     "format_name": "縦長4:5・実写ふうの写真2枚（本人が思ってる自分／周りから見たあなた）・20枚",
-    "status": "指示文のみ（画像はまだ）",
+    "status": "全20枚作成済み（写真は普通のChatGPT・文字はClaude）・チェック済み",
     "maker": "gemini",
     "acc": "やまつる",
     "similar": [
@@ -4453,7 +4453,11 @@
       163,
       164,
       157
-    ]
+    ],
+    "img_gen": "mix",
+    "img_gen_src": "記録",
+    "img_gen_note": "写真は普通のChatGPT、見出しと文はClaudeがプログラムで追加",
+    "cover": "166/images/01.jpg"
   },
   {
     "no": 167,
