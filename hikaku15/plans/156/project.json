@@ -2,15 +2,15 @@
   "plan_no": 156,
   "folder": "156",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/156/",
-  "project": "2コマ漫画20本（大人のネタ編・第3弾）",
+  "project": "2コマ漫画18本（大人のネタ編・第3弾）",
   "created": "2026-12-10",
   "made_by": "Claude",
   "format": "2koma",
-  "format_name": "縦長3:4・タイトル枠＋縦2コマ・1枚1本・20枚",
-  "image_count": 20,
+  "format_name": "縦長3:4・タイトル枠＋縦2コマ・1枚1本・18枚",
+  "image_count": 18,
   "aspect_ratio": "3:4",
   "initial_mode": "wait_for_explicit_generate_command",
-  "bot_instruction": "common.md を読み（生成しない）、参考画像（No.20・No.94）で画風を確認し、01.md〜20.md を1つずつ読んで1ページ1枚ずつ縦長3:4で生成し、images/NN.jpg に保存する。全20枚を作る。",
+  "bot_instruction": "common.md を読み（生成しない）、参考画像（No.20・No.94）で画風を確認し、01.md〜20.md を1つずつ読んで1ページ1枚ずつ縦長3:4で生成し、images/NN.jpg に保存する。全18枚を作る。",
   "history": "2026/12/10作成（No.20・No.94の第3弾）",
   "fiction_notice": "登場人物はすべて架空の成人。下ネタはセリフと小物だけで、性的な描写・裸・下着姿は描かない。",
   "wording_fallback": {
@@ -41,123 +41,111 @@
   "pages": [
     {
       "page": 1,
-      "label": "1/20",
+      "label": "1/18",
       "title": "ホテルからの電話",
       "file": "01.md"
     },
     {
       "page": 2,
-      "label": "2/20",
+      "label": "2/18",
       "title": "検索の履歴",
       "file": "02.md"
     },
     {
       "page": 3,
-      "label": "3/20",
-      "title": "宅配便",
+      "label": "3/18",
+      "title": "向かいから上司",
       "file": "03.md"
     },
     {
       "page": 4,
-      "label": "4/20",
-      "title": "向かいから上司",
+      "label": "4/18",
+      "title": "整体",
       "file": "04.md"
     },
     {
       "page": 5,
-      "label": "5/20",
-      "title": "整体",
+      "label": "5/18",
+      "title": "記念日のホテル",
       "file": "05.md"
     },
     {
       "page": 6,
-      "label": "6/20",
-      "title": "記念日のホテル",
+      "label": "6/18",
+      "title": "オウム",
       "file": "06.md"
     },
     {
       "page": 7,
-      "label": "7/20",
-      "title": "オウム",
+      "label": "7/18",
+      "title": "ベッド売り場",
       "file": "07.md"
     },
     {
       "page": 8,
-      "label": "8/20",
-      "title": "ベッド売り場",
+      "label": "8/18",
+      "title": "気がきく義母",
       "file": "08.md"
     },
     {
       "page": 9,
-      "label": "9/20",
-      "title": "気がきく義母",
+      "label": "9/18",
+      "title": "朝の食卓",
       "file": "09.md"
     },
     {
       "page": 10,
-      "label": "10/20",
-      "title": "朝の食卓",
+      "label": "10/18",
+      "title": "となりの部屋",
       "file": "10.md"
     },
     {
       "page": 11,
-      "label": "11/20",
-      "title": "となりの部屋",
+      "label": "11/18",
+      "title": "占い",
       "file": "11.md"
     },
     {
       "page": 12,
-      "label": "12/20",
-      "title": "占い",
+      "label": "12/18",
+      "title": "披露宴のスライド",
       "file": "12.md"
     },
     {
       "page": 13,
-      "label": "13/20",
-      "title": "披露宴のスライド",
+      "label": "13/18",
+      "title": "家族アルバム",
       "file": "13.md"
     },
     {
       "page": 14,
-      "label": "14/20",
-      "title": "家族アルバム",
+      "label": "14/18",
+      "title": "美容院",
       "file": "14.md"
     },
     {
       "page": 15,
-      "label": "15/20",
-      "title": "レシート",
+      "label": "15/18",
+      "title": "シャンプー",
       "file": "15.md"
     },
     {
       "page": 16,
-      "label": "16/20",
-      "title": "美容院",
+      "label": "16/18",
+      "title": "続きから再生",
       "file": "16.md"
     },
     {
       "page": 17,
-      "label": "17/20",
-      "title": "シャンプー",
+      "label": "17/18",
+      "title": "スマート電球",
       "file": "17.md"
     },
     {
       "page": 18,
-      "label": "18/20",
-      "title": "続きから再生",
-      "file": "18.md"
-    },
-    {
-      "page": 19,
-      "label": "19/20",
-      "title": "スマート電球",
-      "file": "19.md"
-    },
-    {
-      "page": 20,
-      "label": "20/20",
+      "label": "18/18",
       "title": "ドラッグストア",
-      "file": "20.md"
+      "file": "18.md"
     }
   ],
   "generator": "チャッピー"

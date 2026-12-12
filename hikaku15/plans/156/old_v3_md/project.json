@@ -1,0 +1,164 @@
+{
+  "plan_no": 156,
+  "folder": "156",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/156/",
+  "project": "2コマ漫画20本（大人のネタ編・第3弾）",
+  "created": "2026-12-10",
+  "made_by": "Claude",
+  "format": "2koma",
+  "format_name": "縦長3:4・タイトル枠＋縦2コマ・1枚1本・20枚",
+  "image_count": 20,
+  "aspect_ratio": "3:4",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "bot_instruction": "common.md を読み（生成しない）、参考画像（No.20・No.94）で画風を確認し、01.md〜20.md を1つずつ読んで1ページ1枚ずつ縦長3:4で生成し、images/NN.jpg に保存する。全20枚を作る。",
+  "history": "2026/12/10作成（No.20・No.94の第3弾）",
+  "fiction_notice": "登場人物はすべて架空の成人。下ネタはセリフと小物だけで、性的な描写・裸・下着姿は描かない。",
+  "wording_fallback": {
+    "ホテル街": "断られたら「よく行く場所　1位：駅裏の路地」",
+    "心拍数180": "断られたら「心拍数150」"
+  },
+  "reference_posts": [
+    {
+      "no": 72,
+      "folder": "hikaku15/posts/20261122_2124072831478866011",
+      "url": "https://x.com/i/status/2124072831478866011",
+      "title": "お気に入りの2コマ漫画20本",
+      "views": 8305151,
+      "used_for": "形式と画風（タイトル枠＋縦2コマ、ゆるい線のフラットな絵）"
+    }
+  ],
+  "style": {
+    "gafu_id": "No.72",
+    "ref_post_no": 72,
+    "name": "素人っぽいちょっと下手でゆるい2コマ漫画（参考投稿No.72）",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/020/ref/01.jpg",
+    "reference_images": [
+      "https://buzz-report.pages.dev/hikaku15/plans/020/ref/01.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/020/ref/06.jpg"
+    ],
+    "defined_in": "common.md"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "ホテルからの電話",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "検索の履歴",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "宅配便",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "向かいから上司",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "整体",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "記念日のホテル",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "オウム",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "ベッド売り場",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "気がきく義母",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "朝の食卓",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "となりの部屋",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "占い",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "披露宴のスライド",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "家族アルバム",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "レシート",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "美容院",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "シャンプー",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "続きから再生",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "スマート電球",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "ドラッグストア",
+      "file": "20.md"
+    }
+  ],
+  "generator": "チャッピー"
+}
