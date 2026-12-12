@@ -1,126 +1,126 @@
 {
-  "plan_no": 91,
-  "folder": "091",
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/091/",
-  "project": "結婚してよかった瞬間あるある",
-  "created": "2026-12-01",
-  "made_by": "Claude",
-  "image_count": 16,
-  "initial_mode": "wait_for_explicit_generate_command",
-  "generator": "チャッピー",
-  "bot_instruction": "common.md を読み（生成しない）、01.md〜16.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全16枚を作る。",
-  "pages": [
-    {
-      "page": 1,
-      "label": "1/16",
-      "title": "結婚してよかった瞬間あるある",
-      "file": "01.md"
-    },
-    {
-      "page": 2,
-      "label": "2/16",
-      "title": "風邪をひいたら、何も言わずにポカリが冷蔵庫に並んでいた時",
-      "file": "02.md"
-    },
-    {
-      "page": 3,
-      "label": "3/16",
-      "title": "ゴキブリが出たら、妻のほうが強かった時",
-      "file": "03.md"
-    },
-    {
-      "page": 4,
-      "label": "4/16",
-      "title": "実家の母の電話に、俺より長く付き合ってくれる時",
-      "file": "04.md"
-    },
-    {
-      "page": 5,
-      "label": "5/16",
-      "title": "仕事で失敗した日、何も聞かずに好物が出てきた時",
-      "file": "05.md"
-    },
-    {
-      "page": 6,
-      "label": "6/16",
-      "title": "寝相が悪い俺を、毎晩ちゃんと布団に戻してくれていた時",
-      "file": "06.md"
-    },
-    {
-      "page": 7,
-      "label": "7/16",
-      "title": "髪を切ったのに、まず妻が気づいた時",
-      "file": "07.md"
-    },
-    {
-      "page": 8,
-      "label": "8/16",
-      "title": "「おいしい」の一言を、5年間ちゃんと覚えていた時",
-      "file": "08.md"
-    },
-    {
-      "page": 9,
-      "label": "9/16",
-      "title": "夜中のトイレに、そっと電気がついていた時",
-      "file": "09.md"
-    },
-    {
-      "page": 10,
-      "label": "10/16",
-      "title": "私が寝落ちしたら、ドラマを止めて待っていてくれた時",
-      "file": "10.md"
-    },
-    {
-      "page": 11,
-      "label": "11/16",
-      "title": "生理痛の日、何も言わずにカイロと白湯が置いてあった時",
-      "file": "11.md"
-    },
-    {
-      "page": 12,
-      "label": "12/16",
-      "title": "私の親の悪口を、一回も言わない時",
-      "file": "12.md"
-    },
-    {
-      "page": 13,
-      "label": "13/16",
-      "title": "けんかしても、「おやすみ」だけは言ってくれる時",
-      "file": "13.md"
-    },
-    {
-      "page": 14,
-      "label": "14/16",
-      "title": "すっぴんの寝起きを、「いつもと同じ」と言われた時",
-      "file": "14.md"
-    },
-    {
-      "page": 15,
-      "label": "15/16",
-      "title": "おばあちゃんになっても、こうしてるんだろうなと思った時",
-      "file": "15.md"
-    },
-    {
-      "page": 16,
-      "label": "16/16",
-      "title": "けんかの次の朝",
-      "file": "16.md"
-    }
-  ],
-  "format": "essay_manga",
-  "format_name": "正方形1:1・ゆるい手描き線画・16枚",
-  "aspect_ratio": "1:1",
-  "style_name": "ゆるい手描き線画（No.30と同じ）",
-  "reference_posts": [
-    {
-      "no": 112,
-      "title": "離婚したい瞬間あるある",
-      "views": 2783646,
-      "used_for": "型（あるある）を反対の気持ちにした"
-    }
-  ],
-  "similar_note": "No.30・No.86と同じ型。同じアカウント（うみつる）で出す",
-  "post_text_ideas": [
-    "結婚してよかった瞬間あるある"
-  ]
+ "plan_no": 91,
+ "folder": "091",
+ "base_url": "https://buzz-report.pages.dev/hikaku15/plans/091/",
+ "project": "結婚してよかった瞬間あるある",
+ "created": "2026-12-01",
+ "made_by": "Claude",
+ "image_count": 16,
+ "initial_mode": "wait_for_explicit_generate_command",
+ "generator": "チャッピー",
+ "bot_instruction": "common.md を読み（生成しない）、01.md〜16.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全16枚を作る。",
+ "pages": [
+  {
+   "page": 1,
+   "label": "1/16",
+   "title": "結婚してよかった瞬間あるある",
+   "file": "01.md"
+  },
+  {
+   "page": 2,
+   "label": "2/16",
+   "title": "風邪をひいたら、何も言わずにポカリとゼリーとお粥がテーブルに用意してあった時",
+   "file": "02.md"
+  },
+  {
+   "page": 3,
+   "label": "3/16",
+   "title": "ゴキブリが出たら、妻のほうが強かった時",
+   "file": "03.md"
+  },
+  {
+   "page": 4,
+   "label": "4/16",
+   "title": "実家の母の電話に、俺より長く付き合ってくれる時",
+   "file": "04.md"
+  },
+  {
+   "page": 5,
+   "label": "5/16",
+   "title": "仕事で失敗した日、何も聞かずに好物が出てきた時",
+   "file": "05.md"
+  },
+  {
+   "page": 6,
+   "label": "6/16",
+   "title": "寝相が悪い俺を、毎晩ちゃんと布団に戻してくれていた時",
+   "file": "06.md"
+  },
+  {
+   "page": 7,
+   "label": "7/16",
+   "title": "髪を切ったのに、まず妻が気づいた時",
+   "file": "07.md"
+  },
+  {
+   "page": 8,
+   "label": "8/16",
+   "title": "「おいしい」の一言を、5年間ちゃんと覚えていた時",
+   "file": "08.md"
+  },
+  {
+   "page": 9,
+   "label": "9/16",
+   "title": "夜中のトイレに、そっと電気がついていた時",
+   "file": "09.md"
+  },
+  {
+   "page": 10,
+   "label": "10/16",
+   "title": "私が寝落ちしたら、ドラマを止めて待っていてくれた時",
+   "file": "10.md"
+  },
+  {
+   "page": 11,
+   "label": "11/16",
+   "title": "生理痛の日、何も言わずにカイロと白湯が置いてあった時",
+   "file": "11.md"
+  },
+  {
+   "page": 12,
+   "label": "12/16",
+   "title": "私の親の悪口を、一回も言わない時",
+   "file": "12.md"
+  },
+  {
+   "page": 13,
+   "label": "13/16",
+   "title": "けんかしても、「おやすみ」だけは言ってくれる時",
+   "file": "13.md"
+  },
+  {
+   "page": 14,
+   "label": "14/16",
+   "title": "すっぴんの寝起きを、「いつもと同じ」と言われた時",
+   "file": "14.md"
+  },
+  {
+   "page": 15,
+   "label": "15/16",
+   "title": "おばあちゃんになっても、こうしてるんだろうなと思った時",
+   "file": "15.md"
+  },
+  {
+   "page": 16,
+   "label": "16/16",
+   "title": "けんかの次の朝",
+   "file": "16.md"
+  }
+ ],
+ "format": "essay_manga",
+ "format_name": "正方形1:1・ゆるい手描き線画・16枚",
+ "aspect_ratio": "1:1",
+ "style_name": "ゆるい手描き線画（No.30と同じ）",
+ "reference_posts": [
+  {
+   "no": 112,
+   "title": "離婚したい瞬間あるある",
+   "views": 2783646,
+   "used_for": "型（あるある）を反対の気持ちにした"
+  }
+ ],
+ "similar_note": "No.30・No.86と同じ型。同じアカウント（うみつる）で出す",
+ "post_text_ideas": [
+  "結婚してよかった瞬間あるある"
+ ]
 }
