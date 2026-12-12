@@ -4512,10 +4512,24 @@
     "aspect_ratio": "4:5",
     "format": "henken",
     "format_name": "縦長4:5・見出し＋女性イラスト1人＋3行の文・20枚",
-    "status": "指示文完成・画像はチャッピーに依頼中",
+    "status": "全20枚作成済み（チャッピー）・チェック済み・投稿済み",
     "maker": "chatgpt",
-    "acc": "どちらでも",
-    "similar": []
+    "acc": "うみつる",
+    "similar": [],
+    "img_gen": "chappy",
+    "img_gen_src": "記録",
+    "img_gen_note": "チャッピーが20枚を作成",
+    "cover": "169/images/01.jpg",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-12T21:38:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxkei0ko0osymo07ngbsvwzz",
+      "url": null,
+      "text": "職業別・女の脳内の偏見",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 170,
