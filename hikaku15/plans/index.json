@@ -1187,7 +1187,17 @@
     "acc": "うみつる",
     "img_gen": "claude",
     "img_gen_src": "記録",
-    "img_gen_note": "一覧の状態：Claudeが描画"
+    "img_gen_note": "一覧の状態：Claudeが描画",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-12T13:48:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxjxp5u00j1nmo07i2dab27i",
+      "url": null,
+      "text": "水を飲んだだけなのに…",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 41,
