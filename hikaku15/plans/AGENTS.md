@@ -113,3 +113,8 @@ No.73の作り直し版（2026/11/30）の吹き出しを手本にする。
 
 ## 検索エンジンに載せない
 HTMLのページを新しく作るときは、`<head>` に `<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">` を必ず入れる（2026/12/11〜）。
+
+## 前の版の画像（old_v）の扱い（2026/12/12〜）
+- 画像を作り直すとき、前の版は消さずに `images/old_vN/` に残す（これまでどおり）
+- **投稿済みになった投稿案（index.json に `posted` が付いたもの）は、`images/old_v*` を消してよい**。Claudeは、投稿を記録するときにその投稿案の `images/old_v*` を消す。`old_vN_md`（指示文の前の版）は小さいので残す
+- まだ投稿していない投稿案の `images/old_v*` は消さない
