@@ -4304,5 +4304,8 @@
     "img_gen_src": "記録",
     "img_gen_note": "写真は普通のChatGPT、文字はClaudeがプログラムで重ねる",
     "cover": "162/images/01.jpg"
-  }
+  },
+
+  {"no": 163, "folder": "163", "title": "持ってるブランド物に対する本音（女性編）", "created": "2026-12-12", "gafu_id": "photo", "style_name": "実写ふうの写真＋白い背景の文字", "pages": 20, "aspect_ratio": "4:5", "format": "honne", "format_name": "縦長4:5・実写ふうの写真2枚（本人が思ってる自分／周りから見たあなた）・20枚", "status": "指示文のみ（画像はまだ）", "maker": "muse", "acc": "やまつる", "similar": [161, 162, 157]}
+
 ]
