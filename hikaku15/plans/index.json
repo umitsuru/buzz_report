@@ -4176,7 +4176,7 @@
     "aspect_ratio": "4:5",
     "format": "henken",
     "format_name": "縦長4:5・実写ふうの写真＋見出し＋3行の偏見・20枚",
-    "status": "8・10・15枚目の文を差し替え済み。17枚目をRADWIMPS好きに変更中（写真を作り直し中）。前の版は images/old_v3",
+    "status": "全20枚作成済み（写真は普通のChatGPT、文字はClaude・チェック済み）。12/12 8・10・15枚目の文を差し替え、17枚目をRADWIMPS好きに変更（前の版は images/old_v3）",
     "acc": "どちらでも",
     "maker": "claude",
     "similar": [
