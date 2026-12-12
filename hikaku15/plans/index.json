@@ -4249,7 +4249,7 @@
     "aspect_ratio": "1:1",
     "format": "aruaru",
     "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-    "status": "全20枚作成済み（普通のChatGPT版・テロップ入り・チェック済み）",
+    "status": "1・2・5・7・8・11・12・16・18・19・20枚目を作り直し中（普通のChatGPT）。6枚目はテロップを変更済み。前の版は images/old_v1",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
