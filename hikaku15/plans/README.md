@@ -41,3 +41,7 @@ ClaudeとChatGPTが作った、10枚・15枚・20枚などの連作漫画のプ�
 - 20枚企画の番号は各ファイルで `1/20`〜`20/20` と記す。サイトのページ切り替えとコピー指示は `pages:20` に対応する。
 - 上下の比較型では `format:"上下比較"` を使える。縦横比は個別作品の指定を優先（No.8は正方形1:1）。
 - No.8 の No.55 は上下比較の構成だけの参考。画風は No.8 `common.md` の写実寄りの美麗カラー漫画を優先する。
+
+
+## ほかのAI（ChatGPT・Muse・Gemini）に投稿案を作ってもらうとき
+手順書は `AI_PLANNER.md`（https://buzz-report.pages.dev/hikaku15/plans/AI_PLANNER.md ）。index.json の `maker` に作ったAIの名前（chatgpt／muse／gemini）を入れる。
