@@ -4486,19 +4486,15 @@
     "folder": "168",
     "title": "持ち家 vs 賃貸",
     "created": "2026-12-12",
-    "gafu_id": "ref-346",
-    "style_name": "リアル寄りカラー青年漫画（上下2コマ比較）",
+    "gafu_id": "No.76",
+    "style_name": "ざらっとした劇画風コメディ（No.76と同じ主人公）",
     "pages": 20,
     "aspect_ratio": "1:1",
     "format": "compare_comic",
-    "format_name": "正方形1:1・上下2コマ比較・リアル寄りカラー漫画・20枚",
-    "status": "全20枚作成済み（チャッピー）・チェック済み",
+    "format_name": "正方形1:1・上下2コマ比較・ざらっとした劇画風コメディ・20枚",
+    "status": "No.76の画風・主人公で作り直し中（チャッピー）。前の版は images/old_v1",
     "maker": "gemini",
     "acc": "やまつる",
-    "similar": [],
-    "img_gen": "chappy",
-    "img_gen_src": "記録",
-    "img_gen_note": "チャッピーが20枚を作成",
-    "cover": "168/images/01.jpg"
+    "similar": []
   }
 ]
