@@ -4532,7 +4532,8 @@
     "maker": "gemini",
     "acc": "どちらでも",
     "similar": [
-      171
+      171,
+      172
     ]
   },
   {
@@ -4550,7 +4551,27 @@
     "maker": "claude",
     "acc": "どちらでも",
     "similar": [
-      170
+      170,
+      172
+    ]
+  },
+  {
+    "no": 172,
+    "folder": "172",
+    "title": "二人きりでバレる、女の特徴まとめ",
+    "created": "2026-12-12",
+    "gafu_id": "ref-339",
+    "style_name": "文字びっしりの特徴まとめ（デフォルメ人物）",
+    "pages": 9,
+    "aspect_ratio": "4:5",
+    "format": "matome",
+    "format_name": "縦長4:5・黒い帯＋デフォルメ人物＋大小の文字びっしり・9枚",
+    "status": "指示文完成・画像はチャッピーに依頼中",
+    "maker": "chatgpt",
+    "acc": "どちらでも",
+    "similar": [
+      170,
+      171
     ]
   }
 ]
