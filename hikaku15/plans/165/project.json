@@ -10,7 +10,7 @@
   "image_count": 20,
   "aspect_ratio": "1:1",
   "initial_mode": "wait_for_explicit_generate_command",
-  "generator": "普通のChatGPT（絵）＋Claude（下のテロップ）",
+  "generator": "普通のChatGPT（下の帯の文字はClaudeがプログラムで追加）",
   "bot_instruction": "common.md を読み（生成しない）、ref で画風とうみつるの顔を確認し、01.md〜20.md を1枚ずつ正方形1:1で生成して images/raw/NN.jpg に保存する（下のテロップはClaudeが付ける）。全20枚。",
   "fiction_notice": "架空の創作。登場人物はすべて架空の成人。実在の美容室・人物とは無関係。性的な描写・露出なし。",
   "reference_posts": [
