@@ -1,7 +1,7 @@
 {
   "plan_no": 108,
   "folder": "108",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/108/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/108/",
   "project": "理想の幼馴染 VS 実際の幼馴染（カラー版）",
   "created": "2026-12-05",
   "made_by": "Claude",
@@ -26,10 +26,10 @@
   "style": {
     "gafu_id": "No.192",
     "name": "すっきりした線のフルカラー・ラブコメ漫画",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/108/ref/ref1.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/108/ref/ref1.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/108/ref/ref1.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/108/ref/ref2.jpg"
+      "https://buzz-report.pages.dev/hikaku15/plans/108/ref/ref1.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/108/ref/ref2.jpg"
     ]
   },
   "post_text_ideas": [

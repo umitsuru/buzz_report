@@ -1,7 +1,7 @@
 {
   "plan_no": 45,
   "folder": "045",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/045/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/045/",
   "project": "Xで食っていけると思った男の末路（実写版）",
   "created": "2026-11-27",
   "made_by": "Claude",
@@ -26,10 +26,10 @@
     "gafu_id": "No.105",
     "ref_post_no": 105,
     "name": "実写（日本のドラマのワンシーン風）＋参考投稿No.105のレイアウト",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/refkeep/20261127_2125831922010243263/img/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/refkeep/20261127_2125831922010243263/img/01.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/refkeep/20261127_2125831922010243263/img/01.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/refkeep/20261127_2125831922010243263/img/19.jpg"
+      "https://buzz-report.pages.dev/hikaku15/refkeep/20261127_2125831922010243263/img/01.jpg",
+      "https://buzz-report.pages.dev/hikaku15/refkeep/20261127_2125831922010243263/img/19.jpg"
     ],
     "defined_in": "common.md"
   },

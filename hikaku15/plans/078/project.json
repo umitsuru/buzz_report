@@ -1,7 +1,7 @@
 {
   "plan_no": 78,
   "folder": "078",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/078/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/078/",
   "project": "夫婦で歩数対決をしていたら",
   "created": "2026-11-29",
   "made_by": "Claude",
@@ -28,12 +28,12 @@
   "style": {
     "gafu_id": "No.112",
     "name": "ゆるい手描き線画のマンガ（No.53・No.64と同じ）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/053/images/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/053/images/01.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/053/images/01.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/053/images/06.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/053/images/16.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/064/images/02.jpg"
+      "https://buzz-report.pages.dev/hikaku15/plans/053/images/01.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/053/images/06.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/053/images/16.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/064/images/02.jpg"
     ],
     "defined_in": "common.md"
   },

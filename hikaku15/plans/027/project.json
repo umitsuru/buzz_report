@@ -1,7 +1,7 @@
 {
   "plan_no": 27,
   "folder": "027",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/027/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/027/",
   "project": "同じ課の、既婚者同士",
   "created": "2026-11-23",
   "made_by": "Claude",
@@ -18,7 +18,7 @@
   "style": {
     "gafu_id": "No.73",
     "name": "グレー＋くすんだ水色の女性向け漫画（参考投稿No.73に近い雰囲気）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/refkeep/20261122_2124459278681653543/img/04.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/refkeep/20261122_2124459278681653543/img/04.jpg",
     "defined_in": "common.md"
   },
   "pages": [

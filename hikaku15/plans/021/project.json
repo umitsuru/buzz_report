@@ -1,7 +1,7 @@
 {
   "plan_no": 21,
   "folder": "021",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/021/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/021/",
   "project": "サキュバスと賢者",
   "created": "2026-11-22",
   "made_by": "Claude",
@@ -26,11 +26,11 @@
     "gafu_id": "No.69",
     "ref_post_no": 69,
     "name": "白黒のすっきりしたデジタル漫画（参考投稿No.69）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/021/ref/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/021/ref/01.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/021/ref/01.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/021/ref/04.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/021/ref/13.jpg"
+      "https://buzz-report.pages.dev/hikaku15/plans/021/ref/01.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/021/ref/04.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/021/ref/13.jpg"
     ],
     "defined_in": "common.md"
   },

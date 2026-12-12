@@ -1,7 +1,7 @@
 {
   "plan_no": 3,
   "folder": "003",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/003/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/003/",
   "project": "コメダ珈琲でバレる。「老害夫婦」と「品の良い老夫婦」",
   "created": "2026-11-21",
   "made_by": "Claude",
@@ -17,7 +17,7 @@
   "style": {
     "gafu_id": "S-04",
     "name": "テレビの再現VTR（オリジナル画風S-04）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/003/ref/S-04.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/003/ref/S-04.jpg",
     "defined_in": "common.md"
   },
   "common_file": "common.md",

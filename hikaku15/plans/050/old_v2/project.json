@@ -1,7 +1,7 @@
 {
   "plan_no": 50,
   "folder": "050",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/050/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/050/",
   "project": "↑昭和のセッｸｽ　↓令和のセッｸｽ",
   "created": "2026-11-28",
   "made_by": "Claude",
@@ -19,7 +19,7 @@
   "style": {
     "gafu_id": "No.109",
     "name": "実写の上下比較（昭和／令和）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261128_2126420806385479967/img/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/posts/20261128_2126420806385479967/img/01.jpg",
     "defined_in": "common.md"
   },
   "wording_fallback": {

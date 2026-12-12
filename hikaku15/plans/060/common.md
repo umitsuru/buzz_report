@@ -7,7 +7,7 @@
 - 架空の創作です。登場人物はすべて架空の成人（大学生、20歳）。性的な描写、キス、露出は描かない。
 
 ## 画風：ゆるい手描きのイラスト（参考投稿No.114に近い雰囲気）
-参考画像：https://umitsuru.github.io/buzz_report/hikaku15/refkeep/20261128_2126624894330786137/img/01.jpg、https://umitsuru.github.io/buzz_report/hikaku15/refkeep/20261128_2126624894330786137/img/05.jpg
+参考画像：https://buzz-report.pages.dev/hikaku15/refkeep/20261128_2126624894330786137/img/01.jpg、https://buzz-report.pages.dev/hikaku15/refkeep/20261128_2126624894330786137/img/05.jpg
 ・SNSのイラストエッセイのような、ゆるくてやさしい手描きのイラスト。白い背景
 ・輪郭線：細めの、少しふるえた手描きの線（色鉛筆やペンで描いたような、こげ茶〜グレーの線）
 ・顔：とてもシンプル。目は小さな点、口は小さな線。ほっぺに薄いピンクの丸（照れ）

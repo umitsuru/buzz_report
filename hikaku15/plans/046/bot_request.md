@@ -5,7 +5,7 @@
 **作品**：投稿案No.46「小説で食っていけると思った女の末路」
 **リポジトリ**：umitsuru/buzz_report
 **フォルダ**：hikaku15/plans/046/
-**公開サイト**：https://umitsuru.github.io/buzz_report/hikaku15/plans/#plan-46
+**公開サイト**：https://buzz-report.pages.dev/hikaku15/plans/#plan-46
 **完成画像の保存先**：hikaku15/plans/046/images/01.jpg〜20.jpg
 
 ## 依頼

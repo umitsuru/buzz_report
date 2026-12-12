@@ -99,7 +99,7 @@ save(85,t,'No.51・参考投稿No.48と同じ主人公が、1年でいちばん�
 B_='/home/claude/buzz_report/hikaku15/plans/'
 for no in (84,85):
     p=B_+f'{no:03d}/project.json';j=json.load(open(p));j['created']='2026-11-30'
-    j['style']['reference_images']=j['style']['reference_images']+['https://umitsuru.github.io/buzz_report/hikaku15/posts/20261121_2123549650963911107/img/01.jpg']
+    j['style']['reference_images']=j['style']['reference_images']+['https://buzz-report.pages.dev/hikaku15/posts/20261121_2123549650963911107/img/01.jpg']
     json.dump(j,open(p,'w'),ensure_ascii=False,indent=2)
 L=json.load(open(B_+'index.json'))
 for x in L:

@@ -15,9 +15,9 @@
 参考投稿No.65「デリヘル送迎ドライバーになると分かること」@umitsuru_fire
 元ポスト：https://x.com/umitsuru_fire/status/2124274238635102644
 GitHub収集フォルダ：https://github.com/umitsuru/buzz_report/tree/main/hikaku15/posts/20261122_2124274238635102644
-参考画像01：https://umitsuru.github.io/buzz_report/hikaku15/posts/20261122_2124274238635102644/img/01.jpg
-参考画像02：https://umitsuru.github.io/buzz_report/hikaku15/posts/20261122_2124274238635102644/img/02.jpg
-参考画像05：https://umitsuru.github.io/buzz_report/hikaku15/posts/20261122_2124274238635102644/img/05.jpg
+参考画像01：https://buzz-report.pages.dev/hikaku15/posts/20261122_2124274238635102644/img/01.jpg
+参考画像02：https://buzz-report.pages.dev/hikaku15/posts/20261122_2124274238635102644/img/02.jpg
+参考画像05：https://buzz-report.pages.dev/hikaku15/posts/20261122_2124274238635102644/img/05.jpg
 参考No.65の実画像に見られる特徴：夜の雑多な繁華街、濡れたアスファルトに映る赤・紫のネオン、くたびれた送迎車の薄暗い車内、疲れた成人男性の目元や無精ひげ、人物の皮膚・服の写実的な質感、ざらついた粒子と強い映画的な明暗、白い吹き出しと黄色／白の印象的な短い見出し。**この視覚的な雰囲気を画風の参考にする。ただし元投稿の具体的なコマ、人物の顔、セリフ、固有の話の筋をそのまま複製しない**。
 
 【画風の絶対指定】

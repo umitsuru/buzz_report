@@ -1,7 +1,7 @@
 {
   "plan_no": 145,
   "folder": "145",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/145/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/145/",
   "project": "日本とアメリカの夫婦の違い20選",
   "created": "2026-12-07",
   "made_by": "Claude",
@@ -149,7 +149,7 @@
   "style": {
     "gafu_id": "S-14",
     "name": "ヘタウマ真顔漫画",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/studio/originals/S-14.jpg"
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/studio/originals/S-14.jpg"
   },
   "history": "2026-12-02：9枚目（メールの返信）と20枚目（アメリカの会社に転職した日本人）を差し替え、画風をS-14に変更。前の版は old_v1_prompts と images/old_v1。2026-12-04：20枚目（エレベーターで2人きり）を7枚目に移動（ページ番号は手元で描き直し。元の並びは images/old_order・old_order_prompts）"
 }

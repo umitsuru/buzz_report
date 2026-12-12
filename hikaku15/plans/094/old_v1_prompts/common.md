@@ -10,7 +10,7 @@
 ・性的な行為、裸、下着姿の人物は描かない。下品さはセリフと小物だけで出す
 
 【参考】投稿案No.20（第1弾）と同じ形式・画風にする（参考投稿No.72が元）。元の作品のネタ・セリフ・人物・キャラクターはコピーしない
-参考画像：https://umitsuru.github.io/buzz_report/hikaku15/plans/020/ref/01.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/020/ref/06.jpg
+参考画像：https://buzz-report.pages.dev/hikaku15/plans/020/ref/01.jpg、https://buzz-report.pages.dev/hikaku15/plans/020/ref/06.jpg
 
 【画風（参考投稿No.72のタッチ：絵が上手すぎないことがいちばん大事）】
 ・趣味で描いている素人の2コマ漫画のような、ちょっと下手で雑な絵。プロのイラストのように上手に、きれいに、描き込みすぎない

@@ -1,7 +1,7 @@
 {
   "plan_no": 22,
   "folder": "022",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/022/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/022/",
   "project": "インターホンの留守録に映っていた変な人10選",
   "created": "2026-11-23",
   "made_by": "Claude",
@@ -16,7 +16,7 @@
   "style": {
     "gafu_id": "S-10",
     "name": "防犯カメラの映像（オリジナル画風S-10）を玄関のインターホンカメラに応用",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/022/ref/S-10.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/022/ref/S-10.jpg",
     "defined_in": "common.md"
   },
   "pages": [

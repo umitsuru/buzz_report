@@ -8,8 +8,8 @@
 
 ## 画風：少し色気のある、大人向けのつやっぽいカラー青年漫画（投稿案No.107・No.112・No.129と同じ画風）
 - 参考画像：ref/107_01.jpg、ref/107_12.jpg、ref/107_20.jpg（線・塗り・顔の描き方・色の雰囲気の参考）。ref/112_05.jpg、ref/112_12.jpg（年齢の札・説明文の箱・吹き出しの見せ方の参考。**人物は別人にする**）
-  - https://umitsuru.github.io/buzz_report/hikaku15/plans/110/ref/107_01.jpg
-  - https://umitsuru.github.io/buzz_report/hikaku15/plans/110/ref/112_05.jpg
+  - https://buzz-report.pages.dev/hikaku15/plans/110/ref/107_01.jpg
+  - https://buzz-report.pages.dev/hikaku15/plans/110/ref/112_05.jpg
 - 大人の人体の自然な骨格、色っぽい目元、つやのあるまつ毛と唇、髪のつやと後れ毛、服のしわの質感。孤独・余裕・うれしさが、目線と口角で伝わる
 - 落ち着いた配色：こげ茶、えんじ、金、生成り、紺。上のコマ（1番）はやや寒色で静か、下のコマ（2番）はあたたかい色でにぎやかにして、対比をひと目でわかるようにする
 - 漫画として明確な線を残し、写真・3DCGにはしない。顔芸や白目はしない

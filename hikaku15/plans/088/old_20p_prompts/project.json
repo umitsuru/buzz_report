@@ -1,7 +1,7 @@
 {
   "plan_no": 88,
   "folder": "088",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/088/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/088/",
   "project": "ギャルはギャルでも、全然ちがう",
   "created": "2026-12-01",
   "made_by": "Claude",
@@ -142,7 +142,7 @@
   "style": {
     "gafu_id": "S-24",
     "name": "ポップなギャル雑誌風漫画",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/studio/originals/S-24-v2.jpg"
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/studio/originals/S-24-v2.jpg"
   },
   "fiction_notice": "架空の創作。登場人物はすべて架空の成人。",
   "history": "2026-12-01：『平成男子にも、時差がある』（6枚）から作り変え。前の版は old_v1_prompts と images/old_v1",

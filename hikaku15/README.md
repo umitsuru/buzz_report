@@ -3,9 +3,9 @@
 Xの「上下で比べる15枚の画像シリーズ」の参考投稿を集める棚です。公開サイトのナビやページからはリンクしません。
 
 サイト（上のメニューで行き来できます）
-- 参考投稿：https://umitsuru.github.io/buzz_report/hikaku15/ （`posts/` の中身を自動で読み込んで表示）
-- 画風カタログ：https://umitsuru.github.io/buzz_report/hikaku15/studio/ （GAFU-01〜10）
-- 投稿案：https://umitsuru.github.io/buzz_report/hikaku15/plans/ （Claudeが作った10枚漫画のプロンプト。説明は `plans/README.md`）
+- 参考投稿：https://buzz-report.pages.dev/hikaku15/ （`posts/` の中身を自動で読み込んで表示）
+- 画風カタログ：https://buzz-report.pages.dev/hikaku15/studio/ （GAFU-01〜10）
+- 投稿案：https://buzz-report.pages.dev/hikaku15/plans/ （Claudeが作った10枚漫画のプロンプト。説明は `plans/README.md`）
 
 ## 役割分担
 

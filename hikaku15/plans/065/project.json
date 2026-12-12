@@ -1,7 +1,7 @@
 {
   "plan_no": 65,
   "folder": "065",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/065/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/065/",
   "project": "仙台の結婚式と、お車代1万円",
   "created": "2026-11-28",
   "made_by": "Claude",
@@ -27,10 +27,10 @@
   "style": {
     "gafu_id": "No.90",
     "name": "ゆるい手描き線画のマンガ（No.90に近い・No.54と同じ）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261124_2125140010181787659/img/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/posts/20261124_2125140010181787659/img/01.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261124_2125140010181787659/img/01.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261124_2125140010181787659/img/02.jpg"
+      "https://buzz-report.pages.dev/hikaku15/posts/20261124_2125140010181787659/img/01.jpg",
+      "https://buzz-report.pages.dev/hikaku15/posts/20261124_2125140010181787659/img/02.jpg"
     ],
     "defined_in": "common.md"
   },

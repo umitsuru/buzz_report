@@ -1,7 +1,7 @@
 {
   "plan_no": 96,
   "folder": "096",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/096/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/096/",
   "project": "日本の不倫とアメリカの不倫",
   "created": "2026-12-02",
   "made_by": "Claude",
@@ -25,7 +25,7 @@
   "style": {
     "gafu_id": "実写",
     "name": "実写（上下比較・国旗と説明の帯）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/096/ref/149_01.jpg"
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/096/ref/149_01.jpg"
   },
   "wording_fallback": {
     "休憩3時間のホテル": "断られたら「平日昼のホテル」",

@@ -15,7 +15,7 @@
 参照元：「美容院でヤバい客20選」@HatibeuTy
 https://x.com/HatibeuTy/status/2124246479783309638
 収集データ：https://github.com/umitsuru/buzz_report/tree/main/hikaku15/posts/20261122_2124246479783309638
-参考画像：https://umitsuru.github.io/buzz_report/hikaku15/posts/20261122_2124246479783309638/img/01.jpg
+参考画像：https://buzz-report.pages.dev/hikaku15/posts/20261122_2124246479783309638/img/01.jpg
 No.64の「20人の別々の変わった客を1枚ずつ紹介する」という一般的なシリーズ構成を参考にする。ただし元投稿の具体的な人物・絵柄・顔・文章・セリフ・構図を模倣しない。今回の18人のネタと画面構成は独自に制作する。
 
 【画風】

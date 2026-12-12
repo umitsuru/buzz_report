@@ -1,7 +1,7 @@
 {
   "plan_no": 100,
   "folder": "100",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/100/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/100/",
   "project": "高級旅館の、絶対に言えない裏話20選",
   "created": "2026-12-03",
   "made_by": "Claude",
@@ -25,7 +25,7 @@
   "style": {
     "gafu_id": "plan-046",
     "name": "つやっぽい大人向け青年漫画（投稿案No.46と同じ系統）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/100/ref/174_01.jpg"
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/100/ref/174_01.jpg"
   },
   "wording_fallback": {
     "お忍び": "断られたら「こっそりお泊まり」",

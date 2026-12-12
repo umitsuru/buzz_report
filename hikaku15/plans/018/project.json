@@ -1,7 +1,7 @@
 {
   "plan_no": 18,
   "folder": "018",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/018/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/018/",
   "project": "日常がひっくり返る！シュールな2コマ漫画10本",
   "created": "2026-11-22",
   "made_by": "ChatGPT",
@@ -29,7 +29,7 @@
     "name": "日常系のシンプルなシュール漫画・くっきりしたペン線・淡いフラットカラー（独自画風）",
     "ref_post_no": 72,
     "reference_role": "2コマ漫画の構成のみ参考。今回の人物造形・色・レイアウト詳細は独自指定。",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261122_2124072831478866011/img/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/posts/20261122_2124072831478866011/img/01.jpg",
     "defined_in": "common.md",
     "visual_verification": "参考No.72の20枚は確認済み。元投稿の具体的な場面・台詞の再利用はしない。"
   },

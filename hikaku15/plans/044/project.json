@@ -1,7 +1,7 @@
 {
   "plan_no": 44,
   "folder": "044",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/044/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/044/",
   "project": "バカにできない「お局さん」ってこれ",
   "created": "2026-11-27",
   "made_by": "Claude",
@@ -26,10 +26,10 @@
     "gafu_id": "No.100",
     "ref_post_no": 100,
     "name": "白黒の写実寄り青年漫画＋極太の縦書き文字（形式は参考投稿No.100）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261127_2125786185457119382/img/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/posts/20261127_2125786185457119382/img/01.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261127_2125786185457119382/img/01.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261127_2125786185457119382/img/07.jpg"
+      "https://buzz-report.pages.dev/hikaku15/posts/20261127_2125786185457119382/img/01.jpg",
+      "https://buzz-report.pages.dev/hikaku15/posts/20261127_2125786185457119382/img/07.jpg"
     ],
     "defined_in": "common.md"
   },

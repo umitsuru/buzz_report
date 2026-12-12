@@ -1,6 +1,6 @@
 _s=open('/home/claude/work/make086_087.py').read();exec(_s[:_s.index('# ===== 86')])
 N=20;T='日本とアメリカの上司の違い20選'
-REF='https://umitsuru.github.io/buzz_report/hikaku15/posts/20261129_2126809326467915906/img/'
+REF='https://buzz-report.pages.dev/hikaku15/posts/20261129_2126809326467915906/img/'
 com=f'''# 共通設定｜{T}（正方形1:1・{N}枚・上下比較のカラーのデフォルメ漫画）
 
 ## 作品

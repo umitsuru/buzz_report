@@ -9,9 +9,9 @@
 ## 画風（少女漫画の線の細さ＋青年漫画の色気）
 - 仕上がりの手本：ref/103_01.jpg、ref/103_02.jpg、ref/103_03.jpg（投稿案No.103の完成画像。札・ラベル・小コマ・締めの札の置き方と線の雰囲気を同じにする。人物とセリフは使わない）
 - 参考画像（雰囲気だけを参考にする。人物・構図・セリフは使わない）：
-  - https://umitsuru.github.io/buzz_report/hikaku15/plans/103/ref/ref1.jpg
-  - https://umitsuru.github.io/buzz_report/hikaku15/plans/103/ref/ref2.jpg
-  - https://umitsuru.github.io/buzz_report/hikaku15/plans/103/ref/ref3.jpg
+  - https://buzz-report.pages.dev/hikaku15/plans/103/ref/ref1.jpg
+  - https://buzz-report.pages.dev/hikaku15/plans/103/ref/ref2.jpg
+  - https://buzz-report.pages.dev/hikaku15/plans/103/ref/ref3.jpg
 - 細くしなやかなペン線のモノクロ漫画。顔立ちは整った大人の顔で、まつ毛、目元、唇、首すじ、手の骨ばった感じをていねいに描く
 - 影はスクリーントーン風の細かい点と斜線。肌は白く残し、ほおや耳の赤面は細い斜線で描く
 - 色は白黒＋組ごとに決めた1色だけを背景にうすく敷く（下の「組ごとの色」）。人物には色を塗らない

@@ -1,7 +1,7 @@
 {
   "plan_no": 102,
   "folder": "102",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/102/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/102/",
   "project": "レストランから予約確認の電話。プレートのお名前は「まゆ様」で？",
   "created": "2026-12-03",
   "made_by": "Claude",
@@ -29,11 +29,11 @@
   "style": {
     "gafu_id": "No.112",
     "name": "ゆるい手描き線画のマンガ（参考投稿No.112＝投稿案No.30と同じ）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/02.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/030/images/02.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/02.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/11.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/13.jpg"
+      "https://buzz-report.pages.dev/hikaku15/plans/030/images/02.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/030/images/11.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/030/images/13.jpg"
     ],
     "defined_in": "common.md"
   },

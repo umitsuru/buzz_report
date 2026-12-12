@@ -1,7 +1,7 @@
 {
   "plan_no": 110,
   "folder": "110",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/110/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/110/",
   "project": "クラスで1番かわいい女と、2番目にかわいい女の末路",
   "created": "2026-12-05",
   "made_by": "Claude",
@@ -22,10 +22,10 @@
   "style": {
     "gafu_id": "plan-046",
     "name": "つやっぽい大人向けのカラー青年漫画（No.107・112・129と同じ画風）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/110/ref/107_01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/110/ref/107_01.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/110/ref/ref1.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/110/ref/ref2.jpg"
+      "https://buzz-report.pages.dev/hikaku15/plans/110/ref/ref1.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/110/ref/ref2.jpg"
     ]
   },
   "post_text_ideas": [

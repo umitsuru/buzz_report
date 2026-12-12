@@ -1,6 +1,6 @@
 # 投稿案（plans）
 
-ClaudeとChatGPTが作った、10枚・15枚・20枚などの連作漫画のプロンプト置き場です。閲覧ページ：https://umitsuru.github.io/buzz_report/hikaku15/plans/
+ClaudeとChatGPTが作った、10枚・15枚・20枚などの連作漫画のプロンプト置き場です。閲覧ページ：https://buzz-report.pages.dev/hikaku15/plans/
 
 ## 複数の形式
 
@@ -25,7 +25,7 @@ ClaudeとChatGPTが作った、10枚・15枚・20枚などの連作漫画のプ�
 
 「投稿案No.Xの a〜b枚目を作って」と言われたら：
 
-1. `https://umitsuru.github.io/buzz_report/hikaku15/plans/index.json` で No.X のフォルダを確認
+1. `https://buzz-report.pages.dev/hikaku15/plans/index.json` で No.X のフォルダを確認
 2. `…/plans/<フォルダ>/common.md` を読む（ここでは画像を作らない）
 3. a枚目から b枚目まで、`…/plans/<フォルダ>/NN.md` を1つずつ読み、1ページにつき1枚生成する
 4. 画風の参考画像は `project.json` の `style.reference_image`

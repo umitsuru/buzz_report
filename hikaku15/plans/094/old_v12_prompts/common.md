@@ -10,7 +10,7 @@
 ・性的な行為、裸、下着姿の人物は描かない。下品さはセリフと小物だけで出す
 
 【参考】投稿案No.20（第1弾）と同じ形式・画風にする（参考投稿No.72が元）。元の作品のネタ・セリフ・人物・キャラクターはコピーしない
-参考画像：https://umitsuru.github.io/buzz_report/hikaku15/plans/020/ref/01.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/020/ref/06.jpg
+参考画像：https://buzz-report.pages.dev/hikaku15/plans/020/ref/01.jpg、https://buzz-report.pages.dev/hikaku15/plans/020/ref/06.jpg
 
 【画風（参考投稿No.72のタッチ：絵が上手すぎないことがいちばん大事）】
 ・趣味で描いている素人の2コマ漫画のような、ちょっと下手で雑な絵。プロのイラストのように上手に、きれいに、描き込みすぎない
@@ -43,7 +43,7 @@
 ・髪：こげ茶色。うしろで低くゆるくまとめたポニーテール（毛先は肩の下まで、少しウェーブ）。前髪は長めで左右に流す（ぱっつんにしない）。耳の前に細いおくれ毛を1本ずつ。お団子頭にはしない
 ・顔：ほかの人物と同じ、この漫画のゆるい絵柄のまま（丸い輪郭、点の目）。ただし、目じりを少し下げたやさしい目つきにし、口はおだやかにほほえむ形を基本にする
 ・耳に、小さな金色の輪のピアス（点くらいの大きさでよい）
-・参考（髪型と雰囲気だけ。写真のようなリアルな顔にはしない）：https://umitsuru.github.io/buzz_report/hikaku15/studio/characters/yamatsuru/sheet_angles.jpg
+・参考（髪型と雰囲気だけ。写真のようなリアルな顔にはしない）：https://buzz-report.pages.dev/hikaku15/studio/characters/yamatsuru/sheet_angles.jpg
 ・ページ4の「母」は別の人物なので、やまつるにしない
 
 画像はまだ作らないでください。

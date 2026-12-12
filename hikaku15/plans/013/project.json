@@ -1,7 +1,7 @@
 {
   "plan_no": 13,
   "folder": "013",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/013/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/013/",
   "project": "結婚相談所でヤバい女性客18選",
   "created": "2026-11-22",
   "made_by": "ChatGPT",
@@ -28,7 +28,7 @@
     "gafu_id": "",
     "ref_post_no": 64,
     "name": "写実寄り・表情を誇張したカラー青年漫画風（独自画風）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261122_2124246479783309638/img/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/posts/20261122_2124246479783309638/img/01.jpg",
     "reference_role": "人物図鑑形式の参考。具体的な画風は共通設定で新規に指定。",
     "defined_in": "common.md",
     "visual_verification": "元投稿のメタデータと収集された20画像の存在は確認。画像の具体的な線・塗り・顔の描写は直接確認していない。"

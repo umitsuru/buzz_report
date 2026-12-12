@@ -1,7 +1,7 @@
 {
   "plan_no": 46,
   "folder": "046",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/046/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/046/",
   "project": "小説で食っていけると思った女の末路",
   "created": "2026-11-27",
   "made_by": "ChatGPT",
@@ -28,7 +28,7 @@
     "gafu_id": "",
     "ref_post_no": 105,
     "name": "写実寄りで少し官能的な大人向けカラー青年漫画（独自画風）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/refkeep/20261127_2125831922010243263/img/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/refkeep/20261127_2125831922010243263/img/01.jpg",
     "reference_role": "レイアウトのみ。参考元の絵柄は使用しない。",
     "defined_in": "common.md",
     "visual_verification": "参照No.105の画像1,4,8,12,16,20を実際に確認。"

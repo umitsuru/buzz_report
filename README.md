@@ -2,7 +2,7 @@
 
 トップページ（`/`）は、スライド投稿ラボの投稿案ページ（`hikaku15/plans/`）へ転送します。
 
-**サイトの公開先（2026/12/11〜）**：Cloudflare Pages（https://buzz-report.pages.dev/ ）。main に保存されるたびに `.github/workflows/cloudflare-pages.yml` が自動で公開します（変わったファイルだけ送る）。`old_v*`（古い版）・`raw/`（文字なしの写真）・25MB超のファイルは公開しません（GitHubには残ります）。GitHub Pages（umitsuru.github.io/buzz_report/）も当面そのまま動いています。
+**サイトの公開先（2026/12/11〜）**：Cloudflare Pages（https://buzz-report.pages.dev/ ）。main に保存されるたびに `.github/workflows/cloudflare-pages.yml` が自動で公開します（変わったファイルだけ送る）。`old_v*`（古い版）・`raw/`（文字なしの写真）・25MB超のファイルは公開しません（GitHubには残ります）。GitHub Pages（umitsuru.github.io/buzz_report/）は2026/12/12に停止しました。古いURLはすべて buzz-report.pages.dev に書き換え済みです。
 
 ## 最新トレンド画像投稿（終了）
 

@@ -4,7 +4,7 @@
 ・性的な行為・裸・下着・露出の多い服は一切描かない。笑いはセリフ、箱の数、夫婦の表情だけで出す
 
 【画風：参考投稿No.59（@i_have_a_pun「平成のキャバ嬢／令和のキャバ嬢」）の絵の特徴だけを取り出したオリジナル指定】
-参考画像：https://umitsuru.github.io/buzz_report/hikaku15/plans/010/ref/01.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/010/ref/05.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/010/ref/13.jpg
+参考画像：https://buzz-report.pages.dev/hikaku15/plans/010/ref/01.jpg、https://buzz-report.pages.dev/hikaku15/plans/010/ref/05.jpg、https://buzz-report.pages.dev/hikaku15/plans/010/ref/13.jpg
 （元の人物・キャバクラの場面・ドレス・構図はコピーしない。参考にするのは絵のタッチと文字の入れ方だけ）
 ・写実寄りの美麗アニメイラスト。厚塗り風のなめらかな塗りで、つやと光沢が強い
 ・顔：大きめでうるんだ目、上まつげは長く濃い、瞳に白いハイライトが複数。鼻は小さく、唇はつやがある。表情はやや大げさで、困り顔・あきれ顔・ドヤ顔がはっきり伝わる

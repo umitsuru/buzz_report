@@ -8,7 +8,7 @@
 - 架空の創作です。登場人物はすべて架空の成人。実在の人物・会社・警察署とは関係ない。性的な描写や露出はしない（ホテルの場面は描かない）
 
 ## 画風：ゆるい手描き線画のマンガ（参考投稿No.112と同じ）
-参考画像：https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/02.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/11.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/13.jpg
+参考画像：https://buzz-report.pages.dev/hikaku15/plans/030/images/02.jpg、https://buzz-report.pages.dev/hikaku15/plans/030/images/11.jpg、https://buzz-report.pages.dev/hikaku15/plans/030/images/13.jpg
 ・SNSのエッセイ漫画のような、ゆるくてシンプルな手描きのイラスト。白い背景
 ・輪郭線：黒い、太さがほぼ均一のなめらかなペンの線。少しだけ手描きのゆらぎ
 ・顔：とてもシンプル。目は小さな点か、白目に小さな黒目、眉は短い線、口は小さな線。鼻はほとんど描かない。ほっぺに薄いオレンジのななめ線（焦り）

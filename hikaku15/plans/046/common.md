@@ -12,8 +12,8 @@
 元投稿『スロで食っていけると思った男の末路』
 https://x.com/junjun_zz_/status/2125831922010243263
 保存済みの参考画像：
-https://umitsuru.github.io/buzz_report/hikaku15/refkeep/20261127_2125831922010243263/img/01.jpg
-https://umitsuru.github.io/buzz_report/hikaku15/refkeep/20261127_2125831922010243263/img/20.jpg
+https://buzz-report.pages.dev/hikaku15/refkeep/20261127_2125831922010243263/img/01.jpg
+https://buzz-report.pages.dev/hikaku15/refkeep/20261127_2125831922010243263/img/20.jpg
 一般的な**正方形1枚・上端に数字/年齢/短い見出し・中央に事件を1場面・下端に会話と累積数字・人生を時系列で追う**という形式を参考にする。参考作のパチスロ、ギャンブル、具体的な人物、セリフ、個々の展開は模倣しない。絵柄は全面的に別物にする。
 
 ## 新しいオリジナル画風（S-14/15とは異なる）

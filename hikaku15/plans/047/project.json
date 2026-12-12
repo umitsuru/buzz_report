@@ -1,7 +1,7 @@
 {
   "plan_no": 47,
   "folder": "047",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/047/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/047/",
   "project": "子供の教育に厳しすぎた両親の末路（実写版）",
   "created": "2026-11-28",
   "made_by": "Claude",
@@ -27,10 +27,10 @@
     "gafu_id": "No.102",
     "ref_post_no": 102,
     "name": "実写（日本のドラマのワンシーン風）＋左上のタグ＋下のセリフ",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261127_2126062186980053401/img/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/posts/20261127_2126062186980053401/img/01.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261127_2126062186980053401/img/01.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261127_2126062186980053401/img/20.jpg"
+      "https://buzz-report.pages.dev/hikaku15/posts/20261127_2126062186980053401/img/01.jpg",
+      "https://buzz-report.pages.dev/hikaku15/posts/20261127_2126062186980053401/img/20.jpg"
     ],
     "defined_in": "common.md"
   },

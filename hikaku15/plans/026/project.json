@@ -1,7 +1,7 @@
 {
   "plan_no": 26,
   "folder": "026",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/026/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/026/",
   "project": "一人でも生きていける女の末路",
   "created": "2026-11-23",
   "made_by": "Claude",
@@ -19,7 +19,7 @@
   "style": {
     "gafu_id": "No.86",
     "name": "着せかえ人形のミニチュア写真風（オリジナルの人形）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/refkeep/20261123_2124498753810047265/img/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/refkeep/20261123_2124498753810047265/img/01.jpg",
     "defined_in": "common.md"
   },
   "pages": [

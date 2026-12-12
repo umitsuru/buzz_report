@@ -10,7 +10,7 @@
 すべて架空の創作です。実在の会社、店、人物を描いたものではありません。登場人物はすべて成人です。
 
 【画風】投稿案No.76「レンタルビデオ屋のバイトの日常。」・No.51と同じ画風・同じ主人公（シリーズの続編）。
-参考画像：https://umitsuru.github.io/buzz_report/hikaku15/plans/076/images/03.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/076/images/05.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/051/images/01.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/051/images/05.jpg（同じ主人公なので、この絵柄・コマ割り・文字の置き方にできるだけそろえる）
+参考画像：https://buzz-report.pages.dev/hikaku15/plans/076/images/03.jpg、https://buzz-report.pages.dev/hikaku15/plans/076/images/05.jpg、https://buzz-report.pages.dev/hikaku15/plans/051/images/01.jpg、https://buzz-report.pages.dev/hikaku15/plans/051/images/05.jpg（同じ主人公なので、この絵柄・コマ割り・文字の置き方にできるだけそろえる）
 ・全体：昭和〜平成の青年誌の、ざらっとした劇画風コメディ。まじめな顔で、くだらない出来事を描く
 ・輪郭線：黒いペンの細かい線。顔や服、壁、棚に斜線とクロスハッチングをたっぷり重ねる
 ・顔：写実寄りで、少し不細工に描く。主人公は、まぶたが半分下りた眠そうな「死んだ目」、鼻は大きく先がテカっている、厚めの唇、左目の下にほくろ。ツッコミのときほど無表情

@@ -18,7 +18,7 @@
 
 【画風】オリジナル画風 S-02「ドット絵RPG」
 1990年代の16bit家庭用ゲーム機のRPGのドット絵の画風。見本：画風カタログの S-02
-見本画像：https://umitsuru.github.io/buzz_report/hikaku15/studio/originals/S-02.jpg
+見本画像：https://buzz-report.pages.dev/hikaku15/studio/originals/S-02.jpg
 ・人物：3〜4頭身のドット絵キャラ。輪郭は1ドットの黒線、色数は少なめ。成長に合わせて頭身と身長を変える（赤ちゃん2頭身 → 幼児3頭身 → 小学生3.5頭身 → 中学生以上4頭身）
 ・背景：タイル状のドット絵の床や壁。斜め上から見下ろすRPGのマップ風の構図
 ・文字：RPGのウィンドウ（濃い青の地に白い二重枠）の中に、ドット風の白い文字で入れる

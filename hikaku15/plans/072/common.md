@@ -8,7 +8,7 @@
 - 架空の創作です。登場人物はすべて架空の成人。実在の人物・店・会社とは関係ない。寝室の場面、性的な場面、肌の露出は一切描かない。ゴムは「箱」と「個包装の小さな袋」だけで見せる
 
 ## 画風：ゆるい手描き線画のマンガ（投稿案No.64と同じ）
-参考画像：https://umitsuru.github.io/buzz_report/hikaku15/plans/064/images/02.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/02.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/11.jpg
+参考画像：https://buzz-report.pages.dev/hikaku15/plans/064/images/02.jpg、https://buzz-report.pages.dev/hikaku15/plans/030/images/02.jpg、https://buzz-report.pages.dev/hikaku15/plans/030/images/11.jpg
 ・SNSのエッセイ漫画のような、ゆるくてシンプルな手描きのイラスト。白い背景
 ・輪郭線：黒い、太さがほぼ均一のなめらかなペンの線。少しだけ手描きのゆらぎ
 ・顔：とてもシンプル。目は小さな点か、白目に小さな黒目、眉は短い線、口は小さな線。鼻はほとんど描かない。ほっぺに薄いオレンジのななめ線（焦り・照れ）

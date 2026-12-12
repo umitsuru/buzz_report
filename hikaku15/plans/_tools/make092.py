@@ -2,7 +2,7 @@ import json,os
 B='/home/claude/buzz_report/hikaku15/plans/'
 NO=92;N=20;D=B+f'{NO:03d}/';os.makedirs(D+'images',exist_ok=True)
 T='経験人数が見えるようになったナースの末路（実写版）'
-REF='https://umitsuru.github.io/buzz_report/hikaku15/posts/20261130_2127324252579803568/img/'
+REF='https://buzz-report.pages.dev/hikaku15/posts/20261130_2127324252579803568/img/'
 common=f'''# 共通設定｜{T}（正方形1:1・{N}枚・実写）
 
 ## 作品
@@ -87,7 +87,7 @@ open(D+'common.md','w').write(common)
 pages=[]
 for i,(t,b) in enumerate(P,1):
     open(f'{D}{i:02d}.md','w').write(b);pages.append(dict(page=i,label=f'{i}/{N}',title=t,file=f'{i:02d}.md'))
-proj=dict(plan_no=NO,folder=f'{NO:03d}',base_url=f'https://umitsuru.github.io/buzz_report/hikaku15/plans/{NO:03d}/',project=T,created='2026-12-01',made_by='Claude',format='photo',format_name='正方形1:1・実写・上の黒い帯＋頭の上の数字・20枚',image_count=N,aspect_ratio='1:1',initial_mode='wait_for_explicit_generate_command',generator='チャッピー',
+proj=dict(plan_no=NO,folder=f'{NO:03d}',base_url=f'https://buzz-report.pages.dev/hikaku15/plans/{NO:03d}/',project=T,created='2026-12-01',made_by='Claude',format='photo',format_name='正方形1:1・実写・上の黒い帯＋頭の上の数字・20枚',image_count=N,aspect_ratio='1:1',initial_mode='wait_for_explicit_generate_command',generator='チャッピー',
  bot_instruction='common.md を読み（生成しない）、01.md〜20.md を1つずつ読んで1ページ1枚ずつ実写の写真で生成し、images/NN.jpg に保存する。全20枚を作る。',
  fiction_notice='登場人物はすべて架空の成人。性的な描写はしない。',
  reference_posts=[{'no':83,'title':'経験人数が見えるようになった男の末路（実写版）','used_for':'型と形式（自分たちの投稿案・やまつる）'},{'no':128,'folder':'hikaku15/posts/20261130_2127324252579803568','title':'浮気の回数が見えるようになった女性の末路。','views':945292,'used_for':'形式のみ（頭の上の数字、上の黒い帯）'}],pages=pages,post_text_ideas=['経験人数が見えるようになったナースの末路'],similar=[83],similar_note='No.83（男の末路、やまつるで投稿済み）の女性版（ナース版）。同じアカウント（やまつる）で出す')

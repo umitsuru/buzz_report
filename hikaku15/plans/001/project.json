@@ -1,7 +1,7 @@
 {
   "plan_no": 1,
   "folder": "001",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/001/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/001/",
   "project": "メンズエステの電話受付バイトを始めた35歳主婦の話",
   "created": "2026-11-21",
   "made_by": "Claude",
@@ -25,9 +25,9 @@
   "style": {
     "gafu_id": "GAFU-07",
     "name": "現代の写実寄りアニメイラスト・会話劇",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/refkeep/20261120_2123249941921542289/img/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/refkeep/20261120_2123249941921542289/img/01.jpg",
     "defined_in": "common.md",
-    "catalog": "https://umitsuru.github.io/buzz_report/hikaku15/studio/#styles"
+    "catalog": "https://buzz-report.pages.dev/hikaku15/studio/#styles"
   },
   "phone_numbers": {
     "常連客（4枚目）": "090-1111-1234",

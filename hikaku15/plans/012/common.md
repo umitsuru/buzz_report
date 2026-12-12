@@ -11,7 +11,7 @@
 ・下品さは文字（セリフ）だけで出す。絵は面談の席に座っているふつうの大人。性的な描写、露出の多い服は描かない
 
 【参考】参考投稿No.64「美容院でヤバい客20選」の、構成と絵のタッチだけを参考にする。元の人物・セリフ・キャラクター（マスコット）はコピーしない
-参考画像：https://umitsuru.github.io/buzz_report/hikaku15/plans/012/ref/01.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/012/ref/08.jpg
+参考画像：https://buzz-report.pages.dev/hikaku15/plans/012/ref/01.jpg、https://buzz-report.pages.dev/hikaku15/plans/012/ref/08.jpg
 
 【画風】
 ・今どきの日本の漫画・アニメのイラスト。くっきりした黒い主線（少し太め）、フラットな塗りに影1段

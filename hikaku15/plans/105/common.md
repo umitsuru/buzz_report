@@ -7,8 +7,8 @@
 
 ## 画風（少年漫画・ラブコメ風のモノクロ漫画）
 - 参考画像（線と塗りの雰囲気だけを参考にする。人物・構図・セリフは使わない）：
-  - https://umitsuru.github.io/buzz_report/hikaku15/plans/105/ref/ref1.jpg
-  - https://umitsuru.github.io/buzz_report/hikaku15/plans/105/ref/ref2.jpg
+  - https://buzz-report.pages.dev/hikaku15/plans/105/ref/ref1.jpg
+  - https://buzz-report.pages.dev/hikaku15/plans/105/ref/ref2.jpg
 - 白黒のモノクロ漫画。色は使わない（白・黒・グレーのトーンだけ）
 - 線は太さのそろった、すっきりしたきれいなペン線。かきこみすぎない。顔は今どきのラブコメ漫画の、整っていて表情が大きく動く顔
 - 影はグレーの平らなトーン。髪は黒ベタかグレー。驚きや衝撃の場面は、集中線や黒い背景を使う

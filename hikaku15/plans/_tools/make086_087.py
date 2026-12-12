@@ -15,7 +15,7 @@ def write(no,title,common,pages,acc,meta):
     P=[]
     for i,(t,b) in enumerate(pages,1):
         open(f'{D}{i:02d}.md','w').write(b);P.append(dict(page=i,label=f'{i}/{len(pages)}',title=t,file=f'{i:02d}.md'))
-    j=dict(plan_no=no,folder=f'{no:03d}',base_url=f'https://umitsuru.github.io/buzz_report/hikaku15/plans/{no:03d}/',project=title,created='2026-11-30',made_by='Claude',image_count=len(pages),initial_mode='wait_for_explicit_generate_command',generator='チャッピー',
+    j=dict(plan_no=no,folder=f'{no:03d}',base_url=f'https://buzz-report.pages.dev/hikaku15/plans/{no:03d}/',project=title,created='2026-11-30',made_by='Claude',image_count=len(pages),initial_mode='wait_for_explicit_generate_command',generator='チャッピー',
       bot_instruction=f'common.md を読み（生成しない）、01.md〜{len(pages):02d}.md を1つずつ読んで1ページ1枚ずつ生成し、images/NN.jpg に保存する。全{len(pages)}枚を作る。',pages=P,**meta)
     json.dump(j,open(D+'project.json','w'),ensure_ascii=False,indent=2)
     L=json.load(open(B+'index.json'));L=[x for x in L if x['no']!=no]
@@ -23,7 +23,7 @@ def write(no,title,common,pages,acc,meta):
     L.sort(key=lambda x:x['no']);json.dump(L,open(B+'index.json','w'),ensure_ascii=False,indent=2);open(B+'index.json','a').write('\n')
 
 ESSAY='''## 画風：ゆるい手描き線画のマンガ（投稿案No.30「離婚したい瞬間あるある」と同じ）
-参考画像：https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/01.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/05.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/12.jpg
+参考画像：https://buzz-report.pages.dev/hikaku15/plans/030/images/01.jpg、https://buzz-report.pages.dev/hikaku15/plans/030/images/05.jpg、https://buzz-report.pages.dev/hikaku15/plans/030/images/12.jpg
 ・SNSのエッセイ漫画のような、ゆるくてシンプルな手描きのイラスト。白い背景
 ・輪郭線：黒い、太さがほぼ均一のなめらかなペンの線。少しだけ手描きのゆらぎ
 ・顔：とてもシンプル。目は小さな点か、白目に小さな黒目、眉は短い線、口は小さな線。鼻はほとんど描かない。ほっぺに薄いオレンジのななめ線

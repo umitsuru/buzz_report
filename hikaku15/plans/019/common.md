@@ -10,7 +10,7 @@
 ・どちらかを一方的な悪者にはしない。ゆりあの本音（俗っぽい・下品な本音）も、読んだ人が「わかる」「いや、それは…」とコメントしたくなる温度にする
 
 【参考】参考投稿No.71（面談の席で、担任の先生が母親に現実を伝える漫画）の、画風と展開の運び方だけを参考にする。元の人物・セリフ・物語はコピーしない
-参考画像：https://umitsuru.github.io/buzz_report/hikaku15/plans/019/ref/01.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/019/ref/07.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/019/ref/11.jpg
+参考画像：https://buzz-report.pages.dev/hikaku15/plans/019/ref/01.jpg、https://buzz-report.pages.dev/hikaku15/plans/019/ref/07.jpg、https://buzz-report.pages.dev/hikaku15/plans/019/ref/11.jpg
 
 【画風（参考投稿No.71のタッチ）】
 ・XやInstagramのブログ漫画（エッセイ漫画）の、シンプルなデジタル漫画

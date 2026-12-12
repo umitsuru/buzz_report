@@ -1,7 +1,7 @@
 {
   "plan_no": 101,
   "folder": "101",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/101/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/101/",
   "project": "カード会社から電話。昨夜のご利用は、ご本人様ですか？",
   "created": "2026-12-03",
   "made_by": "Claude",
@@ -29,11 +29,11 @@
   "style": {
     "gafu_id": "No.112",
     "name": "ゆるい手描き線画のマンガ（参考投稿No.112＝投稿案No.30と同じ）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/02.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/030/images/02.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/02.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/11.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/13.jpg"
+      "https://buzz-report.pages.dev/hikaku15/plans/030/images/02.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/030/images/11.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/030/images/13.jpg"
     ],
     "defined_in": "common.md"
   },

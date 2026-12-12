@@ -1,7 +1,7 @@
 {
   "plan_no": 4,
   "folder": "004",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/004/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/004/",
   "project": "スタバでバレる。「リア充」と「コミュ障」",
   "created": "2026-11-21",
   "made_by": "ChatGPT",
@@ -18,7 +18,7 @@
     "gafu_id": "S-01",
     "original_style": "S-01",
     "name": "浮世絵×現代（オリジナル画風S-01）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/studio/originals/S-01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/studio/originals/S-01.jpg",
     "defined_in": "common.md",
     "style_history": "GAFU-09 → 参考投稿No.18 → 2026/11/21にオリジナル画風S-01へ変更"
   },

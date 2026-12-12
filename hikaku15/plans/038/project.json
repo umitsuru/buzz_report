@@ -1,7 +1,7 @@
 {
   "plan_no": 38,
   "folder": "038",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/038/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/038/",
   "project": "実家から夫に「カメラ、知らない女がいる」とLINEした",
   "created": "2026-11-24",
   "made_by": "Claude",
@@ -26,10 +26,10 @@
     "gafu_id": "No.60",
     "ref_post_no": 60,
     "name": "本物のLINEに近いトーク画面（形式は参考投稿No.60）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/038/ref/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/038/ref/01.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/038/ref/01.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/038/ref/10.jpg"
+      "https://buzz-report.pages.dev/hikaku15/plans/038/ref/01.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/038/ref/10.jpg"
     ],
     "defined_in": "common.md"
   },

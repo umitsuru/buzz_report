@@ -1,7 +1,7 @@
 {
   "plan_no": 31,
   "folder": "031",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/031/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/031/",
   "project": "弁護士事務所でヤバい依頼人17選",
   "created": "2026-11-23",
   "history": "2026/11/23に20枚で作成。2026/11/24、5・11・14枚目を削除して17枚に（画像は番号を詰め、右上の番号をn/17に描き直し）。同日、1・2・3枚目の依頼人と17枚目のオチ（桐山先生が所長に事務所を譲ってと頼む）を変更",
@@ -30,10 +30,10 @@
     "gafu_id": "No.64",
     "ref_post_no": 64,
     "name": "すっきりした漫画イラスト＋極太の縦書き（参考投稿No.64のタッチ）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/031/ref/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/031/ref/01.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/031/ref/01.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/031/ref/08.jpg"
+      "https://buzz-report.pages.dev/hikaku15/plans/031/ref/01.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/031/ref/08.jpg"
     ],
     "defined_in": "common.md"
   },

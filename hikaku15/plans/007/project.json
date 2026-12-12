@@ -1,7 +1,7 @@
 {
   "plan_no": 7,
   "folder": "007",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/007/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/007/",
   "project": "誕生日は1日違い。学年は1年違い。",
   "created": "2026-11-21",
   "made_by": "Mitsuruさんの構成をClaudeが投稿案の形に整理",
@@ -18,7 +18,7 @@
     "gafu_id": "S-02",
     "original_style": "S-02",
     "name": "ドット絵RPG（オリジナル画風S-02）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/studio/originals/S-02.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/studio/originals/S-02.jpg",
     "defined_in": "common.md"
   },
   "common_file": "common.md",

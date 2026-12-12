@@ -1,7 +1,7 @@
 {
   "plan_no": 6,
   "folder": "006",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/006/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/006/",
   "project": "AVのメイク担当バイトの日常。",
   "created": "2026-11-21",
   "history": "2026/11/21に『ラブホ清掃バイトの日常。2年目』で作成。2026/11/24、同じ画風と主人公で『AVのメイク担当バイトの日常。』に作り直し（旧版の画像は old_v1/）。同日、吹き出しの改行位置の指定と、タイトル・ナレーションの枠を文字の長さに合わせる指定を追加（1回目の画像は old_v2/）",
@@ -28,13 +28,13 @@
     "gafu_id": "No.48",
     "ref_post_no": 48,
     "name": "ざらっとした劇画風コメディ（参考投稿No.48と同じ）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/006/ref/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/006/ref/01.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/006/ref/01.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/006/ref/02.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/006/ref/03.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/006/ref/04.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/006/ref/05.jpg"
+      "https://buzz-report.pages.dev/hikaku15/plans/006/ref/01.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/006/ref/02.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/006/ref/03.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/006/ref/04.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/006/ref/05.jpg"
     ],
     "defined_in": "common.md"
   },

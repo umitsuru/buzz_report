@@ -10,7 +10,7 @@
 ・性的な描写はしない。写真は夜景とグラスと手元だけ
 
 【参考】投稿案No.82・No.15と同じ、本物のLINEに近いトーク画面の作り。今回は1対1ではなく、4人のグループトーク
-参考画像：https://umitsuru.github.io/buzz_report/hikaku15/plans/037/images/01.jpg（同じLINEの見た目の、自分たちの投稿案）
+参考画像：https://buzz-report.pages.dev/hikaku15/plans/037/images/01.jpg（同じLINEの見た目の、自分たちの投稿案）
 
 【画像の仕様（8枚共通）：本物のLINEのトーク画面にできるだけ近づける】
 ・横長3:2の画像。1回の生成で1ページだけ作る（16枚を1枚にまとめない）

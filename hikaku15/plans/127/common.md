@@ -8,7 +8,7 @@
 - 架空の創作です。登場人物はすべて架空の成人。実在の人物・店・会社・銀行とは関係ない。性的な場面・動き・ポーズ、肌の露出は一切描かない。寝室の場面では、2人とも掛け布団で首までおおう（私は布団にくるまって顔だけ出す）
 
 ## 画風：ゆるい手描き線画のマンガ（投稿案No.72・No.101と同じ）
-参考画像：https://umitsuru.github.io/buzz_report/hikaku15/plans/127/ref/072_03.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/127/ref/101_02.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/127/ref/118_02.jpg（画風だけを参考にする。人物・場面・文は使わない）
+参考画像：https://buzz-report.pages.dev/hikaku15/plans/127/ref/072_03.jpg、https://buzz-report.pages.dev/hikaku15/plans/127/ref/101_02.jpg、https://buzz-report.pages.dev/hikaku15/plans/127/ref/118_02.jpg（画風だけを参考にする。人物・場面・文は使わない）
 ・SNSのエッセイ漫画のような、ゆるくてシンプルな手描きのイラスト。白い背景
 ・輪郭線：黒い、太さがほぼ均一のなめらかなペンの線。少しだけ手描きのゆらぎ
 ・顔：とてもシンプル。目は小さな点か、白目に小さな黒目、眉は短い線、口は小さな線。鼻はほとんど描かない。ほっぺに薄いオレンジのななめ線（照れ・焦り）

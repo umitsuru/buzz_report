@@ -9,7 +9,7 @@
 ・これは架空の創作です。登場人物はすべて架空で、実在の人物・企業・キャラクターとは関係ありません
 
 【参考】参考投稿No.72「お気に入りの2コマ漫画20本」の、形式と画風だけを参考にする。元の作品のネタ・セリフ・人物・キャラクターはコピーしない
-参考画像：https://umitsuru.github.io/buzz_report/hikaku15/plans/017/ref/01.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/017/ref/06.jpg
+参考画像：https://buzz-report.pages.dev/hikaku15/plans/017/ref/01.jpg、https://buzz-report.pages.dev/hikaku15/plans/017/ref/06.jpg
 
 【画風（参考投稿No.72のタッチ：絵が上手すぎないことがいちばん大事）】
 ・趣味で描いている素人の2コマ漫画のような、ちょっと下手で雑な絵。プロのイラストのように上手に、きれいに、描き込みすぎない

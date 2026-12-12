@@ -5,7 +5,7 @@
 X向けの比較シリーズ、全20枚。どちらもお金持ちと結婚して仕事を辞め、専業主婦になった2人の女の20年を、上下に並べて比べる。上は、夫にお金も家も決められ、見栄と美容にお金を使い、浮気されて離婚し、自分名義のお金も仕事もなく転落する「不幸になった女」。下は、夫と対等に話し、家計を共有して自分名義のお金を少しずつ貯め、趣味のパン作りが小さな店になる「幸せになった女」。専業主婦そのものを悪く言う話ではなく、「夫との関係」と「自分名義のお金を持っていたか」で差がつく話。
 登場人物はすべて架空で、実在の人物・店・会社とは関係ない創作です。性的な描写や露出は一切ない。子どもはふつうの服で健全に描く。
 
-【デザイン】参考投稿No.113（https://umitsuru.github.io/buzz_report/hikaku15/posts/20261128_2126502764884750747/img/01.jpg）と同じレイアウト。元の投稿の人物・文章・写真はコピーしない
+【デザイン】参考投稿No.113（https://buzz-report.pages.dev/hikaku15/posts/20261128_2126502764884750747/img/01.jpg）と同じレイアウト。元の投稿の人物・文章・写真はコピーしない
 ・正方形1080×1080
 ・いちばん上に白い帯（高さ約100px）：中央に黒い極太の見出し。右上の端に小さな灰色の文字でページ番号「01/20」の形
 ・その下に、写真のコマを上下2つ（それぞれ高さ約480px、横いっぱい、間に白い細い線）。上のコマ＝不幸になった女、下のコマ＝幸せになった女
@@ -16,7 +16,7 @@ X向けの比較シリーズ、全20枚。どちらもお金持ちと結婚し�
 ・フォントは日本語のゴシック体（Noto Sans JP など）。指定にない文字、ロゴ、ブランド名、透かしは入れない。見出し・説明文・金額は1文字も変えない
 
 【登場人物（全ページで同じ顔）】
-・やまつるの顔の参考画像（顔立ち・体型だけを使う。服と背景は使わない）：https://umitsuru.github.io/buzz_report/hikaku15/studio/characters/yamatsuru/ref_front.jpg 、https://umitsuru.github.io/buzz_report/hikaku15/studio/characters/yamatsuru/ref_studio.jpg 、https://umitsuru.github.io/buzz_report/hikaku15/studio/characters/yamatsuru/sheet_angles.jpg 、https://umitsuru.github.io/buzz_report/hikaku15/studio/characters/yamatsuru/sheet_fullbody.jpg
+・やまつるの顔の参考画像（顔立ち・体型だけを使う。服と背景は使わない）：https://buzz-report.pages.dev/hikaku15/studio/characters/yamatsuru/ref_front.jpg 、https://buzz-report.pages.dev/hikaku15/studio/characters/yamatsuru/ref_studio.jpg 、https://buzz-report.pages.dev/hikaku15/studio/characters/yamatsuru/sheet_angles.jpg 、https://buzz-report.pages.dev/hikaku15/studio/characters/yamatsuru/sheet_fullbody.jpg
 ・不幸になった女と幸せになった女は、2人とも同じ顔の女性「やまつる」として描く（同じ人が別の人生を選んだ2つの道、というイメージ）。顔：卵形のやわらかい輪郭、大きめの茶色い目で目じりが少し下がったやさしい目、細いまっすぐなまゆ、小さめの口、色白。身長160cmくらい、ふつうの体型。28歳でスタート、20枚目で48歳。年齢とともに自然に年を重ねるが、同じ顔とわかるように
 ・髪はどちらもこげ茶色。場面に合わせて髪型は変えてよい（結婚式はまとめ髪など）
 ・服は参考画像のものは使わず、各ページの場面に合わせる

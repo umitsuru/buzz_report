@@ -1,7 +1,7 @@
 {
   "plan_no": 97,
   "folder": "097",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/097/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/097/",
   "project": "日本のやりまんとアメリカのやりまん",
   "created": "2026-12-02",
   "made_by": "Claude",
@@ -25,7 +25,7 @@
   "style": {
     "gafu_id": "No.149",
     "name": "あたたかい手描き風カラー（参考投稿No.149）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/097/ref/149_01.jpg"
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/097/ref/149_01.jpg"
   },
   "wording_fallback": {
     "やりまん": "画像の中には出さない（タイトル・投稿文だけ）。ボットに伝えるときは「恋多き女性」と言う",

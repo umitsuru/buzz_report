@@ -1,7 +1,7 @@
 {
   "plan_no": 51,
   "folder": "051",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/051/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/051/",
   "project": "コンドーム工場のバイトの日常。",
   "created": "2026-11-28",
   "made_by": "Claude",
@@ -34,12 +34,12 @@
     "gafu_id": "No.48",
     "ref_post_no": 48,
     "name": "ざらっとした劇画風コメディ（参考投稿No.48と同じ）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/006/images/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/006/images/01.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/006/images/01.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/006/images/04.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/006/images/10.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/006/ref/01.jpg"
+      "https://buzz-report.pages.dev/hikaku15/plans/006/images/01.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/006/images/04.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/006/images/10.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/006/ref/01.jpg"
     ],
     "defined_in": "common.md"
   },

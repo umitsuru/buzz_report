@@ -1,7 +1,7 @@
 {
  "plan_no": 9,
  "folder": "009",
- "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/009/",
+ "base_url": "https://buzz-report.pages.dev/hikaku15/plans/009/",
  "project": "送迎ドライバーから見た「平成のデリヘル嬢と令和のデリヘル嬢」10の違い",
  "created": "2026-11-21",
  "updated": "2026-11-22",
@@ -29,10 +29,10 @@
   "gafu_id": "No.65",
   "ref_post_no": 65,
   "name": "暗いネオン街・送迎車内・映画的な陰影と粒子を持つ写実寄り青年漫画（参考No.65）",
-  "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261122_2124274238635102644/img/01.jpg",
+  "reference_image": "https://buzz-report.pages.dev/hikaku15/posts/20261122_2124274238635102644/img/01.jpg",
   "reference_images": [
-   "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261122_2124274238635102644/img/02.jpg",
-   "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261122_2124274238635102644/img/05.jpg"
+   "https://buzz-report.pages.dev/hikaku15/posts/20261122_2124274238635102644/img/02.jpg",
+   "https://buzz-report.pages.dev/hikaku15/posts/20261122_2124274238635102644/img/05.jpg"
   ],
   "reference_role": "画風の参考。既存投稿の具体的な登場人物・セリフ・場面はコピーしない。",
   "defined_in": "common.md",

@@ -1,7 +1,7 @@
 {
   "plan_no": 60,
   "folder": "060",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/060/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/060/",
   "project": "お互い初めての恋人あるある",
   "created": "2026-11-28",
   "made_by": "Claude",
@@ -24,10 +24,10 @@
   "style": {
     "gafu_id": "No.114",
     "name": "ゆるい手描きのあるある（参考投稿No.114に近い雰囲気）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/refkeep/20261128_2126624894330786137/img/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/refkeep/20261128_2126624894330786137/img/01.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/refkeep/20261128_2126624894330786137/img/01.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/refkeep/20261128_2126624894330786137/img/05.jpg"
+      "https://buzz-report.pages.dev/hikaku15/refkeep/20261128_2126624894330786137/img/01.jpg",
+      "https://buzz-report.pages.dev/hikaku15/refkeep/20261128_2126624894330786137/img/05.jpg"
     ],
     "defined_in": "common.md"
   },

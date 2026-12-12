@@ -1,7 +1,7 @@
 {
   "plan_no": 30,
   "folder": "030",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/030/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/030/",
   "project": "離婚したい瞬間あるある",
   "created": "2026-11-23",
   "made_by": "Claude",
@@ -19,7 +19,7 @@
   "style": {
     "gafu_id": "No.90",
     "name": "ゆるい手描き線画のマンガ（参考投稿No.90に近い雰囲気）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261124_2125140010181787659/img/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/posts/20261124_2125140010181787659/img/01.jpg",
     "defined_in": "common.md"
   },
   "pages": [

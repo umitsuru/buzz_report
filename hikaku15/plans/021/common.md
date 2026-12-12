@@ -11,7 +11,7 @@
 ・下ネタは言葉（賢者タイム、吸う、骨抜き）だけで出す。性的な行為、裸、下着、胸やお尻を強調した構図は描かない
 
 【参考】参考投稿No.69「メデューサとゴーレム」の、画風と話の運び方だけを参考にする。元の人物・セリフ・構図はコピーしない
-参考画像：https://umitsuru.github.io/buzz_report/hikaku15/plans/021/ref/01.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/021/ref/04.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/021/ref/13.jpg
+参考画像：https://buzz-report.pages.dev/hikaku15/plans/021/ref/01.jpg、https://buzz-report.pages.dev/hikaku15/plans/021/ref/04.jpg、https://buzz-report.pages.dev/hikaku15/plans/021/ref/13.jpg
 
 【画風（参考投稿No.69のタッチ）】
 ・白黒の日本の漫画原稿（グレースケール）。少年・青年漫画のすっきりしたデジタル作画

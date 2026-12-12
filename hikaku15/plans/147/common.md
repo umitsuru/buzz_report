@@ -7,7 +7,7 @@
 - 架空の創作です。登場人物はすべて架空の成人（小学生の男の子とその母親は脇役で、健全に描く）。実在の人物・鉄道会社とは関係ない。列車名・号車番号・ロゴ・駅の看板・切符の読める文字は描かない（セリフの中の「静岡」「名古屋」は吹き出しの文字として入れる）。性的な描写や露出はしない
 
 ## 画風：ゆるい手描き線画のマンガ（参考投稿No.112と同じ）
-参考画像：https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/02.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/11.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/13.jpg
+参考画像：https://buzz-report.pages.dev/hikaku15/plans/030/images/02.jpg、https://buzz-report.pages.dev/hikaku15/plans/030/images/11.jpg、https://buzz-report.pages.dev/hikaku15/plans/030/images/13.jpg
 ・SNSのエッセイ漫画のような、ゆるくてシンプルな手描きのイラスト。白い背景
 ・輪郭線：黒い、太さがほぼ均一のなめらかなペンの線。少しだけ手描きのゆらぎ
 ・顔：とてもシンプル。目は小さな点か、白目に小さな黒目、眉は短い線、口は小さな線。鼻はほとんど描かない。ほっぺに薄いオレンジのななめ線（焦り）

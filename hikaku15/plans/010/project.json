@@ -1,7 +1,7 @@
 {
   "plan_no": 10,
   "folder": "010",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/010/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/010/",
   "project": "夫がコンドーム1年分に当選した",
   "created": "2026-11-22",
   "format": "B",
@@ -33,11 +33,11 @@
     "gafu_id": "No.59",
     "ref_post_no": 59,
     "name": "写実寄りの美麗アニメ（参考投稿No.59のタッチ）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/010/ref/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/010/ref/01.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/010/ref/01.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/010/ref/05.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/010/ref/13.jpg"
+      "https://buzz-report.pages.dev/hikaku15/plans/010/ref/01.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/010/ref/05.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/010/ref/13.jpg"
     ],
     "defined_in": "common.md"
   },

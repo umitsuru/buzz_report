@@ -1,7 +1,7 @@
 {
   "plan_no": 37,
   "folder": "037",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/037/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/037/",
   "project": "職場に保育園から電話。娘のお迎えで、夫から「俺の方が稼いでる」とLINEが来た",
   "created": "2026-11-24",
   "made_by": "Claude",
@@ -26,10 +26,10 @@
     "gafu_id": "No.60",
     "ref_post_no": 60,
     "name": "本物のLINEに近いトーク画面（形式は参考投稿No.60）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/037/ref/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/037/ref/01.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/037/ref/01.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/037/ref/10.jpg"
+      "https://buzz-report.pages.dev/hikaku15/plans/037/ref/01.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/037/ref/10.jpg"
     ],
     "defined_in": "common.md"
   },

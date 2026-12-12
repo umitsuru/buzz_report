@@ -1,7 +1,7 @@
 {
   "plan_no": 2,
   "folder": "002",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/002/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/002/",
   "project": "結婚式でバレる。「三流の親族」と「一流の親族」",
   "created": "2026-11-21",
   "made_by": "Claude",
@@ -28,13 +28,13 @@
     "gafu_id": "No.57",
     "ref_post_no": 57,
     "name": "スシロー版と同じ淡い水彩イラスト風（参考投稿No.57）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/002/ref/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/002/ref/01.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/002/ref/01.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/002/ref/02.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/002/ref/03.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/002/ref/04.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/002/ref/05.jpg"
+      "https://buzz-report.pages.dev/hikaku15/plans/002/ref/01.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/002/ref/02.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/002/ref/03.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/002/ref/04.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/002/ref/05.jpg"
     ],
     "defined_in": "common.md"
   },

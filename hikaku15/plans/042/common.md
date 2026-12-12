@@ -10,7 +10,7 @@
 ・下品さは文字だけで出す。写真やスタンプに性的な絵は入れない
 
 【参考】参考投稿No.60（浮気男と彼女のLINEのやりとり）の「トーク画面を横長に切り抜いて連作にする」形式だけを参考にする。参考画像の黄色い背景や吹き出しの色、背景のキャラクターはまねしない（色とデザインは下の指定どおり、本物のLINEに合わせる）。元の会話もコピーしない
-参考画像：https://umitsuru.github.io/buzz_report/hikaku15/plans/042/ref/01.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/042/ref/10.jpg
+参考画像：https://buzz-report.pages.dev/hikaku15/plans/042/ref/01.jpg、https://buzz-report.pages.dev/hikaku15/plans/042/ref/10.jpg
 
 【画像の仕様（15枚共通）：本物のLINEのトーク画面にできるだけ近づける】
 ・横長3:2の画像。1回の生成で1ページだけ作る（15枚を1枚にまとめない）

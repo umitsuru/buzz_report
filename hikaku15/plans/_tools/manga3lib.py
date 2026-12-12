@@ -1,6 +1,6 @@
 import json,os,re,sys
 B='/home/claude/buzz_report/hikaku15/plans/'
-BASE='https://umitsuru.github.io/buzz_report/hikaku15/plans/'
+BASE='https://buzz-report.pages.dev/hikaku15/plans/'
 TAIL='''
 画像はまだ作らないでください。
 

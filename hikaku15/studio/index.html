@@ -101,7 +101,7 @@
 
 <script>
 {
-const REPO='umitsuru/buzz_report', SITE='https://umitsuru.github.io/buzz_report/hikaku15/';
+const REPO='umitsuru/buzz_report', SITE='https://buzz-report.pages.dev/hikaku15/';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt=v=>{v=Number(v);if(!isFinite(v))return'—';return v>=10000?(Math.round(v/1000)/10).toLocaleString('ja-JP')+'万':v.toLocaleString('ja-JP')};

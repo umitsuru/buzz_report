@@ -7,7 +7,7 @@
 
 【元のコマ（いちばん大事）】
 各カットの元は、元の漫画から切り出したコマの画像 panels/CC.png（横長 約2.5:1）。
-https://umitsuru.github.io/buzz_report/hikaku15/anime/051/panels/01.png 〜 30.png
+https://buzz-report.pages.dev/hikaku15/anime/051/panels/01.png 〜 30.png
 
 【やること（全カット共通）】
 1. 元のコマ画像をそのまま土台にする。人物の顔・表情・ポーズ・服・線・色・背景・構図は変えない（描き直さない、きれいにしすぎない）

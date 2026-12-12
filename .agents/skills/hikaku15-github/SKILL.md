@@ -31,7 +31,7 @@ description: >
 7. **画像は別管理**：ユーザーが生成を明示しない限り画像を作らない。古い `images/NN.jpg` は無断削除・上書きしない。新プロンプトと絵柄が食い違う場合はその事実を報告する。旧画像を隠す必要がある場合は `index.json` の対象プランへ `images_stale: true` を入れる（`plans/index.html` は旧画像を非表示にする）。**再生成が完了したら `images_stale` を外す／falseにして表示を再開する**。
 8. **確認**：対象の `common.md`、ページファイル、`project.json`、`index.json` を読み直し、最新の条件が含まれるかチェック。必要に応じてGitHub Pagesの公開ワークフローを確認し、`in_progress` と `success` を区別する。
 9. **報告**：更新に成功した場合だけコミット結果と以下のURLを提示。
-   - 一覧：`https://umitsuru.github.io/buzz_report/hikaku15/plans/#plan-X`
+   - 一覧：`https://buzz-report.pages.dev/hikaku15/plans/#plan-X`
    - GitHub：`https://github.com/umitsuru/buzz_report/tree/main/hikaku15/plans/XXX`
 
 ## 特記事項

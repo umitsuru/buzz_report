@@ -7,7 +7,7 @@
 - 架空の創作です。登場人物はすべて架空の成人。性的な描写や露出はしない
 
 ## 画風：ゆるい手描き線画のマンガ（投稿案No.30「離婚したい瞬間あるある」と同じ）
-参考画像：https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/01.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/05.jpg、https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/12.jpg
+参考画像：https://buzz-report.pages.dev/hikaku15/plans/030/images/01.jpg、https://buzz-report.pages.dev/hikaku15/plans/030/images/05.jpg、https://buzz-report.pages.dev/hikaku15/plans/030/images/12.jpg
 ・SNSのエッセイ漫画のような、ゆるくてシンプルな手描きのイラスト。白い背景
 ・輪郭線：黒い、太さがほぼ均一のなめらかなペンの線。少しだけ手描きのゆらぎ
 ・顔：とてもシンプル。目は小さな点か、白目に小さな黒目、眉は短い線、口は小さな線。鼻はほとんど描かない。ほっぺに薄いオレンジのななめ線

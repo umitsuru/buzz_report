@@ -1,7 +1,7 @@
 {
   "plan_no": 12,
   "folder": "012",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/012/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/012/",
   "project": "結婚相談所でヤバい会員20選",
   "created": "2026-11-22",
   "made_by": "Claude",
@@ -29,10 +29,10 @@
     "gafu_id": "No.64",
     "ref_post_no": 64,
     "name": "すっきりした漫画イラスト＋極太の縦書き（参考投稿No.64のタッチ）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/012/ref/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/012/ref/01.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/012/ref/01.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/012/ref/08.jpg"
+      "https://buzz-report.pages.dev/hikaku15/plans/012/ref/01.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/012/ref/08.jpg"
     ],
     "defined_in": "common.md"
   },

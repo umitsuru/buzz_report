@@ -1,7 +1,7 @@
 {
   "plan_no": 54,
   "folder": "054",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/054/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/054/",
   "project": "フードコートで笑いを堪えきれなかった話",
   "created": "2026-11-28",
   "made_by": "Claude",
@@ -24,11 +24,11 @@
   "style": {
     "gafu_id": "No.90",
     "name": "ゆるい手描き線画のマンガ（参考投稿No.90に近い雰囲気）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261124_2125140010181787659/img/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/posts/20261124_2125140010181787659/img/01.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261124_2125140010181787659/img/01.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261124_2125140010181787659/img/02.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261124_2125140010181787659/img/08.jpg"
+      "https://buzz-report.pages.dev/hikaku15/posts/20261124_2125140010181787659/img/01.jpg",
+      "https://buzz-report.pages.dev/hikaku15/posts/20261124_2125140010181787659/img/02.jpg",
+      "https://buzz-report.pages.dev/hikaku15/posts/20261124_2125140010181787659/img/08.jpg"
     ],
     "defined_in": "common.md"
   },

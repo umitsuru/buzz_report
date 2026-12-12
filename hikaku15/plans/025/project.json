@@ -1,7 +1,7 @@
 {
   "plan_no": 25,
   "folder": "025",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/025/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/025/",
   "project": "子どものいない夫婦と、子どもを3人産んだ夫婦",
   "created": "2026-11-23",
   "made_by": "Claude",
@@ -18,7 +18,7 @@
   "style": {
     "gafu_id": "No.80",
     "name": "やわらかいアニメ調イラスト（参考投稿No.80に近い雰囲気）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/refkeep/20261123_2124247730747002968/img/02.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/refkeep/20261123_2124247730747002968/img/02.jpg",
     "defined_in": "common.md"
   },
   "pages": [

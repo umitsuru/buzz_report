@@ -1,7 +1,7 @@
 {
   "plan_no": 123,
   "folder": "123",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/123/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/123/",
   "project": "入社3か月目の新人が「辞めたいです」。部長の返事が、予想外だった",
   "created": "2026-12-05",
   "made_by": "Claude",
@@ -20,7 +20,7 @@
   "style": {
     "gafu_id": "No.112",
     "name": "ゆるい手描き線画のマンガ（No.101・No.72と同じ）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/101/images/02.jpg"
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/101/images/02.jpg"
   },
   "pages": [
     {

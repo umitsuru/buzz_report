@@ -1,7 +1,7 @@
 {
   "plan_no": 72,
   "folder": "072",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/072/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/072/",
   "project": "毎回ゴムつけさせてたのに、妊娠した",
   "created": "2026-11-29",
   "made_by": "Claude",
@@ -26,11 +26,11 @@
   "style": {
     "gafu_id": "No.112",
     "name": "ゆるい手描き線画のマンガ（No.64と同じ）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/064/images/02.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/064/images/02.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/064/images/02.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/02.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/030/images/11.jpg"
+      "https://buzz-report.pages.dev/hikaku15/plans/064/images/02.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/030/images/02.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/030/images/11.jpg"
     ],
     "defined_in": "common.md"
   },

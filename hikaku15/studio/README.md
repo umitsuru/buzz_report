@@ -1,6 +1,6 @@
 # 画風カタログ（studio）
 
-**公開ページ**：https://umitsuru.github.io/buzz_report/hikaku15/studio/
+**公開ページ**：https://buzz-report.pages.dev/hikaku15/studio/
 
 ## ページの中身
 1. **集めた投稿の画風**：Grokbotが収集したX投稿を参考番号（No.）とともに表示。参考投稿の具体的な人物・セリフ・構図を複製せず、一般的な画風の参考にする。

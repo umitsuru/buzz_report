@@ -1,7 +1,7 @@
 {
   "plan_no": 39,
   "folder": "039",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/039/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/039/",
   "project": "初めて泊まった翌朝、彼から「背中の値札」のLINEが来た",
   "created": "2026-11-25",
   "made_by": "Claude",
@@ -26,10 +26,10 @@
     "gafu_id": "No.60",
     "ref_post_no": 60,
     "name": "本物のLINEに近いトーク画面（形式は参考投稿No.60）",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/plans/039/ref/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/039/ref/01.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/039/ref/01.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/plans/039/ref/10.jpg"
+      "https://buzz-report.pages.dev/hikaku15/plans/039/ref/01.jpg",
+      "https://buzz-report.pages.dev/hikaku15/plans/039/ref/10.jpg"
     ],
     "defined_in": "common.md"
   },

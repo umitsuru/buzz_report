@@ -1,7 +1,7 @@
 {
   "plan_no": 109,
   "folder": "109",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/109/",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/109/",
   "project": "お金持ちと結婚して専業主婦になった女の末路（やまつる版）",
   "created": "2026-12-05",
   "made_by": "Claude",
@@ -24,10 +24,10 @@
   "style": {
     "gafu_id": "No.113",
     "name": "実写＋参考投稿No.113のレイアウト",
-    "reference_image": "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261128_2126502764884750747/img/01.jpg",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/posts/20261128_2126502764884750747/img/01.jpg",
     "reference_images": [
-      "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261128_2126502764884750747/img/01.jpg",
-      "https://umitsuru.github.io/buzz_report/hikaku15/posts/20261128_2126502764884750747/img/20.jpg"
+      "https://buzz-report.pages.dev/hikaku15/posts/20261128_2126502764884750747/img/01.jpg",
+      "https://buzz-report.pages.dev/hikaku15/posts/20261128_2126502764884750747/img/20.jpg"
     ],
     "defined_in": "common.md"
   },
