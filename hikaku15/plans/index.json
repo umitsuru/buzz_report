@@ -4496,5 +4496,21 @@
     "maker": "gemini",
     "acc": "やまつる",
     "similar": []
+  },
+  {
+    "no": 169,
+    "folder": "169",
+    "title": "職業別・女の脳内の偏見",
+    "created": "2026-12-12",
+    "gafu_id": "ref-347",
+    "style_name": "おしゃれなセミリアルの女性イラスト（白背景）",
+    "pages": 20,
+    "aspect_ratio": "4:5",
+    "format": "henken",
+    "format_name": "縦長4:5・見出し＋女性イラスト1人＋3行の文・20枚",
+    "status": "指示文完成・画像はチャッピーに依頼中",
+    "maker": "chatgpt",
+    "acc": "どちらでも",
+    "similar": []
   }
 ]
