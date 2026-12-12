@@ -4281,5 +4281,26 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "写真は普通のChatGPT、文字はClaudeがプログラムで重ねる"
+  },
+  {
+    "no": 162,
+    "folder": "162",
+    "title": "乗ってる車に対する本音",
+    "created": "2026-12-12",
+    "gafu_id": "photo",
+    "style_name": "実写ふうの写真＋白い背景の文字",
+    "pages": 20,
+    "aspect_ratio": "4:5",
+    "format": "honne",
+    "format_name": "縦長4:5・実写ふうの写真2枚（本人が思ってる自分／周りから見たあなた）・20枚",
+    "status": "写真を作成中（普通のChatGPT）",
+    "maker": "claude",
+    "similar": [
+      157,
+      161
+    ],
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_gen_note": "写真は普通のChatGPT、文字はClaudeがプログラムで重ねる"
   }
 ]
