@@ -1654,7 +1654,7 @@
     "aspect_ratio": "1:1",
     "format": "G",
     "format_name": "正方形1:1・実写1枚＋左上のタグ＋下のセリフ・20枚",
-    "status": "全20枚作成済み（チャッピー）",
+    "status": "ボツ",
     "maker": "claude",
     "acc": "やまつる",
     "img_gen": "chappy",
@@ -1662,7 +1662,9 @@
     "img_gen_note": "一覧の状態：チャッピー",
     "similar": [
       167
-    ]
+    ],
+    "botsu": true,
+    "botsu_at": "2026-12-12"
   },
   {
     "no": 58,
@@ -3443,11 +3445,13 @@
     "aspect_ratio": "3:4",
     "format": "wordless_story",
     "format_name": "縦長3:4・文字なし19枚＋名言の文字スライド1枚",
-    "status": "全20枚作成済み（13枚目はもとの文字スライド・14/16/18/19/20は文章だけで作り直し・チェック済み）",
+    "status": "ボツ",
     "maker": "claude",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：普通のChatGPTで作る。チャッピーは保存だけ。"
+    "img_gen_note": "project.json：普通のChatGPTで作る。チャッピーは保存だけ。",
+    "botsu": true,
+    "botsu_at": "2026-12-12"
   },
   {
     "no": 129,
@@ -3780,7 +3784,7 @@
     "aspect_ratio": "3:4",
     "format": "story_age",
     "format_name": "縦長3:4・つやっぽい大人向け青年漫画（No.107の画風）・年齢ラベル＋下の帯（2行）・20枚",
-    "status": "全20枚作成済み（1〜3枚目をChatGPTで作り直し・チェック済み）",
+    "status": "ボツ",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
@@ -3790,7 +3794,9 @@
     ],
     "img_gen": "part",
     "img_gen_src": "記録",
-    "img_gen_note": "一覧の状態：1〜3枚目をChatGPTで作り直し、ほかはチャッピー"
+    "img_gen_note": "一覧の状態：1〜3枚目をChatGPTで作り直し、ほかはチャッピー",
+    "botsu": true,
+    "botsu_at": "2026-12-12"
   },
   {
     "no": 137,
@@ -4004,7 +4010,7 @@
     "aspect_ratio": "3:4",
     "format": "A",
     "format_name": "縦長3:4・1ページ3コマ（No.51・No.76と同じ形）",
-    "status": "全10枚作成済み（バイトの日常・あるある版・チャッピー・チェック済み）。前の20枚版は images/old_v1",
+    "status": "ボツ",
     "maker": "claude",
     "similar": [
       76,
@@ -4013,7 +4019,9 @@
     ],
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "チャッピーで作成"
+    "img_gen_note": "チャッピーで作成",
+    "botsu": true,
+    "botsu_at": "2026-12-12"
   },
   {
     "no": 150,
@@ -4026,14 +4034,16 @@
     "aspect_ratio": "2:3",
     "format": "memory_compare",
     "format_name": "縦長2:3・上下2コマのカラーイラスト（No.245の画風・2人の記憶の比較）・20枚",
-    "status": "全20枚作成済み（12/10 No.245ふうのカラーイラスト・新デザインに作り直し・チャッピー版・チェック済み）。写真版は images/old_v2",
+    "status": "ボツ",
     "maker": "claude",
     "similar": [
       66
     ],
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "チャッピーで作成（12/10 カラーイラスト版）"
+    "img_gen_note": "チャッピーで作成（12/10 カラーイラスト版）",
+    "botsu": true,
+    "botsu_at": "2026-12-12"
   },
   {
     "no": 151,
@@ -4046,14 +4056,16 @@
     "aspect_ratio": "2:3",
     "format": "memory_compare",
     "format_name": "縦長2:3・上下2枚の実写ふうの写真（2人の記憶の比較）・20枚",
-    "status": "全20枚作成済み（チェック済み）。12/10 左上の札を削除（元の写真で重ね直し、前の版は images/old_v1）",
+    "status": "ボツ",
     "maker": "claude",
     "similar": [
       66
     ],
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "チャッピーで作成"
+    "img_gen_note": "チャッピーで作成",
+    "botsu": true,
+    "botsu_at": "2026-12-12"
   },
   {
     "no": 152,
@@ -4066,14 +4078,16 @@
     "aspect_ratio": "2:3",
     "format": "memory_compare",
     "format_name": "縦長2:3・上下2枚の実写ふうの写真（2人の記憶の比較）・20枚",
-    "status": "全20枚作成済み（チェック済み）。12/10 左上の札を削除（元の写真で重ね直し、前の版は images/old_v1）",
+    "status": "ボツ",
     "maker": "claude",
     "similar": [
       66
     ],
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "チャッピーで作成"
+    "img_gen_note": "チャッピーで作成",
+    "botsu": true,
+    "botsu_at": "2026-12-12"
   },
   {
     "no": 153,
@@ -4298,7 +4312,7 @@
     "aspect_ratio": "4:5",
     "format": "honne",
     "format_name": "縦長4:5・実写ふうの写真2枚（本人が思ってる自分／周りから見たあなた）・20枚",
-    "status": "全20枚作成済み（写真は普通のChatGPT、文字はClaude・チェック済み）",
+    "status": "ボツ",
     "maker": "claude",
     "similar": [
       157
@@ -4306,7 +4320,9 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "写真は普通のChatGPT、文字はClaudeがプログラムで重ねる",
-    "cover": "161/images/01.jpg"
+    "cover": "161/images/01.jpg",
+    "botsu": true,
+    "botsu_at": "2026-12-12"
   },
   {
     "no": 162,
