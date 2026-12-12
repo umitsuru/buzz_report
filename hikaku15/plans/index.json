@@ -4659,7 +4659,7 @@
     "aspect_ratio": "1:1",
     "format": "aruaru",
     "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-    "status": "指示文完成・画像は普通のChatGPTで作成中",
+    "status": "全20枚作成済み（普通のChatGPT版・テロップ入り・チェック済み）。16枚目は妻の髪色がほかのページとちがう",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
@@ -4670,6 +4670,10 @@
       107,
       173,
       174
-    ]
+    ],
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_gen_note": "絵は普通のChatGPT、下の帯の文字はClaudeがプログラムで追加",
+    "cover": "175/images/01.jpg"
   }
 ]
