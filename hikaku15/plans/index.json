@@ -4177,14 +4177,21 @@
     "format": "henken",
     "format_name": "縦長4:5・実写ふうの写真＋見出し＋3行の偏見・20枚",
     "status": "全20枚作成済み（写真は普通のChatGPT、文字はClaude・チェック済み）。12/12 8・10・15枚目の文を差し替え、17枚目をRADWIMPS好きに変更（前の版は images/old_v3）",
-    "acc": "どちらでも",
+    "acc": "やまつる",
     "maker": "claude",
     "similar": [
       148
     ],
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "写真は普通のChatGPT、文字はClaudeがプログラムで重ねる"
+    "img_gen_note": "写真は普通のChatGPT、文字はClaudeがプログラムで重ねる",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-12T09:59:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxjpis8t0gwjno07twnlmyvc",
+      "text": "好きなアーティストに対する偏見"
+    }
   },
   {
     "no": 158,
