@@ -4542,13 +4542,17 @@
     "aspect_ratio": "4:5",
     "format": "matome",
     "format_name": "縦長4:5・黒い帯＋デフォルメ人物＋大小の文字びっしり・9枚",
-    "status": "指示文完成・画像はチャッピーに依頼中",
+    "status": "全9枚作成済み（チャッピー）・チェック済み",
     "maker": "gemini",
     "acc": "どちらでも",
     "similar": [
       171,
       172
-    ]
+    ],
+    "img_gen": "chappy",
+    "img_gen_src": "記録",
+    "img_gen_note": "チャッピーがイラストを描き、文字はプログラムで組んだ",
+    "cover": "170/images/01.jpg"
   },
   {
     "no": 171,
@@ -4561,13 +4565,17 @@
     "aspect_ratio": "4:5",
     "format": "matome",
     "format_name": "縦長4:5・黒い帯＋デフォルメ人物＋大小の文字びっしり・9枚",
-    "status": "指示文完成・画像はチャッピーに依頼中",
+    "status": "全9枚作成済み（チャッピー）・チェック済み",
     "maker": "claude",
     "acc": "どちらでも",
     "similar": [
       170,
       172
-    ]
+    ],
+    "img_gen": "chappy",
+    "img_gen_src": "記録",
+    "img_gen_note": "チャッピーがイラストを描き、文字はプログラムで組んだ",
+    "cover": "171/images/01.jpg"
   },
   {
     "no": 172,
@@ -4580,13 +4588,17 @@
     "aspect_ratio": "4:5",
     "format": "matome",
     "format_name": "縦長4:5・黒い帯＋デフォルメ人物＋大小の文字びっしり・9枚",
-    "status": "指示文完成・画像はチャッピーに依頼中",
+    "status": "全9枚作成済み（チャッピー）・チェック済み",
     "maker": "chatgpt",
     "acc": "どちらでも",
     "similar": [
       170,
       171
-    ]
+    ],
+    "img_gen": "chappy",
+    "img_gen_src": "記録",
+    "img_gen_note": "チャッピーがイラストを描き、文字はプログラムで組んだ",
+    "cover": "172/images/01.jpg"
   },
   {
     "no": 174,
