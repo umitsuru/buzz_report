@@ -4380,7 +4380,7 @@
     "aspect_ratio": "1:1",
     "format": "aruaru",
     "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-    "status": "指示文のみ（画像はまだ）",
+    "status": "画像を作成中（普通のChatGPT。テロップはClaude）",
     "maker": "gemini",
     "acc": "うみつる",
     "similar": [

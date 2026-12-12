@@ -10,7 +10,7 @@
   "image_count": 20,
   "aspect_ratio": "1:1",
   "initial_mode": "wait_for_explicit_generate_command",
-  "generator": "チャッピー",
+  "generator": "普通のChatGPT（絵）＋Claude（下のテロップ）",
   "bot_instruction": "common.md を読み（生成しない）、ref で画風とうみつるの顔を確認し、01.md〜20.md を1枚ずつ正方形1:1で生成して images/raw/NN.jpg に保存する（下のテロップはClaudeが付ける）。全20枚。",
   "fiction_notice": "架空の創作。登場人物はすべて架空の成人。実在の美容室・人物とは無関係。性的な描写・露出なし。",
   "reference_posts": [
@@ -44,25 +44,125 @@
     "美容師の口の堅さで、この街の夫婦は今日も平和。"
   ],
   "pages": [
-    { "page": 1, "label": "1/20", "title": "女優の写真", "file": "01.md" },
-    { "page": 2, "label": "2/20", "title": "シャンプー台の寝言", "file": "02.md" },
-    { "page": 3, "label": "3/20", "title": "毎回ちがう「彼女」", "file": "03.md" },
-    { "page": 4, "label": "4/20", "title": "「おまかせ」の罠", "file": "04.md" },
-    { "page": 5, "label": "5/20", "title": "平日のフルコース", "file": "05.md" },
-    { "page": 6, "label": "6/20", "title": "市販のカラー剤", "file": "06.md" },
-    { "page": 7, "label": "7/20", "title": "店長の「居残り練習」", "file": "07.md" },
-    { "page": 8, "label": "8/20", "title": "お会計のカード", "file": "08.md" },
-    { "page": 9, "label": "9/20", "title": "白髪の本数", "file": "09.md" },
-    { "page": 10, "label": "10/20", "title": "かゆいところ", "file": "10.md" },
-    { "page": 11, "label": "11/20", "title": "人気美容師の裏の顔", "file": "11.md" },
-    { "page": 12, "label": "12/20", "title": "隣の席のふたり", "file": "12.md" },
-    { "page": 13, "label": "13/20", "title": "はずした結婚指輪", "file": "13.md" },
-    { "page": 14, "label": "14/20", "title": "社長の奥様", "file": "14.md" },
-    { "page": 15, "label": "15/20", "title": "おすすめシャンプー", "file": "15.md" },
-    { "page": 16, "label": "16/20", "title": "休日の誘い", "file": "16.md" },
-    { "page": 17, "label": "17/20", "title": "カリスマ店長の退勤", "file": "17.md" },
-    { "page": 18, "label": "18/20", "title": "閉店後の特別予約", "file": "18.md" },
-    { "page": 19, "label": "19/20", "title": "店長の奥様の抜き打ち", "file": "19.md" },
-    { "page": 20, "label": "20/20", "title": "スタイリストにいちばん大事なもの", "file": "20.md" }
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "女優の写真",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "シャンプー台の寝言",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "毎回ちがう「彼女」",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "「おまかせ」の罠",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "平日のフルコース",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "市販のカラー剤",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "店長の「居残り練習」",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "お会計のカード",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "白髪の本数",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "かゆいところ",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "人気美容師の裏の顔",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "隣の席のふたり",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "はずした結婚指輪",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "社長の奥様",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "おすすめシャンプー",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "休日の誘い",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "カリスマ店長の退勤",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "閉店後の特別予約",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "店長の奥様の抜き打ち",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "スタイリストにいちばん大事なもの",
+      "file": "20.md"
+    }
   ]
 }
