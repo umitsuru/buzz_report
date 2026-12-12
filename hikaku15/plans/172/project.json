@@ -11,7 +11,7 @@
   "aspect_ratio": "4:5",
   "initial_mode": "wait_for_explicit_generate_command",
   "generator": "チャッピー",
-  "bot_instruction": "common.md を読み（生成しない）、ref/339_*.jpg でレイアウトを確認し、01.md〜09.md を1枚ずつ縦長4:5で作って images/01.jpg〜09.jpg に保存する。全9枚。文字は1文字も変えずにすべて入れる（プログラムで重ねてよい）。",
+  "bot_instruction": "common.md のデザイン（オリジナル）を読み、01.md〜09.md を1枚ずつ縦長4:5で作って images/ に保存する。人物イラストだけ画像生成し、文字・札・図形はプログラムで重ねる。文字は1文字も変えずにすべて入れる。",
   "fiction_notice": "架空の創作。登場人物はすべて架空の成人。実在の人物・団体とは無関係。性的な描写・露出なし。",
   "reference_posts": [
     {
@@ -20,11 +20,11 @@
     }
   ],
   "style": {
-    "gafu_id": "ref-339",
-    "name": "文字びっしりの特徴まとめ（デフォルメ人物）",
-    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/172/ref/339_01.jpg"
+    "gafu_id": "original",
+    "name": "「恋のクセ標本箱」風。浅い仕分けトレーに、人物・特徴・観察メモを収めた、カラフル",
+    "reference_image": null
   },
-  "memo": "ネタは ChatGPT が作成（3つのAIで同じお題を出し合った案の1つ。2026/12/12）",
+  "memo": "ネタは ChatGPT が作成（3つのAIで同じお題を出し合った案の1つ。2026/12/12） ／ 12/12夜：参考投稿に似すぎないよう、デザインをネタを作ったAIの案に変更（前の画像は images/old_v1）",
   "post_text_ideas": [
     "二人きりでバレる、女の特徴まとめ"
   ],
