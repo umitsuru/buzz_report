@@ -10,13 +10,13 @@
   },
   "posted_at": "2026-12-10T18:00:01+09:00",
   "metrics": {
-    "views": 4959799,
+    "views": 5021704,
     "likes": 6419,
     "reposts": 292,
     "quotes": 159,
     "replies": 64,
     "bookmarks": 1750,
-    "views_updated_at": "2026-12-11T21:31:02+09:00"
+    "views_updated_at": "2026-12-12T09:32:16+09:00"
   },
   "text": "履いてる靴に対する偏見",
   "thread": [
@@ -113,5 +113,5 @@
     }
   ],
   "note": "画像20枚はすべて元投稿に添付（APIのattachments）。セルフリプの画像は見つからず。top_replies は返信の取得サンプル（最大25件）内のいいね順。APIが返す画像は最大20枚まで。",
-  "views_updated_at": "2026-12-11T21:31:02+09:00"
+  "views_updated_at": "2026-12-12T09:32:16+09:00"
 }

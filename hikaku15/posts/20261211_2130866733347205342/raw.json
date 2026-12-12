@@ -10,13 +10,13 @@
   },
   "posted_at": "2026-12-10T12:26:33+09:00",
   "metrics": {
-    "views": 2861925,
+    "views": 2863796,
     "likes": 5483,
     "reposts": 242,
     "quotes": 72,
     "replies": 78,
     "bookmarks": 952,
-    "views_updated_at": "2026-12-12T08:05:00+09:00"
+    "views_updated_at": "2026-12-12T09:32:16+09:00"
   },
   "text": "担当看護師が全員元カノだった男の末路",
   "thread": [
@@ -113,5 +113,5 @@
     }
   ],
   "note": "画像20枚はすべて元投稿に添付（APIのattachments）。セルフリプの画像は見つからず。top_replies は返信の取得サンプル（最大25件）内のいいね順。APIが返す画像は最大20枚まで。",
-  "views_updated_at": "2026-12-11T21:31:02+09:00"
+  "views_updated_at": "2026-12-12T09:32:16+09:00"
 }
