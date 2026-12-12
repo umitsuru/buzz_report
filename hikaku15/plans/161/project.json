@@ -1,0 +1,189 @@
+{
+ "plan_no": 161,
+ "folder": "161",
+ "base_url": "https://buzz-report.pages.dev/hikaku15/plans/161/",
+ "project": "着てる服に対する本音（女性編）",
+ "created": "2026-12-12",
+ "made_by": "Claude",
+ "format": "honne",
+ "format_name": "縦長4:5・実写ふうの写真2枚（本人が思ってる自分／周りから見たあなた）・20枚",
+ "image_count": 20,
+ "aspect_ratio": "4:5",
+ "initial_mode": "wait_for_explicit_generate_command",
+ "generator": "普通のChatGPT（写真だけ）＋Claude（文字）",
+ "bot_instruction": "普通のChatGPTで、01.md〜20.md の写真（文字なし・正方形の中に上下2枚）を1枚ずつ全20枚作り、images/raw/NN.jpg に保存する。見出しと文はClaudeがプログラムで重ねて images/NN.jpg にする。",
+ "fiction_notice": "架空の創作。写っている人物はすべて架空の成人。実在の店・人物とは無関係。性的な描写・露出なし。",
+ "reference_posts": [
+  {
+   "no": 329,
+   "used_for": "ブランド名＋上下2枚の写真＋2つの文の形"
+  }
+ ],
+ "style": {
+  "gafu_id": "photo",
+  "name": "実写ふうの写真＋白い背景の文字",
+  "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/161/ref/329_01.jpg"
+ },
+ "pages": [
+  {
+   "page": 1,
+   "label": "1/20",
+   "title": "SNIDEL",
+   "file": "01.md",
+   "self": "甘すぎない、大人かわいいが好き。",
+   "others": "デートの日だとすぐわかる人。"
+  },
+  {
+   "page": 2,
+   "label": "2/20",
+   "title": "ユニクロ",
+   "file": "02.md",
+   "self": "シンプルな服を上手に着回している。",
+   "others": "いつ会っても同じ服に見える人。"
+  },
+  {
+   "page": 3,
+   "label": "3/20",
+   "title": "GU",
+   "file": "03.md",
+   "self": "流行はプチプラで取り入れるのが賢い。",
+   "others": "去年も似た服を着ていた人。"
+  },
+  {
+   "page": 4,
+   "label": "4/20",
+   "title": "ZARA",
+   "file": "04.md",
+   "self": "海外っぽい、こなれた雰囲気が好き。",
+   "others": "ちょっと強そうで話しかけにくい人。"
+  },
+  {
+   "page": 5,
+   "label": "5/20",
+   "title": "しまむら",
+   "file": "05.md",
+   "self": "安くて良い物を見つける目がある。",
+   "others": "いちばん堅実な人。"
+  },
+  {
+   "page": 6,
+   "label": "6/20",
+   "title": "GRL",
+   "file": "06.md",
+   "self": "この値段には見えないでしょ。",
+   "others": "駅で同じ服の人とすれ違う人。"
+  },
+  {
+   "page": 7,
+   "label": "7/20",
+   "title": "SHEIN",
+   "file": "07.md",
+   "self": "安いから、いろんな服に挑戦できる。",
+   "others": "届いた服の話をいつもしている人。"
+  },
+  {
+   "page": 8,
+   "label": "8/20",
+   "title": "無印良品",
+   "file": "08.md",
+   "self": "ていねいな暮らしをしている。",
+   "others": "部屋もきっと白くて物が少ない人。"
+  },
+  {
+   "page": 9,
+   "label": "9/20",
+   "title": "LOWRYS FARM",
+   "file": "09.md",
+   "self": "がんばりすぎない、ちょうどいいおしゃれ。",
+   "others": "学生のころから好みが変わらない人。"
+  },
+  {
+   "page": 10,
+   "label": "10/20",
+   "title": "earth music&ecology",
+   "file": "10.md",
+   "self": "ナチュラルでやさしい雰囲気が好き。",
+   "others": "だれからも嫌われない人。"
+  },
+  {
+   "page": 11,
+   "label": "11/20",
+   "title": "MOUSSY",
+   "file": "11.md",
+   "self": "デニムは、ここじゃないとだめ。",
+   "others": "昔ギャルだったことが伝わる人。"
+  },
+  {
+   "page": 12,
+   "label": "12/20",
+   "title": "JILL STUART",
+   "file": "12.md",
+   "self": "いくつになっても、かわいい物が好き。",
+   "others": "持ち物がぜんぶピンクの人。"
+  },
+  {
+   "page": 13,
+   "label": "13/20",
+   "title": "Theory",
+   "file": "13.md",
+   "self": "仕事ができる女に見える服を選んでいる。",
+   "others": "本当に仕事ができそうで、少しこわい人。"
+  },
+  {
+   "page": 14,
+   "label": "14/20",
+   "title": "IÉNA",
+   "file": "14.md",
+   "self": "フレンチシックな大人の休日。",
+   "others": "パン屋さんの袋を持っていそうな人。"
+  },
+  {
+   "page": 15,
+   "label": "15/20",
+   "title": "23区",
+   "file": "15.md",
+   "self": "年相応の、上品な服を着たい。",
+   "others": "授業参観でいちばんきちんとしたお母さん。"
+  },
+  {
+   "page": 16,
+   "label": "16/20",
+   "title": "THE NORTH FACE",
+   "file": "16.md",
+   "self": "動きやすくて、おしゃれにも見える。",
+   "others": "子どもの送り迎えの途中の人。"
+  },
+  {
+   "page": 17,
+   "label": "17/20",
+   "title": "lululemon",
+   "file": "17.md",
+   "self": "体をきたえている自分が好き。",
+   "others": "ヨガの帰りか、行く前か、わからない人。"
+  },
+  {
+   "page": 18,
+   "label": "18/20",
+   "title": "CHANEL",
+   "file": "18.md",
+   "self": "本物がわかる年齢になった。",
+   "others": "まずバッグを見てほしい人。"
+  },
+  {
+   "page": 19,
+   "label": "19/20",
+   "title": "Max Mara",
+   "file": "19.md",
+   "self": "コートは一生ものを1着持てばいい。",
+   "others": "コートの値段を調べたくなる人。"
+  },
+  {
+   "page": 20,
+   "label": "20/20",
+   "title": "ワークマン女子",
+   "file": "20.md",
+   "self": "安くて機能的。もう高い服は買えない。",
+   "others": "キャンプに誘ってきそうな人。"
+  }
+ ]
+}
