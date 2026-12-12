@@ -46,7 +46,7 @@
 {"no": 163, "folder": "163", "title": "タイトル", "created": "2026-12-12", "gafu_id": "画風の番号や名前", "style_name": "画風の説明", "pages": 20, "aspect_ratio": "1:1", "format": "型の名前", "format_name": "型の説明", "status": "指示文のみ（画像はまだ）", "maker": "chatgpt", "acc": "うみつる", "similar": []}
 ```
 
-- `maker` は自分の名前：`chatgpt`／`muse`／`gemini`
+- `maker` は自分の名前：`chatgpt`／`muse`／`gemini`（必ず小文字で、このとおりに書く。投稿案ページで、作ったAIの色つきマークになる）
 - `acc`（どのアカウント向きか）と `similar`（似ている投稿案の番号）は AGENTS.md の決まりで入れる。似た投稿案は、同じアカウントでしか出せない
 
 ## 5. 届け方

@@ -74,7 +74,7 @@
   .simw{display:inline-block;font-size:11px;color:#ffb36b;margin-left:4px}
   .deleted{display:inline-block;font-size:11px;font-weight:700;padding:1px 8px;border-radius:999px;background:#5a1f1f;color:#ffb3b3;margin-left:4px}
   .mk{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;margin-right:4px;vertical-align:middle;color:#fff;white-space:nowrap}
-  .mk.claude{background:#D97757}.mk.chatgpt{background:#10A37F}.mk.grok{background:#111}
+  .mk.claude{background:#D97757}.mk.chatgpt{background:#10A37F}.mk.grok{background:#111}.mk.muse{background:#7C4DFF}.mk.gemini{background:#1A73E8}
   .ig{display:inline-block;font-size:11px;font-weight:700;padding:0 6px;border-radius:4px;margin-right:4px;vertical-align:middle;white-space:nowrap;border:1.5px solid;background:#161616;line-height:16px}
   .ig.chappy{color:#ff8fb1;border-color:#ff8fb1}.ig.chatgpt{color:#4fd1a5;border-color:#4fd1a5}.ig.mix,.ig.part{color:#ffc857;border-color:#ffc857}.ig.claude{color:#f0a07c;border-color:#f0a07c}.ig.unknown{color:#aaa;border-color:#777}
   .ig.est{border-style:dashed;opacity:.85}
@@ -172,7 +172,7 @@ const lbShow=()=>{const im=document.getElementById('lbi');im.src=lbSet[lbI];docu
 function lbOpen(set,i){lbSet=set;lbI=i;lbShow();document.getElementById('lb').classList.add('open')}
 function lbClose(){document.getElementById('lb').classList.remove('open');document.getElementById('lbi').src=''}
 // だれが作った投稿案か（index.json の maker。書かれていなければ ChatGPT のボットが作ったものとみなす）
-function makerBadge(p){const m=(p.maker||'chatgpt');if(m==='grok')return '<span class="mk grok" title="Grokのボットが画像だけで作成">Grok</span>';if(m==='user')return '<span class="mk" style="background:#555;color:#fff" title="本人が作成した画像">本人</span>';const c='<span class="mk claude" title="Claudeが作成">Claude</span>',g='<span class="mk chatgpt" title="ChatGPTが作成">ChatGPT</span>';if(m==='claude')return c;if(m==='chatgpt')return g;return g+'<span style="font-size:11px;color:#888;margin-right:4px">→</span>'+c}
+function makerBadge(p){const m=(p.maker||'chatgpt');if(m==='grok')return '<span class="mk grok" title="Grokのボットが画像だけで作成">Grok</span>';if(m==='user')return '<span class="mk" style="background:#555;color:#fff" title="本人が作成した画像">本人</span>';const c='<span class="mk claude" title="Claudeが作成">Claude</span>',g='<span class="mk chatgpt" title="ChatGPTが作成">ChatGPT</span>';if(m==='claude')return c;if(m==='chatgpt')return g;if(m==='muse')return '<span class="mk muse" title="Museが作成">Muse</span>';if(m==='gemini')return '<span class="mk gemini" title="Geminiが作成">Gemini</span>';if(m!=='chatgpt+claude')return '<span class="mk" style="background:#555" title="'+esc(m)+'が作成">'+esc(m)+'</span>';return g+'<span style="font-size:11px;color:#888;margin-right:4px">→</span>'+c}
 function cover(p){if(p.cover)return p.cover.replace(/^\.\.\//,'../');const s=styles[p.gafu_id];return s&&s.cover?'../studio/'+s.cover:''}
 
 
