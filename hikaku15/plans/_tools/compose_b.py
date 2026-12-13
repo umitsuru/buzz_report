@@ -30,20 +30,11 @@ for i in [int(a) for a in sys.argv[2:]] or range(1,21):
     mask=Image.new('L',(cw,ch),0);ImageDraw.Draw(mask).rounded_rectangle((0,0,cw,ch),radius=44,fill=255)
     out.paste(photo,(cx,cy),mask)
     ov=Image.new('RGBA',(W,H),(0,0,0,0));d=ImageDraw.Draw(ov)
-    # 左上：身長バッジ
-    hs=f"{p['height']}";hf=F(B,104);hw=hf.getlength(hs);uw=F(B,50).getlength('cm')
-    d.rounded_rectangle((cx+26,cy+26,cx+26+hw+uw+64,cy+26+128),radius=30,fill=(255,222,60,245))
-    d.text((cx+26+28,cy+26+62),hs,font=hf,fill=(20,20,20),anchor='lm');d.text((cx+26+28+hw+6,cy+26+78),'cm',font=F(B,50),fill=(20,20,20),anchor='lm')
-    d.text((cx+26+hw+uw+64+18,cy+26+34),'男' if male else '女',font=F(B,40),fill=(255,255,255),anchor='lm',stroke_width=4,stroke_fill=(0,0,0,200))
     d.text((cx+cw-30,cy+50),f'{i}/20',font=F(M,30),fill=(255,255,255),anchor='rm',stroke_width=3,stroke_fill=(0,0,0,200))
-    # 惜しいポイントの札
-    tf=fit(p['type'],B,40,cw-80);tw=tf.getlength(p['type'])
-    d.rounded_rectangle((cx+26,cy+170,cx+26+tw+44,cy+170+62),radius=14,fill=(230,40,70,240))
-    d.text((cx+26+22,cy+170+31),p['type'],font=tf,fill=(255,255,255),anchor='lm')
     # 下：プロフィール
     by=cy+ch-196
     d.text((cx+36,by),p['name'],font=F(B,58),fill=(255,255,255));nw=F(B,58).getlength(p['name'])
-    d.text((cx+36+nw+16,by+18),f"{p['age']}歳",font=F(M,38),fill=(235,235,235))
+    d.text((cx+36+nw+16,by+18),f"{p['age']}歳　{p['height']}cm",font=F(M,38),fill=(235,235,235))
     info=f"{p['job']}　年収 {p['income']}";d.text((cx+36,by+78),info,font=fit(info,B,36,cw-72),fill=(255,236,150))
     bio=p['bio'];d.text((cx+36,by+130),bio,font=fit(bio,Rg,30,cw-72),fill=(235,235,235))
     # コメント（配信風・半透明）。写真の下半分の右側に、少しずつずらして並べる
