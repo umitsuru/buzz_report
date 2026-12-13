@@ -5071,7 +5071,7 @@
     "aspect_ratio": "1:1",
     "format": "henken2",
     "format_name": "正方形1:1・上下2段（左に写真、右に偏見3つ）・20枚",
-    "status": "指示文完成・写真は普通のChatGPTで作成予定（夜中）",
+    "status": "写真20枚そろい・文字入れ済み。11・13・20枚目は実在アプリのアイコンが写ったので作り直し中",
     "maker": "gemini",
     "acc": "うみつる",
     "similar": [
@@ -5079,7 +5079,8 @@
     ],
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "普通のChatGPTで写真、文字はClaude"
+    "img_gen_note": "普通のChatGPTで写真、文字はClaude",
+    "cover": "190/images/01.jpg"
   },
   {
     "no": 191,
@@ -5112,7 +5113,7 @@
     "aspect_ratio": "4:3",
     "format": "face_animal",
     "format_name": "横長4:3・左に女性・右に動物・下に偏見3つ・20枚",
-    "status": "指示文完成・写真は普通のChatGPTで作成予定（夜中）",
+    "status": "全20枚作成済み（普通のChatGPT版・チェック済み）",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
@@ -5121,6 +5122,7 @@
     ],
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "普通のChatGPTで写真、文字はClaude"
+    "img_gen_note": "普通のChatGPTで写真、文字はClaude",
+    "cover": "192/images/01.jpg"
   }
 ]
