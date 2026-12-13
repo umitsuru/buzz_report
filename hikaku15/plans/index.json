@@ -4932,12 +4932,16 @@
     "folder": "186",
     "title": "ドストエフスキー「罪と罰」を1分で読む（ゆるい絵で）",
     "created": "2026-12-13",
-    "status": "指示文のみ（画像はまだ）",
+    "status": "全20枚作成済み（チャッピー版・7枚目と14枚目を作り直し中）",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
       158
-    ]
+    ],
+    "img_gen": "chappy",
+    "img_gen_src": "記録",
+    "img_gen_note": "チャッピーで作成",
+    "cover": "images/01.jpg"
   },
   {
     "gafu_id": "S-14",
