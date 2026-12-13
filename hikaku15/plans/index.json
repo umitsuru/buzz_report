@@ -4986,5 +4986,24 @@
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで作成",
     "cover": "184/images/01.jpg"
+  },
+  {
+    "gafu_id": "No.350",
+    "style_name": "リアル寄りの大人向けカラー青年漫画（参考No.350はレイアウトのみ）",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "matsuro_counter",
+    "format_name": "正方形1:1・年齢＋見出し＋数字カウンターで追う20枚の末路漫画（リアル青年漫画）",
+    "no": 187,
+    "folder": "187",
+    "title": "パパ活で食っていけると思った女の末路",
+    "created": "2026-12-13",
+    "status": "指示文のみ（画像はチャッピーが作成中）",
+    "maker": "claude",
+    "acc": "やまつる",
+    "similar": [
+      46,
+      135
+    ]
   }
 ]
