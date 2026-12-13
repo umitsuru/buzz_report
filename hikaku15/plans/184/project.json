@@ -1,0 +1,143 @@
+{
+  "plan_no": 184,
+  "folder": "184",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/184/",
+  "project": "日本史を1分で読む（ゆるい絵で）",
+  "created": "2026-12-13",
+  "made_by": "ChatGPT",
+  "format": "S14_story",
+  "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
+  "image_count": 20,
+  "aspect_ratio": "1:1",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.md を読み（生成しない）、参考画像（S-14、No.145）で画風を確認し、01.md〜20.md を1つずつ正方形1:1で生成して images/NN.jpg に保存する。全20枚。",
+  "fiction_notice": "日本の歴史（縄文時代〜令和）を、授業で習う出来事を中心にまとめたもの。セリフは創作。性的・暴力的な描写なし。",
+  "style": {
+    "gafu_id": "S-14",
+    "name": "ヘタウマ真顔漫画",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/studio/originals/S-14.jpg"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "土器で、ごはん。",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "米、育て始める。",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "お墓、巨大化。",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "隋へ、手紙を届ける。",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "大仏、国家サイズ。",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "恋バナ、文学になる。",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "鎌倉、武士の政治。",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "別荘、金色にする。",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "鉄砲、やってくる。",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "天下、いったん統一。",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "江戸で、長期政権。",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "黒船、玄関に来る。",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "明治、国ごと改革。",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "普通選挙、でも男子。",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "戦争が、広がる。",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "ラジオを、囲む。",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "国の主役、国民へ。",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "日本、急に速くなる。",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "バブル、はじける。",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "会わずに、会議する。",
+      "file": "20.md"
+    }
+  ]
+}
