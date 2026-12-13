@@ -1,0 +1,143 @@
+{
+  "plan_no": 186,
+  "folder": "186",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/186/",
+  "project": "「竹取物語」を1分で読む（ゆるい絵で）",
+  "created": "2026-12-13",
+  "made_by": "Claude",
+  "format": "S14_story",
+  "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
+  "image_count": 20,
+  "aspect_ratio": "1:1",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.md を読み（生成しない）、参考画像（S-14、No.145）で画風を確認し、01.md〜20.md を1つずつ正方形1:1で生成して images/NN.jpg に保存する。全20枚。",
+  "fiction_notice": "原作は「竹取物語」（平安時代の物語。作者不明・著作権なし）。性的・暴力的な描写なし。",
+  "style": {
+    "gafu_id": "S-14",
+    "name": "ヘタウマ真顔漫画",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/studio/originals/S-14.jpg"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "竹が、光る。",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "中に、女の子。",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "連れて帰る。",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "竹から、黄金。",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "3か月で、大人。",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "名前は、かぐや姫。",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "男たち、殺到。",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "残った、5人。",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "無理な、お題。",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "1人目、仏の石の鉢。",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "2人目、蓬莱の玉の枝。",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "3人目、火ねずみの皮衣。",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "4人目、竜の首の玉。",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "5人目、つばめの子安貝。",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "帝も、来る。",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "月を見て、泣く。",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "迎えは、8月15日。",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "兵、動けず。",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "羽衣を、着る。",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "だから、ふじの山。",
+      "file": "20.md"
+    }
+  ]
+}
