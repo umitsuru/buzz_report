@@ -4737,7 +4737,10 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで作成",
-    "cover": "178/images/01.jpg"
+    "cover": "178/images/01.jpg",
+    "botsu": true,
+    "botsu_at": "2026-12-13",
+    "botsu_note": "選んだ5組を No.179 にまとめたため"
   },
   {
     "gafu_id": "No.201",
@@ -4760,7 +4763,10 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで作成",
-    "cover": "177/images/01.jpg"
+    "cover": "177/images/01.jpg",
+    "botsu": true,
+    "botsu_at": "2026-12-13",
+    "botsu_note": "選んだ5組を No.179 にまとめたため"
   },
   {
     "gafu_id": "No.201",
@@ -4783,7 +4789,10 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで作成",
-    "cover": "176/images/01.jpg"
+    "cover": "176/images/01.jpg",
+    "botsu": true,
+    "botsu_at": "2026-12-13",
+    "botsu_note": "選んだ5組を No.179 にまとめたため"
   },
   {
     "gafu_id": "No.201",
