@@ -5021,12 +5021,16 @@
     "folder": "188",
     "title": "フリーランスで食っていけると思ったサラリーマンの末路",
     "created": "2026-12-13",
-    "status": "指示文のみ（画像はチャッピーが作成中）",
+    "status": "全20枚作成済み（チャッピー版・チェック済み）",
     "maker": "gemini",
     "acc": "やまつる",
     "similar": [
       45,
       46
-    ]
+    ],
+    "img_gen": "chappy",
+    "img_gen_src": "記録",
+    "img_gen_note": "チャッピーで作成",
+    "cover": "188/images/01.jpg"
   }
 ]
