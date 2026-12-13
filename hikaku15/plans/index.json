@@ -4912,7 +4912,7 @@
     "aspect_ratio": "3:2",
     "format": "world_3col",
     "format_name": "横長3:2・縦に3等分・1枚に3か国（全身の実写ふう）・20枚",
-    "status": "20枚（60か国）に増やし中。1〜10枚目は完成、11〜20枚目の写真を普通のChatGPTで作成中",
+    "status": "全20枚作成済み（写真は普通のChatGPT・国旗と国名はClaude）・60か国・チェック済み",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [],
