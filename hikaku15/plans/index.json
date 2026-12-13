@@ -3319,7 +3319,14 @@
     "acc": "やまつる",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "一覧の状態：チャッピー"
+    "img_gen_note": "一覧の状態：チャッピー",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-13T15:02:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxlfsogt009gsj07x2hwphhe",
+      "text": "あだ名は「売れ残り狙いのおじ」。いつも1セットで帰る客の話"
+    }
   },
   {
     "no": 123,
@@ -4901,11 +4908,11 @@
     "created": "2026-12-13",
     "gafu_id": "実写",
     "style_name": "実写ふうのスタジオ写真（全身）",
-    "pages": 10,
+    "pages": 20,
     "aspect_ratio": "3:2",
     "format": "world_3col",
-    "format_name": "横長3:2・縦に3等分・1枚に3か国（全身の実写ふう）・10枚",
-    "status": "全10枚作成済み（写真は普通のChatGPT・国旗と国名はClaude）・チェック済み。30か国の試作",
+    "format_name": "横長3:2・縦に3等分・1枚に3か国（全身の実写ふう）・20枚",
+    "status": "20枚（60か国）に増やし中。1〜10枚目は完成、11〜20枚目の写真を普通のChatGPTで作成中",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [],

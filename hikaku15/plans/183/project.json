@@ -5,10 +5,10 @@
   "project": "世界の「結婚のあいさつ」コーデ",
   "created": "2026-12-13",
   "made_by": "Claude",
-  "image_count": 10,
+  "image_count": 20,
   "aspect_ratio": "3:2",
   "format": "world_3col",
-  "format_name": "横長3:2・縦に3等分・1枚に3か国（全身の実写ふう）・10枚",
+  "format_name": "横長3:2・縦に3等分・1枚に3か国（全身の実写ふう）・20枚",
   "initial_mode": "wait_for_explicit_generate_command",
   "generator": "普通のChatGPT（写真）＋Claude（国旗と国名）",
   "bot_instruction": "common.md を読み、01.md〜10.md を1つずつ読んで、文字・国旗なしの写真を1ページ1枚ずつ横長3:2で生成し、images/raw/NN.jpg に保存する。国旗と国名はClaudeがあとで重ねる。",
@@ -19,7 +19,7 @@
   "pages": [
     {
       "page": 1,
-      "label": "1/10",
+      "label": "1/20",
       "title": "日本・韓国・中国",
       "file": "01.md",
       "countries": [
@@ -39,7 +39,7 @@
     },
     {
       "page": 2,
-      "label": "2/10",
+      "label": "2/20",
       "title": "台湾・ベトナム・タイ",
       "file": "02.md",
       "countries": [
@@ -59,7 +59,7 @@
     },
     {
       "page": 3,
-      "label": "3/10",
+      "label": "3/20",
       "title": "インド・ネパール・モンゴル",
       "file": "03.md",
       "countries": [
@@ -79,7 +79,7 @@
     },
     {
       "page": 4,
-      "label": "4/10",
+      "label": "4/20",
       "title": "インドネシア・フィリピン・オーストラリア",
       "file": "04.md",
       "countries": [
@@ -99,7 +99,7 @@
     },
     {
       "page": 5,
-      "label": "5/10",
+      "label": "5/20",
       "title": "フランス・イタリア・スペイン",
       "file": "05.md",
       "countries": [
@@ -119,7 +119,7 @@
     },
     {
       "page": 6,
-      "label": "6/10",
+      "label": "6/20",
       "title": "イギリス・ドイツ・スウェーデン",
       "file": "06.md",
       "countries": [
@@ -139,7 +139,7 @@
     },
     {
       "page": 7,
-      "label": "7/10",
+      "label": "7/20",
       "title": "アメリカ・メキシコ・ブラジル",
       "file": "07.md",
       "countries": [
@@ -159,7 +159,7 @@
     },
     {
       "page": 8,
-      "label": "8/10",
+      "label": "8/20",
       "title": "トルコ・エジプト・サウジアラビア",
       "file": "08.md",
       "countries": [
@@ -179,7 +179,7 @@
     },
     {
       "page": 9,
-      "label": "9/10",
+      "label": "9/20",
       "title": "モロッコ・ナイジェリア・ケニア",
       "file": "09.md",
       "countries": [
@@ -199,7 +199,7 @@
     },
     {
       "page": 10,
-      "label": "10/10",
+      "label": "10/20",
       "title": "ロシア・ウクライナ・ガーナ",
       "file": "10.md",
       "countries": [
@@ -214,6 +214,206 @@
         {
           "code": "gh",
           "name": "ガーナ"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "シンガポール・マレーシア・スリランカ",
+      "file": "11.md",
+      "countries": [
+        {
+          "code": "sg",
+          "name": "シンガポール"
+        },
+        {
+          "code": "my",
+          "name": "マレーシア"
+        },
+        {
+          "code": "lk",
+          "name": "スリランカ"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "パキスタン・バングラデシュ・ミャンマー",
+      "file": "12.md",
+      "countries": [
+        {
+          "code": "pk",
+          "name": "パキスタン"
+        },
+        {
+          "code": "bd",
+          "name": "バングラデシュ"
+        },
+        {
+          "code": "mm",
+          "name": "ミャンマー"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "カンボジア・ブータン・ウズベキスタン",
+      "file": "13.md",
+      "countries": [
+        {
+          "code": "kh",
+          "name": "カンボジア"
+        },
+        {
+          "code": "bt",
+          "name": "ブータン"
+        },
+        {
+          "code": "uz",
+          "name": "ウズベキスタン"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "イラン・アラブ首長国連邦・ヨルダン",
+      "file": "14.md",
+      "countries": [
+        {
+          "code": "ir",
+          "name": "イラン"
+        },
+        {
+          "code": "ae",
+          "name": "アラブ首長国連邦"
+        },
+        {
+          "code": "jo",
+          "name": "ヨルダン"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "ギリシャ・ポルトガル・オランダ",
+      "file": "15.md",
+      "countries": [
+        {
+          "code": "gr",
+          "name": "ギリシャ"
+        },
+        {
+          "code": "pt",
+          "name": "ポルトガル"
+        },
+        {
+          "code": "nl",
+          "name": "オランダ"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "スイス・オーストリア・ポーランド",
+      "file": "16.md",
+      "countries": [
+        {
+          "code": "ch",
+          "name": "スイス"
+        },
+        {
+          "code": "at",
+          "name": "オーストリア"
+        },
+        {
+          "code": "pl",
+          "name": "ポーランド"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "フィンランド・ノルウェー・アイルランド",
+      "file": "17.md",
+      "countries": [
+        {
+          "code": "fi",
+          "name": "フィンランド"
+        },
+        {
+          "code": "no",
+          "name": "ノルウェー"
+        },
+        {
+          "code": "ie",
+          "name": "アイルランド"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "カナダ・アルゼンチン・ペルー",
+      "file": "18.md",
+      "countries": [
+        {
+          "code": "ca",
+          "name": "カナダ"
+        },
+        {
+          "code": "ar",
+          "name": "アルゼンチン"
+        },
+        {
+          "code": "pe",
+          "name": "ペルー"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "コロンビア・キューバ・ジャマイカ",
+      "file": "19.md",
+      "countries": [
+        {
+          "code": "co",
+          "name": "コロンビア"
+        },
+        {
+          "code": "cu",
+          "name": "キューバ"
+        },
+        {
+          "code": "jm",
+          "name": "ジャマイカ"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "南アフリカ・エチオピア・ニュージーランド",
+      "file": "20.md",
+      "countries": [
+        {
+          "code": "za",
+          "name": "南アフリカ"
+        },
+        {
+          "code": "et",
+          "name": "エチオピア"
+        },
+        {
+          "code": "nz",
+          "name": "ニュージーランド"
         }
       ]
     }
