@@ -4771,18 +4771,14 @@
     "format_name": "縦長3:4・ギャップ男女（男→女→2人きり）3枚1組×5組・15枚",
     "no": 176,
     "folder": "176",
-    "title": "ギャップ男女まとめ（ふたりだけの弱点編・ChatGPT案）",
+    "title": "ギャップ男女まとめ（社会人編3・ChatGPT案）",
     "created": "2026-12-13",
-    "status": "全15枚作成済み（チャッピー版・チェック済み）",
+    "status": "職業編で作り直し中（指示文は新しい版。前の「ふたりだけの弱点編」は images/old_v1 と old_v1_md）",
     "maker": "chatgpt",
     "acc": "うみつる",
     "similar": [
       103,
       154
-    ],
-    "img_gen": "chappy",
-    "img_gen_src": "記録",
-    "img_gen_note": "チャッピーで作成",
-    "cover": "176/images/01.jpg"
+    ]
   }
 ]
