@@ -4744,12 +4744,12 @@
     "aspect_ratio": "3:4",
     "format": "gap_trio",
     "format_name": "縦長3:4・ギャップ男女（男→女→2人きり）3枚1組×5組・15枚",
-    "no": 178,
-    "folder": "178",
-    "title": "ギャップ男女まとめ（社会人編3・Claude案）",
+    "no": 176,
+    "folder": "176",
+    "title": "ギャップ男女まとめ（社会人編3・ChatGPT案）",
     "created": "2026-12-13",
-    "status": "全15枚作成済み（チャッピー版・チェック済み）",
-    "maker": "claude",
+    "status": "全15枚作成済み（チャッピー版・職業編・チェック済み）。前の「ふたりだけの弱点編」は images/old_v1 と old_v1_md",
+    "maker": "chatgpt",
     "acc": "うみつる",
     "similar": [
       103,
@@ -4758,7 +4758,7 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで作成",
-    "cover": "178/images/01.jpg",
+    "cover": "176/images/01.jpg",
     "botsu": true,
     "botsu_at": "2026-12-13",
     "botsu_note": "選んだ5組を No.179 にまとめたため"
@@ -4796,12 +4796,12 @@
     "aspect_ratio": "3:4",
     "format": "gap_trio",
     "format_name": "縦長3:4・ギャップ男女（男→女→2人きり）3枚1組×5組・15枚",
-    "no": 176,
-    "folder": "176",
-    "title": "ギャップ男女まとめ（社会人編3・ChatGPT案）",
+    "no": 178,
+    "folder": "178",
+    "title": "ギャップ男女まとめ（社会人編3・Claude案）",
     "created": "2026-12-13",
-    "status": "全15枚作成済み（チャッピー版・職業編・チェック済み）。前の「ふたりだけの弱点編」は images/old_v1 と old_v1_md",
-    "maker": "chatgpt",
+    "status": "全15枚作成済み（チャッピー版・チェック済み）",
+    "maker": "claude",
     "acc": "うみつる",
     "similar": [
       103,
@@ -4810,7 +4810,7 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで作成",
-    "cover": "176/images/01.jpg",
+    "cover": "178/images/01.jpg",
     "botsu": true,
     "botsu_at": "2026-12-13",
     "botsu_note": "選んだ5組を No.179 にまとめたため"
@@ -4842,9 +4842,9 @@
     "cover": "179/images/01.jpg"
   },
   {
-    "no": 182,
-    "folder": "182",
-    "title": "マッチングアプリで身長を見たときの本音（Claude案）",
+    "no": 180,
+    "folder": "180",
+    "title": "身長を見た、そのあとの本音（ChatGPT案）",
     "created": "2026-12-13",
     "gafu_id": "実写",
     "style_name": "実写ふうの写真＋文字",
@@ -4853,13 +4853,13 @@
     "format": "app_height",
     "format_name": "縦長4:5・マッチングアプリのプロフィール写真＋異性の本音・20枚",
     "status": "全20枚作成済み（写真はチャッピー・文字と配置はClaude）・チェック済み",
-    "maker": "claude",
+    "maker": "chatgpt",
     "acc": "やまつる",
     "similar": [],
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "写真はチャッピー、文字と配置はClaudeがプログラムで重ねた",
-    "cover": "182/images/01.jpg"
+    "cover": "180/images/01.jpg"
   },
   {
     "no": 181,
@@ -4882,9 +4882,9 @@
     "cover": "181/images/01.jpg"
   },
   {
-    "no": 180,
-    "folder": "180",
-    "title": "身長を見た、そのあとの本音（ChatGPT案）",
+    "no": 182,
+    "folder": "182",
+    "title": "マッチングアプリで身長を見たときの本音（Claude案）",
     "created": "2026-12-13",
     "gafu_id": "実写",
     "style_name": "実写ふうの写真＋文字",
@@ -4893,13 +4893,13 @@
     "format": "app_height",
     "format_name": "縦長4:5・マッチングアプリのプロフィール写真＋異性の本音・20枚",
     "status": "全20枚作成済み（写真はチャッピー・文字と配置はClaude）・チェック済み",
-    "maker": "chatgpt",
+    "maker": "claude",
     "acc": "やまつる",
     "similar": [],
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "写真はチャッピー、文字と配置はClaudeがプログラムで重ねた",
-    "cover": "180/images/01.jpg"
+    "cover": "182/images/01.jpg"
   },
   {
     "no": 183,
@@ -4928,12 +4928,12 @@
     "aspect_ratio": "1:1",
     "format": "S14_story",
     "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
-    "no": 186,
-    "folder": "186",
-    "title": "ドストエフスキー「罪と罰」を1分で読む（ゆるい絵で）",
+    "no": 184,
+    "folder": "184",
+    "title": "日本史を1分で読む（ゆるい絵で）",
     "created": "2026-12-13",
     "status": "全20枚作成済み（チャッピー版・チェック済み）",
-    "maker": "claude",
+    "maker": "chatgpt",
     "acc": "うみつる",
     "similar": [
       158
@@ -4941,7 +4941,7 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで作成",
-    "cover": "186/images/01.jpg"
+    "cover": "184/images/01.jpg"
   },
   {
     "gafu_id": "S-14",
@@ -4972,12 +4972,12 @@
     "aspect_ratio": "1:1",
     "format": "S14_story",
     "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
-    "no": 184,
-    "folder": "184",
-    "title": "日本史を1分で読む（ゆるい絵で）",
+    "no": 186,
+    "folder": "186",
+    "title": "ドストエフスキー「罪と罰」を1分で読む（ゆるい絵で）",
     "created": "2026-12-13",
     "status": "全20枚作成済み（チャッピー版・チェック済み）",
-    "maker": "chatgpt",
+    "maker": "claude",
     "acc": "うみつる",
     "similar": [
       158
@@ -4985,7 +4985,7 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで作成",
-    "cover": "184/images/01.jpg"
+    "cover": "186/images/01.jpg"
   },
   {
     "gafu_id": "No.350",
@@ -5032,5 +5032,28 @@
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで作成",
     "cover": "188/images/01.jpg"
+  },
+  {
+    "no": 189,
+    "folder": "189",
+    "title": "パチンコ店のスタッフが、絶対に言えない裏話20選【業界ディープ編】",
+    "created": "2026-12-13",
+    "gafu_id": "plan-046",
+    "style_name": "つやっぽい大人向け青年漫画",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "aruaru",
+    "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
+    "status": "指示文完成・画像はチャッピーが作成中",
+    "maker": "gemini",
+    "acc": "うみつる",
+    "similar": [
+      159,
+      160,
+      155,
+      146,
+      131,
+      107
+    ]
   }
 ]
