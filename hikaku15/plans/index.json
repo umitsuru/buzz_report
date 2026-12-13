@@ -4858,5 +4858,21 @@
     "maker": "gemini",
     "acc": "やまつる",
     "similar": []
+  },
+  {
+    "no": 180,
+    "folder": "180",
+    "title": "身長を見た、そのあとの本音（ChatGPT案）",
+    "created": "2026-12-13",
+    "gafu_id": "実写",
+    "style_name": "実写ふうの写真＋文字",
+    "pages": 20,
+    "aspect_ratio": "4:5",
+    "format": "app_height",
+    "format_name": "縦長4:5・マッチングアプリのプロフィール写真＋異性の本音・20枚",
+    "status": "指示文のみ（画像はまだ）",
+    "maker": "chatgpt",
+    "acc": "やまつる",
+    "similar": []
   }
 ]
