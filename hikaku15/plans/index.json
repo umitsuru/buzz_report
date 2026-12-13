@@ -4998,16 +4998,16 @@
     "folder": "187",
     "title": "パパ活で食っていけると思った女の末路",
     "created": "2026-12-13",
-    "status": "全20枚作成済み（チャッピー版・チェック済み）",
+    "status": "普通のChatGPTで作り直し中（チャッピー版は old_v1・old_v2）",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
       46,
       135
     ],
-    "img_gen": "chappy",
+    "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "チャッピーで作成",
+    "img_gen_note": "普通のChatGPTで作成、見出しの帯と収入カードはClaude",
     "cover": "187/images/01.jpg"
   },
   {

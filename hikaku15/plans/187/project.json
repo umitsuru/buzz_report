@@ -250,5 +250,11 @@
       "counter": "24万円",
       "file": "20.md"
     }
-  ]
+  ],
+  "generator": "普通のChatGPT（絵とセリフ）＋Claude（見出しの帯・今月の収入カード）",
+  "hero_ref": [
+    "ref/ref_front.jpg",
+    "ref/ref_studio.jpg"
+  ],
+  "history": "12/13 下の帯（話者ラベル＋一言）をやめ、セリフは人物の吹き出しに。右下に水平の「今月の収入」カードだけ。主人公をやまつるの顔立ちにして普通のChatGPTで作り直し（チャッピー版は images/old_v1・old_v2、指示文は old_v1_md）"
 }
