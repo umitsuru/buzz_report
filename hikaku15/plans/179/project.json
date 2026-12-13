@@ -10,16 +10,15 @@
   "format": "gap_trio",
   "format_name": "縦長3:4・ギャップ男女（男→女→2人きり）3枚1組×5組・15枚",
   "initial_mode": "wait_for_explicit_generate_command",
-  "generator": "チャッピー",
-  "bot_instruction": "common.md を読み（生成しない）、ref/ の3枚（No.103の完成画像）で画風と配置を確認し、01.md〜15.md を1つずつ読んで1ページ1枚ずつ縦長3:4で生成し、images/NN.jpg に保存する。全15枚を作る。（画像は No.176・No.177 で作ったものを並べ直して使用。ページ番号だけ書き直し）",
+  "generator": "普通のChatGPT（フルカラー版・参考画像なし）",
+  "bot_instruction": "参考画像は使わない。common.md と 01.md〜15.md の文章だけで、フルカラーで1ページ1枚ずつ縦長3:4で生成する。",
   "fiction_notice": "架空の創作。登場人物はすべて架空の成人（25歳以上）。",
   "reference_posts": [
     "投稿案No.103・No.154（続編）"
   ],
   "style": {
-    "gafu_id": "No.201",
-    "name": "少女漫画の線＋青年漫画の色気（モノクロ＋1色）",
-    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/179/ref/103_01.jpg"
+    "gafu_id": "文章指定",
+    "name": "フルカラーの大人向け恋愛漫画（少女漫画の線＋青年漫画の色気）"
   },
   "pages": [
     {
