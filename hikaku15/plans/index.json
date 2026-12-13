@@ -4898,9 +4898,13 @@
     "aspect_ratio": "3:2",
     "format": "world_3col",
     "format_name": "横長3:2・縦に3等分・1枚に3か国（全身の実写ふう）・10枚",
-    "status": "写真を普通のChatGPTで作成中",
+    "status": "全10枚作成済み（写真は普通のChatGPT・国旗と国名はClaude）・チェック済み。30か国の試作",
     "maker": "claude",
     "acc": "うみつる",
-    "similar": []
+    "similar": [],
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_gen_note": "写真は普通のChatGPT、下の帯の国旗と国名はClaudeがプログラムで追加",
+    "cover": "183/images/01.jpg"
   }
 ]
