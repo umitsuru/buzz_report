@@ -5044,7 +5044,7 @@
     "aspect_ratio": "1:1",
     "format": "aruaru",
     "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-    "status": "指示文完成・画像はチャッピーが作成中",
+    "status": "全20枚作成済み（チャッピー版・テロップ入り・チェック済み）",
     "maker": "gemini",
     "acc": "うみつる",
     "similar": [
@@ -5054,6 +5054,10 @@
       146,
       131,
       107
-    ]
+    ],
+    "img_gen": "chappy",
+    "img_gen_src": "記録",
+    "img_gen_note": "チャッピーで作成、下のテロップはClaude",
+    "cover": "189/images/01.jpg"
   }
 ]
