@@ -9,7 +9,7 @@ val=lambda c:int(re.sub(r'[^0-9]','',c) or 0);V=[val(p['counter']) for p in P]
 W=1080;TOP=112;NAVY=(22,40,72);RED=(196,36,56);INK=(30,30,36)
 for i in [int(a) for a in sys.argv[2:]] or range(1,len(P)+1):
     p=P[i-1];raw=Image.open(f'{D}/images/raw/{i:02d}.jpg').convert('RGB').resize((W,W),Image.LANCZOS)
-    im=Image.new('RGB',(W,W),'white');im.paste(raw.crop((0,TOP//2,W,TOP//2+W-TOP)),(0,TOP));d=ImageDraw.Draw(im)
+    im=Image.new('RGB',(W,W),'white');im.paste(raw.crop((0,0,W,W-TOP)),(0,TOP));d=ImageDraw.Draw(im)
     d.rectangle((0,0,W,TOP),fill=(253,252,250));d.line((0,TOP,W,TOP),fill=NAVY,width=4)
     cx,cy=60,TOP//2;d.ellipse((cx-34,cy-34,cx+34,cy+34),fill=NAVY);d.text((cx,cy),str(i),font=F(36 if i<10 else 32),fill='white',anchor='mm')
     af=F(42);d.text((112,cy),p['age'],font=af,fill=RED,anchor='lm');x=112+af.getlength(p['age'])+22
@@ -21,7 +21,7 @@ for i in [int(a) for a in sys.argv[2:]] or range(1,len(P)+1):
     cw,ch=300,132;x1,y1=W-26,W-26;x0,y0=x1-cw,y1-ch
     d.rounded_rectangle((x0+6,y0+8,x1+6,y1+8),radius=18,fill=(0,0,0))
     sh=Image.new('RGBA',(W,W),(0,0,0,0));ImageDraw.Draw(sh).rounded_rectangle((x0+6,y0+8,x1+6,y1+8),radius=18,fill=(0,0,0,70))
-    im2=im.copy();im2.paste(raw.crop((0,TOP//2,W,TOP//2+W-TOP)),(0,TOP));ImageDraw.Draw(im2).rectangle((0,0,W,TOP),fill=(253,252,250))
+    im2=im.copy();im2.paste(raw.crop((0,0,W,W-TOP)),(0,TOP));ImageDraw.Draw(im2).rectangle((0,0,W,TOP),fill=(253,252,250))
     im=Image.alpha_composite(im2.convert('RGBA'),sh).convert('RGB');d=ImageDraw.Draw(im)
     d.rectangle((0,0,W,TOP),fill=(253,252,250));d.line((0,TOP,W,TOP),fill=NAVY,width=4)
     d.ellipse((cx-34,cy-34,cx+34,cy+34),fill=NAVY);d.text((cx,cy),str(i),font=F(36 if i<10 else 32),fill='white',anchor='mm')
