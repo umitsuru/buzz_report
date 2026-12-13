@@ -4812,7 +4812,7 @@
     "folder": "179",
     "title": "ギャップ男女まとめ（社会人編3）",
     "created": "2026-12-13",
-    "status": "フルカラー版に作り直し中（普通のChatGPT・参考画像なし）。前のモノクロ版は images/old_v1 と old_v1_md",
+    "status": "全15枚作成済み（普通のChatGPT・フルカラー版・参考画像なし・チェック済み）。前のモノクロ版は images/old_v1 と old_v1_md",
     "maker": "gemini",
     "acc": "うみつる",
     "similar": [
@@ -4822,9 +4822,10 @@
       177,
       178
     ],
-    "img_gen": "chappy",
+    "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "チャッピーで作成。No.177から4組・No.176から1組を並べ直し、ページ番号だけClaudeが書き直し"
+    "img_gen_note": "普通のChatGPTで作成（フルカラー版、文章の指定だけ）",
+    "cover": "179/images/01.jpg"
   },
   {
     "no": 182,
