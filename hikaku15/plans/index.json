@@ -5092,13 +5092,14 @@
     "aspect_ratio": "1:1",
     "format": "aging_grid",
     "format_name": "正方形1:1・2×2の4か国・年齢の変化20枚",
-    "status": "指示文完成・写真は普通のChatGPTで作成予定（夜中）",
+    "status": "全20枚作成済み（普通のChatGPT版・チェック済み）",
     "maker": "claude",
     "acc": "どちらでも",
     "similar": [],
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "普通のChatGPTで写真、文字はClaude"
+    "img_gen_note": "普通のChatGPTで写真、文字はClaude",
+    "cover": "191/images/01.jpg"
   },
   {
     "no": 192,
