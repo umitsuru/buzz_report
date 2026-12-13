@@ -1,0 +1,130 @@
+{
+  "plan_no": 179,
+  "folder": "179",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/179/",
+  "project": "ギャップ男女まとめ（社会人編3）",
+  "created": "2026-12-13",
+  "made_by": "ChatGPT・Gemini（Mitsuruが5組を選んだ）",
+  "image_count": 15,
+  "aspect_ratio": "3:4",
+  "format": "gap_trio",
+  "format_name": "縦長3:4・ギャップ男女（男→女→2人きり）3枚1組×5組・15枚",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "普通のChatGPT（フルカラー版・参考画像なし）",
+  "bot_instruction": "参考画像は使わない。common.md と 01.md〜15.md の文章だけで、フルカラーで1ページ1枚ずつ縦長3:4で生成する。",
+  "fiction_notice": "架空の創作。登場人物はすべて架空の成人（25歳以上）。",
+  "reference_posts": [
+    "投稿案No.103・No.154（続編）"
+  ],
+  "style": {
+    "gafu_id": "文章指定",
+    "name": "フルカラーの大人向け恋愛漫画（少女漫画の線＋青年漫画の色気）"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/15",
+      "title": "氷のメスと呼ばれる男",
+      "file": "01.md",
+      "from": "No.177の1枚目"
+    },
+    {
+      "page": 2,
+      "label": "2/15",
+      "title": "癒やし系の人気美容師",
+      "file": "02.md",
+      "from": "No.177の2枚目"
+    },
+    {
+      "page": 3,
+      "label": "3/15",
+      "title": "閉店後のシャンプー台",
+      "file": "03.md",
+      "from": "No.177の3枚目"
+    },
+    {
+      "page": 4,
+      "label": "4/15",
+      "title": "おだやかな和菓子職人",
+      "file": "04.md",
+      "from": "No.177の4枚目"
+    },
+    {
+      "page": 5,
+      "label": "5/15",
+      "title": "業界が震える鬼編集長",
+      "file": "05.md",
+      "from": "No.177の5枚目"
+    },
+    {
+      "page": 6,
+      "label": "6/15",
+      "title": "閉店後の甘い試食会",
+      "file": "06.md",
+      "from": "No.177の6枚目"
+    },
+    {
+      "page": 7,
+      "label": "7/15",
+      "title": "侵入者を許さない警備員",
+      "file": "07.md",
+      "from": "No.176の10枚目"
+    },
+    {
+      "page": 8,
+      "label": "8/15",
+      "title": "観客を黙らせるピアニスト",
+      "file": "08.md",
+      "from": "No.176の11枚目"
+    },
+    {
+      "page": 9,
+      "label": "9/15",
+      "title": "彼女だけは、警備対象外です",
+      "file": "09.md",
+      "from": "No.176の12枚目"
+    },
+    {
+      "page": 10,
+      "label": "10/15",
+      "title": "私語厳禁の鬼大将",
+      "file": "10.md",
+      "from": "No.177の7枚目"
+    },
+    {
+      "page": 11,
+      "label": "11/15",
+      "title": "静かで楚々とした学芸員",
+      "file": "11.md",
+      "from": "No.177の8枚目"
+    },
+    {
+      "page": 12,
+      "label": "12/15",
+      "title": "リビングの私語厳禁",
+      "file": "12.md",
+      "from": "No.177の9枚目"
+    },
+    {
+      "page": 13,
+      "label": "13/15",
+      "title": "感情ゼロの凄腕SE",
+      "file": "13.md",
+      "from": "No.177の10枚目"
+    },
+    {
+      "page": 14,
+      "label": "14/15",
+      "title": "距離感バグのパティシエ",
+      "file": "14.md",
+      "from": "No.177の11枚目"
+    },
+    {
+      "page": 15,
+      "label": "15/15",
+      "title": "想定外の至近距離",
+      "file": "15.md",
+      "from": "No.177の12枚目"
+    }
+  ]
+}
