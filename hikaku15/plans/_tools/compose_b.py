@@ -16,12 +16,15 @@ def fit(t,path,size,mw):
     f=F(path,size)
     while f.getlength(t)>mw and size>20: size-=1;f=F(path,size)
     return f
+CROP={(181,4):(0,100,900,1054)}  # ページごとの切り出し（人物を大きく見せる）
 AV=[(255,138,101),(100,181,246),(129,199,132),(186,104,200)]
 for i in [int(a) for a in sys.argv[2:]] or range(1,21):
     p=pg[i-1];male=p['sex']=='男'
     out=Image.new('RGB',(W,H),(16,18,26))
     cx,cy,cw,ch=40,34,1000,1060
-    photo=cover(Image.open(f'{D}/images/raw/{i:02d}.jpg').convert('RGB'),cw,ch)
+    raw=Image.open(f'{D}/images/raw/{i:02d}.jpg').convert('RGB')
+    if (no,i) in CROP: raw=raw.crop(CROP[(no,i)])
+    photo=cover(raw,cw,ch)
     # 下を暗くする（名前を読ませる）
     g=Image.new('L',(1,ch),0)
     for y in range(ch):
