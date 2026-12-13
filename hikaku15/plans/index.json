@@ -5059,5 +5059,67 @@
     "img_gen_src": "記録",
     "img_gen_note": "普通のChatGPTで作成、下のテロップはClaude",
     "cover": "189/images/01.jpg"
+  },
+  {
+    "no": 190,
+    "folder": "190",
+    "title": "スマホの画面・使い方に対する偏見",
+    "created": "2026-12-13",
+    "gafu_id": "",
+    "style_name": "実写（普通のChatGPT）＋文字はClaude",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "henken2",
+    "format_name": "正方形1:1・上下2段（左に写真、右に偏見3つ）・20枚",
+    "status": "指示文完成・写真は普通のChatGPTで作成予定（夜中）",
+    "maker": "gemini",
+    "acc": "うみつる",
+    "similar": [
+      357
+    ],
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_gen_note": "普通のChatGPTで写真、文字はClaude"
+  },
+  {
+    "no": 191,
+    "folder": "191",
+    "title": "4か国の女性の顔は、20歳から80歳までこう変わる",
+    "created": "2026-12-13",
+    "gafu_id": "",
+    "style_name": "実写（普通のChatGPT）＋文字はClaude",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "aging_grid",
+    "format_name": "正方形1:1・2×2の4か国・年齢の変化20枚",
+    "status": "指示文完成・写真は普通のChatGPTで作成予定（夜中）",
+    "maker": "claude",
+    "acc": "どちらでも",
+    "similar": [],
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_gen_note": "普通のChatGPTで写真、文字はClaude"
+  },
+  {
+    "no": 192,
+    "folder": "192",
+    "title": "顔の系統に対する偏見（たぬき顔・きつね顔…）",
+    "created": "2026-12-13",
+    "gafu_id": "",
+    "style_name": "実写（普通のChatGPT）＋文字はClaude",
+    "pages": 20,
+    "aspect_ratio": "4:3",
+    "format": "face_animal",
+    "format_name": "横長4:3・左に女性・右に動物・下に偏見3つ・20枚",
+    "status": "指示文完成・写真は普通のChatGPTで作成予定（夜中）",
+    "maker": "claude",
+    "acc": "やまつる",
+    "similar": [
+      357,
+      190
+    ],
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_gen_note": "普通のChatGPTで写真、文字はClaude"
   }
 ]
