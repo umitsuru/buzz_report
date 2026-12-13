@@ -1,0 +1,221 @@
+{
+  "plan_no": 183,
+  "folder": "183",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/183/",
+  "project": "世界の「結婚のあいさつ」コーデ",
+  "created": "2026-12-13",
+  "made_by": "Claude",
+  "image_count": 10,
+  "aspect_ratio": "3:2",
+  "format": "world_3col",
+  "format_name": "横長3:2・縦に3等分・1枚に3か国（全身の実写ふう）・10枚",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "普通のChatGPT（写真）＋Claude（国旗と国名）",
+  "bot_instruction": "common.md を読み、01.md〜10.md を1つずつ読んで、文字・国旗なしの写真を1ページ1枚ずつ横長3:2で生成し、images/raw/NN.jpg に保存する。国旗と国名はClaudeがあとで重ねる。",
+  "fiction_notice": "架空の創作。登場人物はすべて架空の成人。服装は勝手なイメージ。",
+  "reference_posts": [
+    "参考投稿No.355"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/10",
+      "title": "日本・韓国・中国",
+      "file": "01.md",
+      "countries": [
+        {
+          "code": "jp",
+          "name": "日本"
+        },
+        {
+          "code": "kr",
+          "name": "韓国"
+        },
+        {
+          "code": "cn",
+          "name": "中国"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "label": "2/10",
+      "title": "台湾・ベトナム・タイ",
+      "file": "02.md",
+      "countries": [
+        {
+          "code": "tw",
+          "name": "台湾"
+        },
+        {
+          "code": "vn",
+          "name": "ベトナム"
+        },
+        {
+          "code": "th",
+          "name": "タイ"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "label": "3/10",
+      "title": "インド・ネパール・モンゴル",
+      "file": "03.md",
+      "countries": [
+        {
+          "code": "in",
+          "name": "インド"
+        },
+        {
+          "code": "np",
+          "name": "ネパール"
+        },
+        {
+          "code": "mn",
+          "name": "モンゴル"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "label": "4/10",
+      "title": "インドネシア・フィリピン・オーストラリア",
+      "file": "04.md",
+      "countries": [
+        {
+          "code": "id",
+          "name": "インドネシア"
+        },
+        {
+          "code": "ph",
+          "name": "フィリピン"
+        },
+        {
+          "code": "au",
+          "name": "オーストラリア"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "label": "5/10",
+      "title": "フランス・イタリア・スペイン",
+      "file": "05.md",
+      "countries": [
+        {
+          "code": "fr",
+          "name": "フランス"
+        },
+        {
+          "code": "it",
+          "name": "イタリア"
+        },
+        {
+          "code": "es",
+          "name": "スペイン"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "label": "6/10",
+      "title": "イギリス・ドイツ・スウェーデン",
+      "file": "06.md",
+      "countries": [
+        {
+          "code": "gb",
+          "name": "イギリス"
+        },
+        {
+          "code": "de",
+          "name": "ドイツ"
+        },
+        {
+          "code": "se",
+          "name": "スウェーデン"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "label": "7/10",
+      "title": "アメリカ・メキシコ・ブラジル",
+      "file": "07.md",
+      "countries": [
+        {
+          "code": "us",
+          "name": "アメリカ"
+        },
+        {
+          "code": "mx",
+          "name": "メキシコ"
+        },
+        {
+          "code": "br",
+          "name": "ブラジル"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "label": "8/10",
+      "title": "トルコ・エジプト・サウジアラビア",
+      "file": "08.md",
+      "countries": [
+        {
+          "code": "tr",
+          "name": "トルコ"
+        },
+        {
+          "code": "eg",
+          "name": "エジプト"
+        },
+        {
+          "code": "sa",
+          "name": "サウジアラビア"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "label": "9/10",
+      "title": "モロッコ・ナイジェリア・ケニア",
+      "file": "09.md",
+      "countries": [
+        {
+          "code": "ma",
+          "name": "モロッコ"
+        },
+        {
+          "code": "ng",
+          "name": "ナイジェリア"
+        },
+        {
+          "code": "ke",
+          "name": "ケニア"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "label": "10/10",
+      "title": "ロシア・ウクライナ・ガーナ",
+      "file": "10.md",
+      "countries": [
+        {
+          "code": "ru",
+          "name": "ロシア"
+        },
+        {
+          "code": "ua",
+          "name": "ウクライナ"
+        },
+        {
+          "code": "gh",
+          "name": "ガーナ"
+        }
+      ]
+    }
+  ]
+}
