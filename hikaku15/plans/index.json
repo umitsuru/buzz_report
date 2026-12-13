@@ -4938,5 +4938,23 @@
     "similar": [
       158
     ]
+  },
+  {
+    "gafu_id": "S-14",
+    "style_name": "ヘタウマ真顔漫画",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "S14_story",
+    "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
+    "no": 185,
+    "folder": "185",
+    "title": "江戸時代を1分で読む（ゆるい絵で）",
+    "created": "2026-12-13",
+    "status": "指示文のみ（画像はまだ）",
+    "maker": "gemini",
+    "acc": "うみつる",
+    "similar": [
+      158
+    ]
   }
 ]
