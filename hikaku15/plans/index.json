@@ -5678,7 +5678,7 @@
   "aspect_ratio": "4:5",
   "format": "type_3lines",
   "format_name": "4:5・1枚に1タイプ・絵＋3行・20枚",
-  "status": "実写で作り直し中（普通のChatGPT）。漫画版は images/old_v1",
+  "status": "全20枚作成済み（実写・普通のChatGPT＋Claudeが文字）。漫画版は images/old_v1。全ページほぼ同じ顔の女性になった",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -5689,7 +5689,8 @@
   ],
   "img_gen": "chatgpt",
   "img_gen_src": "記録",
-  "img_gen_note": "チャッピーが作成"
+  "img_gen_note": "チャッピーが作成",
+  "cover": "213/images/01.jpg"
  },
  {
   "no": 214,
