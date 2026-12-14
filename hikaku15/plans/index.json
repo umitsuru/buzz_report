@@ -5718,10 +5718,10 @@
   "gafu_id": "",
   "style_name": "実写（普通のChatGPT・1枚ごとに新しいチャット）",
   "pages": 20,
-  "aspect_ratio": "3:4",
+  "aspect_ratio": "1:1",
   "format": "type_3lines",
   "format_name": "4:3・1枚に1タイプ・絵＋3行・20枚",
-  "status": "3:4・普通のChatGPTで作り直し中（前の版は images/old_v1）",
+  "status": "1:1・私服／オフィス／運動着の3パターンで作り直し中（普通のChatGPT）。前の版は images/old_v1",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
