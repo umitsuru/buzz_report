@@ -5756,5 +5756,23 @@
    191,
    216
   ]
+ },
+ {
+  "no": 218,
+  "folder": "218",
+  "title": "4人家族の顔に対する偏見",
+  "created": "2026-12-15",
+  "gafu_id": "",
+  "style_name": "実写（普通のChatGPT・1枚ごとに新しいチャット）",
+  "pages": 20,
+  "aspect_ratio": "3:4",
+  "format": "family_3lines",
+  "format_name": "縦長3:4・1枚に1家族・家族4人の顔写真＋3行・20枚",
+  "status": "指示文作成済み・画像は普通のChatGPTで作成（No.217のあと）",
+  "maker": "claude",
+  "acc": "うみつる",
+  "similar": [
+   192
+  ]
  }
 ]
