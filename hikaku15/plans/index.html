@@ -153,7 +153,7 @@ function flash(b, ok, label){b.textContent=ok?'コピーしました':'コピー
 
 const pad2=n=>String(n).padStart(2,'0');
 const imgCache={};
-// 画像の有無は、開いた投稿案の分だけ調べる。結果はこの端末に10分間おぼえておき、更新ボタンを押しても再確認しない
+// 画像の有無は、開いた投稿案の分だけ調べる。全ページそろったときだけ、この端末に10分間おぼえておく
 const IMG_TTL=10*60*1000;
 function imgSaved(p){try{const v=JSON.parse(sessionStorage.getItem('img:'+p.folder)||'null');if(v&&Date.now()-v.t<IMG_TTL&&v.r.length===p.pages)return v.r}catch(e){}return null}
 async function genImages(p,force){
@@ -161,8 +161,10 @@ async function genImages(p,force){
   if(p.images_stale) return imgCache[p.no]=Array(p.pages).fill(null);
   const saved=force?null:imgSaved(p); if(saved)return imgCache[p.no]=saved;
   const r=[];
-  for(let i=0;i<p.pages;i++){const u=`./${p.folder}/images/${pad2(i+1)}.jpg`;let ok=false;try{ok=(await fetch(u,{method:'HEAD'})).ok}catch(e){}r.push(ok?u:null)}
-  try{sessionStorage.setItem('img:'+p.folder,JSON.stringify({t:Date.now(),r}))}catch(e){}
+  // 1枚ずつ確かめる。通信の一時的な失敗で「未作成」と出ないよう、失敗したら少し待って2回までやり直す
+  for(let i=0;i<p.pages;i++){const u=`./${p.folder}/images/${pad2(i+1)}.jpg`;let ok=false;for(let k=0;k<3&&!ok;k++){if(k)await new Promise(z=>setTimeout(z,600*k));try{ok=(await fetch(u,{method:'HEAD',cache:'no-store'})).ok}catch(e){}}r.push(ok?u:null)}
+  // 未作成のページがあるときは覚えておかない（次に開いたとき、もう一度確かめる）
+  if(r.every(Boolean)){try{sessionStorage.setItem('img:'+p.folder,JSON.stringify({t:Date.now(),r}))}catch(e){}}
   return imgCache[p.no]=r;
 }
 let lbSet=[],lbI=0;
