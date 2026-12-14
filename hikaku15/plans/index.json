@@ -4714,7 +4714,7 @@
   "aspect_ratio": "1:1",
   "format": "aruaru",
   "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-  "status": "全20枚作成済み（普通のChatGPT版・テロップ入り・チェック済み）。12/13：1枚目の手を作り直し、16枚目のネタを督促状に変更",
+  "status": "投稿済み",
   "maker": "gemini",
   "acc": "うみつる",
   "similar": [
@@ -4729,7 +4729,17 @@
   "img_gen": "chatgpt",
   "img_gen_src": "記録",
   "img_gen_note": "絵は普通のChatGPT、下の帯の文字はClaudeがプログラムで追加",
-  "cover": "174/images/01.jpg"
+  "cover": "174/images/01.jpg",
+  "posted": {
+   "account": "うみつる",
+   "at": "2026-12-14T12:33:15+09:00",
+   "via": "Postiz",
+   "postiz_id": "cmxmpv2xt0ipfsj07am338erl",
+   "url": "https://x.com/umitsuru_fire/status/2132317972005863719",
+   "text": "家事代行スタッフが、絶対に言えない裏話",
+   "impressions": null,
+   "impressions_at": null
+  }
  },
  {
   "no": 175,
