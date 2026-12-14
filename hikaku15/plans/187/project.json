@@ -1,260 +1,260 @@
 {
-  "plan_no": 187,
-  "folder": "187",
-  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/187/",
-  "project": "パパ活で食っていけると思った女の末路",
-  "created": "2026-12-13",
-  "made_by": "Claude",
-  "format": "matsuro_counter",
-  "format_name": "正方形1:1・年齢＋見出し＋数字カウンターで追う20枚の末路漫画（リアル青年漫画）",
-  "image_count": 20,
-  "aspect_ratio": "1:1",
-  "initial_mode": "wait_for_explicit_generate_command",
-  "bot_instruction": "common.md を読み（この段階では生成しない）、01.md〜20.md を順に読んで1ページ1枚ずつ正方形1:1で生成し、images/NN.jpg に保存する。全20枚を作り終えるまで止まらない。画風はリアル寄りの大人向けカラー青年漫画（露出・性的描写なし）。",
-  "fiction_notice": "登場人物・出来事・金額はすべて架空。登場人物は全員成人。露出・性的描写なし。",
-  "reference_posts": [
-    {
-      "no": 350,
-      "folder": "hikaku15/posts/20261213_2131582323145752921",
-      "title": "バンドで食っていけると思った男の末路",
-      "used_for": "年齢＋見出し、心の声、下の帯の一言と数字カウンターという構成のみ参考。人物・セリフ・物語・絵柄は別物。"
-    }
-  ],
-  "style": {
-    "gafu_id": "",
-    "ref_post_no": 350,
-    "name": "リアル寄りで少し色気のある大人向けカラー青年漫画",
-    "reference_role": "レイアウトのみ",
-    "defined_in": "common.md"
+ "plan_no": 187,
+ "folder": "187",
+ "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/187/",
+ "project": "パパ活で食っていけると思った女の末路",
+ "created": "2026-12-13",
+ "made_by": "Claude",
+ "format": "matsuro_counter",
+ "format_name": "正方形1:1・年齢＋見出し＋数字カウンターで追う20枚の末路漫画（リアル青年漫画）",
+ "image_count": 20,
+ "aspect_ratio": "1:1",
+ "initial_mode": "wait_for_explicit_generate_command",
+ "bot_instruction": "common.md を読み（この段階では生成しない）、01.md〜20.md を順に読んで1ページ1枚ずつ正方形1:1で生成し、images/NN.jpg に保存する。全20枚を作り終えるまで止まらない。画風はリアル寄りの大人向けカラー青年漫画（露出・性的描写なし）。",
+ "fiction_notice": "登場人物・出来事・金額はすべて架空。登場人物は全員成人。露出・性的描写なし。",
+ "reference_posts": [
+  {
+   "no": 350,
+   "folder": "hikaku15/posts/20261213_2131582323145752921",
+   "title": "バンドで食っていけると思った男の末路",
+   "used_for": "年齢＋見出し、心の声、下の帯の一言と数字カウンターという構成のみ参考。人物・セリフ・物語・絵柄は別物。"
+  }
+ ],
+ "style": {
+  "gafu_id": "",
+  "ref_post_no": 350,
+  "name": "リアル寄りで少し色気のある大人向けカラー青年漫画",
+  "reference_role": "レイアウトのみ",
+  "defined_in": "common.md"
+ },
+ "counter_label": "今月の収入",
+ "counter_note": "その月に莉子の手元に入ったお金",
+ "pages": [
+  {
+   "page": 1,
+   "label": "1/20",
+   "age": "22歳",
+   "title": "食事だけで、3万円もらった",
+   "thought": "2時間で、日給の3倍",
+   "who": "真由",
+   "line": "それ、いつまで続くの？",
+   "counter": "30万円",
+   "file": "01.md"
   },
-  "counter_label": "今月の収入",
-  "counter_note": "その月に莉子の手元に入ったお金",
-  "pages": [
-    {
-      "page": 1,
-      "label": "1/20",
-      "age": "22歳",
-      "title": "食事だけで、3万円もらった",
-      "thought": "2時間で、日給の3倍",
-      "who": "真由",
-      "line": "それ、いつまで続くの？",
-      "counter": "20万円",
-      "file": "01.md"
-    },
-    {
-      "page": 2,
-      "label": "2/20",
-      "age": "22歳",
-      "title": "会社を辞めた",
-      "thought": "受付で終わる気はない",
-      "who": "上司",
-      "line": "次は、決まってるの？",
-      "counter": "45万円",
-      "file": "02.md"
-    },
-    {
-      "page": 3,
-      "label": "3/20",
-      "age": "23歳",
-      "title": "「定期」が3人できた",
-      "thought": "曜日で分ければ、回る",
-      "who": "パパA",
-      "line": "君は何もしなくていいよ",
-      "counter": "90万円",
-      "file": "03.md"
-    },
-    {
-      "page": 4,
-      "label": "4/20",
-      "age": "24歳",
-      "title": "タワマンに引っ越した",
-      "thought": "家賃28万。余裕でしょ",
-      "who": "不動産屋",
-      "line": "ご職業は…自営業で？",
-      "counter": "120万円",
-      "file": "04.md"
-    },
-    {
-      "page": 5,
-      "label": "5/20",
-      "age": "25歳",
-      "title": "友人の結婚式に、ご祝儀10万",
-      "thought": "みんな、地味な人生",
-      "who": "真由",
-      "line": "…無理しなくていいのに",
-      "counter": "150万円",
-      "file": "05.md"
-    },
-    {
-      "page": 6,
-      "label": "6/20",
-      "age": "26歳",
-      "title": "親には「美容の仕事」と言った",
-      "thought": "うそは、ついてない",
-      "who": "母",
-      "line": "体だけは、気をつけなさいよ",
-      "counter": "150万円",
-      "file": "06.md"
-    },
-    {
-      "page": 7,
-      "label": "7/20",
-      "age": "27歳",
-      "title": "誕生日に、バッグが3つ届いた",
-      "thought": "私には、価値がある",
-      "who": "パパA",
-      "line": "来月から、少し忙しくてね",
-      "counter": "130万円",
-      "file": "07.md"
-    },
-    {
-      "page": 8,
-      "label": "8/20",
-      "age": "28歳",
-      "title": "「若い子が入ったから」",
-      "thought": "…私、まだ28だけど",
-      "who": "パパA",
-      "line": "君も、もういい歳だろう",
-      "counter": "80万円",
-      "file": "08.md"
-    },
-    {
-      "page": 9,
-      "label": "9/20",
-      "age": "29歳",
-      "title": "プロフィールを「25歳」にした",
-      "thought": "数字なんて、ただの記号",
-      "who": "初対面の男",
-      "line": "写真と、ちょっと違うね",
-      "counter": "55万円",
-      "file": "09.md"
-    },
-    {
-      "page": 10,
-      "label": "10/20",
-      "age": "30歳",
-      "title": "食事1回の相場が、半分以下に",
-      "thought": "前は、3万だったのに",
-      "who": "男",
-      "line": "1万でも来る子、いるからさ",
-      "counter": "30万円",
-      "file": "10.md"
-    },
-    {
-      "page": 11,
-      "label": "11/20",
-      "age": "30歳",
-      "title": "税務署から、封筒が届いた",
-      "thought": "税金って、私にも来るの？",
-      "who": "税理士",
-      "line": "何年も、申告してませんね",
-      "counter": "30万円",
-      "file": "11.md"
-    },
-    {
-      "page": 12,
-      "label": "12/20",
-      "age": "31歳",
-      "title": "バッグを、全部売った",
-      "thought": "買った時の、5分の1",
-      "who": "買取店員",
-      "line": "型が古いので…",
-      "counter": "12万円",
-      "file": "12.md"
-    },
-    {
-      "page": 13,
-      "label": "13/20",
-      "age": "31歳",
-      "title": "タワマンを出た",
-      "thought": "エレベーターが、ない",
-      "who": "引っ越し業者",
-      "line": "荷物、これだけですか",
-      "counter": "5万円",
-      "file": "13.md"
-    },
-    {
-      "page": 14,
-      "label": "14/20",
-      "age": "32歳",
-      "title": "職歴が、10年まっしろ",
-      "thought": "「自営業」で通るかな",
-      "who": "面接官",
-      "line": "この10年は、何を？",
-      "counter": "0円",
-      "file": "14.md"
-    },
-    {
-      "page": 15,
-      "label": "15/20",
-      "age": "32歳",
-      "title": "真由に、初めて電話した",
-      "thought": "笑われると思ってた",
-      "who": "真由",
-      "line": "うち、人手足りてないよ",
-      "counter": "0円",
-      "file": "15.md"
-    },
-    {
-      "page": 16,
-      "label": "16/20",
-      "age": "33歳",
-      "title": "介護の仕事を始めた",
-      "thought": "腰が、もう痛い",
-      "who": "利用者",
-      "line": "あんた、手があったかいね",
-      "counter": "16万円",
-      "file": "16.md"
-    },
-    {
-      "page": 17,
-      "label": "17/20",
-      "age": "35歳",
-      "title": "税金を、払い終えた",
-      "thought": "あの頃の私が、やっと黙った",
-      "who": "税理士",
-      "line": "これで、きれいになりました",
-      "counter": "19万円",
-      "file": "17.md"
-    },
-    {
-      "page": 18,
-      "label": "18/20",
-      "age": "37歳",
-      "title": "新しい入居者が、あの人だった",
-      "thought": "向こうは、気づいてない",
-      "who": "あの人の妻",
-      "line": "主人を、よろしくお願いします",
-      "counter": "21万円",
-      "file": "18.md"
-    },
-    {
-      "page": 19,
-      "label": "19/20",
-      "age": "39歳",
-      "title": "給料日に、自分で焼肉へ",
-      "thought": "自分の金の肉、うまい",
-      "who": "真由",
-      "line": "割り勘だからね",
-      "counter": "23万円",
-      "file": "19.md"
-    },
-    {
-      "page": 20,
-      "label": "20/20",
-      "age": "40歳",
-      "title": "新人の子が、封筒を見せてきた",
-      "thought": "…あの日の、私だ",
-      "who": "莉子",
-      "line": "それ、いつまで続くの？",
-      "counter": "24万円",
-      "file": "20.md"
-    }
-  ],
-  "generator": "普通のChatGPT（絵とセリフ）＋Claude（見出しの帯・今月の収入カード）",
-  "hero_ref": [
-    "ref/ref_front.jpg",
-    "ref/ref_studio.jpg"
-  ],
-  "history": "12/13 下の帯（話者ラベル＋一言）をやめ、セリフは人物の吹き出しに。右下に水平の「今月の収入」カードだけ。主人公をやまつるの顔立ちにして普通のChatGPTで作り直し（チャッピー版は images/old_v1・old_v2、指示文は old_v1_md）"
+  {
+   "page": 2,
+   "label": "2/20",
+   "age": "22歳",
+   "title": "会社を辞めた",
+   "thought": "受付で終わる気はない",
+   "who": "上司",
+   "line": "次は、決まってるの？",
+   "counter": "45万円",
+   "file": "02.md"
+  },
+  {
+   "page": 3,
+   "label": "3/20",
+   "age": "23歳",
+   "title": "「定期」が3人できた",
+   "thought": "曜日で分ければ、回る",
+   "who": "パパA",
+   "line": "君は何もしなくていいよ",
+   "counter": "90万円",
+   "file": "03.md"
+  },
+  {
+   "page": 4,
+   "label": "4/20",
+   "age": "24歳",
+   "title": "タワマンに引っ越した",
+   "thought": "家賃28万。余裕でしょ",
+   "who": "不動産屋",
+   "line": "ご職業は…自営業で？",
+   "counter": "120万円",
+   "file": "04.md"
+  },
+  {
+   "page": 5,
+   "label": "5/20",
+   "age": "25歳",
+   "title": "友人の結婚式に、ご祝儀10万",
+   "thought": "みんな、地味な人生",
+   "who": "真由",
+   "line": "…無理しなくていいのに",
+   "counter": "150万円",
+   "file": "05.md"
+  },
+  {
+   "page": 6,
+   "label": "6/20",
+   "age": "26歳",
+   "title": "親には「美容の仕事」と言った",
+   "thought": "うそは、ついてない",
+   "who": "母",
+   "line": "体だけは、気をつけなさいよ",
+   "counter": "150万円",
+   "file": "06.md"
+  },
+  {
+   "page": 7,
+   "label": "7/20",
+   "age": "27歳",
+   "title": "誕生日に、バッグが3つ届いた",
+   "thought": "私には、価値がある",
+   "who": "パパA",
+   "line": "来月から、少し忙しくてね",
+   "counter": "130万円",
+   "file": "07.md"
+  },
+  {
+   "page": 8,
+   "label": "8/20",
+   "age": "28歳",
+   "title": "「若い子が入ったから」",
+   "thought": "…私、まだ28だけど",
+   "who": "パパA",
+   "line": "君も、もういい歳だろう",
+   "counter": "80万円",
+   "file": "08.md"
+  },
+  {
+   "page": 9,
+   "label": "9/20",
+   "age": "29歳",
+   "title": "プロフィールを「25歳」にした",
+   "thought": "数字なんて、ただの記号",
+   "who": "初対面の男",
+   "line": "写真と、ちょっと違うね",
+   "counter": "55万円",
+   "file": "09.md"
+  },
+  {
+   "page": 10,
+   "label": "10/20",
+   "age": "30歳",
+   "title": "食事1回の相場が、半分以下に",
+   "thought": "前は、3万だったのに",
+   "who": "男",
+   "line": "1万でも来る子、いるからさ",
+   "counter": "30万円",
+   "file": "10.md"
+  },
+  {
+   "page": 11,
+   "label": "11/20",
+   "age": "30歳",
+   "title": "税務署から、封筒が届いた",
+   "thought": "税金って、私にも来るの？",
+   "who": "税理士",
+   "line": "何年も、申告してませんね",
+   "counter": "30万円",
+   "file": "11.md"
+  },
+  {
+   "page": 12,
+   "label": "12/20",
+   "age": "31歳",
+   "title": "バッグを、全部売った",
+   "thought": "買った時の、5分の1",
+   "who": "買取店員",
+   "line": "型が古いので…",
+   "counter": "12万円",
+   "file": "12.md"
+  },
+  {
+   "page": 13,
+   "label": "13/20",
+   "age": "31歳",
+   "title": "タワマンを出た",
+   "thought": "エレベーターが、ない",
+   "who": "引っ越し業者",
+   "line": "荷物、これだけですか",
+   "counter": "5万円",
+   "file": "13.md"
+  },
+  {
+   "page": 14,
+   "label": "14/20",
+   "age": "32歳",
+   "title": "職歴が、10年まっしろ",
+   "thought": "「自営業」で通るかな",
+   "who": "面接官",
+   "line": "この10年は、何を？",
+   "counter": "0円",
+   "file": "14.md"
+  },
+  {
+   "page": 15,
+   "label": "15/20",
+   "age": "32歳",
+   "title": "真由に、初めて電話した",
+   "thought": "笑われると思ってた",
+   "who": "真由",
+   "line": "うち、人手足りてないよ",
+   "counter": "0円",
+   "file": "15.md"
+  },
+  {
+   "page": 16,
+   "label": "16/20",
+   "age": "33歳",
+   "title": "介護の仕事を始めた",
+   "thought": "腰が、もう痛い",
+   "who": "利用者",
+   "line": "あんた、手があったかいね",
+   "counter": "16万円",
+   "file": "16.md"
+  },
+  {
+   "page": 17,
+   "label": "17/20",
+   "age": "35歳",
+   "title": "税金を、払い終えた",
+   "thought": "あの頃の私が、やっと黙った",
+   "who": "税理士",
+   "line": "これで、きれいになりました",
+   "counter": "19万円",
+   "file": "17.md"
+  },
+  {
+   "page": 18,
+   "label": "18/20",
+   "age": "37歳",
+   "title": "新しい入居者が、あの人だった",
+   "thought": "向こうは、気づいてない",
+   "who": "あの人の妻",
+   "line": "主人を、よろしくお願いします",
+   "counter": "21万円",
+   "file": "18.md"
+  },
+  {
+   "page": 19,
+   "label": "19/20",
+   "age": "39歳",
+   "title": "給料日に、自分で焼肉へ",
+   "thought": "自分の金の肉、うまい",
+   "who": "真由",
+   "line": "割り勘だからね",
+   "counter": "23万円",
+   "file": "19.md"
+  },
+  {
+   "page": 20,
+   "label": "20/20",
+   "age": "40歳",
+   "title": "新人の子が、封筒を見せてきた",
+   "thought": "…あの日の、私だ",
+   "who": "莉子",
+   "line": "それ、いつまで続くの？",
+   "counter": "24万円",
+   "file": "20.md"
+  }
+ ],
+ "generator": "普通のChatGPT（絵とセリフ）＋Claude（見出しの帯・今月の収入カード）",
+ "hero_ref": [
+  "ref/ref_front.jpg",
+  "ref/ref_studio.jpg"
+ ],
+ "history": "12/13 下の帯（話者ラベル＋一言）をやめ、セリフは人物の吹き出しに。右下に水平の「今月の収入」カードだけ。主人公をやまつるの顔立ちにして普通のChatGPTで作り直し（チャッピー版は images/old_v1・old_v2、指示文は old_v1_md）"
 }
