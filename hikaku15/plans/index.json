@@ -5673,12 +5673,12 @@
   "title": "女のキス顔に対する偏見",
   "created": "2026-12-15",
   "gafu_id": "",
-  "style_name": "リアル寄りで少し色気のある、大人向けのカラー青年漫画（写真にしない）。うすいピン…",
+  "style_name": "実写（普通のChatGPT・1枚ごとに新しいチャット）",
   "pages": 20,
   "aspect_ratio": "4:5",
   "format": "type_3lines",
   "format_name": "4:5・1枚に1タイプ・絵＋3行・20枚",
-  "status": "全20枚作成済み（チャッピー版・一覧で確認済み）",
+  "status": "実写で作り直し中（普通のChatGPT）。漫画版は images/old_v1",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -5687,10 +5687,9 @@
    194,
    195
   ],
-  "img_gen": "chappy",
+  "img_gen": "chatgpt",
   "img_gen_src": "記録",
-  "img_gen_note": "チャッピーが作成",
-  "cover": "213/images/01.jpg"
+  "img_gen_note": "チャッピーが作成"
  },
  {
   "no": 214,
