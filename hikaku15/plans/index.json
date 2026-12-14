@@ -5715,12 +5715,12 @@
   "title": "元〇〇部の女の体型に対する偏見",
   "created": "2026-12-15",
   "gafu_id": "",
-  "style_name": "実写ふうの清潔なスタジオ写真のように見える、リアルな絵（または写真）。明るいライ…",
+  "style_name": "実写（普通のChatGPT・1枚ごとに新しいチャット）",
   "pages": 20,
-  "aspect_ratio": "4:3",
+  "aspect_ratio": "3:4",
   "format": "type_3lines",
   "format_name": "4:3・1枚に1タイプ・絵＋3行・20枚",
-  "status": "全20枚作成済み（チャッピー）。一覧でチェック済み・1枚ずつの拡大チェックは投稿前に行う",
+  "status": "3:4・普通のChatGPTで作り直し中（前の版は images/old_v1）",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -5730,8 +5730,7 @@
    194,
    195
   ],
-  "img_gen": "chappy",
-  "cover": "216/images/01.jpg"
+  "img_gen": "chatgpt"
  },
  {
   "no": 215,
