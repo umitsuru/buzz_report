@@ -5702,10 +5702,12 @@
   "aspect_ratio": "4:5",
   "format": "type_3lines",
   "format_name": "4:5・1枚に1タイプ・絵＋3行・20枚",
-  "status": "指示文作成済み（Claude（Fable 5.2）案）・画像はチャッピーに依頼",
+  "status": "全20枚作成済み（チャッピー）。一覧でチェック済み・1枚ずつの拡大チェックは投稿前に行う",
   "maker": "claude",
   "acc": "やまつる",
-  "similar": []
+  "similar": [],
+  "img_gen": "chappy",
+  "cover": "214/images/01.jpg"
  },
  {
   "no": 216,
@@ -5718,7 +5720,7 @@
   "aspect_ratio": "4:3",
   "format": "type_3lines",
   "format_name": "4:3・1枚に1タイプ・絵＋3行・20枚",
-  "status": "指示文作成済み（Claude（Fable 5.2）案）・画像はチャッピーに依頼",
+  "status": "全20枚作成済み（チャッピー）。一覧でチェック済み・1枚ずつの拡大チェックは投稿前に行う",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -5727,7 +5729,9 @@
    193,
    194,
    195
-  ]
+  ],
+  "img_gen": "chappy",
+  "cover": "216/images/01.jpg"
  },
  {
   "no": 215,
@@ -5740,12 +5744,14 @@
   "aspect_ratio": "3:4",
   "format": "matsuro_updown",
   "format_name": "縦長3:4・上下2コマの比較（1番／2番）・年齢の札＋説明文・つやっぽい大人向け・20枚",
-  "status": "指示文作成済み（Claude案）・画像はチャッピーに依頼",
+  "status": "全20枚作成済み（チャッピー）。一覧でチェック済み・1枚ずつの拡大チェックは投稿前に行う",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
    110
-  ]
+  ],
+  "img_gen": "chappy",
+  "cover": "215/images/01.jpg"
  },
  {
   "no": 217,
