@@ -5689,7 +5689,7 @@
   "aspect_ratio": "4:5",
   "format": "type_3lines",
   "format_name": "4:5・1枚に1タイプ・絵＋3行・20枚",
-  "status": "全20枚作成済み（実写・普通のChatGPT＋Claudeが文字）。漫画版は images/old_v1。全ページほぼ同じ顔の女性になった",
+  "status": "全20枚作成済み（実写版。20枚目は中間の赤さで作り直し済み）",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -5775,14 +5775,15 @@
   "aspect_ratio": "1:1",
   "format": "country_couple",
   "format_name": "横長3:2・1枚に1か国・夫婦の正面と横向き・20枚",
-  "status": "1:1・寄り添う形で作り直し中（普通のChatGPT）。前の版は images/old_v1",
+  "status": "全20枚作成済み（1:1・寄り添う版。普通のChatGPT＋Claudeが国旗・国名）。前の版は images/old_v1。体型は推定で、統計は投稿前に確認",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
    191,
    216
   ],
-  "img_gen": "chatgpt"
+  "img_gen": "chatgpt",
+  "cover": "217/images/01.jpg"
  },
  {
   "no": 218,
@@ -5795,7 +5796,7 @@
   "aspect_ratio": "3:4",
   "format": "family_3lines",
   "format_name": "縦長3:4・1枚に1家族・家族4人の顔写真＋3行・20枚",
-  "status": "全20枚作成済み（普通のChatGPTの写真＋Claudeが文字）。12枚目が7枚目と同じ写真→作り直し予定。10枚目は左右が切れぎみ",
+  "status": "全20枚作成済み（9・10・12・13・18枚目は差し替え済み。前の版は images/old_v1）",
   "maker": "claude",
   "acc": "うみつる",
   "similar": [
