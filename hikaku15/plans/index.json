@@ -4868,7 +4868,7 @@
   "folder": "179",
   "title": "ギャップ男女まとめ（社会人編3）",
   "created": "2026-12-13",
-  "status": "全20枚作成済み（普通のChatGPT・フルカラー版・4枚1組で攻守逆転つき・チェック済み）。15枚のときの並びは images/old_v2_15mai、モノクロ版は images/old_v1",
+  "status": "投稿済み",
   "maker": "gemini",
   "acc": "うみつる",
   "similar": [
@@ -4881,7 +4881,17 @@
   "img_gen": "chatgpt",
   "img_gen_src": "記録",
   "img_gen_note": "普通のChatGPTで作成（フルカラー版、文章の指定だけ）。1〜19枚目の一部はページ番号だけClaudeが書き直し",
-  "cover": "179/images/01.jpg"
+  "cover": "179/images/01.jpg",
+  "posted": {
+   "account": "うみつる",
+   "at": "2026-12-15T07:00:42+09:00",
+   "via": "Chrome（引用投稿：No.154の投稿 https://x.com/umitsuru_fire/status/2131540726781808681）",
+   "postiz_id": null,
+   "url": "https://x.com/umitsuru_fire/status/2132596669871272109",
+   "text": "ギャップがありすぎるカップル。",
+   "impressions": null,
+   "impressions_at": null
+  }
  },
  {
   "no": 180,
