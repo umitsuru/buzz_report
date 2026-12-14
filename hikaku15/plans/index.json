@@ -5220,7 +5220,7 @@
   "aspect_ratio": "4:5",
   "format": "type_3lines",
   "format_name": "縦長4:5・1枚に1タイプ・全身の立ち絵＋3行・20枚（リアル寄りの青年漫画）",
-  "status": "全20枚あり（チャッピー版）。衣装が制服に見えるため、衣装を変えて作り直し依頼中",
+  "status": "全20枚作成済み（チャッピー版・衣装を変えて作り直し・一覧で確認済み）",
   "maker": "gemini",
   "acc": "やまつる",
   "similar": [
@@ -5451,7 +5451,7 @@
   "folder": "205",
   "title": "67歳で、深夜のeスポーツカフェ店員になった男の末路",
   "created": "2026-12-14",
-  "status": "全20枚作成済み（チャッピー版）。17枚目の見出しが欠けているので直し依頼中",
+  "status": "全20枚作成済み（チャッピー版・17枚目の見出しを直し済み）",
   "maker": "gemini",
   "acc": "やまつる",
   "similar": [
@@ -5544,7 +5544,7 @@
   "aspect_ratio": "3:4",
   "format": "rikon_symbol",
   "format_name": "3:4・1枚に離婚理由1つ・夫婦2人の象徴的な1シーン＋3行・20枚",
-  "status": "指示文作成済み（Claude（Fable 5.2）案）・画像はチャッピーに依頼",
+  "status": "全20枚作成済み（チャッピー版・一覧で確認済み）",
   "maker": "claude",
   "acc": "うみつる",
   "similar": [
@@ -5553,7 +5553,11 @@
    198,
    207,
    208
-  ]
+  ],
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピーが作成",
+  "cover": "209/images/01.jpg"
  },
  {
   "no": 207,
@@ -5592,7 +5596,7 @@
   "aspect_ratio": "1:1",
   "format": "matsuro_full_bleed",
   "format_name": "正方形1枚1コマ・黄色い年齢札・絵の中の吹き出し",
-  "status": "指示文のみ（画像はまだ）",
+  "status": "全20枚作成済み（チャッピー版）。配置が参考No.367に近いので、投稿前に配置の変更を検討",
   "maker": "chatgpt",
   "acc": "やまつる",
   "similar": [
@@ -5600,7 +5604,11 @@
    204,
    205,
    206
-  ]
+  ],
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピーが作成",
+  "cover": "210/images/01.jpg"
  },
  {
   "no": 211,
@@ -5613,14 +5621,18 @@
   "aspect_ratio": "1:1",
   "format": "matsuro_full_bleed",
   "format_name": "正方形1枚1コマ・黄色い年齢札・絵の中の吹き出し",
-  "status": "指示文のみ（画像はまだ）",
+  "status": "全20枚作成済み（チャッピー版）。配置が参考No.367に近いので、投稿前に配置の変更を検討",
   "maker": "chatgpt",
   "acc": "やまつる",
   "similar": [
    201,
    202,
    203
-  ]
+  ],
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピーが作成",
+  "cover": "211/images/01.jpg"
  },
  {
   "no": 212,
@@ -5633,12 +5645,16 @@
   "aspect_ratio": "1:1",
   "format": "matsuro_full_bleed",
   "format_name": "正方形1枚1コマ・黄色い年齢札・絵の中の吹き出し",
-  "status": "指示文のみ（画像はまだ）",
+  "status": "全20枚作成済み（チャッピー版）。配置が参考No.367に近いので、投稿前に配置の変更を検討",
   "maker": "chatgpt",
   "acc": "やまつる",
   "similar": [
    204,
    205
-  ]
+  ],
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピーが作成",
+  "cover": "212/images/01.jpg"
  }
 ]
