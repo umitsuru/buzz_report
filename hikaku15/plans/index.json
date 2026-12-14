@@ -5186,5 +5186,71 @@
    "impressions": 16215,
    "impressions_at": "2026-12-14T08:57:24+09:00"
   }
+ },
+ {
+  "no": 193,
+  "folder": "193",
+  "title": "女性の体型に対する偏見（本人がツッコむ版）",
+  "created": "2026-12-14",
+  "gafu_id": "",
+  "style_name": "実写（普通のChatGPT）＋文字はClaude",
+  "pages": 20,
+  "aspect_ratio": "3:4",
+  "format": "type_3lines",
+  "format_name": "縦長3:4・1枚に1タイプ・全身写真＋3行・20枚",
+  "status": "指示文作成済み（ChatGPT案）・画像は普通のChatGPTで作成中",
+  "maker": "claude",
+  "acc": "やまつる",
+  "similar": [
+   364,
+   192,
+   357,
+   194,
+   195
+  ]
+ },
+ {
+  "no": 194,
+  "folder": "194",
+  "title": "女性の体型に対する偏見（服選びの本音版）",
+  "created": "2026-12-14",
+  "gafu_id": "",
+  "style_name": "実写（普通のChatGPT）＋文字はClaude",
+  "pages": 20,
+  "aspect_ratio": "3:4",
+  "format": "type_3lines",
+  "format_name": "縦長3:4・1枚に1タイプ・全身写真＋3行・20枚",
+  "status": "指示文作成済み（Gemini案）・画像は普通のChatGPTで作成中",
+  "maker": "claude",
+  "acc": "やまつる",
+  "similar": [
+   364,
+   192,
+   357,
+   193,
+   195
+  ]
+ },
+ {
+  "no": 195,
+  "folder": "195",
+  "title": "女性の体型に対する偏見（言われる一言版）",
+  "created": "2026-12-14",
+  "gafu_id": "",
+  "style_name": "実写（普通のChatGPT）＋文字はClaude",
+  "pages": 20,
+  "aspect_ratio": "3:4",
+  "format": "type_3lines",
+  "format_name": "縦長3:4・1枚に1タイプ・全身写真＋3行・20枚",
+  "status": "指示文作成済み（Claude案）・画像は普通のChatGPTで作成中",
+  "maker": "claude",
+  "acc": "やまつる",
+  "similar": [
+   364,
+   192,
+   357,
+   193,
+   194
+  ]
  }
 ]
