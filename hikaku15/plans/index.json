@@ -5784,11 +5784,13 @@
   "aspect_ratio": "3:4",
   "format": "family_3lines",
   "format_name": "縦長3:4・1枚に1家族・家族4人の顔写真＋3行・20枚",
-  "status": "指示文作成済み・画像は普通のChatGPTで作成（No.217のあと）",
+  "status": "全20枚作成済み（普通のChatGPTの写真＋Claudeが文字）。12枚目が7枚目と同じ写真→作り直し予定。10枚目は左右が切れぎみ",
   "maker": "claude",
   "acc": "うみつる",
   "similar": [
    192
-  ]
+  ],
+  "img_gen": "chatgpt",
+  "cover": "218/images/01.jpg"
  }
 ]
