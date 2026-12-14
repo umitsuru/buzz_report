@@ -5220,7 +5220,7 @@
   "aspect_ratio": "4:5",
   "format": "type_3lines",
   "format_name": "縦長4:5・1枚に1タイプ・全身の立ち絵＋3行・20枚（リアル寄りの青年漫画）",
-  "status": "指示文作成済み（Gemini・Neon案のアイドル版）・画像はチャッピーに依頼",
+  "status": "全20枚あり（チャッピー版）。衣装が制服に見えるため、衣装を変えて作り直し依頼中",
   "maker": "gemini",
   "acc": "やまつる",
   "similar": [
@@ -5229,7 +5229,11 @@
    357,
    193,
    195
-  ]
+  ],
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピーが作成",
+  "cover": "194/images/01.jpg"
  },
  {
   "no": 195,
@@ -5379,7 +5383,7 @@
   "folder": "203",
   "title": "60歳で、20代の女性と結婚した男の末路",
   "created": "2026-12-14",
-  "status": "全20枚作成済み（チャッピー版・一覧で確認済み）。6枚目の上司を作り直し依頼中",
+  "status": "全20枚作成済み（チャッピー版・6枚目を作り直し済み）",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -5424,13 +5428,17 @@
   "folder": "202",
   "title": "60歳で、20代の女性と結婚した男の末路",
   "created": "2026-12-14",
-  "status": "指示文のみ（画像はチャッピーが作成中）",
+  "status": "全20枚作成済み（チャッピー版・一覧で確認済み）",
   "maker": "gemini",
   "acc": "やまつる",
   "similar": [
    201,
    203
-  ]
+  ],
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピーが作成",
+  "cover": "202/images/01.jpg"
  },
  {
   "gafu_id": "No.350",
@@ -5443,12 +5451,16 @@
   "folder": "205",
   "title": "67歳で、深夜のeスポーツカフェ店員になった男の末路",
   "created": "2026-12-14",
-  "status": "指示文のみ（画像はチャッピーが作成中）",
+  "status": "全20枚作成済み（チャッピー版）。17枚目の見出しが欠けているので直し依頼中",
   "maker": "gemini",
   "acc": "やまつる",
   "similar": [
    46
-  ]
+  ],
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピーが作成",
+  "cover": "205/images/01.jpg"
  },
  {
   "gafu_id": "No.350",
@@ -5461,13 +5473,17 @@
   "folder": "201",
   "title": "60歳で、20代の女性と結婚した男の末路",
   "created": "2026-12-14",
-  "status": "指示文のみ（画像はチャッピーが作成中）",
+  "status": "全20枚作成済み（チャッピー版・一覧で確認済み）",
   "maker": "chatgpt",
   "acc": "やまつる",
   "similar": [
    202,
    203
-  ]
+  ],
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピーが作成",
+  "cover": "201/images/01.jpg"
  },
  {
   "gafu_id": "No.350",
@@ -5480,12 +5496,16 @@
   "folder": "204",
   "title": "67歳で、お化け屋敷の新人役者になった男の末路",
   "created": "2026-12-14",
-  "status": "指示文のみ（画像はチャッピーが作成中）",
+  "status": "全20枚作成済み（チャッピー版・一覧で確認済み）",
   "maker": "chatgpt",
   "acc": "やまつる",
   "similar": [
    46
-  ]
+  ],
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピーが作成",
+  "cover": "204/images/01.jpg"
  },
  {
   "no": 208,
@@ -5498,7 +5518,7 @@
   "aspect_ratio": "4:5",
   "format": "rikon_symbol",
   "format_name": "4:5・1枚に離婚理由1つ・夫婦2人の象徴的な1シーン＋3行・20枚",
-  "status": "指示文作成済み（Gemini（Neon）案）・画像はチャッピーに依頼",
+  "status": "全20枚作成済み（チャッピー版・一覧で確認済み）",
   "maker": "gemini",
   "acc": "うみつる",
   "similar": [
@@ -5507,7 +5527,11 @@
    198,
    207,
    209
-  ]
+  ],
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピーが作成",
+  "cover": "208/images/01.jpg"
  },
  {
   "no": 209,
@@ -5542,7 +5566,7 @@
   "aspect_ratio": "3:4",
   "format": "rikon_symbol",
   "format_name": "3:4・1枚に離婚理由1つ・夫婦2人の象徴的な1シーン＋3行・20枚",
-  "status": "指示文作成済み（ChatGPT（GPT-6.3 Astra）案）・画像はチャッピーに依頼",
+  "status": "全20枚作成済み（チャッピー版・一覧で確認済み）",
   "maker": "chatgpt",
   "acc": "うみつる",
   "similar": [
@@ -5551,66 +5575,70 @@
    198,
    208,
    209
+  ],
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピーが作成",
+  "cover": "207/images/01.jpg"
+ },
+ {
+  "no": 210,
+  "folder": "210",
+  "title": "70歳で、ラブホテルの清掃員になった男の末路",
+  "created": "2026-12-14",
+  "gafu_id": "参考投稿No.367",
+  "style_name": "参考No.367風・鮮やかな劇画寄りカラー青年漫画",
+  "pages": 20,
+  "aspect_ratio": "1:1",
+  "format": "matsuro_full_bleed",
+  "format_name": "正方形1枚1コマ・黄色い年齢札・絵の中の吹き出し",
+  "status": "指示文のみ（画像はまだ）",
+  "maker": "chatgpt",
+  "acc": "やまつる",
+  "similar": [
+   200,
+   204,
+   205,
+   206
   ]
  },
-{
- "no": 210,
- "folder": "210",
- "title": "70歳で、ラブホテルの清掃員になった男の末路",
- "created": "2026-12-14",
- "gafu_id": "参考投稿No.367",
- "style_name": "参考No.367風・鮮やかな劇画寄りカラー青年漫画",
- "pages": 20,
- "aspect_ratio": "1:1",
- "format": "matsuro_full_bleed",
- "format_name": "正方形1枚1コマ・黄色い年齢札・絵の中の吹き出し",
- "status": "指示文のみ（画像はまだ）",
- "maker": "chatgpt",
- "acc": "やまつる",
- "similar": [
-  200,
-  204,
-  205,
-  206
- ]
-},
-{
- "no": 211,
- "folder": "211",
- "title": "60歳で、20代の女性と結婚した男の末路",
- "created": "2026-12-14",
- "gafu_id": "参考投稿No.367",
- "style_name": "参考No.367風・鮮やかな劇画寄りカラー青年漫画",
- "pages": 20,
- "aspect_ratio": "1:1",
- "format": "matsuro_full_bleed",
- "format_name": "正方形1枚1コマ・黄色い年齢札・絵の中の吹き出し",
- "status": "指示文のみ（画像はまだ）",
- "maker": "chatgpt",
- "acc": "やまつる",
- "similar": [
-  201,
-  202,
-  203
- ]
-},
-{
- "no": 212,
- "folder": "212",
- "title": "65歳で、地下アイドルになった男の末路",
- "created": "2026-12-14",
- "gafu_id": "参考投稿No.367",
- "style_name": "参考No.367風・鮮やかな劇画寄りカラー青年漫画",
- "pages": 20,
- "aspect_ratio": "1:1",
- "format": "matsuro_full_bleed",
- "format_name": "正方形1枚1コマ・黄色い年齢札・絵の中の吹き出し",
- "status": "指示文のみ（画像はまだ）",
- "maker": "chatgpt",
- "acc": "やまつる",
- "similar": [
-  204,
-  205
- ]
-}
+ {
+  "no": 211,
+  "folder": "211",
+  "title": "60歳で、20代の女性と結婚した男の末路",
+  "created": "2026-12-14",
+  "gafu_id": "参考投稿No.367",
+  "style_name": "参考No.367風・鮮やかな劇画寄りカラー青年漫画",
+  "pages": 20,
+  "aspect_ratio": "1:1",
+  "format": "matsuro_full_bleed",
+  "format_name": "正方形1枚1コマ・黄色い年齢札・絵の中の吹き出し",
+  "status": "指示文のみ（画像はまだ）",
+  "maker": "chatgpt",
+  "acc": "やまつる",
+  "similar": [
+   201,
+   202,
+   203
+  ]
+ },
+ {
+  "no": 212,
+  "folder": "212",
+  "title": "65歳で、地下アイドルになった男の末路",
+  "created": "2026-12-14",
+  "gafu_id": "参考投稿No.367",
+  "style_name": "参考No.367風・鮮やかな劇画寄りカラー青年漫画",
+  "pages": 20,
+  "aspect_ratio": "1:1",
+  "format": "matsuro_full_bleed",
+  "format_name": "正方形1枚1コマ・黄色い年齢札・絵の中の吹き出し",
+  "status": "指示文のみ（画像はまだ）",
+  "maker": "chatgpt",
+  "acc": "やまつる",
+  "similar": [
+   204,
+   205
+  ]
+ }
 ]
