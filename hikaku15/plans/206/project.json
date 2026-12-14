@@ -1,0 +1,259 @@
+{
+  "plan_no": 206,
+  "folder": "206",
+  "base_url": "https://umitsuru.github.io/buzz_report/hikaku15/plans/206/",
+  "project": "68歳で、フードデリバリーの配達員になった男の末路",
+  "created": "2026-12-14",
+  "made_by": "Claude",
+  "format": "matsuro_counter",
+  "format_name": "正方形1:1・年齢＋見出し＋数字カウンターで追う20枚の末路漫画（リアル青年漫画）",
+  "image_count": 20,
+  "aspect_ratio": "1:1",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "bot_instruction": "common.md を読み（この段階では生成しない）、01.md〜20.md を順に読んで1ページ1枚ずつ正方形1:1で生成し、images/NN.jpg に保存する。全20枚を作り終えるまで止まらない。画風はリアル寄りの大人向けカラー青年漫画（露出・性的描写なし）。",
+  "fiction_notice": "登場人物・出来事・金額はすべて架空。登場人物は全員成人。露出・性的描写なし。",
+  "reference_posts": [
+    {
+      "no": 367,
+      "title": "70歳で、ホストクラブのボーイになった男の末路",
+      "used_for": "60〜70歳の男が若い人の職場で働き始める、という型のみ参考。人物・職場・筋・セリフは別物。"
+    },
+    {
+      "no": 350,
+      "folder": "hikaku15/posts/20261213_2131582323145752921",
+      "title": "バンドで食っていけると思った男の末路",
+      "used_for": "年齢＋見出し、心の声、下の帯の一言と数字カウンターという構成のみ参考。人物・セリフ・物語・絵柄は別物。"
+    }
+  ],
+  "style": {
+    "gafu_id": "",
+    "ref_post_no": 350,
+    "name": "リアル寄りで少し色気のある大人向けカラー青年漫画",
+    "reference_role": "レイアウトのみ",
+    "defined_in": "common.md"
+  },
+  "counter_label": "今日の配達",
+  "counter_note": "その日に届け終えた件数",
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "age": "68歳",
+      "title": "坂の途中で、止まった",
+      "thought": "郵便は、38年運んだ",
+      "who": "アプリ",
+      "line": "配達が、遅れています",
+      "counter": "1件",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "age": "68歳",
+      "title": "年金、月12万円",
+      "thought": "あと2万、ほしい",
+      "who": "古賀",
+      "line": "母さん、また働くよ",
+      "counter": "0件",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "age": "68歳",
+      "title": "登録は、スマホから",
+      "thought": "字が、小さい",
+      "who": "店員",
+      "line": "ここを押すだけですよ",
+      "counter": "0件",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "age": "68歳",
+      "title": "電動じゃない",
+      "thought": "足で、こぐしかない",
+      "who": "ハル",
+      "line": "おじさん、それで行くの？",
+      "counter": "2件",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "age": "68歳",
+      "title": "1件、400円",
+      "thought": "10件で、やっと4千円",
+      "who": "ハル",
+      "line": "雨の日は、上がるよ",
+      "counter": "3件",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "age": "68歳",
+      "title": "タワマンの、受付",
+      "thought": "エレベーターが、来ない",
+      "who": "受付",
+      "line": "配達の方は、裏口です",
+      "counter": "3件",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "age": "68歳",
+      "title": "冷めた、と言われた",
+      "thought": "昔は、ありがとうだった",
+      "who": "客",
+      "line": "遅い。冷めてる",
+      "counter": "4件",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "age": "68歳",
+      "title": "星が、減った",
+      "thought": "評価まで、届くのか",
+      "who": "ハル",
+      "line": "低評価、俺もあるって",
+      "counter": "4件",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "age": "68歳",
+      "title": "雨の日の、地図",
+      "thought": "この先は、行き止まりだ",
+      "who": "ハル",
+      "line": "地図だと、道あるのに！",
+      "counter": "5件",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "age": "68歳",
+      "title": "裏道は、体が覚えてる",
+      "thought": "38年、ここを走った",
+      "who": "ハル",
+      "line": "え、ここ抜けられるの？",
+      "counter": "7件",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "age": "68歳",
+      "title": "表札を、読む",
+      "thought": "名字で、家が分かる",
+      "who": "ハル",
+      "line": "ナビ、ここ出ないのに",
+      "counter": "9件",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "age": "68歳",
+      "title": "聞かれる側になった",
+      "thought": "教えるのは、ただだ",
+      "who": "配達員",
+      "line": "3丁目の近道、どこ？",
+      "counter": "10件",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "age": "68歳",
+      "title": "昔の配達先",
+      "thought": "…覚えていてくれた",
+      "who": "老婦人",
+      "line": "あら、郵便屋さん？",
+      "counter": "11件",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "age": "68歳",
+      "title": "弁当を、週に3回",
+      "thought": "届けるのは、飯だけじゃない",
+      "who": "老婦人",
+      "line": "来てくれると、安心だよ",
+      "counter": "12件",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "age": "69歳",
+      "title": "返事が、ない",
+      "thought": "2日ぶん、たまってる",
+      "who": "古賀",
+      "line": "奥さん！ 古賀です！",
+      "counter": "12件",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "age": "69歳",
+      "title": "119番",
+      "thought": "配達は、遅れていい",
+      "who": "隊員",
+      "line": "早く見つかって、よかった",
+      "counter": "12件",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "age": "69歳",
+      "title": "その日の評価",
+      "thought": "星なんか、いらんのに",
+      "who": "ハル",
+      "line": "お礼、たくさん来てるよ",
+      "counter": "12件",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "age": "69歳",
+      "title": "ハルの、卒業",
+      "thought": "若いのは、先へ行け",
+      "who": "ハル",
+      "line": "これ、使ってください",
+      "counter": "14件",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "age": "69歳",
+      "title": "坂が、軽い",
+      "thought": "これは、ずるいな",
+      "who": "老婦人",
+      "line": "郵便屋さーん！",
+      "counter": "15件",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "age": "69歳",
+      "title": "38年と、1年",
+      "thought": "運ぶ仕事が、性に合う",
+      "who": "アプリ",
+      "line": "配達、完了しました",
+      "counter": "16件",
+      "file": "20.md"
+    }
+  ]
+}
