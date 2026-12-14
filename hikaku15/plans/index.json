@@ -5656,5 +5656,82 @@
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが作成",
   "cover": "212/images/01.jpg"
+ },
+ {
+  "no": 213,
+  "folder": "213",
+  "title": "女のキス顔に対する偏見",
+  "created": "2026-12-15",
+  "gafu_id": "",
+  "style_name": "リアル寄りで少し色気のある、大人向けのカラー青年漫画（写真にしない）。うすいピン…",
+  "pages": 20,
+  "aspect_ratio": "4:5",
+  "format": "type_3lines",
+  "format_name": "4:5・1枚に1タイプ・絵＋3行・20枚",
+  "status": "指示文作成済み（Claude（Fable 5.2）案）・画像はチャッピーに依頼",
+  "maker": "claude",
+  "acc": "やまつる",
+  "similar": [
+   192,
+   193,
+   194,
+   195
+  ]
+ },
+ {
+  "no": 214,
+  "folder": "214",
+  "title": "年齢別、モテる男に対する偏見",
+  "created": "2026-12-15",
+  "gafu_id": "",
+  "style_name": "リアル寄りのカラー青年漫画（写真にしない）。1枚に、その年齢の「モテる男」が主役…",
+  "pages": 20,
+  "aspect_ratio": "4:5",
+  "format": "type_3lines",
+  "format_name": "4:5・1枚に1タイプ・絵＋3行・20枚",
+  "status": "指示文作成済み（Claude（Fable 5.2）案）・画像はチャッピーに依頼",
+  "maker": "claude",
+  "acc": "やまつる",
+  "similar": []
+ },
+ {
+  "no": 216,
+  "folder": "216",
+  "title": "元〇〇部の女の体型に対する偏見",
+  "created": "2026-12-15",
+  "gafu_id": "",
+  "style_name": "実写ふうの清潔なスタジオ写真のように見える、リアルな絵（または写真）。明るいライ…",
+  "pages": 20,
+  "aspect_ratio": "4:3",
+  "format": "type_3lines",
+  "format_name": "4:3・1枚に1タイプ・絵＋3行・20枚",
+  "status": "指示文作成済み（Claude（Fable 5.2）案）・画像はチャッピーに依頼",
+  "maker": "claude",
+  "acc": "やまつる",
+  "similar": [
+   191,
+   192,
+   193,
+   194,
+   195
+  ]
+ },
+ {
+  "no": 215,
+  "folder": "215",
+  "title": "クラスで1番イケメンな男と、2番目にイケメンな男の末路",
+  "created": "2026-12-15",
+  "gafu_id": "plan-046",
+  "style_name": "つやっぽい大人向け青年漫画（No.107の画風）",
+  "pages": 20,
+  "aspect_ratio": "3:4",
+  "format": "matsuro_updown",
+  "format_name": "縦長3:4・上下2コマの比較（1番／2番）・年齢の札＋説明文・つやっぽい大人向け・20枚",
+  "status": "指示文作成済み（Claude案）・画像はチャッピーに依頼",
+  "maker": "claude",
+  "acc": "やまつる",
+  "similar": [
+   110
+  ]
  }
 ]
