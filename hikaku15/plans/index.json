@@ -5199,7 +5199,7 @@
   "format": "type_3lines",
   "format_name": "縦長3:4・1枚に1タイプ・全身写真＋3行・20枚",
   "status": "指示文作成済み（ChatGPT案）・画像は普通のChatGPTで作成中",
-  "maker": "claude",
+  "maker": "chatgpt",
   "acc": "やまつる",
   "similar": [
    364,
@@ -5221,7 +5221,7 @@
   "format": "type_3lines",
   "format_name": "縦長3:4・1枚に1タイプ・全身写真＋3行・20枚",
   "status": "指示文作成済み（Gemini案）・画像はチャッピーに依頼（順番待ち）",
-  "maker": "claude",
+  "maker": "gemini",
   "acc": "やまつる",
   "similar": [
    364,
@@ -5265,7 +5265,7 @@
   "format": "cause_3lines",
   "format_name": "縦長3:4・1枚に離婚の原因1つ・写真＋3行・20枚",
   "status": "全20枚作成済み（チャッピー版・一覧で確認済み）",
-  "maker": "claude",
+  "maker": "chatgpt",
   "acc": "うみつる",
   "similar": [
    197,
@@ -5288,7 +5288,7 @@
   "format": "cause_3lines",
   "format_name": "縦長3:4・1枚に離婚の原因1つ・写真＋3行・20枚",
   "status": "全20枚作成済み（チャッピー版・一覧で確認済み）",
-  "maker": "claude",
+  "maker": "gemini",
   "acc": "うみつる",
   "similar": [
    196,
@@ -5333,7 +5333,7 @@
   "aspect_ratio": "3:2",
   "format": "cup_4countries",
   "format_name": "横長3:2・縦4分割（4か国）・星の人気度・20枚",
-  "status": "指示文作成済み・画像は普通のChatGPTで作成中",
+  "status": "ボツ",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -5342,7 +5342,9 @@
    193,
    194,
    195
-  ]
+  ],
+  "botsu": true,
+  "botsu_at": "2026-12-14"
  },
  {
   "gafu_id": "No.350",
