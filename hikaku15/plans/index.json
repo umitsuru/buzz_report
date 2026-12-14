@@ -5668,7 +5668,7 @@
   "aspect_ratio": "4:5",
   "format": "type_3lines",
   "format_name": "4:5・1枚に1タイプ・絵＋3行・20枚",
-  "status": "指示文作成済み（Claude（Fable 5.2）案）・画像はチャッピーに依頼",
+  "status": "全20枚作成済み（チャッピー版・一覧で確認済み）",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -5676,7 +5676,11 @@
    193,
    194,
    195
-  ]
+  ],
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピーが作成",
+  "cover": "213/images/01.jpg"
  },
  {
   "no": 214,
