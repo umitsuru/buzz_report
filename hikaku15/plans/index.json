@@ -5552,5 +5552,65 @@
    208,
    209
   ]
- }
+ },
+{
+ "no": 210,
+ "folder": "210",
+ "title": "70歳で、ラブホテルの清掃員になった男の末路",
+ "created": "2026-12-14",
+ "gafu_id": "original_matsuro_chatgpt",
+ "style_name": "リアル寄りのカラー青年漫画",
+ "pages": 20,
+ "aspect_ratio": "1:1",
+ "format": "matsuro_counter",
+ "format_name": "正方形1:1・1枚1コマ・年齢と心の声で追う末路漫画20枚",
+ "status": "指示文のみ（画像はまだ）",
+ "maker": "chatgpt",
+ "acc": "やまつる",
+ "similar": [
+  200,
+  204,
+  205,
+  206
+ ]
+},
+{
+ "no": 211,
+ "folder": "211",
+ "title": "60歳で、20代の女性と結婚した男の末路",
+ "created": "2026-12-14",
+ "gafu_id": "original_matsuro_chatgpt",
+ "style_name": "リアル寄りのカラー青年漫画",
+ "pages": 20,
+ "aspect_ratio": "1:1",
+ "format": "matsuro_counter",
+ "format_name": "正方形1:1・1枚1コマ・年齢と心の声で追う末路漫画20枚",
+ "status": "指示文のみ（画像はまだ）",
+ "maker": "chatgpt",
+ "acc": "やまつる",
+ "similar": [
+  201,
+  202,
+  203
+ ]
+},
+{
+ "no": 212,
+ "folder": "212",
+ "title": "65歳で、地下アイドルになった男の末路",
+ "created": "2026-12-14",
+ "gafu_id": "original_matsuro_chatgpt",
+ "style_name": "リアル寄りのカラー青年漫画",
+ "pages": 20,
+ "aspect_ratio": "1:1",
+ "format": "matsuro_counter",
+ "format_name": "正方形1:1・1枚1コマ・年齢と心の声で追う末路漫画20枚",
+ "status": "指示文のみ（画像はまだ）",
+ "maker": "chatgpt",
+ "acc": "やまつる",
+ "similar": [
+  204,
+  205
+ ]
+}
 ]
