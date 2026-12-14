@@ -10,13 +10,13 @@
   },
   "posted_at": "2026-12-08T18:00:05+09:00",
   "metrics": {
-    "views": 4300137,
-    "likes": 57869,
-    "reposts": 4262,
-    "quotes": 275,
-    "replies": 271,
-    "bookmarks": 8448,
-    "views_updated_at": "2026-12-13T08:40:00+09:00"
+    "views": 4309782,
+    "likes": 57956,
+    "reposts": 4274,
+    "quotes": 276,
+    "replies": 273,
+    "bookmarks": 8455,
+    "views_updated_at": "2026-12-15T08:30:05+09:00"
   },
   "text": "お前女だったのか！？　まとめ",
   "thread": [
@@ -93,5 +93,5 @@
     }
   ],
   "note": "画像12枚はすべて元投稿1件に添付されている（API の attachments に12件）。投稿者本人の画像付きセルフリプは見つからなかった。本文は表示部分のみで、API本文末尾の画像リンクは除いた（lang は ja）。引用している投稿はない。動画なし。",
-  "views_updated_at": "2026-12-13T08:40:00+09:00"
+  "views_updated_at": "2026-12-15T08:30:05+09:00"
 }
