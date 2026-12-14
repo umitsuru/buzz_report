@@ -1,0 +1,300 @@
+{
+ "plan_no": 199,
+ "folder": "199",
+ "project": "国別・カップ数×体型の人気度（勝手なイメージ）",
+ "created": "2026-12-14",
+ "made_by": "Claude",
+ "format": "cup_4countries",
+ "format_name": "横長3:2・縦4分割（4か国）・星の人気度・20枚",
+ "image_count": 20,
+ "aspect_ratio": "3:2",
+ "generator": "普通のChatGPT（写真）＋Claude（文字・配置）",
+ "countries": [
+  [
+   "jp",
+   "日本"
+  ],
+  [
+   "us",
+   "アメリカ"
+  ],
+  [
+   "ru",
+   "ロシア"
+  ],
+  [
+   "ng",
+   "ナイジェリア"
+  ]
+ ],
+ "stars_note": "星は作者の勝手なイメージ（データではない）",
+ "reference_posts": [
+  {
+   "no": 368,
+   "title": "国別、男性が好む女性の体型",
+   "used_for": "国別に体型を並べる発想"
+  }
+ ],
+ "pages": [
+  {
+   "page": 1,
+   "cup": "A",
+   "type": "スレンダー",
+   "head": "Aカップ × スレンダー",
+   "stars": {
+    "jp": 3,
+    "us": 2,
+    "ru": 3,
+    "ng": 1
+   },
+   "file": "01.md"
+  },
+  {
+   "page": 2,
+   "cup": "A",
+   "type": "ぽっちゃり",
+   "head": "Aカップ × ぽっちゃり",
+   "stars": {
+    "jp": 2,
+    "us": 1,
+    "ru": 1,
+    "ng": 2
+   },
+   "file": "02.md"
+  },
+  {
+   "page": 3,
+   "cup": "B",
+   "type": "スレンダー",
+   "head": "Bカップ × スレンダー",
+   "stars": {
+    "jp": 4,
+    "us": 2,
+    "ru": 4,
+    "ng": 2
+   },
+   "file": "03.md"
+  },
+  {
+   "page": 4,
+   "cup": "B",
+   "type": "ぽっちゃり",
+   "head": "Bカップ × ぽっちゃり",
+   "stars": {
+    "jp": 3,
+    "us": 2,
+    "ru": 2,
+    "ng": 3
+   },
+   "file": "04.md"
+  },
+  {
+   "page": 5,
+   "cup": "C",
+   "type": "スレンダー",
+   "head": "Cカップ × スレンダー",
+   "stars": {
+    "jp": 5,
+    "us": 3,
+    "ru": 5,
+    "ng": 2
+   },
+   "file": "05.md"
+  },
+  {
+   "page": 6,
+   "cup": "C",
+   "type": "ぽっちゃり",
+   "head": "Cカップ × ぽっちゃり",
+   "stars": {
+    "jp": 3,
+    "us": 3,
+    "ru": 2,
+    "ng": 4
+   },
+   "file": "06.md"
+  },
+  {
+   "page": 7,
+   "cup": "D",
+   "type": "スレンダー",
+   "head": "Dカップ × スレンダー",
+   "stars": {
+    "jp": 5,
+    "us": 4,
+    "ru": 5,
+    "ng": 3
+   },
+   "file": "07.md"
+  },
+  {
+   "page": 8,
+   "cup": "D",
+   "type": "ぽっちゃり",
+   "head": "Dカップ × ぽっちゃり",
+   "stars": {
+    "jp": 4,
+    "us": 3,
+    "ru": 3,
+    "ng": 4
+   },
+   "file": "08.md"
+  },
+  {
+   "page": 9,
+   "cup": "E",
+   "type": "スレンダー",
+   "head": "Eカップ × スレンダー",
+   "stars": {
+    "jp": 4,
+    "us": 5,
+    "ru": 4,
+    "ng": 3
+   },
+   "file": "09.md"
+  },
+  {
+   "page": 10,
+   "cup": "E",
+   "type": "ぽっちゃり",
+   "head": "Eカップ × ぽっちゃり",
+   "stars": {
+    "jp": 4,
+    "us": 4,
+    "ru": 3,
+    "ng": 5
+   },
+   "file": "10.md"
+  },
+  {
+   "page": 11,
+   "cup": "F",
+   "type": "スレンダー",
+   "head": "Fカップ × スレンダー",
+   "stars": {
+    "jp": 4,
+    "us": 5,
+    "ru": 4,
+    "ng": 3
+   },
+   "file": "11.md"
+  },
+  {
+   "page": 12,
+   "cup": "F",
+   "type": "ぽっちゃり",
+   "head": "Fカップ × ぽっちゃり",
+   "stars": {
+    "jp": 3,
+    "us": 4,
+    "ru": 3,
+    "ng": 5
+   },
+   "file": "12.md"
+  },
+  {
+   "page": 13,
+   "cup": "G",
+   "type": "スレンダー",
+   "head": "Gカップ × スレンダー",
+   "stars": {
+    "jp": 3,
+    "us": 4,
+    "ru": 3,
+    "ng": 3
+   },
+   "file": "13.md"
+  },
+  {
+   "page": 14,
+   "cup": "G",
+   "type": "ぽっちゃり",
+   "head": "Gカップ × ぽっちゃり",
+   "stars": {
+    "jp": 3,
+    "us": 5,
+    "ru": 2,
+    "ng": 5
+   },
+   "file": "14.md"
+  },
+  {
+   "page": 15,
+   "cup": "H",
+   "type": "スレンダー",
+   "head": "Hカップ × スレンダー",
+   "stars": {
+    "jp": 2,
+    "us": 4,
+    "ru": 2,
+    "ng": 3
+   },
+   "file": "15.md"
+  },
+  {
+   "page": 16,
+   "cup": "H",
+   "type": "ぽっちゃり",
+   "head": "Hカップ × ぽっちゃり",
+   "stars": {
+    "jp": 2,
+    "us": 4,
+    "ru": 2,
+    "ng": 5
+   },
+   "file": "16.md"
+  },
+  {
+   "page": 17,
+   "cup": "I",
+   "type": "スレンダー",
+   "head": "Iカップ × スレンダー",
+   "stars": {
+    "jp": 2,
+    "us": 3,
+    "ru": 2,
+    "ng": 2
+   },
+   "file": "17.md"
+  },
+  {
+   "page": 18,
+   "cup": "I",
+   "type": "ぽっちゃり",
+   "head": "Iカップ × ぽっちゃり",
+   "stars": {
+    "jp": 2,
+    "us": 4,
+    "ru": 1,
+    "ng": 4
+   },
+   "file": "18.md"
+  },
+  {
+   "page": 19,
+   "cup": "J",
+   "type": "スレンダー",
+   "head": "Jカップ × スレンダー",
+   "stars": {
+    "jp": 1,
+    "us": 3,
+    "ru": 1,
+    "ng": 2
+   },
+   "file": "19.md"
+  },
+  {
+   "page": 20,
+   "cup": "J",
+   "type": "ぽっちゃり",
+   "head": "Jカップ × ぽっちゃり",
+   "stars": {
+    "jp": 1,
+    "us": 3,
+    "ru": 1,
+    "ng": 4
+   },
+   "file": "20.md"
+  }
+ ]
+}

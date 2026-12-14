@@ -5309,5 +5309,27 @@
    196,
    197
   ]
+ },
+ {
+  "no": 199,
+  "folder": "199",
+  "title": "国別・カップ数×体型の人気度（勝手なイメージ）",
+  "created": "2026-12-14",
+  "gafu_id": "",
+  "style_name": "実写（普通のChatGPT）＋文字はClaude",
+  "pages": 20,
+  "aspect_ratio": "3:2",
+  "format": "cup_4countries",
+  "format_name": "横長3:2・縦4分割（4か国）・星の人気度・20枚",
+  "status": "指示文作成済み・画像は普通のChatGPTで作成中",
+  "maker": "claude",
+  "acc": "やまつる",
+  "similar": [
+   191,
+   192,
+   193,
+   194,
+   195
+  ]
  }
 ]
