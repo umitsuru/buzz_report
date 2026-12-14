@@ -5764,13 +5764,15 @@
   "aspect_ratio": "3:2",
   "format": "country_couple",
   "format_name": "横長3:2・1枚に1か国・夫婦の正面と横向き・20枚",
-  "status": "指示文作成済み・画像は普通のChatGPTで作成中",
+  "status": "全20枚作成済み（普通のChatGPTの写真＋Claudeが国旗・国名を重ねた）。一覧でチェック済み。体型は平均身長・BMIの傾向からの推定で、統計は投稿前に確認する",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
    191,
    216
-  ]
+  ],
+  "img_gen": "chatgpt",
+  "cover": "217/images/01.jpg"
  },
  {
   "no": 218,
