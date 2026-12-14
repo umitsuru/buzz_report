@@ -5,9 +5,9 @@
  "created": "2026-12-15",
  "made_by": "Claude",
  "format": "country_couple",
- "format_name": "横長3:2・1枚に1か国・夫婦の正面と横向き・20枚",
+ "format_name": "正方形1:1・1枚に1か国・寄り添う夫婦の正面と横向き・20枚",
  "image_count": 20,
- "aspect_ratio": "3:2",
+ "aspect_ratio": "1:1",
  "generator": "普通のChatGPT（写真）＋Claude（国旗・国名）",
  "reference_posts": [
   {
