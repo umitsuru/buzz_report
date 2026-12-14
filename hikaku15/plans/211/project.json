@@ -5,25 +5,28 @@
   "project": "60歳で、20代の女性と結婚した男の末路",
   "created": "2026-12-14",
   "made_by": "ChatGPT",
-  "format": "matsuro_counter",
-  "format_name": "正方形1:1・1枚1コマ・年齢と心の声で追う末路漫画20枚",
+  "format": "matsuro_full_bleed",
+  "format_name": "参考No.367風・正方形1枚1コマ・年齢札と絵の中の吹き出し",
   "image_count": 20,
   "aspect_ratio": "1:1",
   "initial_mode": "wait_for_explicit_generate_command",
   "generator": "チャッピー",
-  "bot_instruction": "投稿案No.211の1〜20枚目を全部作って。common.mdを最初に読み、01.mdから20.mdまで順に作成してください。",
+  "bot_instruction": "投稿案No.211の1〜20枚目を全部作って。最新版common.mdと参考No.367の画像を確認し、各NN.mdを順に読む。正方形１枚１コマ、黄色い年齢札と絵の中の吹き出し。上下の白帯・見出し・カウンターは描かない。",
   "fiction_notice": "架空の創作。登場人物は全員成人。",
   "reference_posts": [
     367,
     348
   ],
   "style": {
-    "name": "リアル寄りのカラー青年漫画",
-    "reference_note": "参考投稿から借りるのは年齢・心の声・転換と回収の型だけ。人物・セリフ・構図は新規。"
+    "name": "参考No.367風・鮮やかな劇画寄りカラー青年漫画",
+    "reference_post": 367,
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/posts/20261214_2132400218486522360/img/03.jpg",
+    "reference_note": "画風・配置のみ参考。背景いっぱいの１場面、左上黄色年齢札、右上ページ番号。白帯・見出し・数字ボックスなし。"
   },
   "counter": {
     "label": "娘からの未返信日数",
-    "meaning": "最後の連絡に返事がない日数。通話が成立した日と過去の回想は0日。"
+    "meaning": "最後の連絡に返事がない日数。通話が成立した日と過去の回想は0日。",
+    "display": false
   },
   "pages": [
     {
@@ -36,7 +39,10 @@
       "who": "孝之",
       "line": "ええと、こちらが……",
       "counter": "0日",
-      "file": "01.md"
+      "file": "01.md",
+      "counter_display": false,
+      "title_display": false,
+      "dialogue_placement": "絵の中の吹き出し"
     },
     {
       "page": 2,
@@ -48,7 +54,10 @@
       "who": "玲奈",
       "line": "はい、喜んで",
       "counter": "0日",
-      "file": "02.md"
+      "file": "02.md",
+      "counter_display": false,
+      "title_display": false,
+      "dialogue_placement": "絵の中の吹き出し"
     },
     {
       "page": 3,
@@ -60,7 +69,10 @@
       "who": "友人",
       "line": "で、どこで知り合った？",
       "counter": "0日",
-      "file": "03.md"
+      "file": "03.md",
+      "counter_display": false,
+      "title_display": false,
+      "dialogue_placement": "絵の中の吹き出し"
     },
     {
       "page": 4,
@@ -72,7 +84,10 @@
       "who": "義父",
       "line": "お酒、強いんですか？",
       "counter": "0日",
-      "file": "04.md"
+      "file": "04.md",
+      "counter_display": false,
+      "title_display": false,
+      "dialogue_placement": "絵の中の吹き出し"
     },
     {
       "page": 5,
@@ -84,7 +99,10 @@
       "who": "玲奈",
       "line": "今日は山のほう行こう！",
       "counter": "0日",
-      "file": "05.md"
+      "file": "05.md",
+      "counter_display": false,
+      "title_display": false,
+      "dialogue_placement": "絵の中の吹き出し"
     },
     {
       "page": 6,
@@ -96,7 +114,10 @@
       "who": "玲奈",
       "line": "また髪染めたの？",
       "counter": "0日",
-      "file": "06.md"
+      "file": "06.md",
+      "counter_display": false,
+      "title_display": false,
+      "dialogue_placement": "絵の中の吹き出し"
     },
     {
       "page": 7,
@@ -108,7 +129,10 @@
       "who": "玲奈",
       "line": "真由さんには伝えた？",
       "counter": "0日",
-      "file": "07.md"
+      "file": "07.md",
+      "counter_display": false,
+      "title_display": false,
+      "dialogue_placement": "絵の中の吹き出し"
     },
     {
       "page": 8,
@@ -120,7 +144,10 @@
       "who": "真由",
       "line": "私、敬語のほうがいいですか？",
       "counter": "0日",
-      "file": "08.md"
+      "file": "08.md",
+      "counter_display": false,
+      "title_display": false,
+      "dialogue_placement": "絵の中の吹き出し"
     },
     {
       "page": 9,
@@ -132,7 +159,10 @@
       "who": "孝之",
       "line": "姉妹みたいなもんだろ",
       "counter": "0日",
-      "file": "09.md"
+      "file": "09.md",
+      "counter_display": false,
+      "title_display": false,
+      "dialogue_placement": "絵の中の吹き出し"
     },
     {
       "page": 10,
@@ -144,7 +174,10 @@
       "who": "玲奈",
       "line": "今は追わないほうがいい",
       "counter": "0日",
-      "file": "10.md"
+      "file": "10.md",
+      "counter_display": false,
+      "title_display": false,
+      "dialogue_placement": "絵の中の吹き出し"
     },
     {
       "page": 11,
@@ -156,7 +189,10 @@
       "who": "孝之",
       "line": "お菓子、買ったんだけどな",
       "counter": "21日",
-      "file": "11.md"
+      "file": "11.md",
+      "counter_display": false,
+      "title_display": false,
+      "dialogue_placement": "絵の中の吹き出し"
     },
     {
       "page": 12,
@@ -168,7 +204,10 @@
       "who": "友人",
       "line": "相続が心配なんだろ",
       "counter": "22日",
-      "file": "12.md"
+      "file": "12.md",
+      "counter_display": false,
+      "title_display": false,
+      "dialogue_placement": "絵の中の吹き出し"
     },
     {
       "page": 13,
@@ -180,7 +219,10 @@
       "who": "真由・電話",
       "line": "私、お金の話した？",
       "counter": "0日",
-      "file": "13.md"
+      "file": "13.md",
+      "counter_display": false,
+      "title_display": false,
+      "dialogue_placement": "絵の中の吹き出し"
     },
     {
       "page": 14,
@@ -192,7 +234,10 @@
       "who": "玲奈",
       "line": "私にも失礼だよ、それ",
       "counter": "0日",
-      "file": "14.md"
+      "file": "14.md",
+      "counter_display": false,
+      "title_display": false,
+      "dialogue_placement": "絵の中の吹き出し"
     },
     {
       "page": 15,
@@ -204,7 +249,10 @@
       "who": "真由・電話",
       "line": "私の結婚式、覚えてる？",
       "counter": "0日",
-      "file": "15.md"
+      "file": "15.md",
+      "counter_display": false,
+      "title_display": false,
+      "dialogue_placement": "絵の中の吹き出し"
     },
     {
       "page": 16,
@@ -216,7 +264,10 @@
       "who": "同僚",
       "line": "今日、娘さんの式では？",
       "counter": "0日",
-      "file": "16.md"
+      "file": "16.md",
+      "counter_display": false,
+      "title_display": false,
+      "dialogue_placement": "絵の中の吹き出し"
     },
     {
       "page": 17,
@@ -228,7 +279,10 @@
       "who": "真由・電話",
       "line": "自分の結婚式はやるんだね",
       "counter": "0日",
-      "file": "17.md"
+      "file": "17.md",
+      "counter_display": false,
+      "title_display": false,
+      "dialogue_placement": "絵の中の吹き出し"
     },
     {
       "page": 18,
@@ -240,7 +294,10 @@
       "who": "孝之",
       "line": "あの日、本当にすまなかった",
       "counter": "0日",
-      "file": "18.md"
+      "file": "18.md",
+      "counter_display": false,
+      "title_display": false,
+      "dialogue_placement": "絵の中の吹き出し"
     },
     {
       "page": 19,
@@ -252,7 +309,10 @@
       "who": "真由",
       "line": "今日は逃げないでよ",
       "counter": "0日",
-      "file": "19.md"
+      "file": "19.md",
+      "counter_display": false,
+      "title_display": false,
+      "dialogue_placement": "絵の中の吹き出し"
     },
     {
       "page": 20,
@@ -264,7 +324,10 @@
       "who": "真由",
       "line": "私たち、姉妹に見えます？",
       "counter": "0日",
-      "file": "20.md"
+      "file": "20.md",
+      "counter_display": false,
+      "title_display": false,
+      "dialogue_placement": "絵の中の吹き出し"
     }
   ]
 }
