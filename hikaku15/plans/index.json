@@ -5392,7 +5392,7 @@
     "folder": "200",
     "title": "70歳で、デリヘルの送迎ドライバーになった男の末路",
     "created": "2026-12-14",
-    "status": "作り直し版の指示文のみ（画像はまだ・どこで作るか確認中）。前の版は old_v1_md・images/old_v1",
+    "status": "デリヘル送迎版の指示文。チャッピーに依頼済み（No.221のあと）",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
@@ -5901,7 +5901,7 @@
     "aspect_ratio": "3:4",
     "format": "2koma",
     "format_name": "縦長3:4・タイトル枠＋縦2コマ・1枚1本・20枚",
-    "status": "Geminiの作り直し版（v2）指示文。画像はまだ",
+    "status": "Gemini作り直し版（v2）。チャッピーに依頼済み（No.223のあと最優先）",
     "maker": "gemini",
     "acc": "やまつる",
     "similar": [
@@ -5909,7 +5909,8 @@
       94,
       156,
       219
-    ]
+    ],
+    "img_gen": "chappy"
   },
   {
     "gafu_id": "No.378",
