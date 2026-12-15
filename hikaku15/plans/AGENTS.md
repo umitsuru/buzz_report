@@ -121,3 +121,6 @@ HTMLのページを新しく作るときは、`<head>` に `<meta name="robots" 
 
 ## スタンバイ（2026/12/15）
 - 「その他」タブはなくし、「スタンバイ」タブにした（?standby）。ブラッシュアップが済み、いつでも投稿できる投稿案。index.json で standby:true を付ける（本人が指示したものだけ）。投稿すると「投稿済み」に移る
+
+## Claude と Astra（ChatGPT GPT-6.3）の分担（2026/12/15〜）
+- No.229 まで＝Claude、No.230 から＝Astra。チャッピーへの依頼は、Claude の順番待ちが終わるまで Astra はしない。index.json は自分の担当の番号だけ書きかえる。詳しくは HANDOVER_CHATGPT.md の11章
