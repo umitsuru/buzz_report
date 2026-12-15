@@ -1966,8 +1966,10 @@
     "maker": "grok",
     "images_only": true,
     "status": "画像のみ（Grok作）",
-    "tab": "other",
-    "acc": "そらつる"
+    "acc": "そらつる",
+    "botsu": true,
+    "botsu_at": "2026-12-15",
+    "botsu_note": "「その他」タブ廃止にともないボツへ（本人の指示）"
   },
   {
     "no": 69,
@@ -1979,8 +1981,10 @@
     "maker": "grok",
     "images_only": true,
     "status": "画像のみ（Grok作）",
-    "tab": "other",
-    "acc": "そらつる"
+    "acc": "そらつる",
+    "botsu": true,
+    "botsu_at": "2026-12-15",
+    "botsu_note": "「その他」タブ廃止にともないボツへ（本人の指示）"
   },
   {
     "no": 70,
@@ -2018,7 +2022,10 @@
     "maker": "grok",
     "images_only": true,
     "status": "画像のみ（Grok作）",
-    "acc": "そらつる"
+    "acc": "そらつる",
+    "botsu": true,
+    "botsu_at": "2026-12-15",
+    "botsu_note": "「その他」タブ廃止にともないボツへ（本人の指示）"
   },
   {
     "no": 72,
@@ -3240,7 +3247,9 @@
     "acc": "うみつる",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "standby": true,
+    "standby_at": "2026-12-15"
   },
   {
     "no": 119,
@@ -3296,7 +3305,9 @@
     "acc": "うみつる",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "standby": true,
+    "standby_at": "2026-12-15"
   },
   {
     "no": 121,
@@ -3419,7 +3430,9 @@
     "acc": "うみつる",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "一覧の状態：チャッピー"
+    "img_gen_note": "一覧の状態：チャッピー",
+    "standby": true,
+    "standby_at": "2026-12-15"
   },
   {
     "no": 126,
@@ -3754,7 +3767,9 @@
     ],
     "img_gen": "chappy",
     "img_gen_src": "記録（チャット）",
-    "img_gen_note": "まとめてチャッピーに依頼（作り直した枚の作り手は未確認）"
+    "img_gen_note": "まとめてチャッピーに依頼（作り直した枚の作り手は未確認）",
+    "standby": true,
+    "standby_at": "2026-12-15"
   },
   {
     "no": 139,
@@ -4480,7 +4495,9 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで文字・ロゴ入り完成画像を20枚生成。全画像1080×1350。",
-    "cover": "164/images/01.jpg"
+    "cover": "164/images/01.jpg",
+    "standby": true,
+    "standby_at": "2026-12-15"
   },
   {
     "no": 165,
@@ -4585,7 +4602,9 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーがNo.76の画風で20枚を作り直し",
-    "cover": "168/images/01.jpg"
+    "cover": "168/images/01.jpg",
+    "standby": true,
+    "standby_at": "2026-12-15"
   },
   {
     "no": 169,
@@ -4982,7 +5001,9 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "写真は普通のChatGPT、下の帯の国旗と国名はClaudeがプログラムで追加",
-    "cover": "183/images/01.jpg"
+    "cover": "183/images/01.jpg",
+    "standby": true,
+    "standby_at": "2026-12-15"
   },
   {
     "gafu_id": "S-14",
@@ -5036,7 +5057,9 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで作成",
-    "cover": "185/images/01.jpg"
+    "cover": "185/images/01.jpg",
+    "standby": true,
+    "standby_at": "2026-12-15"
   },
   {
     "gafu_id": "S-14",
@@ -5058,7 +5081,9 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで作成",
-    "cover": "186/images/01.jpg"
+    "cover": "186/images/01.jpg",
+    "standby": true,
+    "standby_at": "2026-12-15"
   },
   {
     "gafu_id": "No.350",
@@ -5081,7 +5106,9 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "普通のChatGPTで作成、見出しの帯と収入カードはClaude",
-    "cover": "187/images/01.jpg"
+    "cover": "187/images/01.jpg",
+    "standby": true,
+    "standby_at": "2026-12-15"
   },
   {
     "gafu_id": "No.350",
@@ -5587,7 +5614,9 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーが作成",
-    "cover": "208/images/01.jpg"
+    "cover": "208/images/01.jpg",
+    "standby": true,
+    "standby_at": "2026-12-15"
   },
   {
     "no": 209,
@@ -5782,7 +5811,9 @@
       195
     ],
     "img_gen": "chatgpt",
-    "cover": "216/images/01.jpg"
+    "cover": "216/images/01.jpg",
+    "standby": true,
+    "standby_at": "2026-12-15"
   },
   {
     "no": 217,
