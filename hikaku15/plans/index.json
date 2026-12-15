@@ -5081,7 +5081,7 @@
   "folder": "186",
   "title": "ドストエフスキー「罪と罰」を1分で読む（ゆるい絵で）",
   "created": "2026-12-13",
-  "status": "全20枚作成済み（チャッピー版・チェック済み）",
+  "status": "投稿済み",
   "maker": "claude",
   "acc": "うみつる",
   "similar": [
@@ -5091,8 +5091,17 @@
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーで作成",
   "cover": "186/images/01.jpg",
-  "standby": true,
-  "standby_at": "2026-12-15"
+  "standby_at": "2026-12-15",
+  "posted": {
+   "account": "うみつる",
+   "at": "2026-12-16T07:40:00+09:00",
+   "via": "Postiz",
+   "postiz_id": "cmxpabyw00fvxpa07whnsib9o",
+   "url": "https://x.com/umitsuru_fire/status/2132969346443964809",
+   "text": "1分で分かる、ドストエフスキー『罪と罰』",
+   "impressions": null,
+   "impressions_at": null
+  }
  },
  {
   "gafu_id": "No.350",
@@ -6229,7 +6238,7 @@
   "aspect_ratio": "3:4",
   "format": "2koma",
   "format_name": "縦長3:4・タイトル枠＋縦2コマ・1枚1本・20枚",
-  "status": "全20枚作成済み（Astra）。一覧でチェック済み",
+  "status": "全20枚作成済み（Astra）。一覧でチェック済み。1枚目の「5分」を「3分」に手元で直した（元は old_v1）",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
