@@ -5932,7 +5932,7 @@
     "aspect_ratio": "3:4",
     "format": "2koma",
     "format_name": "縦長3:4・タイトル枠＋縦2コマ・1枚1本・20枚",
-    "status": "Gemini作り直し版（v2）。チャッピーに依頼済み（No.223のあと最優先）",
+    "status": "全20枚作成済み（Gemini作り直し版・チャッピー）。一覧でチェック済み",
     "maker": "gemini",
     "acc": "やまつる",
     "similar": [
@@ -5941,7 +5941,8 @@
       156,
       219
     ],
-    "img_gen": "chappy"
+    "img_gen": "chappy",
+    "cover": "221/images/01.jpg"
   },
   {
     "gafu_id": "No.378",
@@ -5977,7 +5978,7 @@
     "aspect_ratio": "1:1",
     "format": "aruaru",
     "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-    "status": "指示文作成済み・チャッピーに依頼中",
+    "status": "全20枚作成済み（チャッピー＋Claudeがテロップ）。一覧でチェック済み",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
@@ -6000,7 +6001,8 @@
       224,
       225
     ],
-    "img_gen": "chappy"
+    "img_gen": "chappy",
+    "cover": "223/images/01.jpg"
   },
   {
     "no": 224,
