@@ -5117,7 +5117,7 @@
   "aspect_ratio": "1:1",
   "format": "aruaru",
   "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-  "status": "予約済み（うみつる 12/15 15:00）",
+  "status": "投稿済み",
   "maker": "gemini",
   "acc": "うみつる",
   "similar": [
@@ -5134,10 +5134,10 @@
   "cover": "189/images/01.jpg",
   "posted": {
    "account": "うみつる",
-   "at": "2026-12-15T15:00:00+09:00",
-   "via": "Postiz（予約）",
+   "at": "2026-12-15T15:01:52+09:00",
+   "via": "Postiz",
    "postiz_id": "cmxo5gcld0nvmmq07ppwo7z55",
-   "url": null,
+   "url": "https://x.com/umitsuru_fire/status/2132717758131413410",
    "text": "パチンコ店のスタッフが絶対に言えない裏話",
    "impressions": null,
    "impressions_at": null
@@ -5827,7 +5827,7 @@
   "aspect_ratio": "3:4",
   "format": "family_3lines",
   "format_name": "縦長3:4・1枚に1家族・家族4人の顔写真＋3行・20枚",
-  "status": "予約済み（やまつる 12/15 14:00）",
+  "status": "投稿済み",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -5837,10 +5837,10 @@
   "cover": "218/images/01.jpg",
   "posted": {
    "account": "やまつる",
-   "at": "2026-12-15T14:00:00+09:00",
-   "via": "Postiz（予約）",
+   "at": "2026-12-15T14:01:31+09:00",
+   "via": "Postiz",
    "postiz_id": "cmxo5h89q0nvtmq07pkfmfblp",
-   "url": null,
+   "url": "https://x.com/yamatsullu/status/2132702571898761693",
    "text": "4人家族の顔に対する偏見",
    "impressions": null,
    "impressions_at": null
