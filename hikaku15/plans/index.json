@@ -6220,7 +6220,7 @@
   "aspect_ratio": "3:4",
   "format": "2koma",
   "format_name": "縦長3:4・タイトル枠＋縦2コマ・1枚1本・20枚",
-  "status": "指示文のみ（画像はチャッピーかアストラで統一して作り直す予定）",
+  "status": "全20枚作成済み（Astra）。一覧でチェック済み",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -6231,6 +6231,7 @@
    220,
    221
   ],
-  "img_gen": "未定"
+  "img_gen": "chatgpt",
+  "cover": "231/images/01.jpg"
  }
 ]
