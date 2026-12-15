@@ -124,3 +124,5 @@ HTMLのページを新しく作るときは、`<head>` に `<meta name="robots" 
 
 ## Claude と Astra（ChatGPT GPT-6.3）の分担（2026/12/15〜）
 - No.229 まで＝Claude、No.230 から＝Astra。チャッピーへの依頼は、Claude の順番待ちが終わるまで Astra はしない。index.json は自分の担当の番号だけ書きかえる。詳しくは HANDOVER_CHATGPT.md の11章
+
+- 2026/12/15 例外：No.231（2コマ漫画・厳選版）は Claude が作成（No.219〜221をまとめたもの）。Astra は No.232 以降を使う。
