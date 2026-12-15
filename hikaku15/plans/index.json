@@ -6157,5 +6157,29 @@
       227
     ],
     "img_gen": "chappy"
+  },
+  {
+    "no": 230,
+    "folder": "230",
+    "title": "70歳で、デリヘルドライバーになった男の末路",
+    "created": "2026-12-15",
+    "gafu_id": "No.386アレンジ",
+    "style_name": "夜のネオンと細いペン線のカラー青年漫画",
+    "pages": 20,
+    "aspect_ratio": "1:1",
+    "format": "matsuro_dialogue",
+    "format_name": "正方形・1枚1コマ・年齢札と会話2段",
+    "status": "画像20枚作成済み・一覧確認済み",
+    "maker": "chatgpt",
+    "acc": "やまつる",
+    "similar": [
+      200,
+      46,
+      210
+    ],
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_gen_note": "Astraのチャットで生成、文字は別組み",
+    "cover": "230/images/01.jpg"
   }
 ]
