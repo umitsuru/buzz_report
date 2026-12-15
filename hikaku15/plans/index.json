@@ -5419,7 +5419,7 @@
   "folder": "200",
   "title": "70歳で、デリヘルの送迎ドライバーになった男の末路",
   "created": "2026-12-14",
-  "status": "デリヘル送迎版の指示文。チャッピーに依頼済み（No.221のあと）",
+  "status": "全20枚作成済み（チャッピー）。年齢の札とページ番号は手元で追加（元は images/raw）。一覧でチェック済み",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -5427,7 +5427,8 @@
   ],
   "img_gen": "chappy",
   "img_gen_src": "記録",
-  "img_gen_note": "チャッピーが作成"
+  "img_gen_note": "チャッピー。札と番号はClaudeが追加",
+  "cover": "200/images/01.jpg"
  },
  {
   "gafu_id": "No.350",
