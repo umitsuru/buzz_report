@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-12-12T17:53:05+09:00",
   "metrics": {
-    "views": 10608808,
-    "likes": 145081,
+    "views": 10668186,
+    "likes": 145314,
     "reposts": 14628,
-    "quotes": 2166,
+    "quotes": 2175,
     "replies": 438,
-    "bookmarks": 13685
+    "bookmarks": 13641
   },
   "text": "進撃の巨人3、神ゲーすぎ\nマジで自分自身が原作の世界に入り込んだみたい",
   "thread": [
@@ -35,5 +35,5 @@
   "top_replies": [],
   "top_quotes": [],
   "note": "画像5枚はすべて元投稿1件に添付されている（API の attachments に5件、すべてJPEG。サイズ（px）は 01.jpg 2005×1122, 02.jpg 2178×1226, 03.jpg 2177×1225, 04.jpg 2002×1121, 05.jpg 2004×1125）。投稿者本人の画像付きセルフリプは検索で見つからなかった（次ページも result_count 0）。本文は表示部分のみで、API本文末尾の画像リンク https://t.co/ecSRQJ90yS は除いた（display_text_range は [0,35]、lang は ja）。引用している投稿はない。今回は投稿本体だけを保存し、返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-13 17:22頃 JST 時点。動画なし。",
-  "views_updated_at": "2026-12-15T08:30:05+09:00"
+  "views_updated_at": "2026-12-16T08:21:32+09:00"
 }
