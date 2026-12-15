@@ -5819,7 +5819,7 @@
   "aspect_ratio": "3:4",
   "format": "type_3lines",
   "format_name": "3:4・1枚に1タイプ・3人の女性（私服／オフィス／ジム）＋3行・20枚",
-  "status": "全20枚作成済み（v4：新体操部を追加・並べ替え。3:4・3人別人）。前の版は images/old_v1〜v3",
+  "status": "予約済み（12月16日10時・やまつる）",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -5831,8 +5831,16 @@
   ],
   "img_gen": "chatgpt",
   "cover": "216/images/01.jpg",
-  "standby": true,
-  "standby_at": "2026-12-15"
+  "posted": {
+   "account": "やまつる",
+   "at": "2026-12-16T10:00:00+09:00",
+   "via": "Postiz",
+   "postiz_id": "cmxpbzt260fhxny06kcjhpz9n",
+   "url": null,
+   "text": "元〇〇部についての偏見",
+   "impressions": null,
+   "impressions_at": null
+  }
  },
  {
   "no": 217,
