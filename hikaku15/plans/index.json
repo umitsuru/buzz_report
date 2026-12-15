@@ -6100,14 +6100,17 @@
   "aspect_ratio": "1:1",
   "format": "S14_story",
   "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
-  "status": "指示文作成済み・チャッピーに依頼予定",
+  "status": "全20枚作成済み（チャッピー）。一覧でチェック済み",
   "maker": "claude",
   "acc": "うみつる",
   "similar": [
    158,
    184
   ],
-  "img_gen": "chappy"
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピー",
+  "cover": "226/images/01.jpg"
  },
  {
   "no": 227,
@@ -6120,14 +6123,17 @@
   "aspect_ratio": "1:1",
   "format": "S14_story",
   "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
-  "status": "指示文作成済み・チャッピーに依頼予定",
+  "status": "全20枚作成済み（チャッピー）。一覧でチェック済み",
   "maker": "claude",
   "acc": "うみつる",
   "similar": [
    158,
    184
   ],
-  "img_gen": "chappy"
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピー",
+  "cover": "227/images/01.jpg"
  },
  {
   "no": 228,
