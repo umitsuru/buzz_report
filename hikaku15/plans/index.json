@@ -5857,7 +5857,7 @@
   "aspect_ratio": "3:4",
   "format": "2koma",
   "format_name": "縦長3:4・タイトル枠＋縦2コマ・1枚1本・20枚",
-  "status": "指示文作成済み・チャッピーに依頼中",
+  "status": "全20枚作成済み（チャッピー）。一覧でチェック済み",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -5865,7 +5865,8 @@
    94,
    156
   ],
-  "img_gen": "chappy"
+  "img_gen": "chappy",
+  "cover": "219/images/01.jpg"
  },
  {
   "no": 220,
@@ -5878,7 +5879,7 @@
   "aspect_ratio": "3:4",
   "format": "2koma",
   "format_name": "縦長3:4・タイトル枠＋縦2コマ・1枚1本・20枚",
-  "status": "指示文のみ（画像はまだ）",
+  "status": "チャッピーに全20枚を依頼中",
   "maker": "chatgpt",
   "acc": "やまつる",
   "similar": [
@@ -5886,7 +5887,8 @@
    94,
    156,
    219
-  ]
+  ],
+  "img_gen": "chappy"
  },
  {
   "no": 221,
