@@ -5752,7 +5752,7 @@
   "aspect_ratio": "3:4",
   "format": "type_3lines",
   "format_name": "3:4・1枚に1タイプ・3人の女性（私服／オフィス／ジム）＋3行・20枚",
-  "status": "全20枚作成済み（3:4・3人別人・普通のChatGPT＋Claudeが文字）。前の版は images/old_v1・old_v2",
+  "status": "全20枚作成済み（v4：新体操部を追加・並べ替え。3:4・3人別人）。前の版は images/old_v1〜v3",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
