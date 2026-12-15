@@ -5689,7 +5689,7 @@
   "aspect_ratio": "4:5",
   "format": "type_3lines",
   "format_name": "4:5・1枚に1タイプ・絵＋3行・20枚",
-  "status": "全20枚作成済み（実写版。20枚目は中間の赤さで作り直し済み）",
+  "status": "投稿済み",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -5701,7 +5701,17 @@
   "img_gen": "chatgpt",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが作成",
-  "cover": "213/images/01.jpg"
+  "cover": "213/images/01.jpg",
+  "posted": {
+   "account": "やまつる",
+   "at": "2026-12-15T12:25:12+09:00",
+   "via": "Postiz",
+   "postiz_id": "cmxo50xtc0no4mq07kbwcyegt",
+   "url": "https://x.com/yamatsullu/status/2132678333632577662",
+   "text": "キス顔に対する偏見",
+   "impressions": null,
+   "impressions_at": null
+  }
  },
  {
   "no": 214,
