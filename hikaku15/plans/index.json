@@ -5749,10 +5749,10 @@
   "gafu_id": "",
   "style_name": "実写（普通のChatGPT・1枚ごとに新しいチャット）",
   "pages": 20,
-  "aspect_ratio": "1:1",
+  "aspect_ratio": "3:4",
   "format": "type_3lines",
-  "format_name": "1:1・1枚に1タイプ・私服／オフィス／ジムの3つの服＋3行・20枚",
-  "status": "全20枚作成済み（1:1・私服／オフィス／ジムの3つの服。普通のChatGPT＋Claudeが文字）。前の版は images/old_v1",
+  "format_name": "3:4・1枚に1タイプ・3人の女性（私服／オフィス／ジム）＋3行・20枚",
+  "status": "3:4・3人別人・文字帯を細くして作り直し中（普通のChatGPT）。前の版は images/old_v2",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -5762,8 +5762,7 @@
    194,
    195
   ],
-  "img_gen": "chatgpt",
-  "cover": "216/images/01.jpg"
+  "img_gen": "chatgpt"
  },
  {
   "no": 215,
