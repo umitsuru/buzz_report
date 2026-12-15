@@ -5382,17 +5382,17 @@
     "botsu_at": "2026-12-14"
   },
   {
-    "gafu_id": "No.350",
-    "style_name": "リアル寄りの大人向けカラー青年漫画（参考No.350はレイアウトのみ）",
+    "gafu_id": "No.378",
+    "style_name": "つやっぽい大人向けカラー青年漫画（下の帯なし・吹き出しのセリフ）",
     "pages": 20,
     "aspect_ratio": "1:1",
-    "format": "matsuro_counter",
-    "format_name": "正方形1:1・年齢＋見出し＋数字カウンターで追う20枚の末路漫画（リアル青年漫画）",
+    "format": "matsuro_fukidashi",
+    "format_name": "正方形1:1・1枚絵＋吹き出し（下の帯なし）・つやっぽい大人向け青年漫画・20枚",
     "no": 200,
     "folder": "200",
-    "title": "70歳で、キャバクラの送迎ドライバーになった男の末路",
+    "title": "70歳で、デリヘルの送迎ドライバーになった男の末路",
     "created": "2026-12-14",
-    "status": "全20枚作成済み（チャッピー版・一覧で確認済み）",
+    "status": "作り直し版の指示文のみ（画像はまだ・どこで作るか確認中）。前の版は old_v1_md・images/old_v1",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
@@ -5400,8 +5400,7 @@
     ],
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "チャッピーが作成",
-    "cover": "200/images/01.jpg"
+    "img_gen_note": "チャッピーが作成"
   },
   {
     "gafu_id": "No.350",
