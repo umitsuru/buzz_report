@@ -1,0 +1,149 @@
+{
+  "plan_no": 228,
+  "folder": "228",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/228/",
+  "project": "織田信長の一生を、ゆるい絵で（Gemini版）",
+  "created": "2026-12-15",
+  "made_by": "Gemini（Neon）／指示文はClaude",
+  "format": "S14_story",
+  "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
+  "image_count": 20,
+  "aspect_ratio": "1:1",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.md を読み（生成しない）、参考画像（S-14、No.145）で画風を確認し、01.md〜20.md を1つずつ正方形1:1で生成して images/NN.jpg に保存する。全20枚。",
+  "fiction_notice": "史実（通説）をもとにした学習漫画。逸話は（伝説）と明記。血・死体の描写なし。",
+  "reference_posts": [
+    "投稿済みNo.158（こころ・839万表示）の画風と作り"
+  ],
+  "style": {
+    "gafu_id": "S-14",
+    "name": "ヘタウマ真顔漫画",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/studio/originals/S-14.jpg"
+  },
+  "post_text_ideas": [
+    "1分でわかる、織田信長の一生"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "尾張のやばい赤ん坊",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "大うつけのファッション",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "美濃のマムシの娘と結婚",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "葬儀で抹香を投げる",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "家老・平手政秀の無念",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "弟との家督バトル",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "桶狭間の大番狂わせ",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "家康との清洲同盟",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "岐阜と改名・天下布武",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "足利義昭と京都入り",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "金平糖にハマる魔王",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "義弟・浅井長政の裏切り",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "比叡山の焼き討ち",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "室町幕府、ついに終了",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "長篠の戦いと馬防柵",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "ド派手な安土城と楽市",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "ガチすぎる相撲大会",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "京のパレードと家臣・弥助",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "武田滅亡と富士山見物",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "本能寺の変、49年の幕",
+      "file": "20.md"
+    }
+  ]
+}
