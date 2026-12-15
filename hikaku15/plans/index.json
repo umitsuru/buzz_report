@@ -6022,7 +6022,7 @@
   "aspect_ratio": "1:1",
   "format": "aruaru",
   "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-  "status": "指示文作成済み・チャッピーに依頼中",
+  "status": "全20枚作成済み（チャッピー原画＋Claudeがテロップ）。一覧でチェック済み",
   "maker": "claude",
   "acc": "うみつる",
   "similar": [
@@ -6045,7 +6045,10 @@
    223,
    225
   ],
-  "img_gen": "chappy"
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "原画チャッピー、下のテロップはClaude（telop_ura.py）",
+  "cover": "224/images/01.jpg"
  },
  {
   "no": 225,
