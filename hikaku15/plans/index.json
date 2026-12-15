@@ -5752,7 +5752,7 @@
   "aspect_ratio": "3:4",
   "format": "type_3lines",
   "format_name": "3:4・1枚に1タイプ・3人の女性（私服／オフィス／ジム）＋3行・20枚",
-  "status": "3:4・3人別人・文字帯を細くして作り直し中（普通のChatGPT）。前の版は images/old_v2",
+  "status": "全20枚作成済み（3:4・3人別人・普通のChatGPT＋Claudeが文字）。前の版は images/old_v1・old_v2",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -5762,7 +5762,8 @@
    194,
    195
   ],
-  "img_gen": "chatgpt"
+  "img_gen": "chatgpt",
+  "cover": "216/images/01.jpg"
  },
  {
   "no": 215,
@@ -5901,7 +5902,7 @@
   "aspect_ratio": "3:4",
   "format": "2koma",
   "format_name": "縦長3:4・タイトル枠＋縦2コマ・1枚1本・20枚",
-  "status": "指示文作成済み・画像はまだ（どこで作るか確認中）",
+  "status": "チャッピーに全20枚を依頼中",
   "maker": "gemini",
   "acc": "やまつる",
   "similar": [
@@ -5909,6 +5910,7 @@
    94,
    156,
    219
-  ]
+  ],
+  "img_gen": "chappy"
  }
 ]

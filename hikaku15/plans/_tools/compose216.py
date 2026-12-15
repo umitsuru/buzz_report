@@ -10,15 +10,22 @@ def fit(t,size,maxw,font=B):
     return F(size,font)
 for i in [int(a) for a in sys.argv[1:]] or range(1,21):
     p=P[i-1];ph=Image.open(f'{D}/images/raw/{i:02d}.jpg').convert('RGB')
-    w,h=ph.size;t=W/PH
-    if w/h>t: nw=int(h*t);ph=ph.crop(((w-nw)//2,0,(w-nw)//2+nw,h))
-    else: nh=int(w/t);y0=int((h-nh)*0.45);ph=ph.crop((0,y0,w,y0+nh))
-    ph=ph.resize((W,PH),Image.LANCZOS)
+    w,h=ph.size;nw=round(w*PH/h);ph=ph.resize((nw,PH),Image.LANCZOS)
+    if nw<W:
+        import numpy as np
+        a=np.asarray(ph).astype('float32');pad=(W-nw)//2
+        col=np.concatenate([a[:40,:40].reshape(-1,3),a[:40,-40:].reshape(-1,3)]).mean(axis=0)
+        canvas=np.empty((PH,W,3),'float32');canvas[:]=col
+        f=8;m=np.ones(nw,'float32');m[:f]=np.linspace(0,1,f);m[-f:]=np.linspace(1,0,f)
+        canvas[:,pad:pad+nw]=a*m[None,:,None]+col*(1-m[None,:,None])
+        ph=Image.fromarray(canvas.clip(0,255).astype('uint8'));X0=pad
+    else:
+        ph=ph.crop(((nw-W)//2,0,(nw-W)//2+W,PH));X0=0;nw=W
     im=Image.new('RGB',(W,H),'white');im.paste(ph,(0,TOP));d=ImageDraw.Draw(im,'RGBA')
     r=22;cx,cy=30+r,TOP/2;d.ellipse((cx-r,cy-r,cx+r,cy+r),fill=(20,32,70));d.text((cx,cy),str(i),font=F(26),fill='white',anchor='mm')
     d.text((W/2,TOP/2+2),p['head'],font=fit(p['head'],54,W-2*(cx+r+16)),fill=(15,15,15),anchor='mm')
     for k,lab in enumerate(['私服','オフィス','ジム']):
-        tx=W*(k*2+1)/6;f=F(24);tw=f.getlength(lab);y=TOP+PH-42
+        tx=X0+nw*(k*2+1)/6;f=F(24);tw=f.getlength(lab);y=TOP+PH-42
         d.rounded_rectangle((tx-tw/2-14,y,tx+tw/2+14,y+34),radius=17,fill=(0,0,0,140));d.text((tx,y+17),lab,font=f,fill='white',anchor='mm')
     lh=BOT/3
     for k,tx in enumerate(p['lines']):
