@@ -4483,7 +4483,7 @@
   "aspect_ratio": "4:5",
   "format": "honne",
   "format_name": "縦長4:5・上は本人アップ／下は第三者の遠景・実写風2写真＋文字・20枚",
-  "status": "画像20枚生成済み（本人アップ・第三者の遠景・ブランドロゴ反映）",
+  "status": "投稿済み",
   "maker": "chatgpt",
   "acc": "やまつる",
   "similar": [
@@ -4496,8 +4496,17 @@
   "img_gen_src": "記録",
   "img_gen_note": "ChatGPTで文字・ロゴ入り完成画像を20枚生成。全画像1080×1350。",
   "cover": "164/images/01.jpg",
-  "standby": true,
-  "standby_at": "2026-12-15"
+  "standby_at": "2026-12-15",
+  "posted": {
+   "account": "やまつる",
+   "at": "2026-12-16T06:56:00+09:00",
+   "via": "Postiz",
+   "postiz_id": "cmxp8rfju0f46pa07wf07sjei",
+   "url": "https://x.com/yamatsullu/status/2132958313713107136",
+   "text": "女性のファッションに対する本音\n↑自分の認識\n↓他人の認識",
+   "impressions": null,
+   "impressions_at": null
+  }
  },
  {
   "no": 165,
