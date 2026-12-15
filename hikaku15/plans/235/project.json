@@ -1,0 +1,146 @@
+{
+  "plan_no": 235,
+  "folder": "235",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/235/",
+  "project": "新人の頃、残業の夜に『黙っておにぎりを置いてくれた課長』の話",
+  "created": "2026-12-16",
+  "made_by": "Gemini（Neon）",
+  "maker": "gemini",
+  "format": "story_square",
+  "format_name": "正方形1:1・1枚1コマ・時期タグ＋台詞＋モノローグ・20枚",
+  "image_count": 20,
+  "aspect_ratio": "1:1",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.mdを読み（ここでは生成しない）、明示の生成依頼を受けてから01.md〜20.mdを順に読み、1:1で1ページ1枚ずつ生成する。",
+  "fiction_notice": "架空の創作。登場人物は全員成人。",
+  "reference_posts": [
+    "参考No.383（110.1万・当時の小さな優しさが後年静かに回収される実話風エモ漫画）"
+  ],
+  "style": {
+    "gafu_id": "温かみのある少し淡い水彩調のカラー青年漫画",
+    "name": "温かみのある少し淡い水彩調のカラー青年漫画"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "怖すぎた無口な課長",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "ミス続きの6月",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "夜10時、ひとりのフロア",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "無言の鮭おにぎり",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "しょっぱかった最初の晩飯",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "決まって置かれる夜9時",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "少しずつ減った残業",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "お礼を言えないまま",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "課長の静かな定年退職",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "帰り道に聞いた真実（転換）",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "陰で残っていた背中",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "説教しなかった理由",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "駅前の立ち尽くす背中",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "忙しさに追われる日々",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "自分が課長代理になった春",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "夜9時のひとりぼっち",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "コンビニの温かい棚",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "机の端に置いた温もり",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "後ろから聞こえた小さな声",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "夜の帰り道",
+      "file": "20.md"
+    }
+  ]
+}

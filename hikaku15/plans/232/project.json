@@ -1,0 +1,146 @@
+{
+  "plan_no": 232,
+  "folder": "232",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/232/",
+  "project": "『いつでも戻ってくる』と雑に扱った彼女が消えた30日間",
+  "created": "2026-12-16",
+  "made_by": "Gemini（Neon）",
+  "maker": "gemini",
+  "format": "story_square",
+  "format_name": "正方形1:1・1枚1コマ・日数札＋会話＋テロップ・20枚",
+  "image_count": 20,
+  "aspect_ratio": "1:1",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.mdを読み（ここでは生成しない）、明示の生成依頼を受けてから01.md〜20.mdを順に読み、1:1で1ページ1枚ずつ生成する。",
+  "fiction_notice": "架空の創作。登場人物は全員成人。",
+  "reference_posts": [
+    "参考No.385（感情のフック「相手を軽く見て雑に扱った男が、失って初めて本当の価値に気づき立場が逆転する」のみ活用。容姿拒絶・数年後変身・職場再会・既読チェックは不使用）"
+  ],
+  "style": {
+    "gafu_id": "リアル寄りで陰影のある現代カラー青年漫画",
+    "name": "リアル寄りで陰影のある現代カラー青年漫画"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "記念日のドタキャン",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "誰もいない暗い部屋",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "テーブルの合鍵とメモ",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "まだ余裕の勘違い",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "初めての荒れた部屋",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "引き出しの常備薬",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "母からの一本の電話",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "冷蔵庫の最後の作り置き",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "友人の冷めた一言",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "街角で見かけた別人の笑顔",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "選んでいたのは彼女だった",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "初めてのスーパーと料理",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "アイロンがけの夜",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "残っていた小さな忘れ物",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "1か月ぶりの再会",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "プライドを捨てた謝罪",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "ゼロからの告白",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "返ってきた大人の条件",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "必死の仕込み",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "完全に沼った男の食卓",
+      "file": "20.md"
+    }
+  ]
+}

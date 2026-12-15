@@ -1,0 +1,146 @@
+{
+  "plan_no": 233,
+  "folder": "233",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/233/",
+  "project": "新卒で1番評価が高かった男と、2番手だった男の末路",
+  "created": "2026-12-16",
+  "made_by": "Gemini（Neon）",
+  "maker": "gemini",
+  "format": "matsuro_updown",
+  "format_name": "縦長3:4・上下2コマ対比・20枚",
+  "image_count": 20,
+  "aspect_ratio": "3:4",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.mdを読み（ここでは生成しない）、明示の生成依頼を受けてから01.md〜20.mdを順に読み、3:4で1ページ1枚ずつ生成する。",
+  "fiction_notice": "架空の創作。登場人物は全員成人。",
+  "reference_posts": [
+    "投稿済No.110（622.1万・上下2段対比 `matsuro_updown` 形式）"
+  ],
+  "style": {
+    "gafu_id": "現代的なすっきりしたカラー青年漫画",
+    "name": "現代的なすっきりしたカラー青年漫画"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "新卒研修の最終発表",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "配属1年目の夜",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "初めての大型受注",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "年収と昇格の差",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "恋愛と結婚の選び方",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "最年少課長と平社員",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "休日の過ごし方",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "部下の退職と孤立",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "会社の業績悪化（転換）",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "限界を超えた朝",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "休職と抜擢",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "退職と昇進",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "再スタートの現実",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "肩書きのない現場",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "久しぶりの再会",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "居酒屋での本音",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "仕事での新しい関係",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "それぞれの週末",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "新入社員を見る目",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "23年後の同じ帰り道",
+      "file": "20.md"
+    }
+  ]
+}

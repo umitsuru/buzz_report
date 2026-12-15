@@ -1,0 +1,146 @@
+{
+  "plan_no": 234,
+  "folder": "234",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/234/",
+  "project": "70歳で、原宿系古着屋の直し係になった男の末路",
+  "created": "2026-12-16",
+  "made_by": "Gemini（Neon）",
+  "maker": "gemini",
+  "format": "matsuro_counter",
+  "format_name": "正方形1:1・1枚1コマ・年齢札＋お直し依頼カウンター・20枚",
+  "image_count": 20,
+  "aspect_ratio": "1:1",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "generator": "チャッピー",
+  "bot_instruction": "common.mdを読み（ここでは生成しない）、明示の生成依頼を受けてから01.md〜20.mdを順に読み、1:1で1ページ1枚ずつ生成する。",
+  "fiction_notice": "架空の創作。登場人物は全員成人。",
+  "reference_posts": [
+    "参考No.386（191.9万・シニア×若者文化裏方の型）"
+  ],
+  "style": {
+    "gafu_id": "明るい自然光とカラフルな古着の色彩が映えるカラー青年漫画",
+    "name": "明るい自然光とカラフルな古着の色彩が映えるカラー青年漫画"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "派手な古着屋の面接",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "時給1,200円のバックヤード",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "若者ファッションへの戸惑い",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "「手縫いは遅い」と舌打ち",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "老眼と肩こりの夕方",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "店先での小さな疎外感",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "捨てられかけたヴィンテージ",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "常連客の切実な相談（転換）",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "50年目の「かけつぎ」",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "裏地に仕込んだ小さな粋",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "息をのむ常連客と店長",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "スマホ動画が予想外の拡散",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "「おじいちゃん指名」の列",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "20代店員の変化",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "時給アップと特等席",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "若者との不思議な会話",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "古い布袋に増えた道具",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "閉店後の商店街の記憶",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "「また来週もよろしく」",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "原宿の夕暮れを歩く職人",
+      "file": "20.md"
+    }
+  ]
+}
