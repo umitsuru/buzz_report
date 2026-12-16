@@ -6439,5 +6439,24 @@
   "img_gen_src": "記録",
   "img_gen_note": "チャッピー（試作3枚）",
   "cover": "237/images/01.jpg"
+ },
+ {
+  "gafu_id": "S-14",
+  "style_name": "ヘタウマ真顔漫画",
+  "pages": 20,
+  "aspect_ratio": "1:1",
+  "format": "S14_story",
+  "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
+  "no": 238,
+  "folder": "238",
+  "title": "カフカ「変身」を1分で読む（ゆるい絵で）",
+  "created": "2026-12-16",
+  "status": "指示文のみ（チャッピーで作成予定）",
+  "maker": "claude",
+  "acc": "うみつる",
+  "similar": [
+   186,
+   158
+  ]
  }
 ]
