@@ -16,7 +16,7 @@ def fit(t,path,size,mw):
     f=F(path,size)
     while f.getlength(t)>mw and size>20: size-=1;f=F(path,size)
     return f
-CROP={(181,4):(0,100,900,1054)}  # ページごとの切り出し（人物を大きく見せる）
+CROP={(181,4):(0,100,900,1054),(181,1):(0,190,1080,1440)}  # ページごとの切り出し（人物を大きく見せる）
 AV=[(255,138,101),(100,181,246),(129,199,132),(186,104,200)]
 for i in [int(a) for a in sys.argv[2:]] or range(1,21):
     p=pg[i-1];male=p['sex']=='男'
