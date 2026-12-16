@@ -6544,10 +6544,14 @@
   "aspect_ratio": "3:4",
   "format": "aruaru",
   "format_name": "縦長3:4・白背景・ゆるい2頭身の絵＋太い黒の縦書き一言・20枚",
-  "status": "指示文のみ（チャッピーで作成予定）",
+  "status": "全20枚作成済み（チャッピー）・一覧で確認済み",
   "maker": "gemini",
   "acc": "やまつる",
-  "similar": []
+  "similar": [],
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピー",
+  "cover": "242/images/01.jpg"
  },
  {
   "no": 243,
@@ -6560,10 +6564,14 @@
   "aspect_ratio": "1:1",
   "format": "story_age",
   "format_name": "正方形1:1・1枚1コマ・年齢札＋下1行・20枚",
-  "status": "指示文のみ（チャッピーで作成予定）",
+  "status": "全20枚作成済み（チャッピー）・一覧で確認済み",
   "maker": "gemini",
   "acc": "やまつる",
-  "similar": []
+  "similar": [],
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピー",
+  "cover": "243/images/01.jpg"
  },
  {
   "no": 244,
