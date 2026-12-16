@@ -10,13 +10,13 @@
   },
   "posted_at": "2026-12-11T18:01:22+09:00",
   "metrics": {
-    "views": 1673970,
-    "likes": 26034,
-    "reposts": 1020,
+    "views": 1678989,
+    "likes": 26106,
+    "reposts": 1025,
     "quotes": 62,
     "replies": 7,
-    "bookmarks": 4713,
-    "views_updated_at": "2026-12-16T08:21:32+09:00"
+    "bookmarks": 4708,
+    "views_updated_at": "2026-12-17T08:51:14+09:00"
   },
   "text": "ギャップカップルまとめ",
   "thread": [
@@ -40,5 +40,5 @@
   "top_replies": [],
   "top_quotes": [],
   "note": "画像9枚はすべて元投稿1件に添付されている（API の attachments に9件、すべてJPEG。サイズ（px）は 01.jpg 1472×2048, 02.jpg 1448×2048, 03.jpg 1476×2048, 04.jpg 1416×2048, 05.jpg 1416×2048, 06.jpg 1416×2048, 07.jpg 1640×2048, 08.jpg 1640×2048, 09.jpg 1640×2048）。投稿者本人の画像付きセルフリプは検索で見つからなかった（次ページも result_count 0）。本文は表示部分のみで、API本文末尾の画像リンク https://t.co/TnPAhynM97 は除いた（display_text_range は [0,11]、lang は ja）。引用している投稿はない。今回は投稿本体だけを保存し、返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-11 20:32頃 JST 時点。動画なし。",
-  "views_updated_at": "2026-12-16T08:21:32+09:00"
+  "views_updated_at": "2026-12-17T08:51:14+09:00"
 }

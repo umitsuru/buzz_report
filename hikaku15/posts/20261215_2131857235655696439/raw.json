@@ -10,11 +10,12 @@
   },
   "posted_at": "2026-12-13T06:02:27+09:00",
   "metrics": {
-    "views": 10821679,
-    "likes": 20248,
-    "quotes": 1325,
+    "views": 10898741,
+    "likes": 20273,
+    "reposts": 1162,
+    "quotes": 1341,
     "replies": 446,
-    "bookmarks": 2204
+    "bookmarks": 2200
   },
   "text": "飲み会に子ども連れてくる人。 https://t.co/8UYaHqiBGi",
   "thread": [
@@ -111,5 +112,5 @@
     }
   ],
   "note": "画像20枚はすべて元投稿に添付（API の attachments に20件）。返信・引用は取得できた範囲（会話検索の最大3ページ・引用は最大25件）から いいね順。本文末尾の t.co 画像リンクは含む（API本文のまま）。",
-  "views_updated_at": "2026-12-15T08:30:05+09:00"
+  "views_updated_at": "2026-12-17T08:51:14+09:00"
 }

@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-12-14T06:00:02+09:00",
   "metrics": {
-    "views": 1237030,
-    "likes": 1792,
+    "views": 1238399,
+    "likes": 1796,
     "reposts": 104,
     "quotes": 22,
     "replies": 36,
-    "bookmarks": 1193
+    "bookmarks": 1194
   },
   "text": "お持ち帰りしたいなら狙うべき女。",
   "thread": [
@@ -34,5 +34,5 @@
   "top_replies": [],
   "top_quotes": [],
   "note": "画像4枚はすべて元投稿1件に添付されている（API の attachments に4件、すべてJPEG。サイズ（px）は 01.jpg 1254×1254, 02.jpg 1254×1254, 03.jpg 1254×1254, 04.jpg 1254×1254）。投稿者本人の画像付きセルフリプは検索で見つからなかった（次ページも result_count 0）。本文は表示部分のみで、API本文末尾の画像リンク https://t.co/VZJG2PD89E は除いた（display_text_range と lang はAPI応答に含まれていなかった。本文は日本語）。引用している投稿はない。今回は投稿本体だけを保存し、返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-14 20:34頃 JST 時点。動画なし。",
-  "views_updated_at": "2026-12-16T08:21:32+09:00"
+  "views_updated_at": "2026-12-17T08:51:14+09:00"
 }

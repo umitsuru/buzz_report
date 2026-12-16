@@ -10,11 +10,12 @@
   },
   "posted_at": "2026-12-14T06:00:02+09:00",
   "metrics": {
-    "views": 4056065,
-    "likes": 14203,
-    "quotes": 330,
-    "replies": 286,
-    "bookmarks": 6699
+    "views": 4456295,
+    "likes": 14727,
+    "reposts": 1525,
+    "quotes": 370,
+    "replies": 298,
+    "bookmarks": 6951
   },
   "text": "世界の女性ファッション200年の歴史 https://t.co/e87oCMpBPc",
   "thread": [
@@ -111,5 +112,5 @@
     }
   ],
   "note": "画像20枚はすべて元投稿に添付（API の attachments に20件）。返信・引用は取得できた範囲（会話検索の最大3ページ・引用は最大25件）から いいね順。本文末尾の t.co 画像リンクは含む（API本文のまま）。",
-  "views_updated_at": "2026-12-15T09:26:49+09:00"
+  "views_updated_at": "2026-12-17T08:51:14+09:00"
 }

@@ -10,11 +10,12 @@
   },
   "posted_at": "2026-12-13T06:10:02+09:00",
   "metrics": {
-    "views": 9376328,
-    "likes": 30020,
-    "quotes": 742,
+    "views": 9436099,
+    "likes": 30092,
+    "reposts": 2231,
+    "quotes": 751,
     "replies": 353,
-    "bookmarks": 5066
+    "bookmarks": 5035
   },
   "text": "子どもがほとんど実家に帰ってこない理由。 https://t.co/5dBwzCMzaZ",
   "thread": [
@@ -111,5 +112,5 @@
     }
   ],
   "note": "画像20枚はすべて元投稿に添付（API の attachments に20件）。返信・引用は取得できた範囲（会話検索の最大3ページ・引用は最大25件）から いいね順。本文末尾の t.co 画像リンクは含む（API本文のまま）。",
-  "views_updated_at": "2026-12-15T08:30:05+09:00"
+  "views_updated_at": "2026-12-17T08:51:14+09:00"
 }
