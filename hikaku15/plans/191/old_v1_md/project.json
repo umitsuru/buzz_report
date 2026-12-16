@@ -1,0 +1,132 @@
+{
+  "plan_no": 191,
+  "folder": "191",
+  "project": "4か国の女性の顔は、20歳から80歳までこう変わる",
+  "created": "2026-12-13",
+  "made_by": "Claude",
+  "format": "aging_grid",
+  "format_name": "正方形1:1・2×2の4か国・年齢の変化20枚",
+  "image_count": 20,
+  "aspect_ratio": "1:1",
+  "generator": "普通のChatGPT（写真）＋Claude（国旗・国名・年齢）",
+  "countries": [
+    [
+      "jp",
+      "日本"
+    ],
+    [
+      "us",
+      "アメリカ"
+    ],
+    [
+      "ru",
+      "ロシア"
+    ],
+    [
+      "ng",
+      "ナイジェリア"
+    ]
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "age": 20,
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "age": 23,
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "age": 26,
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "age": 29,
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "age": 32,
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "age": 35,
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "age": 38,
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "age": 41,
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "age": 44,
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "age": 47,
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "age": 50,
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "age": 53,
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "age": 56,
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "age": 59,
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "age": 62,
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "age": 65,
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "age": 68,
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "age": 71,
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "age": 75,
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "age": 80,
+      "file": "20.md"
+    }
+  ]
+}

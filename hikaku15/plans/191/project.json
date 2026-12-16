@@ -1,13 +1,13 @@
 {
   "plan_no": 191,
   "folder": "191",
-  "project": "4か国の女性の顔は、20歳から80歳までこう変わる",
+  "project": "同い年の女性、4か国でこんなに違う（21歳→80歳）",
   "created": "2026-12-13",
   "made_by": "Claude",
   "format": "aging_grid",
-  "format_name": "正方形1:1・2×2の4か国・年齢の変化20枚",
+  "format_name": "縦長2:3・2×2の4か国・同い年の別人4人（上半身）20枚",
   "image_count": 20,
-  "aspect_ratio": "1:1",
+  "aspect_ratio": "2:3",
   "generator": "普通のChatGPT（写真）＋Claude（国旗・国名・年齢）",
   "countries": [
     [
@@ -30,103 +30,148 @@
   "pages": [
     {
       "page": 1,
-      "age": 20,
+      "label": "1/20",
+      "age": 21,
+      "title": "21歳の4人",
       "file": "01.md"
     },
     {
       "page": 2,
+      "label": "2/20",
       "age": 23,
+      "title": "23歳の4人",
       "file": "02.md"
     },
     {
       "page": 3,
-      "age": 26,
+      "label": "3/20",
+      "age": 25,
+      "title": "25歳の4人",
       "file": "03.md"
     },
     {
       "page": 4,
-      "age": 29,
+      "label": "4/20",
+      "age": 27,
+      "title": "27歳の4人",
       "file": "04.md"
     },
     {
       "page": 5,
-      "age": 32,
+      "label": "5/20",
+      "age": 29,
+      "title": "29歳の4人",
       "file": "05.md"
     },
     {
       "page": 6,
-      "age": 35,
+      "label": "6/20",
+      "age": 32,
+      "title": "32歳の4人",
       "file": "06.md"
     },
     {
       "page": 7,
-      "age": 38,
+      "label": "7/20",
+      "age": 35,
+      "title": "35歳の4人",
       "file": "07.md"
     },
     {
       "page": 8,
-      "age": 41,
+      "label": "8/20",
+      "age": 38,
+      "title": "38歳の4人",
       "file": "08.md"
     },
     {
       "page": 9,
-      "age": 44,
+      "label": "9/20",
+      "age": 41,
+      "title": "41歳の4人",
       "file": "09.md"
     },
     {
       "page": 10,
-      "age": 47,
+      "label": "10/20",
+      "age": 44,
+      "title": "44歳の4人",
       "file": "10.md"
     },
     {
       "page": 11,
-      "age": 50,
+      "label": "11/20",
+      "age": 47,
+      "title": "47歳の4人",
       "file": "11.md"
     },
     {
       "page": 12,
-      "age": 53,
+      "label": "12/20",
+      "age": 50,
+      "title": "50歳の4人",
       "file": "12.md"
     },
     {
       "page": 13,
-      "age": 56,
+      "label": "13/20",
+      "age": 53,
+      "title": "53歳の4人",
       "file": "13.md"
     },
     {
       "page": 14,
-      "age": 59,
+      "label": "14/20",
+      "age": 56,
+      "title": "56歳の4人",
       "file": "14.md"
     },
     {
       "page": 15,
-      "age": 62,
+      "label": "15/20",
+      "age": 59,
+      "title": "59歳の4人",
       "file": "15.md"
     },
     {
       "page": 16,
-      "age": 65,
+      "label": "16/20",
+      "age": 62,
+      "title": "62歳の4人",
       "file": "16.md"
     },
     {
       "page": 17,
-      "age": 68,
+      "label": "17/20",
+      "age": 65,
+      "title": "65歳の4人",
       "file": "17.md"
     },
     {
       "page": 18,
-      "age": 71,
+      "label": "18/20",
+      "age": 69,
+      "title": "69歳の4人",
       "file": "18.md"
     },
     {
       "page": 19,
-      "age": 75,
+      "label": "19/20",
+      "age": 74,
+      "title": "74歳の4人",
       "file": "19.md"
     },
     {
       "page": 20,
+      "label": "20/20",
       "age": 80,
+      "title": "80歳の4人",
       "file": "20.md"
     }
-  ]
+  ],
+  "generator_plan": "チャッピー（写真も文字もチャッピー。文字はプログラムで重ねる）。まず3枚だけ試作予定",
+  "images_note": "images/ にあるのは作り直し前（v1：同じ4人の年齢変化・1:1・普通のChatGPT＋Claudeの文字）の画像。新しい指示文の画像はまだ作っていない",
+  "bot_instruction": "common.mdを読み（ここでは生成しない）、明示の生成依頼を受けてから01.md〜20.mdを順に読み、縦長2:3で1ページ1枚ずつ生成する。毎ページ4人とも別人にする。写真には文字を描かず、年齢（上の帯）と国名ラベル（各マス左上）は指定どおりプログラムで重ねる。",
+  "fiction_notice": "登場する女性は全員成人の架空の人物。実在の人物・特定の個人とは関係ない。",
+  "history": "2026/12/16 年齢変化をやめ、毎ページ別人の4人・2:3・上半身に作り直し（Fable 5.2）。前の指示文は old_v1_md/"
 }
