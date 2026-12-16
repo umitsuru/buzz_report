@@ -7,12 +7,12 @@
   "made_by": "Gemini（Neon）",
   "maker": "gemini",
   "format": "type_3lines",
-  "format_name": "正方形1:1・胸上ポートレート＋3行・20枚",
+  "format_name": "横長4:3・胸上ポートレート＋3行・20枚",
   "image_count": 20,
-  "aspect_ratio": "1:1",
+  "aspect_ratio": "4:3",
   "initial_mode": "wait_for_explicit_generate_command",
   "generator": "チャッピー",
-  "bot_instruction": "common.mdを読み（ここでは生成しない）、明示の生成依頼を受けてから01.md〜20.mdを順に読み、1:1で1ページ1枚ずつ生成する。",
+  "bot_instruction": "common.mdを読み（ここでは生成しない）、明示の生成依頼を受けてから01.md〜20.mdを順に読み、4:3で1ページ1枚ずつ生成する。",
   "fiction_notice": "架空の創作。登場人物は全員成人。",
   "reference_posts": [
     "投稿済No.192（215.7万・4:3白背景ポートレート＋3行）×参考No.384（113.1万・人物一覧の視覚比較）"
