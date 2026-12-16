@@ -6414,11 +6414,14 @@
   "aspect_ratio": "3:4",
   "format": "type_3lines",
   "format_name": "縦長3:4・胸上アップ（顔大きめ）の女性ポートレート＋2行・20枚",
-  "status": "指示文を作り直し（全員女性・3:4・下2行・顔を大きく）。チャッピーで全20枚を作り直し予定",
+  "status": "全20枚作成済み（チャッピー・全員女性・3:4・下2行）・一覧で確認済み",
   "maker": "gemini",
   "acc": "やまつる",
   "similar": [],
-  "cover": "236/images/01.jpg"
+  "cover": "236/images/01.jpg",
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピー"
  },
  {
   "no": 237,
