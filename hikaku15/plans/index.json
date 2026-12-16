@@ -6504,10 +6504,14 @@
   "aspect_ratio": "1:1",
   "format": "story_square",
   "format_name": "正方形1:1・1枚1コマ・見出し札＋吹き出し＋心の声・20枚",
-  "status": "指示文のみ（チャッピーで作成予定）",
+  "status": "全20枚作成済み（チャッピー）・一覧で確認済み",
   "maker": "gemini",
   "acc": "うみつる",
-  "similar": []
+  "similar": [],
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピー",
+  "cover": "240/images/01.jpg"
  },
  {
   "no": 241,
@@ -6520,10 +6524,14 @@
   "aspect_ratio": "3:4",
   "format": "story_manga",
   "format_name": "縦長3:4・上下2コマ・見出し札＋吹き出し・職場ラブコメ・20枚",
-  "status": "指示文のみ（チャッピーで作成予定）",
+  "status": "全20枚作成済み（チャッピー）・一覧で確認済み",
   "maker": "gemini",
   "acc": "うみつる",
-  "similar": []
+  "similar": [],
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピー",
+  "cover": "241/images/01.jpg"
  },
  {
   "no": 242,
