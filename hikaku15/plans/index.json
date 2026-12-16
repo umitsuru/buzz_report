@@ -6584,9 +6584,13 @@
   "aspect_ratio": "3:4",
   "format": "story_manga",
   "format_name": "縦長3:4・上の黒帯の見出し＋上下2コマ・家族の会話・20枚",
-  "status": "指示文のみ（チャッピーで作成予定）",
+  "status": "全20枚作成済み（チャッピー）・一覧で確認済み",
   "maker": "gemini",
   "acc": "うみつる",
-  "similar": []
+  "similar": [],
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピー",
+  "cover": "244/images/01.jpg"
  }
 ]
