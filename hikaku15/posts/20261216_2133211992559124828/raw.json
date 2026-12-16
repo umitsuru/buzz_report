@@ -1,0 +1,53 @@
+{
+  "id": "2133211992559124828",
+  "url": "https://x.com/praggya_/status/2133211992559124828",
+  "own": false,
+  "collected_at": "2026-12-17T06:05:00+09:00",
+  "author": {
+    "name": "Pragya",
+    "handle": "@praggya_",
+    "followers": 62282
+  },
+  "posted_at": "2026-12-16T23:45:46+09:00",
+  "metrics": {
+    "views": 13040,
+    "likes": 211,
+    "reposts": 27,
+    "quotes": 0,
+    "replies": 15,
+    "bookmarks": 183
+  },
+  "text": "How Women Flirt Around the World 🌍😉",
+  "thread": [
+    {
+      "id": "2133211992559124828",
+      "text": "How Women Flirt Around the World 🌍😉",
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg",
+        "10.jpg",
+        "11.jpg",
+        "12.jpg",
+        "13.jpg",
+        "14.jpg",
+        "15.jpg",
+        "16.jpg",
+        "17.jpg",
+        "18.jpg",
+        "19.jpg",
+        "20.jpg"
+      ]
+    }
+  ],
+  "image_count": 20,
+  "top_replies": [],
+  "top_quotes": [],
+  "note": "画像20枚はすべて元投稿1件に添付されている（API の attachments に20件、すべてJPEG。サイズ（px）は 01.jpg 1122×1402, 02.jpg 1122×1402, 03.jpg 1122×1402, 04.jpg 1122×1402, 05.jpg 1122×1402, 06.jpg 1122×1402, 07.jpg 1122×1402, 08.jpg 1122×1402, 09.jpg 1122×1402, 10.jpg 1122×1402, 11.jpg 1122×1402, 12.jpg 1122×1402, 13.jpg 1122×1402, 14.jpg 1122×1402, 15.jpg 1122×1402, 16.jpg 1122×1402, 17.jpg 1122×1402, 18.jpg 1122×1402, 19.jpg 1122×1402, 20.jpg 1122×1402）。各画像は国名と国旗（英語）、英語の見出し、女性の写真、英語の説明文で構成されている。画像内にページ番号はない。投稿者本人の画像付きセルフリプは検索で見つからなかった（次ページも result_count 0）。本文は display_text_range [0,35] の表示部分のみで、API本文末尾の画像リンク https://t.co/T6sjHWGUvz は除いた（lang は en）。引用している投稿はない。同じ作者の No.387（2132842855513170186「Women's body types around the world 🌍🔥」）とは本文も画像も別で、画像のMD5は1枚も一致しない。今回は投稿本体だけを保存し、返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-17 06:03頃 JST 時点。動画なし。"
+}
