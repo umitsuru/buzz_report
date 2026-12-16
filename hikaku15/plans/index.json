@@ -6434,7 +6434,7 @@
   "aspect_ratio": "4:5",
   "format": "type_3lines",
   "format_name": "4:5・1枚に1年齢・モテる男の象徴的な1シーン＋3行・20枚",
-  "status": "上の小さなラベルを削除、赤字を「〜がモテる」に。チャッピーで全20枚を作成中",
+  "status": "全20枚作成済み（チャッピー・男が思う vs 実際）・一覧で確認済み",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -6443,7 +6443,7 @@
   ],
   "img_gen": "chappy",
   "img_gen_src": "記録",
-  "img_gen_note": "チャッピー（試作3枚）",
+  "img_gen_note": "チャッピー",
   "cover": "237/images/01.jpg"
  },
  {
@@ -6480,7 +6480,7 @@
   "aspect_ratio": "1:1",
   "format": "aruaru",
   "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-  "status": "指示文を作り直し（裏側のディープ編）。画像は未作成",
+  "status": "全20枚作成済み（裏側のディープ編・アストラ＋下の帯はClaude）・一覧で確認済み",
   "maker": "claude",
   "acc": "うみつる",
   "similar": [
@@ -6490,7 +6490,7 @@
   ],
   "img_gen": "chatgpt",
   "img_gen_src": "記録",
-  "img_gen_note": "アストラの試作3枚",
+  "img_gen_note": "アストラ（ChatGPT GPT-6.3）、帯はClaude",
   "cover": "239/images/01.jpg"
  },
  {
