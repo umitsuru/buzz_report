@@ -6352,12 +6352,13 @@
   "gafu_id": "清潔感のある実写ふうスタジオポートレート",
   "style_name": "清潔感のある実写ふうスタジオポートレート",
   "pages": 20,
-  "aspect_ratio": "4:3",
+  "aspect_ratio": "1:1",
   "format": "type_3lines",
-  "format_name": "横長4:3・胸上ポートレート＋3行・20枚",
-  "status": "指示文のみ（画像はまだ）",
+  "format_name": "正方形1:1・胸上ポートレート＋3行・20枚",
+  "status": "全20枚作成済み（チャッピー）。2026/12/16に1:1へ変更（顔の大きさはそのまま、見出しを小さく描き直し。元の4:3は old_v1）",
   "maker": "gemini",
   "acc": "やまつる",
-  "similar": []
+  "similar": [],
+  "cover": "236/images/01.jpg"
  }
 ]
