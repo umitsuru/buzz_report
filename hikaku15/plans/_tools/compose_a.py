@@ -61,11 +61,7 @@ for i in [int(a) for a in sys.argv[2:]] or range(1,21):
     out.paste(photo,(cx+12,cy+12),mask)
     y=cy+ph+30
     d.text((cx+28,y),f"{p['name']}",font=F(B,44),fill=(25,27,33));nw=F(B,44).getlength(p['name'])
-    d.text((cx+28+nw+12,y+12),f"{p['age']}歳",font=F(M,30),fill=(90,96,108))
-    # 身長（赤い丸）
-    hs=f"{p['height']}cm";hf=F(B,48);hw=hf.getlength(hs);hx=cx+cw-34-hw
-    d.ellipse((hx-22,y-12,hx+hw+22,y+66),outline=(230,40,50),width=5)
-    d.text((hx,y-2),hs,font=hf,fill=(230,40,50))
+    d.text((cx+28+nw+12,y+12),f"{p['age']}歳　{p['height']}cm",font=F(M,30),fill=(90,96,108))
     y+=78
     d.text((cx+28,y),p['job'],font=F(M,30),fill=(60,64,74))
     y+=46
