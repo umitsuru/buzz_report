@@ -5620,7 +5620,7 @@
   "aspect_ratio": "4:5",
   "format": "rikon_symbol",
   "format_name": "4:5・1枚に離婚理由1つ・夫婦2人の象徴的な1シーン＋3行・20枚",
-  "status": "全20枚作成済み（チャッピー版・一覧で確認済み）。10枚目は2026/12/16に夫スウェット・妻の向きを直して再作成",
+  "status": "投稿済み",
   "maker": "gemini",
   "acc": "うみつる",
   "similar": [
@@ -5634,8 +5634,16 @@
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが作成",
   "cover": "208/images/01.jpg",
-  "standby": true,
-  "standby_at": "2026-12-15"
+  "posted": {
+   "account": "うみつる",
+   "at": "2026-12-16T13:25:18+09:00",
+   "via": "Postiz",
+   "postiz_id": "cmxpmnfnf00o3pa06oajvf0nz",
+   "url": null,
+   "text": "離婚の原因のすべて。",
+   "impressions": null,
+   "impressions_at": null
+  }
  },
  {
   "no": 209,
