@@ -3477,7 +3477,7 @@
   "aspect_ratio": "1:1",
   "format": "essay_manga",
   "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
-  "status": "指示文完成（画像はチャッピーに依頼中）",
+  "status": "ボツ",
   "maker": "claude",
   "text_src": {
    "no": 335,
@@ -3486,7 +3486,9 @@
   "acc": "うみつる",
   "img_gen": "chappy",
   "img_gen_src": "記録",
-  "img_gen_note": "一覧の状態：チャッピー"
+  "img_gen_note": "一覧の状態：チャッピー",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 128,
@@ -4345,7 +4347,7 @@
   "aspect_ratio": "1:1",
   "format": "aruaru",
   "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-  "status": "全20枚作成済み（普通のChatGPT版・テロップ入り・チェック済み）",
+  "status": "ボツ",
   "maker": "claude",
   "acc": "うみつる",
   "similar": [
@@ -4356,7 +4358,9 @@
   ],
   "img_gen": "chatgpt",
   "img_gen_src": "記録",
-  "img_gen_note": "普通のChatGPTで作成、下のテロップはClaude"
+  "img_gen_note": "普通のChatGPTで作成、下のテロップはClaude",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 160,
@@ -4459,7 +4463,7 @@
   "aspect_ratio": "4:5",
   "format": "honne",
   "format_name": "縦長4:5・実写ふうの写真2枚（本人が思ってる自分／周りから見たあなた）・20枚",
-  "status": "全20枚作成済み（写真は普通のChatGPT、文字はClaude・チェック済み）。12/12 4・17枚目の写真を作り直した版（前の版は images/old_v1）",
+  "status": "ボツ",
   "maker": "muse",
   "acc": "やまつる",
   "similar": [
@@ -4470,7 +4474,9 @@
   "img_gen": "chatgpt",
   "img_gen_src": "記録",
   "img_gen_note": "写真は普通のChatGPT（Mitsuruが作成し images/raw に保存）、文字はClaudeがプログラムで重ねる（plans/_tools/compose163.py）",
-  "cover": "163/images/01.jpg"
+  "cover": "163/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 164,
@@ -4582,7 +4588,7 @@
   "aspect_ratio": "2:3",
   "format": "story_manga",
   "format_name": "縦長2:3・1枚絵のギャグ漫画（フラットカラー）・札＋縦書きの吹き出し・20枚",
-  "status": "全20枚作成済み（チャッピー）・チェック済み",
+  "status": "ボツ",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -4591,7 +4597,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが20枚を作成",
-  "cover": "167/images/01.jpg"
+  "cover": "167/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 168,
@@ -4656,7 +4664,7 @@
   "aspect_ratio": "4:5",
   "format": "matome",
   "format_name": "縦長4:5・黒い帯＋デフォルメ人物＋大小の文字びっしり・9枚",
-  "status": "全9枚作成済み（チャッピー・オリジナルデザイン）・チェック済み。前の版は images/old_v1",
+  "status": "ボツ",
   "maker": "gemini",
   "acc": "どちらでも",
   "similar": [
@@ -4666,7 +4674,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが人物を描き、文字はプログラムで組んだ（デザインはネタを作ったAIの案）",
-  "cover": "170/images/01.jpg"
+  "cover": "170/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 171,
@@ -4679,7 +4689,7 @@
   "aspect_ratio": "4:5",
   "format": "matome",
   "format_name": "縦長4:5・黒い帯＋デフォルメ人物＋大小の文字びっしり・9枚",
-  "status": "全9枚作成済み（チャッピー・オリジナルデザイン）・チェック済み。前の版は images/old_v1",
+  "status": "ボツ",
   "maker": "claude",
   "acc": "どちらでも",
   "similar": [
@@ -4689,7 +4699,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが人物を描き、文字はプログラムで組んだ（デザインはネタを作ったAIの案）",
-  "cover": "171/images/01.jpg"
+  "cover": "171/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 172,
@@ -4702,7 +4714,7 @@
   "aspect_ratio": "4:5",
   "format": "matome",
   "format_name": "縦長4:5・黒い帯＋デフォルメ人物＋大小の文字びっしり・9枚",
-  "status": "全9枚作成済み（チャッピー・オリジナルデザイン）・チェック済み。前の版は images/old_v1",
+  "status": "ボツ",
   "maker": "chatgpt",
   "acc": "どちらでも",
   "similar": [
@@ -4712,7 +4724,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが人物を描き、文字はプログラムで組んだ（デザインはネタを作ったAIの案）",
-  "cover": "172/images/01.jpg"
+  "cover": "172/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 173,
@@ -4943,14 +4957,16 @@
   "aspect_ratio": "4:5",
   "format": "app_height",
   "format_name": "縦長4:5・マッチングアプリのプロフィール写真＋異性の本音・20枚",
-  "status": "全20枚作成済み（写真はチャッピー・文字と配置はClaude）・チェック済み",
+  "status": "ボツ",
   "maker": "chatgpt",
   "acc": "やまつる",
   "similar": [],
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "写真はチャッピー、文字と配置はClaudeがプログラムで重ねた",
-  "cover": "180/images/01.jpg"
+  "cover": "180/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 181,
@@ -5139,7 +5155,7 @@
   "folder": "188",
   "title": "フリーランスで食っていけると思ったサラリーマンの末路",
   "created": "2026-12-13",
-  "status": "全20枚作成済み（チャッピー版・チェック済み）",
+  "status": "ボツ",
   "maker": "gemini",
   "acc": "やまつる",
   "similar": [
@@ -5149,7 +5165,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーで作成",
-  "cover": "188/images/01.jpg"
+  "cover": "188/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 189,
@@ -5344,7 +5362,7 @@
   "aspect_ratio": "3:4",
   "format": "cause_3lines",
   "format_name": "縦長3:4・1枚に離婚の原因1つ・写真＋3行・20枚",
-  "status": "全20枚作成済み（チャッピー版・一覧で確認済み）",
+  "status": "ボツ",
   "maker": "chatgpt",
   "acc": "うみつる",
   "similar": [
@@ -5354,7 +5372,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが写真と文字を作成",
-  "cover": "196/images/01.jpg"
+  "cover": "196/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 197,
@@ -5367,7 +5387,7 @@
   "aspect_ratio": "3:4",
   "format": "cause_3lines",
   "format_name": "縦長3:4・1枚に離婚の原因1つ・写真＋3行・20枚",
-  "status": "全20枚作成済み（チャッピー版・一覧で確認済み）",
+  "status": "ボツ",
   "maker": "gemini",
   "acc": "うみつる",
   "similar": [
@@ -5377,7 +5397,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが写真と文字を作成",
-  "cover": "197/images/01.jpg"
+  "cover": "197/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 198,
@@ -5390,7 +5412,7 @@
   "aspect_ratio": "3:4",
   "format": "cause_3lines",
   "format_name": "縦長3:4・1枚に離婚の原因1つ・写真＋3行・20枚",
-  "status": "全20枚作成済み（チャッピー版・一覧で確認済み）",
+  "status": "ボツ",
   "maker": "claude",
   "acc": "うみつる",
   "similar": [
@@ -5400,7 +5422,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが写真と文字を作成",
-  "cover": "198/images/01.jpg"
+  "cover": "198/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 199,
