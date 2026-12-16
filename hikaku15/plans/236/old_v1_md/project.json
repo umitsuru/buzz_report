@@ -1,0 +1,147 @@
+{
+ "plan_no": 236,
+ "folder": "236",
+ "base_url": "https://buzz-report.pages.dev/hikaku15/plans/236/",
+ "project": "初対面の『笑い方』に対する偏見20選",
+ "created": "2026-12-16",
+ "made_by": "Gemini（Neon）",
+ "maker": "gemini",
+ "format": "type_3lines",
+ "format_name": "正方形1:1・胸上ポートレート＋3行・20枚",
+ "image_count": 20,
+ "aspect_ratio": "1:1",
+ "initial_mode": "wait_for_explicit_generate_command",
+ "generator": "チャッピー",
+ "bot_instruction": "common.mdを読み（ここでは生成しない）、明示の生成依頼を受けてから01.md〜20.mdを順に読み、4:3で1ページ1枚ずつ生成する。",
+ "fiction_notice": "架空の創作。登場人物は全員成人。",
+ "reference_posts": [
+  "投稿済No.192（215.7万・4:3白背景ポートレート＋3行）×参考No.384（113.1万・人物一覧の視覚比較）"
+ ],
+ "style": {
+  "gafu_id": "清潔感のある実写ふうスタジオポートレート",
+  "name": "清潔感のある実写ふうスタジオポートレート"
+ },
+ "pages": [
+  {
+   "page": 1,
+   "label": "1/20",
+   "title": "口元を隠して笑う人への偏見",
+   "file": "01.md"
+  },
+  {
+   "page": 2,
+   "label": "2/20",
+   "title": "声を出さず肩を揺らす人への偏見",
+   "file": "02.md"
+  },
+  {
+   "page": 3,
+   "label": "3/20",
+   "title": "豪快に口を開けて笑う人への偏見",
+   "file": "03.md"
+  },
+  {
+   "page": 4,
+   "label": "4/20",
+   "title": "目尻にシワを寄せて笑う人への偏見",
+   "file": "04.md"
+  },
+  {
+   "page": 5,
+   "label": "5/20",
+   "title": "片方の口角だけ上げる人への偏見",
+   "file": "05.md"
+  },
+  {
+   "page": 6,
+   "label": "6/20",
+   "title": "手を叩きながら笑う人への偏見",
+   "file": "06.md"
+  },
+  {
+   "page": 7,
+   "label": "7/20",
+   "title": "目を細めて微笑むだけの人への偏見",
+   "file": "07.md"
+  },
+  {
+   "page": 8,
+   "label": "8/20",
+   "title": "少し首を傾げて笑う人への偏見",
+   "file": "08.md"
+  },
+  {
+   "page": 9,
+   "label": "9/20",
+   "title": "鼻でフッと笑う人への偏見",
+   "file": "09.md"
+  },
+  {
+   "page": 10,
+   "label": "10/20",
+   "title": "後ろにのけぞって笑う人への偏見",
+   "file": "10.md"
+  },
+  {
+   "page": 11,
+   "label": "11/20",
+   "title": "うつむいて照れ笑いする人への偏見",
+   "file": "11.md"
+  },
+  {
+   "page": 12,
+   "label": "12/20",
+   "title": "一瞬だけ笑ってすぐ真顔の人への偏見",
+   "file": "12.md"
+  },
+  {
+   "page": 13,
+   "label": "13/20",
+   "title": "眉毛を下げて困り笑いする人への偏見",
+   "file": "13.md"
+  },
+  {
+   "page": 14,
+   "label": "14/20",
+   "title": "顎を引いて上目遣いで笑う人への偏見",
+   "file": "14.md"
+  },
+  {
+   "page": 15,
+   "label": "15/20",
+   "title": "歯を見せず口角だけ上げる人への偏見",
+   "file": "15.md"
+  },
+  {
+   "page": 16,
+   "label": "16/20",
+   "title": "頬に手を当てて笑う人への偏見",
+   "file": "16.md"
+  },
+  {
+   "page": 17,
+   "label": "17/20",
+   "title": "何度も頷きながら笑う人への偏見",
+   "file": "17.md"
+  },
+  {
+   "page": 18,
+   "label": "18/20",
+   "title": "少し遅れてから笑う人への偏見",
+   "file": "18.md"
+  },
+  {
+   "page": 19,
+   "label": "19/20",
+   "title": "目を大きく見開いて笑う人への偏見",
+   "file": "19.md"
+  },
+  {
+   "page": 20,
+   "label": "20/20",
+   "title": "目がなくなるくしゃくしゃ笑顔の人への偏見",
+   "file": "20.md"
+  }
+ ],
+ "history": "2026/12/16 Claudeが1:1に変更：4:3の画像の左右の余白を切り、顔の大きさと下の3行はそのまま、見出しとページ番号だけ小さく描き直した（元の4:3は images/old_v1、道具は _tools/sq236.py）"
+}
