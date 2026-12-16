@@ -5239,7 +5239,7 @@
   "aspect_ratio": "9:16",
   "format": "aging_grid",
   "format_name": "縦長2:3・2×2の4か国・同い年の別人4人（上半身）20枚",
-  "status": "指示文は別人版・9:16。1〜3枚目を2:3で試作（OK、images/old_v3_2x3）→9:16で作り直し中",
+  "status": "9:16版を写真から作り直し中（アストラで全20枚）",
   "maker": "claude",
   "acc": "どちらでも",
   "similar": [],
@@ -6359,7 +6359,7 @@
   "aspect_ratio": "3:4",
   "format": "matsuro_updown",
   "format_name": "縦長3:4・上下2コマ対比・20枚",
-  "status": "指示文のみ（画像はまだ）",
+  "status": "指示文のみ（画像はまだ）。2026/12/16 13枚目の手と20枚目（2:3の1枚絵）を作り直し・確認済み",
   "maker": "gemini",
   "acc": "うみつる",
   "similar": []
@@ -6428,12 +6428,16 @@
   "aspect_ratio": "4:5",
   "format": "type_3lines",
   "format_name": "4:5・1枚に1年齢・モテる男の象徴的な1シーン＋3行・20枚",
-  "status": "指示文のみ。チャッピーで1〜3枚を試作予定",
+  "status": "1〜3枚目を試作（チャッピー）・確認済み",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
    214,
    208
-  ]
+  ],
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピー（試作3枚）",
+  "cover": "237/images/01.jpg"
  }
 ]
