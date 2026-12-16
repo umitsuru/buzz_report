@@ -5242,14 +5242,24 @@
   "aspect_ratio": "9:16",
   "format": "aging_grid",
   "format_name": "縦長2:3・2×2の4か国・同い年の別人4人（上半身）20枚",
-  "status": "全20枚作成済み（アストラ・9:16・英語表記と国旗）・一覧で確認済み",
+  "status": "投稿済み",
   "maker": "claude",
-  "acc": "どちらでも",
+  "acc": "うみつる",
   "similar": [],
   "img_gen": "chatgpt",
   "img_gen_src": "記録",
   "img_gen_note": "アストラ（ChatGPT GPT-6.3）",
-  "cover": "191/images/01.jpg"
+  "cover": "191/images/01.jpg",
+  "posted": {
+   "account": "うみつる",
+   "at": "2026-12-17T07:52:00+09:00",
+   "via": "postiz",
+   "postiz_id": "cmxqq4be301k7oc076ygcp4d0",
+   "url": "https://x.com/umitsuru_fire/status/2133334198173749660",
+   "text": "同い年の女性、４カ国でこんなに違う\n21歳 → 80歳",
+   "impressions": null,
+   "impressions_at": null
+  }
  },
  {
   "no": 192,
@@ -6321,7 +6331,7 @@
   "aspect_ratio": "3:4",
   "format": "2koma",
   "format_name": "縦長3:4・タイトル枠＋縦2コマ・1枚1本・20枚",
-  "status": "全20枚作成済み（Astra）。一覧でチェック済み。1枚目の「5分」を「3分」に手元で直した（元は old_v1）",
+  "status": "投稿済み",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -6333,7 +6343,18 @@
    221
   ],
   "img_gen": "chatgpt",
-  "cover": "231/images/01.jpg"
+  "cover": "231/images/01.jpg",
+  "posted": {
+   "account": "やまつる",
+   "at": "2026-12-17T07:51:00+09:00",
+   "via": "chrome（No.156の引用）",
+   "postiz_id": null,
+   "url": "https://x.com/yamatsullu/status/2133333759332339781",
+   "text": "ちょっぴり大人な２コマ漫画（第３回）",
+   "quote_of": "https://x.com/yamatsullu/status/2131896541568963027",
+   "impressions": null,
+   "impressions_at": null
+  }
  },
  {
   "no": 232,
