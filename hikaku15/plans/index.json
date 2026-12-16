@@ -6367,10 +6367,12 @@
   "aspect_ratio": "1:1",
   "format": "matsuro_counter",
   "format_name": "正方形1:1・1枚1コマ・年齢札＋お直し依頼カウンター・20枚",
-  "status": "指示文のみ（画像はまだ）",
+  "status": "ボツ",
   "maker": "gemini",
   "acc": "やまつる",
-  "similar": []
+  "similar": [],
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 235,
