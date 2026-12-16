@@ -5292,7 +5292,7 @@
   "aspect_ratio": "3:4",
   "format": "type_3lines",
   "format_name": "縦長3:4・1枚に1タイプ・全身写真＋3行・20枚",
-  "status": "指示文作成済み（ChatGPT案）・画像は普通のChatGPTで作成中",
+  "status": "ボツ",
   "maker": "chatgpt",
   "acc": "やまつる",
   "similar": [
@@ -5301,7 +5301,9 @@
    357,
    194,
    195
-  ]
+  ],
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 194,
@@ -5340,7 +5342,7 @@
   "aspect_ratio": "3:4",
   "format": "type_3lines",
   "format_name": "縦長3:4・1枚に1タイプ・全身写真＋3行・20枚",
-  "status": "全20枚作成済み（Astra・実写風写真＋文字入れ、一覧確認済み）",
+  "status": "ボツ",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -5351,7 +5353,9 @@
    194
   ],
   "cover": "195/images/01.jpg",
-  "img_gen": "mix"
+  "img_gen": "mix",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 196,
