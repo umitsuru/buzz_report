@@ -5316,7 +5316,7 @@
   "aspect_ratio": "2:3",
   "format": "idol_fan_twoshot",
   "format_name": "縦長2:3・1枚に1タイプ・アイドルとファンの記念撮影（実写）＋上にタイプ名・下に1行・20枚",
-  "status": "指示文を作り直し（アイドルとファンの記念撮影・実写・2:3）。画像はチャッピーで3枚だけ試作予定",
+  "status": "1〜3枚目を試作2回目（アストラ・握手会の会場・寄りそう）・確認済み",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -5326,9 +5326,9 @@
    193,
    195
   ],
-  "img_gen": "chappy",
+  "img_gen": "chatgpt",
   "img_gen_src": "記録",
-  "img_gen_note": "チャッピーが作成",
+  "img_gen_note": "アストラ（ChatGPT GPT-6.3）の試作",
   "cover": "194/images/01.jpg"
  },
  {
