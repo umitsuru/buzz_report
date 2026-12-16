@@ -5596,7 +5596,7 @@
   "folder": "206",
   "title": "68歳で、フードデリバリーの配達員になった男の末路",
   "created": "2026-12-14",
-  "status": "全20枚作成済み（チャッピー版・一覧で確認済み）",
+  "status": "ボツ",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -5605,7 +5605,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが作成",
-  "cover": "206/images/01.jpg"
+  "cover": "206/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 207,
@@ -5618,7 +5620,7 @@
   "aspect_ratio": "3:4",
   "format": "rikon_symbol",
   "format_name": "3:4・1枚に離婚理由1つ・夫婦2人の象徴的な1シーン＋3行・20枚",
-  "status": "全20枚作成済み（チャッピー版・一覧で確認済み）",
+  "status": "ボツ",
   "maker": "chatgpt",
   "acc": "うみつる",
   "similar": [
@@ -5631,7 +5633,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが作成",
-  "cover": "207/images/01.jpg"
+  "cover": "207/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 208,
@@ -5680,7 +5684,7 @@
   "aspect_ratio": "3:4",
   "format": "rikon_symbol",
   "format_name": "3:4・1枚に離婚理由1つ・夫婦2人の象徴的な1シーン＋3行・20枚",
-  "status": "全20枚作成済み（チャッピー版・一覧で確認済み）",
+  "status": "ボツ",
   "maker": "claude",
   "acc": "うみつる",
   "similar": [
@@ -5693,7 +5697,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが作成",
-  "cover": "209/images/01.jpg"
+  "cover": "209/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 210,
@@ -5731,7 +5737,7 @@
   "aspect_ratio": "1:1",
   "format": "matsuro_full_bleed",
   "format_name": "正方形1枚1コマ・黄色い年齢札・絵の中の吹き出し",
-  "status": "全20枚作成済み（チャッピー版）。配置が参考No.367に近いので、投稿前に配置の変更を検討",
+  "status": "ボツ",
   "maker": "chatgpt",
   "acc": "やまつる",
   "similar": [
@@ -5742,7 +5748,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが作成",
-  "cover": "211/images/01.jpg"
+  "cover": "211/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 212,
@@ -5755,7 +5763,7 @@
   "aspect_ratio": "1:1",
   "format": "matsuro_full_bleed",
   "format_name": "正方形1枚1コマ・黄色い年齢札・絵の中の吹き出し",
-  "status": "全20枚作成済み（チャッピー版）。配置が参考No.367に近いので、投稿前に配置の変更を検討",
+  "status": "ボツ",
   "maker": "chatgpt",
   "acc": "やまつる",
   "similar": [
@@ -5765,7 +5773,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが作成",
-  "cover": "212/images/01.jpg"
+  "cover": "212/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 213,
@@ -5831,14 +5841,16 @@
   "aspect_ratio": "3:4",
   "format": "matsuro_updown",
   "format_name": "縦長3:4・上下2コマの比較（1番／2番）・年齢の札＋説明文・つやっぽい大人向け・20枚",
-  "status": "全20枚作成済み（チャッピー）。一覧でチェック済み・1枚ずつの拡大チェックは投稿前に行う",
+  "status": "ボツ",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
    110
   ],
   "img_gen": "chappy",
-  "cover": "215/images/01.jpg"
+  "cover": "215/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 216,
@@ -6193,7 +6205,7 @@
   "aspect_ratio": "1:1",
   "format": "S14_story",
   "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
-  "status": "全20枚作成済み（チャッピー）。一覧でチェック済み",
+  "status": "ボツ",
   "maker": "claude",
   "acc": "うみつる",
   "similar": [
@@ -6203,7 +6215,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピー",
-  "cover": "227/images/01.jpg"
+  "cover": "227/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 228,
@@ -6216,7 +6230,7 @@
   "aspect_ratio": "1:1",
   "format": "S14_story",
   "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
-  "status": "全20枚作成済み（チャッピー）。一覧でチェック済み",
+  "status": "ボツ",
   "maker": "gemini",
   "acc": "うみつる",
   "similar": [
@@ -6228,7 +6242,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピー",
-  "cover": "228/images/01.jpg"
+  "cover": "228/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 229,
@@ -6241,7 +6257,7 @@
   "aspect_ratio": "1:1",
   "format": "S14_story",
   "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
-  "status": "全20枚作成済み（チャッピー）。一覧でチェック済み",
+  "status": "ボツ",
   "maker": "gemini",
   "acc": "うみつる",
   "similar": [
@@ -6253,7 +6269,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピー",
-  "cover": "229/images/01.jpg"
+  "cover": "229/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 230,
@@ -6266,7 +6284,7 @@
   "aspect_ratio": "1:1",
   "format": "matsuro_dialogue",
   "format_name": "正方形・1枚1コマ・年齢札と会話2段",
-  "status": "画像20枚作成済み・一覧確認済み",
+  "status": "ボツ",
   "maker": "chatgpt",
   "acc": "やまつる",
   "similar": [
@@ -6277,7 +6295,9 @@
   "img_gen": "chatgpt",
   "img_gen_src": "記録",
   "img_gen_note": "Astraのチャットで生成、文字は別組み",
-  "cover": "230/images/01.jpg"
+  "cover": "230/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 231,
@@ -6363,10 +6383,12 @@
   "aspect_ratio": "1:1",
   "format": "story_square",
   "format_name": "正方形1:1・1枚1コマ・時期タグ＋台詞＋モノローグ・20枚",
-  "status": "指示文のみ（画像はまだ）",
+  "status": "ボツ",
   "maker": "gemini",
   "acc": "うみつる",
-  "similar": []
+  "similar": [],
+  "botsu": true,
+  "botsu_at": "2026-12-16"
  },
  {
   "no": 236,
