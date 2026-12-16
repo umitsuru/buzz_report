@@ -5319,7 +5319,7 @@
   "aspect_ratio": "2:3",
   "format": "idol_fan_twoshot",
   "format_name": "縦長2:3・1枚に1タイプ・アイドルとファンの記念撮影（実写）＋上にタイプ名・下に1行・20枚",
-  "status": "1〜3枚目を試作2回目（アストラ・握手会の会場・寄りそう）・確認済み",
+  "status": "全20枚作成済み（チャッピー・実写・握手会でツーショット）・一覧で確認済み",
   "maker": "claude",
   "acc": "やまつる",
   "similar": [
@@ -5329,9 +5329,9 @@
    193,
    195
   ],
-  "img_gen": "chatgpt",
+  "img_gen": "chappy",
   "img_gen_src": "記録",
-  "img_gen_note": "アストラ（ChatGPT GPT-6.3）の試作",
+  "img_gen_note": "チャッピー（1〜3枚目の試作はアストラ）",
   "cover": "194/images/01.jpg"
  },
  {
@@ -6454,12 +6454,36 @@
   "folder": "238",
   "title": "カフカ「変身」を1分で読む（ゆるい絵で）",
   "created": "2026-12-16",
-  "status": "指示文のみ（チャッピーで作成予定）",
+  "status": "全20枚作成済み（チャッピー）・一覧で確認済み",
   "maker": "claude",
   "acc": "うみつる",
   "similar": [
    186,
    158
+  ],
+  "img_gen": "chappy",
+  "img_gen_src": "記録",
+  "img_gen_note": "チャッピー",
+  "cover": "238/images/01.jpg"
+ },
+ {
+  "no": 239,
+  "folder": "239",
+  "title": "忘年会シーズンの居酒屋店員が、絶対に言えない裏話20選",
+  "created": "2026-12-16",
+  "gafu_id": "plan-046",
+  "style_name": "つやっぽい大人向け青年漫画",
+  "pages": 20,
+  "aspect_ratio": "1:1",
+  "format": "aruaru",
+  "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
+  "status": "指示文のみ。アストラで1〜3枚を試作予定",
+  "maker": "claude",
+  "acc": "うみつる",
+  "similar": [
+   223,
+   114,
+   189
   ]
  }
 ]
