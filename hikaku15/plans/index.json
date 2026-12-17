@@ -6629,14 +6629,25 @@
   "aspect_ratio": "4:5",
   "format": "aruaru",
   "format_name": "縦長4:5・上に見出し札・大きな絵・下に横書きの一言・20枚",
-  "status": "全20枚作成済み（チャッピーの絵をClaudeが4:5・横書きに組み直し。前は images/old_v1）",
+  "status": "投稿済み",
   "maker": "gemini",
   "acc": "やまつる",
   "similar": [],
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピー",
-  "cover": "242/images/01.jpg"
+  "cover": "242/images/01.jpg",
+  "posted": {
+   "account": "やまつる",
+   "at": "2026-12-18T07:39:00+09:00",
+   "via": "Postiz",
+   "postiz_id": "cmxs556zs0a2oo30721u08hhp",
+   "url": "https://x.com/yamatsullu/status/2133693575846113414",
+   "text": "入社10年目の中堅社員ってマジでこれ…",
+   "reply_url": "https://x.com/yamatsullu/status/2133693609597620426",
+   "impressions": null,
+   "impressions_at": null
+  }
  },
  {
   "no": 243,
