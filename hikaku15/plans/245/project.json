@@ -7,12 +7,12 @@
  "made_by": "Mitsuruさんの案をもとに、Claude（Fable 5.2）が構成と指示文",
  "maker": "claude",
  "format": "story_age",
- "format_name": "縦長4:5・1枚1コマ・年齢札・現在と回想を行き来・25枚",
+ "format_name": "縦長3:4・1枚1コマ・「年齢・何年前」の札・回想は黒いふち・25枚",
  "image_count": 25,
- "aspect_ratio": "4:5",
+ "aspect_ratio": "3:4",
  "initial_mode": "wait_for_explicit_generate_command",
  "generator": "チャッピー",
- "bot_instruction": "common.md を読み（この段階では生成しない）、明示の生成依頼を受けてから 01.md〜25.md を順に読み、縦長4:5で1ページ1枚ずつ、全25枚を生成して images/NN.jpg に保存する。指定の文字は1文字も変えない。",
+ "bot_instruction": "common.md を読み（この段階では生成しない）、明示の生成依頼を受けてから 01.md〜25.md を順に読み、縦長3:4で1ページ1枚ずつ、全25枚を生成して images/NN.jpg に保存する。指定の文字は1文字も変えない。",
  "fiction_notice": "架空の創作。露出・性的描写なし。暴力・血なし。実在の人物・学校・店・ロゴなし。",
  "acc": "うみつる",
  "post_note": "Xは1投稿20枚まで。25枚は「本文に1〜20枚目＋セルフリプに21〜25枚目」で出す想定",
@@ -29,12 +29,12 @@
   }
  ],
  "style": {
-  "gafu_id": "やわらかいアニメ調のカラー漫画（参考No.416）",
-  "name": "やわらかいアニメ調のカラー漫画（参考No.416）",
-  "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/245/ref/01.jpg",
+  "gafu_id": "細部まで描きこんだ萌えアニメ調（参考No.415）",
+  "name": "細部まで描きこんだ萌えアニメ調（参考No.415）",
+  "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/245/ref/415_02.jpg",
   "reference_images": [
-   "https://buzz-report.pages.dev/hikaku15/plans/245/ref/01.jpg",
-   "https://buzz-report.pages.dev/hikaku15/plans/245/ref/02.jpg"
+   "https://buzz-report.pages.dev/hikaku15/plans/245/ref/415_02.jpg",
+   "https://buzz-report.pages.dev/hikaku15/plans/245/ref/415_03.jpg"
   ],
   "defined_in": "common.md"
  },
