@@ -4982,14 +4982,26 @@
   "aspect_ratio": "4:5",
   "format": "app_height",
   "format_name": "縦長4:5・マッチングアプリのプロフィール写真＋異性の本音・20枚",
-  "status": "全20枚作成済み（写真はチャッピー・文字と配置はClaude）・チェック済み。2026/12/16 1枚目の顔が見えるよう配置を直し、2枚目「右スワイプ」→「いいね」に（前は old_v2）",
+  "status": "投稿済み",
   "maker": "gemini",
-  "acc": "やまつる",
-  "similar": [],
+  "acc": "うみつる",
+  "similar": [
+   182
+  ],
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "写真はチャッピー、文字と配置はClaudeがプログラムで重ねた",
-  "cover": "181/images/01.jpg"
+  "cover": "181/images/01.jpg",
+  "posted": {
+   "account": "うみつる",
+   "at": "2026-12-17T12:42:00+09:00",
+   "via": "postiz",
+   "postiz_id": "cmxr0is0c05qspq06bhx38z69",
+   "url": "https://x.com/umitsuru_fire/status/2133407493162226122",
+   "text": "マチアプのプロフを見たときの本音。",
+   "impressions": null,
+   "impressions_at": null
+  }
  },
  {
   "no": 182,
@@ -5004,8 +5016,10 @@
   "format_name": "縦長4:5・マッチングアプリのプロフィール写真＋異性の本音・20枚",
   "status": "全20枚作成済み（写真はチャッピー・文字と配置はClaude）。2026/12/16 17枚目を差し替え、19・20を入れ替え・確認済み",
   "maker": "claude",
-  "acc": "やまつる",
-  "similar": [],
+  "acc": "うみつる",
+  "similar": [
+   181
+  ],
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "写真はチャッピー、文字と配置はClaudeがプログラムで重ねた",
