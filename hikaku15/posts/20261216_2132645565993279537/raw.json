@@ -10,7 +10,7 @@
   },
   "posted_at": "2026-12-15T10:15:00+09:00",
   "metrics": {
-    "views": 2224879,
+    "views": 2225000,
     "likes": 4764,
     "reposts": 133,
     "quotes": 13,
@@ -109,5 +109,5 @@
     }
   ],
   "note": "1投稿に画像17枚。セルフリプなし。top_replies・top_quotes は取得できた範囲（関連度順で取得）",
-  "views_updated_at": "2026-12-17T08:51:14+09:00"
+  "views_updated_at": "2026-12-17T09:27:47+09:00"
 }
