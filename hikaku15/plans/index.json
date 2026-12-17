@@ -5036,7 +5036,7 @@
   "aspect_ratio": "3:2",
   "format": "world_3col",
   "format_name": "横長3:2・縦に3等分・1枚に3か国（全身の実写ふう）・20枚",
-  "status": "全20枚作成済み（写真は普通のChatGPT・国旗と国名はClaude）・60か国・チェック済み",
+  "status": "投稿済み",
   "maker": "claude",
   "acc": "うみつる",
   "similar": [],
@@ -5045,7 +5045,17 @@
   "img_gen_note": "写真は普通のChatGPT、下の帯の国旗と国名はClaudeがプログラムで追加",
   "cover": "183/images/01.jpg",
   "standby": true,
-  "standby_at": "2026-12-15"
+  "standby_at": "2026-12-15",
+  "posted": {
+   "account": "うみつる",
+   "at": "2026-12-17T20:38:00+09:00",
+   "via": "postiz",
+   "postiz_id": "cmxrhjdld020vk208jl64f7l1",
+   "url": "https://x.com/umitsuru_fire/status/2133527309902622989",
+   "text": "婚約者の両親に挨拶するときのファッション比較。",
+   "impressions": null,
+   "impressions_at": null
+  }
  },
  {
   "gafu_id": "S-14",
