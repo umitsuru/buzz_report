@@ -9,7 +9,7 @@
  "format": "aruaru",
  "format_name": "縦長3:4・白背景・ゆるい2頭身の絵＋太い黒の縦書き一言・20枚",
  "image_count": 20,
- "aspect_ratio": "3:4",
+ "aspect_ratio": "4:5",
  "initial_mode": "wait_for_explicit_generate_command",
  "generator": "チャッピー（予定）",
  "bot_instruction": "common.md を読み（この段階では生成しない）、明示の生成依頼を受けてから 01.md〜20.md を順に読み、縦長3:4で1ページ1枚ずつ、全20枚を生成して images/NN.jpg に保存する。指定の文字は1文字も変えない。",
@@ -195,5 +195,6 @@
    "text": "なんだかんだ一番頼られてる",
    "scene": "上司と新人ともう一人の同僚に、三方から書類を差し出されて囲まれる中堅社員。困った顔だが、口もとは少しうれしそう"
   }
- ]
+ ],
+ "layout_note": "2026/12/18 縦書きをやめ、_tools/relayout242.py で4:5・横書きに組み直し。絵は old_v1 から切り出して拡大"
 }
