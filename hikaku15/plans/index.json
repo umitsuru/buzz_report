@@ -6609,14 +6609,24 @@
     "aspect_ratio": "3:4",
     "format": "story_manga",
     "format_name": "縦長3:4・上下2コマ・見出し札＋吹き出し・職場ラブコメ・30枚",
-    "status": "全30枚作成済み（チャッピー）・チェック済み。Xでは本文20枚＋セルフリプ10枚の想定",
+    "status": "投稿済み",
     "maker": "gemini",
     "acc": "うみつる",
     "similar": [],
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "チャッピー",
-    "cover": "241/images/01.jpg"
+    "cover": "241/images/01.jpg",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-18T08:14:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxs6dohd0ab9pn07hci8njxi",
+      "url": "https://x.com/umitsuru_fire/status/2133702372870291755",
+      "text": "クールな女上司が、後輩くんの前でだけ甘すぎる件",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 242,
