@@ -6732,10 +6732,12 @@
     "aspect_ratio": "3:4",
     "format": "story_manga",
     "format_name": "縦長3:4・上下2コマ＋下の1行の帯・吹き出し・夫婦サスペンスコメディ・30枚",
-    "status": "プロンプト完成・画像未生成",
+    "status": "全30枚作成済み（アストラ）・チェック済み。本文20枚＋セルフリプ10枚",
     "maker": "gemini",
     "acc": "うみつる",
     "similar": [],
-    "img_gen": "chatgpt"
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_gen_note": "アストラ（普通のChatGPT）"
   }
 ]
