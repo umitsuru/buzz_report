@@ -1,153 +1,153 @@
 {
-  "plan_no": 114,
-  "folder": "114",
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/114/",
-  "project": "結婚式場のプランナーが、絶対に言えない裏話20選",
-  "created": "2026-12-05",
-  "made_by": "Claude",
-  "format": "aruaru",
-  "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-  "image_count": 20,
-  "aspect_ratio": "1:1",
-  "initial_mode": "wait_for_explicit_generate_command",
-  "generator": "チャッピー",
-  "bot_instruction": "業界ディープ編。既存20枚はimages/old_v1（使用済みなら次の番号）に保存。最新common.mdとref/deep_01.jpgを確認し、01.md〜20.mdを順に読み、解説帯込みの正方形20枚をimages/01.jpg〜20.jpgへ保存。",
-  "fiction_notice": "架空の創作。登場人物はすべて架空の成人。実在の店・人物とは無関係。性的な描写・露出なし。",
-  "reference_posts": [
-    {
-      "no": 174,
-      "used_for": "正方形の1枚絵＋主人公の従業員＋吹き出しの20枚の形式"
-    },
-    "投稿案No.107（職場を替えた別バージョン）"
-  ],
-  "style": {
-    "gafu_id": "plan-046",
-    "name": "つやっぽい大人向け青年漫画（投稿案No.107と同じ）",
-    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/114/ref/deep_01.jpg"
+ "plan_no": 114,
+ "folder": "114",
+ "base_url": "https://buzz-report.pages.dev/hikaku15/plans/114/",
+ "project": "結婚式場のプランナーが、絶対に言えない裏話20選",
+ "created": "2026-12-05",
+ "made_by": "Claude",
+ "format": "aruaru",
+ "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
+ "image_count": 20,
+ "aspect_ratio": "1:1",
+ "initial_mode": "wait_for_explicit_generate_command",
+ "generator": "チャッピー",
+ "bot_instruction": "業界ディープ編。既存20枚はimages/old_v1（使用済みなら次の番号）に保存。最新common.mdとref/deep_01.jpgを確認し、01.md〜20.mdを順に読み、解説帯込みの正方形20枚をimages/01.jpg〜20.jpgへ保存。",
+ "fiction_notice": "架空の創作。登場人物はすべて架空の成人。実在の店・人物とは無関係。性的な描写・露出なし。",
+ "reference_posts": [
+  {
+   "no": 174,
+   "used_for": "正方形の1枚絵＋主人公の従業員＋吹き出しの20枚の形式"
   },
-  "wording_fallback": {
-    "不倫": "画像の中には出さない"
+  "投稿案No.107（職場を替えた別バージョン）"
+ ],
+ "style": {
+  "gafu_id": "plan-046",
+  "name": "つやっぽい大人向け青年漫画（投稿案No.107と同じ）",
+  "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/114/ref/deep_01.jpg"
+ },
+ "wording_fallback": {
+  "不倫": "画像の中には出さない"
+ },
+ "pages": [
+  {
+   "page": 1,
+   "label": "1/20",
+   "title": "試食の肉は、別料金",
+   "file": "01.md"
   },
-  "pages": [
-    {
-      "page": 1,
-      "label": "1/20",
-      "title": "試食の肉は、別料金",
-      "file": "01.md"
-    },
-    {
-      "page": 2,
-      "label": "2/20",
-      "title": "今日だけの値引き",
-      "file": "02.md"
-    },
-    {
-      "page": 3,
-      "label": "3/20",
-      "title": "担当さんは今日まで",
-      "file": "03.md"
-    },
-    {
-      "page": 4,
-      "label": "4/20",
-      "title": "10人減って、高くなる",
-      "file": "04.md"
-    },
-    {
-      "page": 5,
-      "label": "5/20",
-      "title": "無料のドレス",
-      "file": "05.md"
-    },
-    {
-      "page": 6,
-      "label": "6/20",
-      "title": "持ち込み料、払います",
-      "file": "06.md"
-    },
-    {
-      "page": 7,
-      "label": "7/20",
-      "title": "椅子を替えただけ",
-      "file": "07.md"
-    },
-    {
-      "page": 8,
-      "label": "8/20",
-      "title": "飲み放題の盲点",
-      "file": "08.md"
-    },
-    {
-      "page": 9,
-      "label": "9/20",
-      "title": "お父様、その見積書は",
-      "file": "09.md"
-    },
-    {
-      "page": 10,
-      "label": "10/20",
-      "title": "席次表にない席順",
-      "file": "10.md"
-    },
-    {
-      "page": 11,
-      "label": "11/20",
-      "title": "席替えに走る配膳係",
-      "file": "11.md"
-    },
-    {
-      "page": 12,
-      "label": "12/20",
-      "title": "引出物の袋は全部同じ",
-      "file": "12.md"
-    },
-    {
-      "page": 13,
-      "label": "13/20",
-      "title": "祝電、そこで止めて",
-      "file": "13.md"
-    },
-    {
-      "page": 14,
-      "label": "14/20",
-      "title": "乾杯まであと何分？",
-      "file": "14.md"
-    },
-    {
-      "page": 15,
-      "label": "15/20",
-      "title": "花嫁が消える合図",
-      "file": "15.md"
-    },
-    {
-      "page": 16,
-      "label": "16/20",
-      "title": "父の手紙は映らない",
-      "file": "16.md"
-    },
-    {
-      "page": 17,
-      "label": "17/20",
-      "title": "サプライズが二つ",
-      "file": "17.md"
-    },
-    {
-      "page": 18,
-      "label": "18/20",
-      "title": "お開き後のもう一仕事",
-      "file": "18.md"
-    },
-    {
-      "page": 19,
-      "label": "19/20",
-      "title": "二人は何も食べてない",
-      "file": "19.md"
-    },
-    {
-      "page": 20,
-      "label": "20/20",
-      "title": "二人分だけ、今焼いて",
-      "file": "20.md"
-    }
-  ]
+  {
+   "page": 2,
+   "label": "2/20",
+   "title": "最初の見積もりは、いちばん安い",
+   "file": "02.md"
+  },
+  {
+   "page": 3,
+   "label": "3/20",
+   "title": "担当さんは今日まで",
+   "file": "03.md"
+  },
+  {
+   "page": 4,
+   "label": "4/20",
+   "title": "10人減って、高くなる",
+   "file": "04.md"
+  },
+  {
+   "page": 5,
+   "label": "5/20",
+   "title": "無料のドレス",
+   "file": "05.md"
+  },
+  {
+   "page": 6,
+   "label": "6/20",
+   "title": "持ち込み料、払います",
+   "file": "06.md"
+  },
+  {
+   "page": 7,
+   "label": "7/20",
+   "title": "椅子を替えただけ",
+   "file": "07.md"
+  },
+  {
+   "page": 8,
+   "label": "8/20",
+   "title": "飲み放題の盲点",
+   "file": "08.md"
+  },
+  {
+   "page": 9,
+   "label": "9/20",
+   "title": "お父様、その見積書は",
+   "file": "09.md"
+  },
+  {
+   "page": 10,
+   "label": "10/20",
+   "title": "席次表にない席順",
+   "file": "10.md"
+  },
+  {
+   "page": 11,
+   "label": "11/20",
+   "title": "席替えに走る配膳係",
+   "file": "11.md"
+  },
+  {
+   "page": 12,
+   "label": "12/20",
+   "title": "引出物の袋は全部同じ",
+   "file": "12.md"
+  },
+  {
+   "page": 13,
+   "label": "13/20",
+   "title": "祝電、そこで止めて",
+   "file": "13.md"
+  },
+  {
+   "page": 14,
+   "label": "14/20",
+   "title": "乾杯まであと何分？",
+   "file": "14.md"
+  },
+  {
+   "page": 15,
+   "label": "15/20",
+   "title": "花嫁が消える合図",
+   "file": "15.md"
+  },
+  {
+   "page": 16,
+   "label": "16/20",
+   "title": "父の手紙は映らない",
+   "file": "16.md"
+  },
+  {
+   "page": 17,
+   "label": "17/20",
+   "title": "サプライズが二つ",
+   "file": "17.md"
+  },
+  {
+   "page": 18,
+   "label": "18/20",
+   "title": "お開き後のもう一仕事",
+   "file": "18.md"
+  },
+  {
+   "page": 19,
+   "label": "19/20",
+   "title": "二人は何も食べてない",
+   "file": "19.md"
+  },
+  {
+   "page": 20,
+   "label": "20/20",
+   "title": "二人分だけ、今焼いて",
+   "file": "20.md"
+  }
+ ]
 }
