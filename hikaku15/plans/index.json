@@ -3192,7 +3192,9 @@
   "cover": "116/images/01.jpg",
   "img_gen": "chappy",
   "img_gen_src": "記録",
-  "img_gen_note": "一覧の状態：チャッピー"
+  "img_gen_note": "一覧の状態：チャッピー",
+  "botsu": true,
+  "botsu_at": "2026-12-17"
  },
  {
   "no": 117,
@@ -3331,7 +3333,9 @@
   "acc": "そらつる",
   "img_gen": "chappy",
   "img_gen_src": "記録",
-  "img_gen_note": "一覧の状態：チャッピー"
+  "img_gen_note": "一覧の状態：チャッピー",
+  "botsu": true,
+  "botsu_at": "2026-12-17"
  },
  {
   "no": 122,
@@ -3412,7 +3416,9 @@
   "acc": "うみつる",
   "img_gen": "chappy",
   "img_gen_src": "記録",
-  "img_gen_note": "一覧の状態：チャッピー"
+  "img_gen_note": "一覧の状態：チャッピー",
+  "botsu": true,
+  "botsu_at": "2026-12-17"
  },
  {
   "no": 125,
@@ -5536,7 +5542,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが作成",
-  "cover": "201/images/01.jpg"
+  "cover": "201/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-17"
  },
  {
   "gafu_id": "No.350",
@@ -5559,7 +5567,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが作成",
-  "cover": "202/images/01.jpg"
+  "cover": "202/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-17"
  },
  {
   "gafu_id": "No.350",
@@ -5582,7 +5592,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが作成",
-  "cover": "203/images/01.jpg"
+  "cover": "203/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-17"
  },
  {
   "gafu_id": "No.350",
@@ -5604,7 +5616,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが作成",
-  "cover": "204/images/01.jpg"
+  "cover": "204/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-17"
  },
  {
   "gafu_id": "No.350",
@@ -5626,7 +5640,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが作成",
-  "cover": "205/images/01.jpg"
+  "cover": "205/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-17"
  },
  {
   "gafu_id": "No.350",
@@ -5767,7 +5783,9 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピーが作成",
-  "cover": "210/images/01.jpg"
+  "cover": "210/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-17"
  },
  {
   "no": 211,
@@ -5871,7 +5889,9 @@
   "acc": "やまつる",
   "similar": [],
   "img_gen": "chappy",
-  "cover": "214/images/01.jpg"
+  "cover": "214/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-17"
  },
  {
   "no": 215,
@@ -6656,6 +6676,8 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピー",
-  "cover": "244/images/01.jpg"
+  "cover": "244/images/01.jpg",
+  "botsu": true,
+  "botsu_at": "2026-12-17"
  }
 ]
