@@ -6741,5 +6741,23 @@
     "img_gen_note": "アストラ（普通のChatGPT）",
     "botsu": true,
     "botsu_at": "2026-12-18"
+  },
+  {
+    "no": 247,
+    "folder": "247",
+    "title": "クリスマス、平成と令和で変わりすぎ",
+    "created": "2026-12-18",
+    "gafu_id": "上下2段の実写スナップ",
+    "style_name": "上下2段の実写スナップ（平成＝フィルム、令和＝スマホ）",
+    "pages": 25,
+    "aspect_ratio": "2:3",
+    "format": "photo_updown",
+    "format_name": "実写風・縦長2:3・上下2段（平成／令和）・字幕1行ずつ・25枚",
+    "status": "プロンプト完成・アストラで1・14・19枚目を試作中",
+    "maker": "claude",
+    "acc": "やまつる",
+    "similar": [
+      8
+    ]
   }
 ]
