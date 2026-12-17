@@ -6609,7 +6609,7 @@
   "aspect_ratio": "3:4",
   "format": "story_manga",
   "format_name": "縦長3:4・上下2コマ・見出し札＋吹き出し・職場ラブコメ・30枚",
-  "status": "30枚に延長。1〜18枚目は作成済み、19〜30枚目をチャッピーに依頼中",
+  "status": "全30枚作成済み（チャッピー）。1〜18枚目の番号を/30に修正。19・26・30枚目を手直し中",
   "maker": "gemini",
   "acc": "うみつる",
   "similar": [],
@@ -6691,12 +6691,13 @@
   "aspect_ratio": "4:5",
   "format": "story_age",
   "format_name": "縦長4:5・1枚1コマ・年齢札・現在と回想を行き来・25枚",
-  "status": "指示文作成済み・チャッピーに全25枚を依頼中",
+  "status": "全25枚作成済み（チャッピー）・一覧で確認済み",
   "maker": "claude",
   "acc": "うみつる",
   "similar": [],
   "img_gen": "chappy",
   "img_gen_src": "記録",
-  "img_gen_note": "チャッピー"
+  "img_gen_note": "チャッピー",
+  "cover": "245/images/01.jpg"
  }
 ]
