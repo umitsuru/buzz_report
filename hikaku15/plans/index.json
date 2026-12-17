@@ -6488,7 +6488,7 @@
   "folder": "238",
   "title": "カフカ「変身」を1分で読む（ゆるい絵で）",
   "created": "2026-12-16",
-  "status": "全20枚作成済み（チャッピー）・一覧で確認済み",
+  "status": "投稿済み",
   "maker": "claude",
   "acc": "うみつる",
   "similar": [
@@ -6498,7 +6498,17 @@
   "img_gen": "chappy",
   "img_gen_src": "記録",
   "img_gen_note": "チャッピー",
-  "cover": "238/images/01.jpg"
+  "cover": "238/images/01.jpg",
+  "posted": {
+   "account": "うみつる",
+   "at": "2026-12-17T10:14:00+09:00",
+   "via": "postiz",
+   "postiz_id": "cmxqrac9m01xhpq069kqbdyml",
+   "url": "https://x.com/umitsuru_fire/status/2133370306790146236",
+   "text": "1分で分かる、カフカの『変身』",
+   "impressions": null,
+   "impressions_at": null
+  }
  },
  {
   "no": 239,
