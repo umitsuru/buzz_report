@@ -6722,14 +6722,24 @@
     "aspect_ratio": "3:4",
     "format": "story_age",
     "format_name": "縦長4:5・1枚1コマ・年齢札・現在と回想を行き来・25枚",
-    "status": "全25枚作成済み（アストラ）・チェック済み。本文20枚＋セルフリプ5枚",
+    "status": "投稿済み",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [],
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "アストラ（普通のChatGPT）で参考No.415の画風",
-    "cover": "245/images/01.jpg"
+    "cover": "245/images/01.jpg",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-18T09:44:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxs8n41k0b56o3077hv9mlsn",
+      "url": "https://x.com/umitsuru_fire/status/2133725292493438986",
+      "text": "「人に迷惑をかけるな」と母に言われ続けた娘の末路。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 246,
