@@ -3129,16 +3129,16 @@
     "aspect_ratio": "1:1",
     "format": "aruaru",
     "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-    "status": "25枚に作り直し中（新郎新婦を全ページ同じ2人に、気配りの5枚を追加）。アストラに依頼",
+    "status": "全25枚作成済み（アストラ）・チェック済み。本文20枚＋セルフリプ5枚",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
       107
     ],
     "cover": "114/images/01.jpg",
-    "img_gen": "chappy",
+    "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "一覧の状態：チャッピー"
+    "img_gen_note": "アストラ（普通のChatGPT）"
   },
   {
     "no": 115,
@@ -6247,7 +6247,7 @@
     "aspect_ratio": "1:1",
     "format": "S14_story",
     "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・25枚",
-    "status": "作成済み",
+    "status": "全25枚作成済み（チャッピー）・11枚目の説明の重なりを直し中",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
@@ -6712,13 +6712,13 @@
     "aspect_ratio": "3:4",
     "format": "story_age",
     "format_name": "縦長4:5・1枚1コマ・年齢札・現在と回想を行き来・25枚",
-    "status": "作成済み",
+    "status": "全25枚作成済み（アストラ）・チェック済み。本文20枚＋セルフリプ5枚",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [],
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "アストラ（普通のChatGPT）で参考No.415の画風。06枚目は作り直し中",
+    "img_gen_note": "アストラ（普通のChatGPT）で参考No.415の画風",
     "cover": "245/images/01.jpg"
   },
   {
@@ -6771,13 +6771,16 @@
     "folder": "248",
     "title": "ジョージ・オーウェル「1984年」を1分で読む（ゆるい絵で）",
     "created": "2026-12-18",
-    "status": "プロンプト完成・画像未生成",
+    "status": "プロンプト完成・アストラに全30枚を依頼",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
       238,
       186,
       158
-    ]
+    ],
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_gen_note": "アストラ（普通のChatGPT）"
   }
 ]

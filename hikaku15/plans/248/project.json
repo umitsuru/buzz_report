@@ -11,7 +11,7 @@
  "image_count": 30,
  "aspect_ratio": "1:1",
  "initial_mode": "wait_for_explicit_generate_command",
- "generator": "未定（本人に確認）",
+ "generator": "普通のChatGPT（アストラ）",
  "bot_instruction": "common.md を読み（生成しない）、参考画像（S-14、No.238）で画風を確認し、01.md〜30.md を1つずつ正方形1:1で生成して images/NN.jpg に保存する。全30枚。",
  "fiction_notice": "原作はジョージ・オーウェル「1984年」（1949年。作者は1950年没。日本では著作権の保護期間が終わっている。米国ではまだ保護期間中）。あらすじは既存の翻訳を写さず、自分の言葉で書いたもの。血・けが・暴力の場面は描かない。実在の人物に似せない。",
  "acc": "うみつる",
