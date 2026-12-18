@@ -6763,7 +6763,7 @@
     "aspect_ratio": "2:3",
     "format": "photo_updown",
     "format_name": "実写風・縦長2:3・上下2段（平成／令和）・字幕1行ずつ・25枚",
-    "status": "プロンプト完成・試作3枚（images/try）確認待ち",
+    "status": "プロンプト完成・アストラに全25枚を依頼",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
