@@ -6427,10 +6427,13 @@
     "aspect_ratio": "1:1",
     "format": "story_square",
     "format_name": "正方形1:1・1枚1コマ・日数札＋会話＋テロップ・25枚",
-    "status": "25枚に延長（5枚追加）。指示文のみ（画像はまだ）",
+    "status": "25枚に延長。アストラ（普通のChatGPT）で全25枚を作り直し予定（前の20枚は images/old_v1）",
     "maker": "gemini",
     "acc": "やまつる",
-    "similar": []
+    "similar": [],
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_gen_note": "アストラ（普通のChatGPT）で作り直し"
   },
   {
     "no": 233,

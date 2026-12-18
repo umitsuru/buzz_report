@@ -11,7 +11,7 @@
  "image_count": 25,
  "aspect_ratio": "1:1",
  "initial_mode": "wait_for_explicit_generate_command",
- "generator": "チャッピー",
+ "generator": "普通のChatGPT（アストラ）",
  "bot_instruction": "common.mdを読み（ここでは生成しない）、明示の生成依頼を受けてから01.md〜25.mdを順に読み、1:1で1ページ1枚ずつ生成する。",
  "fiction_notice": "架空の創作。登場人物は全員成人。",
  "reference_posts": [
