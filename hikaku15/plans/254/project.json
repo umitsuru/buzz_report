@@ -3,7 +3,7 @@
  "folder": "254",
  "project": "大人の2コマ漫画 20選",
  "created": "2026-12-18",
- "made_by": "案：Gemini（Neon）・Claude（Fable 5.2）・ChatGPT（Astra）／画像は本人が用意",
+ "made_by": "案：Gemini（Neon）・Claude（Fable 5.2）・ChatGPT（Astra）／画像：ChatGPT（Astra）",
  "images_only": true,
  "image_count": 20,
  "aspect_ratio": "3:4",
@@ -13,7 +13,7 @@
   250,
   252
  ],
- "memo": "3つのAI（Gemini・Claude・ChatGPT）の案60枚（No.249・250・252）から、本人が選んだ20枚です。並びは出所順（No.249→250→252）、各出所の中は元番号順。画像は再生成・改変していません（画像の中の番号は元のまま）。No.250の7、No.252の1・8・13は本人が用意した修正版です。まだ投稿しません。",
+ "memo": "No.249・250・252から選んだ20話を、7枚目「寝室を別に」の画風とコマ割りに合わせて再生成。画像の番号は掲載順の1/20〜20/20。4・11・15・18枚目は修正版の内容を反映。旧画像は images/old_v1/ に保存。",
  "files": [
   {
    "page": 1,
@@ -24,7 +24,7 @@
    "title": "曇った鏡",
    "source_file": "hikaku15/plans/249/images/18.png",
    "revised": false,
-   "sha256": "14a478cfe4f4eb8e9c04b4cb686cf85162049689b27c04004ba46a5124909b15"
+   "sha256": "3a6ea06236b5567ba81953fb5d26ea127daed77390afffe5481346f686a8cc2c"
   },
   {
    "page": 2,
@@ -35,7 +35,7 @@
    "title": "激しい運動",
    "source_file": "hikaku15/plans/250/images/01.png",
    "revised": false,
-   "sha256": "53fd44c4557d0d719b5d13f8c3e0770eefd1989cc3f489f40ca105313503c3ba"
+   "sha256": "c91c4efc2d9721d3958c4595e16bd903b8a31c8c562b8c36cc76b748a61df94e"
   },
   {
    "page": 3,
@@ -46,7 +46,7 @@
    "title": "ドライブレコーダー",
    "source_file": "hikaku15/plans/250/images/05.png",
    "revised": false,
-   "sha256": "9b8a400ed07c95d1cc1b67585f624b88978e64cc2b25d117ffad4755aa712d69"
+   "sha256": "6580ca8962a6ed8fb673a3c61288f1aec46d817bf24a581fce7cf43a56d4477f"
   },
   {
    "page": 4,
@@ -60,7 +60,7 @@
    "revised_filename": "07_サプライズ帰宅_スーツ版.png",
    "original_sha256": "02e8547870071807aa166dbd3991424407432face0cb8db700d6cbd6e3f8639f",
    "note": "本人が用意した修正版に差し替え。修正前の元画像は source_file に残っています",
-   "sha256": "04d0a87458714ab61b350154b1999cb9f44a1de005617dbc81267d3a1c596285"
+   "sha256": "3c6d0f8cce0cedca330fe3d7c090b6a51ed8d28ee73e75f5ee4639844d46d7e3"
   },
   {
    "page": 5,
@@ -71,7 +71,7 @@
    "title": "新しいポーズ",
    "source_file": "hikaku15/plans/250/images/08.png",
    "revised": false,
-   "sha256": "f8ae58036180dcfa87d8b81e0c289247cfe1cd71fd4538d3af31eaac97cabf7b"
+   "sha256": "ab31712188167f8cbce83af619a5a880ac5fd57e584654a16dee2741ce8d84ee"
   },
   {
    "page": 6,
@@ -82,7 +82,7 @@
    "title": "マッサージチェア",
    "source_file": "hikaku15/plans/250/images/10.png",
    "revised": false,
-   "sha256": "662c37a243090e403d02d83433cf90f41ed6abc0dbe962d5fd60ee9b5e794bbc"
+   "sha256": "f19419b615c0c4f5eb03cddbb5ce4e5cc7791e1ac678ee7159757e6434b6bccd"
   },
   {
    "page": 7,
@@ -93,7 +93,7 @@
    "title": "寝室を別に",
    "source_file": "hikaku15/plans/250/images/14.png",
    "revised": false,
-   "sha256": "d5bd360aa14da7346dc6d4712f45f3da2eb06a0d4160032773159fa59b571f96"
+   "sha256": "7c630d000ddebf28df33ac2b067617ac13256736f1affbbb874b2fda60db2088"
   },
   {
    "page": 8,
@@ -104,7 +104,7 @@
    "title": "口コミ",
    "source_file": "hikaku15/plans/250/images/16.png",
    "revised": false,
-   "sha256": "c0bd9c04b74b0b8c57f8bd1091b587bf2393e56fb82c7430cdb3cbb87ff6a6d1"
+   "sha256": "4b3b4694761c753023ade1fef19112545bde00580cdccf8da27d411a462a3168"
   },
   {
    "page": 9,
@@ -115,7 +115,7 @@
    "title": "何も着ない派",
    "source_file": "hikaku15/plans/250/images/17.png",
    "revised": false,
-   "sha256": "b60e33e8e301f7980365fba3e5ac36b2fd30b646589640e4dc7ffd17374ba3a2"
+   "sha256": "b6d57c22382cf79e7968723f3fd3ebcb521f38c6aa987cafc8019003b8092e04"
   },
   {
    "page": 10,
@@ -126,7 +126,7 @@
    "title": "ラブシーン",
    "source_file": "hikaku15/plans/250/images/18.png",
    "revised": false,
-   "sha256": "0a8078397e4b76208e3d0f7eeb5104f23d8669be29b8c046220915b5a6d362e1"
+   "sha256": "f3dfb5e3672134f24b260b93bb4f5b876aba78b512a3df68cc7d3b85d97be6c1"
   },
   {
    "page": 11,
@@ -140,7 +140,7 @@
    "revised_filename": "No252_01修正.png",
    "original_sha256": "a509479882d1e608ac3efb51d6dbf55d29878577332e2cbf11b6bcb510e715b9",
    "note": "本人が用意した修正版に差し替え。修正前の元画像は source_file に残っています",
-   "sha256": "0ef7d3c9431dfadc2e976fe0da7a8835f456da21a9b15fd7ebced399e6ce9387"
+   "sha256": "25df64d2b5539b09e9a76304ef6de764b6a633e0ea24713c99fa195b6e119d72"
   },
   {
    "page": 12,
@@ -151,7 +151,7 @@
    "title": "言葉責め",
    "source_file": "hikaku15/plans/252/images/05.png",
    "revised": false,
-   "sha256": "44e2d7ef70df03724c8a119762c124bd0a82eda0c511f94a649cd943f056da78"
+   "sha256": "c9d3116dc36288a8efb6e5c595eca6642278b0a1f05feb8e6d5f785cf0b0b063"
   },
   {
    "page": 13,
@@ -162,7 +162,7 @@
    "title": "終電",
    "source_file": "hikaku15/plans/252/images/06.png",
    "revised": false,
-   "sha256": "21cd1a50c64486dcb2d4c6983cbe633ffcf85f25766c48cb24f9978d6d05ae2f"
+   "sha256": "bfc997eefec486712f9bce74a579fdd40907b69c3be837b058c964581160ba2a"
   },
   {
    "page": 14,
@@ -173,7 +173,7 @@
    "title": "私の好きなところ",
    "source_file": "hikaku15/plans/252/images/07.png",
    "revised": false,
-   "sha256": "38c6bff4fe50438002af28032d63e3f50f2e2ac7409ffa50f2e176e974e30369"
+   "sha256": "cbfe46efb2f90aaffafa278e3d9d2386c672e279e0eae1ad2e30599977292f8e"
   },
   {
    "page": 15,
@@ -187,7 +187,7 @@
    "revised_filename": "No252_08修正.png",
    "original_sha256": "391c2ea66c9379907e7d589b7ce4db3e2a640f4fadc3755a6e7d132b5693c057",
    "note": "本人が用意した修正版に差し替え。修正前の元画像は source_file に残っています",
-   "sha256": "41ad5b85676031afe85982e84186b3f1d56afc20283840ae9b3241cb038a19c5"
+   "sha256": "2fcac777ba2fb1247eed2e3aa72c0a3bd3212491122350b2a56f5ad2a6cbfe26"
   },
   {
    "page": 16,
@@ -198,7 +198,7 @@
    "title": "負けたら一枚",
    "source_file": "hikaku15/plans/252/images/10.png",
    "revised": false,
-   "sha256": "0e89ac6c984017d9d7ea7608913e35a69827c025ff9d35b3c3521f0143d65ed1"
+   "sha256": "ad17edcb9301678e78f41c3e0685f3c65d48ffbf58b39e834b152a02f08b32c7"
   },
   {
    "page": 17,
@@ -209,7 +209,7 @@
    "title": "そっくりさん",
    "source_file": "hikaku15/plans/252/images/11.png",
    "revised": false,
-   "sha256": "e496340a0d8b647085a049159dec513899228d1648e7a4ac00731d324b9279a1"
+   "sha256": "8a25330bc7e4c19ea94b5659742b66e6a3b045fefcba75416e196dd320675ad3"
   },
   {
    "page": 18,
@@ -223,7 +223,7 @@
    "revised_filename": "No252_13修正.png",
    "original_sha256": "6c1709c9889a785735571799d62488bb65010192ba14acbb6b54e28754063d98",
    "note": "本人が用意した修正版に差し替え。修正前の元画像は source_file に残っています",
-   "sha256": "c8f1c0f28020fc82482a194dd95a705f5fb4f3dc817c27af72572f35b07f0329"
+   "sha256": "2a98befd417b5d6cea859081d2dc26d395077fcfcbe1d78af18ead2b090c25f7"
   },
   {
    "page": 19,
@@ -234,7 +234,7 @@
    "title": "同じ名前",
    "source_file": "hikaku15/plans/252/images/14.png",
    "revised": false,
-   "sha256": "0c0b3f01b8409807139811ae716e064ab31abc398b51a1b9d3c4606cc261ea22"
+   "sha256": "356bfc040961c0374ffd742a6343797249a6e5f6a00e4d3247c9a8e3dc3e8f96"
   },
   {
    "page": 20,
@@ -245,7 +245,8 @@
    "title": "お姫様抱っこ",
    "source_file": "hikaku15/plans/252/images/19.png",
    "revised": false,
-   "sha256": "74d1bb7d9659604bad921a8a75d479f7835e416b9b168fde436d1e7ca5bc0af1"
+   "sha256": "6204fccb75a5368a2da3e9d6c00993351d1c15d543d97b2f6f6e2d73e8446ae3"
   }
- ]
+ ],
+ "generator": "普通のChatGPT（アストラ）"
 }
