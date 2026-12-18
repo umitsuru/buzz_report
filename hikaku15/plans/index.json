@@ -5116,7 +5116,7 @@
     "folder": "185",
     "title": "江戸時代を1分で読む（ゆるい絵で）",
     "created": "2026-12-13",
-    "status": "全20枚作成済み（チャッピー版・名札とふりがな入り・チェック済み）",
+    "status": "ボツ",
     "maker": "gemini",
     "acc": "うみつる",
     "similar": [
@@ -5127,7 +5127,9 @@
     "img_gen_note": "チャッピーで作成",
     "cover": "185/images/01.jpg",
     "standby": true,
-    "standby_at": "2026-12-15"
+    "standby_at": "2026-12-15",
+    "botsu": true,
+    "botsu_at": "2026-12-18"
   },
   {
     "gafu_id": "S-14",
@@ -5173,7 +5175,7 @@
     "folder": "187",
     "title": "パパ活で食っていけると思った女の末路",
     "created": "2026-12-13",
-    "status": "全20枚作成済み（普通のChatGPT版・やまつるの顔立ち・チェック済み）",
+    "status": "ボツ",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
@@ -5185,7 +5187,9 @@
     "img_gen_note": "普通のChatGPTで作成、見出しの帯と収入カードはClaude",
     "cover": "187/images/01.jpg",
     "standby": true,
-    "standby_at": "2026-12-15"
+    "standby_at": "2026-12-15",
+    "botsu": true,
+    "botsu_at": "2026-12-18"
   },
   {
     "gafu_id": "No.350",
@@ -5369,7 +5373,7 @@
     "aspect_ratio": "2:3",
     "format": "idol_fan_twoshot",
     "format_name": "縦長2:3・1枚に1タイプ・アイドルとファンの記念撮影（実写）＋上にタイプ名・下に1行・20枚",
-    "status": "全20枚作成済み（チャッピー・実写・握手会でツーショット）・一覧で確認済み",
+    "status": "ボツ",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
@@ -5382,7 +5386,9 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "チャッピー（1〜3枚目の試作はアストラ）",
-    "cover": "194/images/01.jpg"
+    "cover": "194/images/01.jpg",
+    "botsu": true,
+    "botsu_at": "2026-12-18"
   },
   {
     "no": 195,
