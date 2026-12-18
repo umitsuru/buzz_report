@@ -7057,5 +7057,24 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "アストラ（普通のChatGPT）で全20枚を再生成"
+  },
+  {
+    "no": 255,
+    "folder": "255",
+    "title": "実家の弁当屋で20年間タダ働きした女の末路",
+    "created": "2026-12-18",
+    "maker": "chatgpt",
+    "acc": "やまつる",
+    "similar": [
+      138
+    ],
+    "aspect_ratio": "3:4",
+    "format": "story_age",
+    "format_name": "縦長3:4・1枚1場面・年齢札＋和紙の帯2行・全20枚",
+    "status": "プロンプト完成・画像未生成",
+    "gafu_id": "plan-046",
+    "style_name": "No.138のカラー青年漫画・生成りの和紙と深緑の帯",
+    "pages": 20,
+    "memo": "No.138の年齢順の物語。弁当屋の包み紙を思わせる生成りの和紙帯に墨色と深緑の2行。画像未生成。"
   }
 ]
