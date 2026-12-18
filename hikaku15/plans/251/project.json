@@ -1,0 +1,134 @@
+{
+ "plan_no": 251,
+ "folder": "251",
+ "project": "他人の死因が見えるようになった女",
+ "created": "2026-12-18",
+ "made_by": "本人が画像を用意",
+ "images_only": true,
+ "image_count": 20,
+ "aspect_ratio": "1:1",
+ "img_ext": "png",
+ "memo": "本人が用意した画像20枚（ZIP「死因が見える女 01〜20」）を、再生成・改変せず番号順に並べています。参考投稿No.431の型。まだ投稿しません。",
+ "files": [
+  {
+   "page": 1,
+   "file": "images/01.png",
+   "original_filename": "01.png",
+   "sha256": "251cf557fb62af6a9594e381c019317c10d8110411cc5ee7ff658cfd960f7db7"
+  },
+  {
+   "page": 2,
+   "file": "images/02.png",
+   "original_filename": "02.png",
+   "sha256": "f0632dbbf1928ed4bd4bd51bbfc7654605d8efa6cde44fcbf3770eecb0c7338c"
+  },
+  {
+   "page": 3,
+   "file": "images/03.png",
+   "original_filename": "03.png",
+   "sha256": "4e3aebd5734ecfddf0e91afec93f53635faf577aa3051f0799f00400087dd974"
+  },
+  {
+   "page": 4,
+   "file": "images/04.png",
+   "original_filename": "04.png",
+   "sha256": "e9ba9ee61d6cb1d2f30b96548adba8c031f27472564a14ee162042ff52d57aa4"
+  },
+  {
+   "page": 5,
+   "file": "images/05.png",
+   "original_filename": "05.png",
+   "sha256": "fed4851beadb86b89d1727c62c7e25cc8bd40fed27c8bda7c1e565817476c34b"
+  },
+  {
+   "page": 6,
+   "file": "images/06.png",
+   "original_filename": "06.png",
+   "sha256": "7a0a2a08b75af55037414d89715fd4dc61772ab1b353669f8b02c35e45bb7e6d"
+  },
+  {
+   "page": 7,
+   "file": "images/07.png",
+   "original_filename": "07.png",
+   "sha256": "8dd9b45dc0eb6d42627dcd518ee068d00a1bba452e00aaa3fe45f111538b94f4"
+  },
+  {
+   "page": 8,
+   "file": "images/08.png",
+   "original_filename": "08.png",
+   "sha256": "a8a7aadf789d90040362e080cb49ab30eca13c0776cc1f3981913a225806cc97"
+  },
+  {
+   "page": 9,
+   "file": "images/09.png",
+   "original_filename": "09.png",
+   "sha256": "6092c9c870771970b328e1bd9844a76259faef882302d8eecfb89ce05c42af44"
+  },
+  {
+   "page": 10,
+   "file": "images/10.png",
+   "original_filename": "10.png",
+   "sha256": "0ca3863f5882e42895c8a7cae37b9d1a7759dc693fe7fd0df48a01bfd30830a5"
+  },
+  {
+   "page": 11,
+   "file": "images/11.png",
+   "original_filename": "11.png",
+   "sha256": "969b99f3786d69021fc99e45e3d764a1c21b47e90bf17778e6bd107c1e3bfa8c"
+  },
+  {
+   "page": 12,
+   "file": "images/12.png",
+   "original_filename": "12.png",
+   "sha256": "42860f45361e6c3c1d71da11da7e2f5f9ba40292eab234f04dac16c67a9f7bd7"
+  },
+  {
+   "page": 13,
+   "file": "images/13.png",
+   "original_filename": "13.png",
+   "sha256": "d505b7a20afbba34be81e2f72fb5a670a30e0d61e28aac2cfc0641231693f83e"
+  },
+  {
+   "page": 14,
+   "file": "images/14.png",
+   "original_filename": "14.png",
+   "sha256": "5c01b4f442e89c13e8cb157c3277601e27fd9cb5fc8c01797e1b1f80c4c38307"
+  },
+  {
+   "page": 15,
+   "file": "images/15.png",
+   "original_filename": "15.png",
+   "sha256": "286bc35dad478cc20e28ae573aeb91f0a2400b01ac55faf54128cb03ccdf7bff"
+  },
+  {
+   "page": 16,
+   "file": "images/16.png",
+   "original_filename": "16.png",
+   "sha256": "e721c0d2f1706f9660951f8d2fab088cd5149657edae14313dcd7bf15573e3f8"
+  },
+  {
+   "page": 17,
+   "file": "images/17.png",
+   "original_filename": "17.png",
+   "sha256": "6682d6ca772377c7ffcd994426ebf0ee2b15028e9426aa908a373e6a73931327"
+  },
+  {
+   "page": 18,
+   "file": "images/18.png",
+   "original_filename": "18.png",
+   "sha256": "970272ec955e671e0c970c686a311dad89018c91189fdd3b5bb53534709b7b93"
+  },
+  {
+   "page": 19,
+   "file": "images/19.png",
+   "original_filename": "19.png",
+   "sha256": "8ee520b74d9d0b876e8ad60c2d2e01c1b097bd9859dff269735ebd7b84dd75a7"
+  },
+  {
+   "page": 20,
+   "file": "images/20.png",
+   "original_filename": "20.png",
+   "sha256": "d578808950f788bb53af6f1cd6a46ac67ece6679b8c5a71c101169a6405d6437"
+  }
+ ]
+}
