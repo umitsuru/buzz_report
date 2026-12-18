@@ -6759,5 +6759,25 @@
     "similar": [
       8
     ]
+  },
+  {
+    "gafu_id": "S-14",
+    "style_name": "ヘタウマ真顔漫画",
+    "pages": 30,
+    "aspect_ratio": "1:1",
+    "format": "S14_story",
+    "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・30枚",
+    "no": 248,
+    "folder": "248",
+    "title": "小林多喜二「蟹工船」を1分で読む（ゆるい絵で）",
+    "created": "2026-12-18",
+    "status": "プロンプト完成・画像未生成",
+    "maker": "claude",
+    "acc": "うみつる",
+    "similar": [
+      238,
+      186,
+      158
+    ]
   }
 ]
