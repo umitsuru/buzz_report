@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-12-13T06:20:17+09:00",
   "metrics": {
-    "views": 43330,
+    "views": 43428,
     "likes": 288,
-    "reposts": 30,
+    "reposts": 29,
     "quotes": 10,
     "replies": 7,
-    "bookmarks": 41
+    "bookmarks": 40
   },
   "text": "結婚12年目、うちの夫と離婚したくなる瞬間あるある",
   "thread": [
@@ -42,5 +42,5 @@
   "top_replies": [],
   "top_quotes": [],
   "note": "画像12枚はすべて元投稿1件に添付されている（API の attachments に12件、すべてJPEG。サイズ（px）は 01.jpg 1122×1402, 02.jpg 1122×1402, 03.jpg 1122×1402, 04.jpg 1122×1402, 05.jpg 1122×1402, 06.jpg 1122×1402, 07.jpg 1122×1402, 08.jpg 1122×1402, 09.jpg 1122×1402, 10.jpg 1122×1402, 11.jpg 1122×1402, 12.jpg 1122×1402）。投稿者本人の画像付きセルフリプは検索で見つからなかった（次ページも result_count 0）。本文は表示部分のみで、API本文末尾の画像リンク https://t.co/aC2NWZIjcc は除いた（display_text_range は [0,25]、lang は ja）。引用している投稿はない。今回は投稿本体だけを保存し、返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-13 19:14頃 JST 時点。動画なし。",
-  "views_updated_at": "2026-12-17T08:51:14+09:00"
+  "views_updated_at": "2026-12-18T09:00:33+09:00"
 }

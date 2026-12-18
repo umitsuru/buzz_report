@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-12-14T14:10:00+09:00",
   "metrics": {
-    "views": 4018802,
-    "likes": 15501,
+    "views": 4020645,
+    "likes": 15491,
     "reposts": 413,
     "quotes": 76,
-    "replies": 65,
-    "bookmarks": 1849
+    "replies": 64,
+    "bookmarks": 1841
   },
   "text": "『あと何回会えるか』が見えるようになった男の末路。 https://t.co/2Lm3kRXelK",
   "thread": [
@@ -112,5 +112,5 @@
     }
   ],
   "note": "画像20枚はすべて元投稿に添付（API の attachments に20件）。返信・引用は取得できた範囲（会話検索の最大3ページ・引用は最大25件）から いいね順。本文末尾の t.co 画像リンクは含む（API本文のまま）。",
-  "views_updated_at": "2026-12-17T08:51:14+09:00"
+  "views_updated_at": "2026-12-18T09:00:33+09:00"
 }

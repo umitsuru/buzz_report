@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-12-13T17:30:01+09:00",
   "metrics": {
-    "views": 13772179,
-    "likes": 36046,
-    "reposts": 1156,
+    "views": 13784104,
+    "likes": 36032,
+    "reposts": 1155,
     "quotes": 453,
-    "replies": 769,
-    "bookmarks": 3887
+    "replies": 768,
+    "bookmarks": 3880
   },
   "text": "男と女の離婚後\n\n↑離婚した男\n↓離婚した女 https://t.co/qNjUX3mq0i",
   "thread": [
@@ -112,5 +112,5 @@
     }
   ],
   "note": "画像20枚はすべて元投稿に添付（API の attachments に20件）。返信・引用は取得できた範囲（会話検索の最大3ページ・引用は最大25件）から いいね順。本文末尾の t.co 画像リンクは含む（API本文のまま）。",
-  "views_updated_at": "2026-12-17T08:51:14+09:00"
+  "views_updated_at": "2026-12-18T09:00:33+09:00"
 }

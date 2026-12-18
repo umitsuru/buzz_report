@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-12-13T06:10:00+09:00",
   "metrics": {
-    "views": 11234064,
-    "likes": 21389,
-    "reposts": 1949,
+    "views": 11240764,
+    "likes": 21381,
+    "reposts": 1948,
     "quotes": 247,
-    "replies": 502,
-    "bookmarks": 8344
+    "replies": 501,
+    "bookmarks": 8315
   },
   "text": "世界の男の一生 https://t.co/0H5VHI0YMg",
   "thread": [
@@ -112,5 +112,5 @@
     }
   ],
   "note": "画像20枚はすべて元投稿に添付（API の attachments に20件）。返信・引用は取得できた範囲（会話検索の最大3ページ・引用は最大25件）から いいね順。本文末尾の t.co 画像リンクは含む（API本文のまま）。",
-  "views_updated_at": "2026-12-17T08:51:14+09:00"
+  "views_updated_at": "2026-12-18T09:00:33+09:00"
 }
