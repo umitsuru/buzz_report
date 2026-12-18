@@ -1,134 +1,314 @@
 {
  "plan_no": 251,
  "folder": "251",
+ "base_url": "https://buzz-report.pages.dev/hikaku15/plans/251/",
  "project": "他人の死因が見えるようになった女",
  "created": "2026-12-18",
- "made_by": "本人が画像を用意",
- "images_only": true,
+ "made_by": "Mitsuruさんの最初の版の設定をもとに、Claude（Fable 5.2）が物語と指示文を作り直し",
+ "maker": "claude",
+ "format": "manga_2koma_updown",
+ "format_name": "アニメ調カラー漫画・縦長2:3・1ページ上下2コマ・20枚",
  "image_count": 20,
- "aspect_ratio": "1:1",
- "img_ext": "png",
- "memo": "本人が用意した画像20枚（ZIP「死因が見える女 01〜20」）を、再生成・改変せず番号順に並べています。参考投稿No.431の型。まだ投稿しません。",
- "files": [
+ "aspect_ratio": "2:3",
+ "initial_mode": "wait_for_explicit_generate_command",
+ "generator": "普通のChatGPT（アストラ）",
+ "bot_instruction": "common.md を読み（この段階では生成しない）、明示の生成依頼を受けてから 01.md〜20.md を順に読み、縦長2:3・上下2コマで1ページ1枚ずつ、全20枚を生成して images/NN.jpg に保存する。指定の文字は1文字も変えない。",
+ "fiction_notice": "架空の創作。人物は全員架空。実在の店・ブランド・ロゴなし。事故の当たる瞬間・血・けがは描かない。露出・性的描写なし。",
+ "acc": "うみつる",
+ "post_note": "20枚なので本文1つに全部付けられる",
+ "style": {
+  "name": "細部まで描きこんだアニメ調カラー漫画（最初の版と同じ画風）",
+  "reference_image": [
+   "https://buzz-report.pages.dev/hikaku15/plans/251/ref/01.jpg",
+   "https://buzz-report.pages.dev/hikaku15/plans/251/ref/02.jpg",
+   "https://buzz-report.pages.dev/hikaku15/plans/251/ref/03.jpg"
+  ]
+ },
+ "pages": [
   {
    "page": 1,
-   "file": "images/01.png",
-   "original_filename": "01.png",
-   "sha256": "251cf557fb62af6a9594e381c019317c10d8110411cc5ee7ff658cfd960f7db7"
+   "label": "1/20",
+   "file": "01.md",
+   "title": "見えるようになった朝",
+   "upper": "ナレーション：「ある朝から、人の頭の上に 文字が見えるようになった。」",
+   "lower": "心の声：「これ……死因？」"
   },
   {
    "page": 2,
-   "file": "images/02.png",
-   "original_filename": "02.png",
-   "sha256": "f0632dbbf1928ed4bd4bd51bbfc7654605d8efa6cde44fcbf3770eecb0c7338c"
+   "label": "2/20",
+   "file": "02.md",
+   "title": "本当に当たる",
+   "upper": "おじいさん：「おはよう、サキちゃん」",
+   "lower": "ナレーション：「三日後。」／心の声：「本当に、当たるんだ」"
   },
   {
    "page": 3,
-   "file": "images/03.png",
-   "original_filename": "03.png",
-   "sha256": "4e3aebd5734ecfddf0e91afec93f53635faf577aa3051f0799f00400087dd974"
+   "label": "3/20",
+   "file": "03.md",
+   "title": "私のだけ、見えない",
+   "upper": "心の声：「私のだけ、見えない」",
+   "lower": "心の声：「よかった。この人は、おじいちゃんになれる」"
   },
   {
    "page": 4,
-   "file": "images/04.png",
-   "original_filename": "04.png",
-   "sha256": "e9ba9ee61d6cb1d2f30b96548adba8c031f27472564a14ee162042ff52d57aa4"
+   "label": "4/20",
+   "file": "04.md",
+   "title": "赤い文字",
+   "upper": "ナレーション：「知りたくなかった。だから、下を向いて歩いた。」",
+   "lower": "心の声：「あの人だけ……赤い？」"
   },
   {
    "page": 5,
-   "file": "images/05.png",
-   "original_filename": "05.png",
-   "sha256": "fed4851beadb86b89d1727c62c7e25cc8bd40fed27c8bda7c1e565817476c34b"
+   "label": "5/20",
+   "file": "05.md",
+   "title": "危ない！",
+   "upper": "サキ：「危ない！」",
+   "lower": "心の声：「文字が、変わった……」"
   },
   {
    "page": 6,
-   "file": "images/06.png",
-   "original_filename": "06.png",
-   "sha256": "7a0a2a08b75af55037414d89715fd4dc61772ab1b353669f8b02c35e45bb7e6d"
+   "label": "6/20",
+   "file": "06.md",
+   "title": "死因は、変えられる",
+   "upper": "青年：「助かりました……！」",
+   "lower": "心の声：「死因は、変えられるんだ」"
   },
   {
    "page": 7,
-   "file": "images/07.png",
-   "original_filename": "07.png",
-   "sha256": "8dd9b45dc0eb6d42627dcd518ee068d00a1bba452e00aaa3fe45f111538b94f4"
+   "label": "7/20",
+   "file": "07.md",
+   "title": "赤は「今日」の合図",
+   "upper": "サキ：「足もと、気をつけて！」",
+   "lower": "ナレーション：「赤い文字は『今日』。助ければ、白に戻る。」／心の声：「私にも、できることがある」"
   },
   {
    "page": 8,
-   "file": "images/08.png",
-   "original_filename": "08.png",
-   "sha256": "a8a7aadf789d90040362e080cb49ab30eca13c0776cc1f3981913a225806cc97"
+   "label": "8/20",
+   "file": "08.md",
+   "title": "変えられない白",
+   "upper": "ナレーション：「でも、白い文字は 変えられなかった。」",
+   "lower": "ユウ：「最近、人の頭ばっかり 見てない？」／サキ：「……なんでもない」"
   },
   {
    "page": 9,
-   "file": "images/09.png",
-   "original_filename": "09.png",
-   "sha256": "6092c9c870771970b328e1bd9844a76259faef882302d8eecfb89ce05c42af44"
+   "label": "9/20",
+   "file": "09.md",
+   "title": "結婚記念日の朝",
+   "upper": "ユウ：「ちょっと出てくる。すぐ戻るから」",
+   "lower": "心の声：「うそ……」"
   },
   {
    "page": 10,
-   "file": "images/10.png",
-   "original_filename": "10.png",
-   "sha256": "0ca3863f5882e42895c8a7cae37b9d1a7759dc693fe7fd0df48a01bfd30830a5"
+   "label": "10/20",
+   "file": "10.md",
+   "title": "今日は行かないで",
+   "upper": "心の声：「昨日まで、老衰だったのに」",
+   "lower": "サキ：「今日は、行かないで」／ユウ：「え？」"
   },
   {
    "page": 11,
-   "file": "images/11.png",
-   "original_filename": "11.png",
-   "sha256": "969b99f3786d69021fc99e45e3d764a1c21b47e90bf17778e6bd107c1e3bfa8c"
+   "label": "11/20",
+   "file": "11.md",
+   "title": "信じてもらえない",
+   "upper": "サキ：「私、人の死因が 見えるの」",
+   "lower": "ユウ：「……疲れてるんだよ。少し休みな」"
   },
   {
    "page": 12,
-   "file": "images/12.png",
-   "original_filename": "12.png",
-   "sha256": "42860f45361e6c3c1d71da11da7e2f5f9ba40292eab234f04dac16c67a9f7bd7"
+   "label": "12/20",
+   "file": "12.md",
+   "title": "今日じゃなきゃ",
+   "upper": "サキ：「お願い、今日だけで いいから！」／ユウ：「今日じゃなきゃ ダメなんだ」",
+   "lower": "ユウ：「俺の生活まで 決めないで」"
   },
   {
    "page": 13,
-   "file": "images/13.png",
-   "original_filename": "13.png",
-   "sha256": "d505b7a20afbba34be81e2f72fb5a670a30e0d61e28aac2cfc0641231693f83e"
+   "label": "13/20",
+   "file": "13.md",
+   "title": "歩いて行く",
+   "upper": "ユウ：「鍵がないなら、歩いて行く」",
+   "lower": "心の声：「車に乗らなければ、大丈夫……だよね？」"
   },
   {
    "page": 14,
-   "file": "images/14.png",
-   "original_filename": "14.png",
-   "sha256": "5c01b4f442e89c13e8cb157c3277601e27fd9cb5fc8c01797e1b1f80c4c38307"
+   "label": "14/20",
+   "file": "14.md",
+   "title": "消えていない",
+   "upper": "心の声：「消えてない……！」",
+   "lower": "サキ：「お願い、出て……！」"
   },
   {
    "page": 15,
-   "file": "images/15.png",
-   "original_filename": "15.png",
-   "sha256": "286bc35dad478cc20e28ae573aeb91f0a2400b01ac55faf54128cb03ccdf7bff"
+   "label": "15/20",
+   "file": "15.md",
+   "title": "歩いていても",
+   "upper": "効果音：「ブー ブー」／ユウ：「……あとで」",
+   "lower": "心の声：「歩いていても、事故は起きる」"
   },
   {
    "page": 16,
-   "file": "images/16.png",
-   "original_filename": "16.png",
-   "sha256": "e721c0d2f1706f9660951f8d2fab088cd5149657edae14313dcd7bf15573e3f8"
+   "label": "16/20",
+   "file": "16.md",
+   "title": "いた！",
+   "upper": "ユウ：「喜ぶかな」",
+   "lower": "サキ：「いた！」"
   },
   {
    "page": 17,
-   "file": "images/17.png",
-   "original_filename": "17.png",
-   "sha256": "6682d6ca772377c7ffcd994426ebf0ee2b15028e9426aa908a373e6a73931327"
+   "label": "17/20",
+   "file": "17.md",
+   "title": "私の「？」が",
+   "upper": "効果音：「キキーッ」／ユウ：「えっ？」",
+   "lower": "心の声：「私の『？』が……赤い」"
   },
   {
    "page": 18,
-   "file": "images/18.png",
-   "original_filename": "18.png",
-   "sha256": "970272ec955e671e0c970c686a311dad89018c91189fdd3b5bb53534709b7b93"
+   "label": "18/20",
+   "file": "18.md",
+   "title": "それでも",
+   "upper": "心の声：「それでも」",
+   "lower": "サキ：「危ない！」"
   },
   {
    "page": 19,
-   "file": "images/19.png",
-   "original_filename": "19.png",
-   "sha256": "8ee520b74d9d0b876e8ad60c2d2e01c1b097bd9859dff269735ebd7b84dd75a7"
+   "label": "19/20",
+   "file": "19.md",
+   "title": "返事してくれ",
+   "upper": "ユウ：「サキ！ 返事してくれ！」",
+   "lower": "ユウ：「これを買いに 行っただけなのに」／ユウ：「信じなくて、ごめん」"
   },
   {
    "page": 20,
-   "file": "images/20.png",
-   "original_filename": "20.png",
-   "sha256": "d578808950f788bb53af6f1cd6a46ac67ece6679b8c5a71c101169a6405d6437"
+   "label": "20/20",
+   "file": "20.md",
+   "title": "？のままで、いい",
+   "upper": "ユウ：「おかえり」",
+   "lower": "ユウ：「記念日、おめでとう」／心の声：「まだ、決まっていない。？のままで、いい」"
   }
- ]
+ ],
+ "v1": {
+  "note": "最初の版（本人が用意した正方形PNG20枚）。images/old_v1 に保管。作り直し版の画像が届くまで、サイトにはこの版を表示",
+  "files": [
+   {
+    "page": 1,
+    "file": "images/01.png",
+    "original_filename": "01.png",
+    "sha256": "251cf557fb62af6a9594e381c019317c10d8110411cc5ee7ff658cfd960f7db7"
+   },
+   {
+    "page": 2,
+    "file": "images/02.png",
+    "original_filename": "02.png",
+    "sha256": "f0632dbbf1928ed4bd4bd51bbfc7654605d8efa6cde44fcbf3770eecb0c7338c"
+   },
+   {
+    "page": 3,
+    "file": "images/03.png",
+    "original_filename": "03.png",
+    "sha256": "4e3aebd5734ecfddf0e91afec93f53635faf577aa3051f0799f00400087dd974"
+   },
+   {
+    "page": 4,
+    "file": "images/04.png",
+    "original_filename": "04.png",
+    "sha256": "e9ba9ee61d6cb1d2f30b96548adba8c031f27472564a14ee162042ff52d57aa4"
+   },
+   {
+    "page": 5,
+    "file": "images/05.png",
+    "original_filename": "05.png",
+    "sha256": "fed4851beadb86b89d1727c62c7e25cc8bd40fed27c8bda7c1e565817476c34b"
+   },
+   {
+    "page": 6,
+    "file": "images/06.png",
+    "original_filename": "06.png",
+    "sha256": "7a0a2a08b75af55037414d89715fd4dc61772ab1b353669f8b02c35e45bb7e6d"
+   },
+   {
+    "page": 7,
+    "file": "images/07.png",
+    "original_filename": "07.png",
+    "sha256": "8dd9b45dc0eb6d42627dcd518ee068d00a1bba452e00aaa3fe45f111538b94f4"
+   },
+   {
+    "page": 8,
+    "file": "images/08.png",
+    "original_filename": "08.png",
+    "sha256": "a8a7aadf789d90040362e080cb49ab30eca13c0776cc1f3981913a225806cc97"
+   },
+   {
+    "page": 9,
+    "file": "images/09.png",
+    "original_filename": "09.png",
+    "sha256": "6092c9c870771970b328e1bd9844a76259faef882302d8eecfb89ce05c42af44"
+   },
+   {
+    "page": 10,
+    "file": "images/10.png",
+    "original_filename": "10.png",
+    "sha256": "0ca3863f5882e42895c8a7cae37b9d1a7759dc693fe7fd0df48a01bfd30830a5"
+   },
+   {
+    "page": 11,
+    "file": "images/11.png",
+    "original_filename": "11.png",
+    "sha256": "969b99f3786d69021fc99e45e3d764a1c21b47e90bf17778e6bd107c1e3bfa8c"
+   },
+   {
+    "page": 12,
+    "file": "images/12.png",
+    "original_filename": "12.png",
+    "sha256": "42860f45361e6c3c1d71da11da7e2f5f9ba40292eab234f04dac16c67a9f7bd7"
+   },
+   {
+    "page": 13,
+    "file": "images/13.png",
+    "original_filename": "13.png",
+    "sha256": "d505b7a20afbba34be81e2f72fb5a670a30e0d61e28aac2cfc0641231693f83e"
+   },
+   {
+    "page": 14,
+    "file": "images/14.png",
+    "original_filename": "14.png",
+    "sha256": "5c01b4f442e89c13e8cb157c3277601e27fd9cb5fc8c01797e1b1f80c4c38307"
+   },
+   {
+    "page": 15,
+    "file": "images/15.png",
+    "original_filename": "15.png",
+    "sha256": "286bc35dad478cc20e28ae573aeb91f0a2400b01ac55faf54128cb03ccdf7bff"
+   },
+   {
+    "page": 16,
+    "file": "images/16.png",
+    "original_filename": "16.png",
+    "sha256": "e721c0d2f1706f9660951f8d2fab088cd5149657edae14313dcd7bf15573e3f8"
+   },
+   {
+    "page": 17,
+    "file": "images/17.png",
+    "original_filename": "17.png",
+    "sha256": "6682d6ca772377c7ffcd994426ebf0ee2b15028e9426aa908a373e6a73931327"
+   },
+   {
+    "page": 18,
+    "file": "images/18.png",
+    "original_filename": "18.png",
+    "sha256": "970272ec955e671e0c970c686a311dad89018c91189fdd3b5bb53534709b7b93"
+   },
+   {
+    "page": 19,
+    "file": "images/19.png",
+    "original_filename": "19.png",
+    "sha256": "8ee520b74d9d0b876e8ad60c2d2e01c1b097bd9859dff269735ebd7b84dd75a7"
+   },
+   {
+    "page": 20,
+    "file": "images/20.png",
+    "original_filename": "20.png",
+    "sha256": "d578808950f788bb53af6f1cd6a46ac67ece6679b8c5a71c101169a6405d6437"
+   }
+  ]
+ }
 }
