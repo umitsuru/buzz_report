@@ -6940,5 +6940,53 @@
     "status": "画像のみ（20枚・未投稿）",
     "acc": "うみつる",
     "memo": "本人が用意した画像20枚（ZIP「死因が見える女 01〜20」）を、再生成・改変せず番号順に並べています。参考投稿No.431の型。まだ投稿しません。"
+  },
+  {
+    "no": 252,
+    "folder": "252",
+    "title": "【選考用】大人の2コマ漫画・ChatGPT（Astra）案20枚",
+    "created": "2026-12-18",
+    "pages": 20,
+    "aspect_ratio": "3:4",
+    "maker": "chatgpt",
+    "images_only": true,
+    "img_ext": "png",
+    "status": "選考用（画像のみ・未投稿）",
+    "acc": "やまつる",
+    "source": "ChatGPT（Astra）",
+    "page_labels": [
+      "ChatGPT案01 正直に言って",
+      "ChatGPT案02 ゴムある？",
+      "ChatGPT案03 お客様アンケート",
+      "ChatGPT案04 双子の兄",
+      "ChatGPT案05 言葉責め",
+      "ChatGPT案06 終電",
+      "ChatGPT案07 私の好きなところ",
+      "ChatGPT案08 検査の予約",
+      "ChatGPT案09 鳴りやまない電話",
+      "ChatGPT案10 負けたら一枚",
+      "ChatGPT案11 そっくりさん",
+      "ChatGPT案12 タクシーの行き先",
+      "ChatGPT案13 束縛",
+      "ChatGPT案14 同じ名前",
+      "ChatGPT案15 経験人数",
+      "ChatGPT案16 初めての寝室",
+      "ChatGPT案17 突然の告白",
+      "ChatGPT案18 初対面ごっこ",
+      "ChatGPT案19 お姫様抱っこ",
+      "ChatGPT案20 秘密の待ち合わせ"
+    ],
+    "memo": "選考用。案の出所：ChatGPT（Astra）。元のPNGを再生成・改変せず、元の番号順（01〜20）に並べています。3つのAI（Gemini＝No.249・Claude＝No.250・ChatGPT＝No.252）の案60枚の中から、本人が20枚を選びます。選ぶ前に削除・選別はしません。まだ投稿しません。",
+    "similar": [
+      249,
+      250,
+      231,
+      221,
+      220,
+      219,
+      156,
+      94,
+      20
+    ]
   }
 ]

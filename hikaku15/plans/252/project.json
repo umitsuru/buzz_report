@@ -1,0 +1,195 @@
+{
+ "plan_no": 252,
+ "folder": "252",
+ "project": "【選考用】大人の2コマ漫画・ChatGPT（Astra）案20枚",
+ "created": "2026-12-18",
+ "made_by": "ChatGPT（Astra）（案）／画像は本人が用意",
+ "images_only": true,
+ "image_count": 20,
+ "aspect_ratio": "3:4",
+ "img_ext": "png",
+ "source": "ChatGPT（Astra）",
+ "memo": "選考用。案の出所：ChatGPT（Astra）。元のPNGを再生成・改変せず、元の番号順（01〜20）に並べています。3つのAI（Gemini＝No.249・Claude＝No.250・ChatGPT＝No.252）の案60枚の中から、本人が20枚を選びます。選ぶ前に削除・選別はしません。まだ投稿しません。",
+ "files": [
+  {
+   "page": 1,
+   "file": "images/01.png",
+   "source": "ChatGPT（Astra）",
+   "source_no": 1,
+   "title": "正直に言って",
+   "original_filename": "01.png",
+   "sha256": "a509479882d1e608ac3efb51d6dbf55d29878577332e2cbf11b6bcb510e715b9"
+  },
+  {
+   "page": 2,
+   "file": "images/02.png",
+   "source": "ChatGPT（Astra）",
+   "source_no": 2,
+   "title": "ゴムある？",
+   "original_filename": "02.png",
+   "sha256": "8844609b1bc61326a1994db3d31517322a30bd9c142c9ca0a3cd3616b588fecb"
+  },
+  {
+   "page": 3,
+   "file": "images/03.png",
+   "source": "ChatGPT（Astra）",
+   "source_no": 3,
+   "title": "お客様アンケート",
+   "original_filename": "03.png",
+   "sha256": "5c7140211d36acd06a50fc9e2fa7a2c8c7c5a23919e7c108244a9ba84ac1955a"
+  },
+  {
+   "page": 4,
+   "file": "images/04.png",
+   "source": "ChatGPT（Astra）",
+   "source_no": 4,
+   "title": "双子の兄",
+   "original_filename": "04.png",
+   "sha256": "20ab3f23cf6002024d14265f646f95cc863676c1f2585067ece473a466f5c706"
+  },
+  {
+   "page": 5,
+   "file": "images/05.png",
+   "source": "ChatGPT（Astra）",
+   "source_no": 5,
+   "title": "言葉責め",
+   "original_filename": "05.png",
+   "sha256": "44e2d7ef70df03724c8a119762c124bd0a82eda0c511f94a649cd943f056da78"
+  },
+  {
+   "page": 6,
+   "file": "images/06.png",
+   "source": "ChatGPT（Astra）",
+   "source_no": 6,
+   "title": "終電",
+   "original_filename": "06.png",
+   "sha256": "21cd1a50c64486dcb2d4c6983cbe633ffcf85f25766c48cb24f9978d6d05ae2f"
+  },
+  {
+   "page": 7,
+   "file": "images/07.png",
+   "source": "ChatGPT（Astra）",
+   "source_no": 7,
+   "title": "私の好きなところ",
+   "original_filename": "07.png",
+   "sha256": "38c6bff4fe50438002af28032d63e3f50f2e2ac7409ffa50f2e176e974e30369"
+  },
+  {
+   "page": 8,
+   "file": "images/08.png",
+   "source": "ChatGPT（Astra）",
+   "source_no": 8,
+   "title": "検査の予約",
+   "original_filename": "08.png",
+   "sha256": "391c2ea66c9379907e7d589b7ce4db3e2a640f4fadc3755a6e7d132b5693c057"
+  },
+  {
+   "page": 9,
+   "file": "images/09.png",
+   "source": "ChatGPT（Astra）",
+   "source_no": 9,
+   "title": "鳴りやまない電話",
+   "original_filename": "09.png",
+   "sha256": "ce4aa6015fcdd7eefe52b1f706720743036c05454b5b2195a6dc1339a5f04a92"
+  },
+  {
+   "page": 10,
+   "file": "images/10.png",
+   "source": "ChatGPT（Astra）",
+   "source_no": 10,
+   "title": "負けたら一枚",
+   "original_filename": "10.png",
+   "sha256": "0e89ac6c984017d9d7ea7608913e35a69827c025ff9d35b3c3521f0143d65ed1"
+  },
+  {
+   "page": 11,
+   "file": "images/11.png",
+   "source": "ChatGPT（Astra）",
+   "source_no": 11,
+   "title": "そっくりさん",
+   "original_filename": "11.png",
+   "sha256": "e496340a0d8b647085a049159dec513899228d1648e7a4ac00731d324b9279a1"
+  },
+  {
+   "page": 12,
+   "file": "images/12.png",
+   "source": "ChatGPT（Astra）",
+   "source_no": 12,
+   "title": "タクシーの行き先",
+   "original_filename": "12.png",
+   "sha256": "e479e3e3125974bed0af54d41cf052588dd9a11e34295e6809a401f63da79467"
+  },
+  {
+   "page": 13,
+   "file": "images/13.png",
+   "source": "ChatGPT（Astra）",
+   "source_no": 13,
+   "title": "束縛",
+   "original_filename": "13.png",
+   "sha256": "6c1709c9889a785735571799d62488bb65010192ba14acbb6b54e28754063d98"
+  },
+  {
+   "page": 14,
+   "file": "images/14.png",
+   "source": "ChatGPT（Astra）",
+   "source_no": 14,
+   "title": "同じ名前",
+   "original_filename": "14.png",
+   "sha256": "0c0b3f01b8409807139811ae716e064ab31abc398b51a1b9d3c4606cc261ea22"
+  },
+  {
+   "page": 15,
+   "file": "images/15.png",
+   "source": "ChatGPT（Astra）",
+   "source_no": 15,
+   "title": "経験人数",
+   "original_filename": "15.png",
+   "sha256": "81c4e551fba1e21099120dd0c73f228a5ac550aa2e4f94872897492b272097b6"
+  },
+  {
+   "page": 16,
+   "file": "images/16.png",
+   "source": "ChatGPT（Astra）",
+   "source_no": 16,
+   "title": "初めての寝室",
+   "original_filename": "16.png",
+   "sha256": "484ff1b03af7ad2150c6c3bf55554ed83ecc3b8784cb8756627ef21108eba9ab"
+  },
+  {
+   "page": 17,
+   "file": "images/17.png",
+   "source": "ChatGPT（Astra）",
+   "source_no": 17,
+   "title": "突然の告白",
+   "original_filename": "17.png",
+   "sha256": "8371f66846011de54bbe4c5a1b45b5e8cd54652ac3840c3d2aef82f3a2e0d366"
+  },
+  {
+   "page": 18,
+   "file": "images/18.png",
+   "source": "ChatGPT（Astra）",
+   "source_no": 18,
+   "title": "初対面ごっこ",
+   "original_filename": "18.png",
+   "sha256": "5738315def3a156167e923887a460c46efea13d359f551b0ba1aecc9449c414f"
+  },
+  {
+   "page": 19,
+   "file": "images/19.png",
+   "source": "ChatGPT（Astra）",
+   "source_no": 19,
+   "title": "お姫様抱っこ",
+   "original_filename": "19.png",
+   "sha256": "74d1bb7d9659604bad921a8a75d479f7835e416b9b168fde436d1e7ca5bc0af1"
+  },
+  {
+   "page": 20,
+   "file": "images/20.png",
+   "source": "ChatGPT（Astra）",
+   "source_no": 20,
+   "title": "秘密の待ち合わせ",
+   "original_filename": "20.png",
+   "sha256": "e1d42e77129df3cfb16ace65566e0e4dcf84c3ad49bc49d47911ddf6e50da647"
+  }
+ ]
+}
