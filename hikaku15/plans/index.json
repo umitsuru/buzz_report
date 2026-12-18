@@ -6437,13 +6437,23 @@
     "aspect_ratio": "1:1",
     "format": "story_square",
     "format_name": "正方形1:1・1枚1コマ・日数札＋会話＋テロップ・25枚",
-    "status": "全25枚作成済み（アストラで描き下ろし）・チェック済み。本文20枚＋セルフリプ5枚",
+    "status": "投稿済み",
     "maker": "gemini",
     "acc": "やまつる",
     "similar": [],
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "アストラ（普通のChatGPT）で作り直し"
+    "img_gen_note": "アストラ（普通のChatGPT）で作り直し",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-18T13:33:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxshu2ty00ohn408l003i2kv",
+      "url": "https://x.com/yamatsullu/status/2133783011619381271",
+      "text": "『いつでも戻ってくる』と雑に扱った彼女が消えた37日間",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 233,
