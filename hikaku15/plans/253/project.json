@@ -1,0 +1,133 @@
+{
+ "plan_no": 253,
+ "folder": "253",
+ "project": "妻の「怒りのポイントカード」が見えるようになった夫の100日",
+ "created": "2026-12-18",
+ "made_by": "本人が画像を用意",
+ "images_only": true,
+ "image_count": 20,
+ "aspect_ratio": "1:1",
+ "memo": "本人が用意した画像20枚（ZIP「妻の怒りのポイントカード 01〜20」）を、再生成・改変せず番号順に並べています。参考投稿No.431の型。まだ投稿しません。",
+ "files": [
+  {
+   "page": 1,
+   "file": "images/01.jpg",
+   "original_filename": "01.jpg",
+   "sha256": "d5ea255a3ae9aaa88b5c1fec0d76776f287c45a09f74b04ba6337e9c7758210d"
+  },
+  {
+   "page": 2,
+   "file": "images/02.jpg",
+   "original_filename": "02.jpg",
+   "sha256": "8e8fdad09b28b257fb2baddfcdac2da04e98f94ac9e63b06e3d60f155eccc9ba"
+  },
+  {
+   "page": 3,
+   "file": "images/03.jpg",
+   "original_filename": "03.jpg",
+   "sha256": "f0a4be833a0de6d1a954258e6a3e4a497d16eeabd2e0ad3d03d39df6bbcb8f2b"
+  },
+  {
+   "page": 4,
+   "file": "images/04.jpg",
+   "original_filename": "04.jpg",
+   "sha256": "d4effb27ee46b8881e73b5d19808c4739d422fb20a988b29b31b616af3b0f11c"
+  },
+  {
+   "page": 5,
+   "file": "images/05.jpg",
+   "original_filename": "05.jpg",
+   "sha256": "a0536f27b9c2b651f332b3d13024d9e0fc8f97afa8ce614043b702bfd1d4e7ae"
+  },
+  {
+   "page": 6,
+   "file": "images/06.jpg",
+   "original_filename": "06.jpg",
+   "sha256": "0622161bcc1d050d74598550ff9791f0f2dc4df384fe4e3c4020d935a2e07521"
+  },
+  {
+   "page": 7,
+   "file": "images/07.jpg",
+   "original_filename": "07.jpg",
+   "sha256": "ee394a8b88b0ec5d7658696f3b27eba6ee771fbaa265d54d63c3c11f43c0ebb9"
+  },
+  {
+   "page": 8,
+   "file": "images/08.jpg",
+   "original_filename": "08.jpg",
+   "sha256": "2575841cb1c5765f610e5f492f3786b2098b741ab3c7ddbff79a0cfcf9e4b3bb"
+  },
+  {
+   "page": 9,
+   "file": "images/09.jpg",
+   "original_filename": "09.jpg",
+   "sha256": "dc04b1e5b20b8703892f8847ea5d613fe32c318d3356ca8259e98e150f9ffe0c"
+  },
+  {
+   "page": 10,
+   "file": "images/10.jpg",
+   "original_filename": "10.jpg",
+   "sha256": "dd6c407cbfab25a6873cd997240c2cfbfc349b93ebf2d8fb2d43c08358e63887"
+  },
+  {
+   "page": 11,
+   "file": "images/11.jpg",
+   "original_filename": "11.jpg",
+   "sha256": "0d13e11d0adb773452321244a3820c4004581e0ac3e6600b361ed72de2a713de"
+  },
+  {
+   "page": 12,
+   "file": "images/12.jpg",
+   "original_filename": "12.jpg",
+   "sha256": "9a606ea5708bacb4435124cd680efd79612e57a8cb3a6320df753eb090158586"
+  },
+  {
+   "page": 13,
+   "file": "images/13.jpg",
+   "original_filename": "13.jpg",
+   "sha256": "d971d31f8d12005f7d66dbb9147ed7ca46e133686cb985612b4f7c29dc76b69e"
+  },
+  {
+   "page": 14,
+   "file": "images/14.jpg",
+   "original_filename": "14.jpg",
+   "sha256": "3a7b5f5a3d5b3fc7133a694d612db0b832ffda357be04b4845abbb4b126d667a"
+  },
+  {
+   "page": 15,
+   "file": "images/15.jpg",
+   "original_filename": "15.jpg",
+   "sha256": "c87606761877efbca701bfea7c967e2d64e01d84048ac48039e30f262bdd967e"
+  },
+  {
+   "page": 16,
+   "file": "images/16.jpg",
+   "original_filename": "16.jpg",
+   "sha256": "2e58f6bd32ca99f4052bc6aea8728ce76d8109c0e403a0c7d8ecc884404bf308"
+  },
+  {
+   "page": 17,
+   "file": "images/17.jpg",
+   "original_filename": "17.jpg",
+   "sha256": "a2cbb89b07c320ebdaf7b91aed7aba10f0dd57134f3786a2bdeca50d57527ad0"
+  },
+  {
+   "page": 18,
+   "file": "images/18.jpg",
+   "original_filename": "18.jpg",
+   "sha256": "172a8008f0888942c624c6bfa66e844e78e778c6f2e2d0c87facb88ab7aa6e8f"
+  },
+  {
+   "page": 19,
+   "file": "images/19.jpg",
+   "original_filename": "19.jpg",
+   "sha256": "7034dcacd2ac313ee87ebea3687674acd3bd813f498f42b9f087d3f72dd562b1"
+  },
+  {
+   "page": 20,
+   "file": "images/20.jpg",
+   "original_filename": "20.jpg",
+   "sha256": "58bdc9410e4fd1486c882cb8bc2414496ce72d4e176431cc7b762272325e9ba4"
+  }
+ ]
+}
