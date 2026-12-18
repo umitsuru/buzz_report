@@ -1,0 +1,265 @@
+{
+ "plan_no": 247,
+ "folder": "247",
+ "base_url": "https://buzz-report.pages.dev/hikaku15/plans/247/",
+ "project": "クリスマス、平成と令和で変わりすぎ",
+ "created": "2026-12-18",
+ "made_by": "Mitsuruさんの案をもとに、Claude（Fable 5.2）が構成と指示文",
+ "maker": "claude",
+ "format": "photo_updown",
+ "format_name": "実写風・縦長2:3・上下2段（平成／令和）・字幕1行ずつ・25枚",
+ "image_count": 25,
+ "aspect_ratio": "2:3",
+ "initial_mode": "wait_for_explicit_generate_command",
+ "generator": "普通のChatGPT（アストラ）",
+ "bot_instruction": "common.md を読み（この段階では生成しない）、明示の生成依頼を受けてから 01.md〜25.md を順に読み、縦長2:3・上下2段で1ページ1枚ずつ、全25枚を生成して images/NN.jpg に保存する。指定の文字は1文字も変えない。",
+ "fiction_notice": "架空の創作。人物は全員架空。実在の店・ブランド・ロゴ・番組・芸能人なし。露出・性的描写なし。",
+ "acc": "やまつる",
+ "post_note": "Xは1投稿20枚まで。25枚は「本文に1〜20枚目＋セルフリプに21〜25枚目」で出す想定",
+ "post_text_ideas": [
+  "クリスマス、平成と令和で変わりすぎ"
+ ],
+ "reference_posts": [
+  {
+   "no": 417,
+   "folder": "hikaku15/posts/20261218_2133671082448371926",
+   "url": "https://x.com/kiyo_money28/status/2133671082448371926",
+   "use": "上下2段の実写スナップ・札・字幕1行・日付の型だけ。人物・家・セリフは新規"
+  }
+ ],
+ "style": {
+  "name": "上下2段の実写スナップ（平成＝フィルム、令和＝スマホ）",
+  "reference_image": [
+   "https://buzz-report.pages.dev/hikaku15/plans/247/ref/01.jpg",
+   "https://buzz-report.pages.dev/hikaku15/plans/247/ref/02.jpg",
+   "https://buzz-report.pages.dev/hikaku15/plans/247/ref/03.jpg"
+  ]
+ },
+ "pages": [
+  {
+   "page": 1,
+   "label": "1/25",
+   "file": "01.md",
+   "title": "商店街",
+   "date_stamp": "'90 12 1",
+   "heisei_line": "「もうジングルベル 鳴ってる！」",
+   "reiwa_line": "「……やってる店 ある？」"
+  },
+  {
+   "page": 2,
+   "label": "2/25",
+   "file": "02.md",
+   "title": "福引き",
+   "date_stamp": "'90 12 5",
+   "heisei_line": "「1等 ハワイだって！」",
+   "reiwa_line": "「抽選は アプリで」"
+  },
+  {
+   "page": 3,
+   "label": "3/25",
+   "file": "03.md",
+   "title": "おもちゃ屋",
+   "date_stamp": "'90 12 8",
+   "heisei_line": "「最後の1個！」",
+   "reiwa_line": "「明日 届くって」"
+  },
+  {
+   "page": 4,
+   "label": "4/25",
+   "file": "04.md",
+   "title": "サンタへの手紙",
+   "date_stamp": "'90 12 10",
+   "heisei_line": "「サンタさんへ」",
+   "reiwa_line": "「このURLの やつ」"
+  },
+  {
+   "page": 5,
+   "label": "5/25",
+   "file": "05.md",
+   "title": "ツリーを出す",
+   "date_stamp": "'90 12 12",
+   "heisei_line": "「てっぺんは 僕が！」",
+   "reiwa_line": "「出すの 30秒」"
+  },
+  {
+   "page": 6,
+   "label": "6/25",
+   "file": "06.md",
+   "title": "家の電飾",
+   "date_stamp": "'90 12 14",
+   "heisei_line": "「近所に 負けるな！」",
+   "reiwa_line": "「電気代がね……」"
+  },
+  {
+   "page": 7,
+   "label": "7/25",
+   "file": "07.md",
+   "title": "ケーキの予約",
+   "date_stamp": "'90 12 15",
+   "heisei_line": "「予約の方 こちらー！」",
+   "reiwa_line": "「1人用を 1つ」"
+  },
+  {
+   "page": 8,
+   "label": "8/25",
+   "file": "08.md",
+   "title": "クリスマスカード",
+   "date_stamp": "'90 12 18",
+   "heisei_line": "「あと 20枚……」",
+   "reiwa_line": "「スタンプ 送った」"
+  },
+  {
+   "page": 9,
+   "label": "9/25",
+   "file": "09.md",
+   "title": "会社の忘年会",
+   "date_stamp": "'90 12 20",
+   "heisei_line": "「2次会 行くぞ！」",
+   "reiwa_line": "「では 各自で」"
+  },
+  {
+   "page": 10,
+   "label": "10/25",
+   "file": "10.md",
+   "title": "デパートの包装",
+   "date_stamp": "'90 12 22",
+   "heisei_line": "「リボンは 赤で」",
+   "reiwa_line": "「箱のままで いい？」"
+  },
+  {
+   "page": 11,
+   "label": "11/25",
+   "file": "11.md",
+   "title": "街頭のサンタ",
+   "date_stamp": "'90 12 23",
+   "heisei_line": "「ちょうだい！」",
+   "reiwa_line": "「……誰も 取らない」"
+  },
+  {
+   "page": 12,
+   "label": "12/25",
+   "file": "12.md",
+   "title": "イブの昼・チキン",
+   "date_stamp": "'90 12 24",
+   "heisei_line": "「1時間待ち です！」",
+   "reiwa_line": "「受け取り 17時です」"
+  },
+  {
+   "page": 13,
+   "label": "13/25",
+   "file": "13.md",
+   "title": "イブの夕方・会社",
+   "date_stamp": "'90 12 24",
+   "heisei_line": "「お先に 失礼します！」",
+   "reiwa_line": "「今日って 何日だっけ」"
+  },
+  {
+   "page": 14,
+   "label": "14/25",
+   "file": "14.md",
+   "title": "イブの駅前",
+   "date_stamp": "'90 12 24",
+   "heisei_line": "「ごめん、待った？」",
+   "reiwa_line": "「今から 帰る」"
+  },
+  {
+   "page": 15,
+   "label": "15/25",
+   "file": "15.md",
+   "title": "イブのレストラン",
+   "date_stamp": "'90 12 24",
+   "heisei_line": "「半年前から 予約したんだ」",
+   "reiwa_line": "「席だけ 予約できますよ」"
+  },
+  {
+   "page": 16,
+   "label": "16/25",
+   "file": "16.md",
+   "title": "プレゼント",
+   "date_stamp": "'90 12 24",
+   "heisei_line": "「開けてみて」",
+   "reiwa_line": "「欲しいもの 送って」"
+  },
+  {
+   "page": 17,
+   "label": "17/25",
+   "file": "17.md",
+   "title": "イブの夜・食卓",
+   "date_stamp": "'90 12 24",
+   "heisei_line": "「ロウソク 消すぞ！」",
+   "reiwa_line": "「置き配 きた」"
+  },
+  {
+   "page": 18,
+   "label": "18/25",
+   "file": "18.md",
+   "title": "イブの夜・テレビ",
+   "date_stamp": "'90 12 24",
+   "heisei_line": "「始まるよ、早く！」",
+   "reiwa_line": "「…………」"
+  },
+  {
+   "page": 19,
+   "label": "19/25",
+   "file": "19.md",
+   "title": "父の帰宅",
+   "date_stamp": "'90 12 24",
+   "heisei_line": "「メリークリスマース！」",
+   "reiwa_line": "「アイス 買ってきた」"
+  },
+  {
+   "page": 20,
+   "label": "20/25",
+   "file": "20.md",
+   "title": "イブの深夜",
+   "date_stamp": "'90 12 24",
+   "heisei_line": "「起きるなよ……」",
+   "reiwa_line": "「サンタって 親でしょ」"
+  },
+  {
+   "page": 21,
+   "label": "21/25",
+   "file": "21.md",
+   "title": "25日の朝",
+   "date_stamp": "'90 12 25",
+   "heisei_line": "「サンタさん 来たー！」",
+   "reiwa_line": "「ギフトカードだ」"
+  },
+  {
+   "page": 22,
+   "label": "22/25",
+   "file": "22.md",
+   "title": "学校",
+   "date_stamp": "'90 12 25",
+   "heisei_line": "「オレ、ゲーム機！」",
+   "reiwa_line": "「うちは 何もしてない」"
+  },
+  {
+   "page": 23,
+   "label": "23/25",
+   "file": "23.md",
+   "title": "25日の夜・商店街",
+   "date_stamp": "'90 12 25",
+   "heisei_line": "「半額だよー！」",
+   "reiwa_line": "「…………」"
+  },
+  {
+   "page": 24,
+   "label": "24/25",
+   "file": "24.md",
+   "title": "26日の朝・商店街",
+   "date_stamp": "'90 12 26",
+   "heisei_line": "「もう 正月！？」",
+   "reiwa_line": "「もう 正月！？」"
+  },
+  {
+   "page": 25,
+   "label": "25/25",
+   "file": "25.md",
+   "title": "26日・ツリーを片づける",
+   "date_stamp": "'90 12 26",
+   "heisei_line": "「来年も やろうね」",
+   "reiwa_line": "「来年も やろうね」"
+  }
+ ]
+}
