@@ -6939,13 +6939,23 @@
     "pages": 20,
     "aspect_ratio": "2:3",
     "maker": "claude",
-    "status": "全20枚作成済み",
+    "status": "投稿済み",
     "acc": "うみつる",
     "memo": "本人の最初の版（正方形20枚）の設定をもとに、物語を細かく重く作り直した版（縦長2:3・1ページ上下2コマ・20枚）。指示文はClaude（Fable 5.2）、画像は普通のChatGPT（アストラ）。最初の版は images/old_v1。まだ投稿しません。",
     "img_gen": "chatgpt",
     "format_name": "アニメ調カラー漫画・縦長2:3・1ページ上下2コマ・20枚",
     "img_gen_src": "記録",
-    "img_gen_note": "アストラ（普通のChatGPT）で全20枚を作成"
+    "img_gen_note": "アストラ（普通のChatGPT）で全20枚を作成",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-19T08:01:00+09:00",
+      "via": "postiz",
+      "postiz_id": "cmxtlcjoc0edopm07x864z2ba",
+      "url": "https://x.com/umitsuru_fire/status/2134061801406931001",
+      "text": "他人の死因が見えるようになった女の物語。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 252,
