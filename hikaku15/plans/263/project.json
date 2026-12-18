@@ -13,7 +13,7 @@
   "aspect_ratio": "1:1",
   "format": "story",
   "format_name": "正方形1:1・1枚1場面の連続漫画・全20枚",
-  "status": "プロンプト完成・画像未生成",
+  "status": "全20枚作成済み",
   "made_by": "ChatGPT",
   "image_count": 20,
   "initial_mode": "wait_for_explicit_generate_command",
@@ -401,5 +401,30 @@
       ],
       "display": "画面下の小さな白い地の文の枠に一行「今度は、スマホが鳴らなかった。」。画面の発光、音、振動線、母の返事は一切なし。"
     }
-  ]
+  ],
+  "img_ext": "jpg",
+  "generator": "ChatGPT",
+  "images": [
+    "images/01.jpg",
+    "images/02.jpg",
+    "images/03.jpg",
+    "images/04.jpg",
+    "images/05.jpg",
+    "images/06.jpg",
+    "images/07.jpg",
+    "images/08.jpg",
+    "images/09.jpg",
+    "images/10.jpg",
+    "images/11.jpg",
+    "images/12.jpg",
+    "images/13.jpg",
+    "images/14.jpg",
+    "images/15.jpg",
+    "images/16.jpg",
+    "images/17.jpg",
+    "images/18.jpg",
+    "images/19.jpg",
+    "images/20.jpg"
+  ],
+  "image_note": "ChatGPTで全20枚を生成。"
 }

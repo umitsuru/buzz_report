@@ -16,7 +16,7 @@
   "aspect_ratio": "1:1",
   "format": "aruaru",
   "format_name": "正方形1:1・うみつるの接客と心の声・後付け黒帯・全20枚",
-  "status": "プロンプト完成・画像未生成",
+  "status": "全20枚作成済み",
   "made_by": "ChatGPT",
   "image_count": 20,
   "initial_mode": "wait_for_explicit_generate_command",
@@ -255,5 +255,31 @@
       "reply": "好物は覚える。お連れ様は忘れる",
       "telop": "今日もお客様の好きなものだけ覚えて帰る。"
     }
-  ]
+  ],
+  "img_ext": "jpg",
+  "generator": "ChatGPT",
+  "images": [
+    "images/01.jpg",
+    "images/02.jpg",
+    "images/03.jpg",
+    "images/04.jpg",
+    "images/05.jpg",
+    "images/06.jpg",
+    "images/07.jpg",
+    "images/08.jpg",
+    "images/09.jpg",
+    "images/10.jpg",
+    "images/11.jpg",
+    "images/12.jpg",
+    "images/13.jpg",
+    "images/14.jpg",
+    "images/15.jpg",
+    "images/16.jpg",
+    "images/17.jpg",
+    "images/18.jpg",
+    "images/19.jpg",
+    "images/20.jpg"
+  ],
+  "image_note": "ChatGPTで全20枚を生成。原画にNo.146と同じ黒い下帯を追加。原画は images/raw/ に保存。",
+  "raw_images": "images/raw/"
 }
