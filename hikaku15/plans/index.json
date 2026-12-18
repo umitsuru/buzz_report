@@ -6257,7 +6257,7 @@
     "aspect_ratio": "1:1",
     "format": "S14_story",
     "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・25枚",
-    "status": "全25枚作成済み（チャッピー）・11枚目の説明の重なりを直し中",
+    "status": "全25枚作成済み（チャッピー）・チェック済み。本文20枚＋セルフリプ5枚",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
@@ -6763,12 +6763,15 @@
     "aspect_ratio": "2:3",
     "format": "photo_updown",
     "format_name": "実写風・縦長2:3・上下2段（平成／令和）・字幕1行ずつ・25枚",
-    "status": "プロンプト完成・アストラで1・14・19枚目を試作中",
+    "status": "プロンプト完成・試作3枚（images/try）確認待ち",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
       8
-    ]
+    ],
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_gen_note": "アストラ（普通のChatGPT）"
   },
   {
     "gafu_id": "S-14",
@@ -6781,7 +6784,7 @@
     "folder": "248",
     "title": "ジョージ・オーウェル「1984年」を1分で読む（ゆるい絵で）",
     "created": "2026-12-18",
-    "status": "プロンプト完成・アストラに全30枚を依頼",
+    "status": "全30枚作成済み（アストラ）・チェック済み。本文20枚＋セルフリプ10枚",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
