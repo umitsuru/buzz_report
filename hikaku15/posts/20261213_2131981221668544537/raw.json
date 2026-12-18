@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-12-13T14:15:08+09:00",
   "metrics": {
-    "views": 9779923,
-    "likes": 7240,
+    "views": 9785296,
+    "likes": 7236,
     "reposts": 289,
     "quotes": 119,
     "replies": 28,
-    "bookmarks": 3081
+    "bookmarks": 3075
   },
   "text": "顔の特徴に対する偏見",
   "thread": [
@@ -50,5 +50,5 @@
   "top_replies": [],
   "top_quotes": [],
   "note": "画像20枚はすべて元投稿1件に添付されている（API の attachments に20件、JPEG 8枚・PNG 12枚。サイズ（px）は 01.jpg 1254×1254, 02.jpg 1254×1254, 03.jpg 1254×1254, 04.jpg 1254×1254, 05.jpg 1254×1254, 06.png 627×627, 07.png 627×627, 08.png 627×627, 09.png 627×627, 10.png 627×627, 11.png 627×627, 12.png 627×627, 13.png 627×627, 14.png 627×627, 15.png 627×627, 16.png 627×627, 17.png 627×627, 18.jpg 1254×1254, 19.jpg 1254×1254, 20.jpg 1254×1254）。投稿者本人の画像付きセルフリプは検索で見つからなかった（次ページも result_count 0）。本文は表示部分のみで、API本文末尾の画像リンク https://t.co/Qeuss6MEVQ は除いた（display_text_range は [0,10]、lang は ja）。引用している投稿はない。今回は投稿本体だけを保存し、返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-13 18:09頃 JST 時点。動画なし。",
-  "views_updated_at": "2026-12-18T09:00:33+09:00"
+  "views_updated_at": "2026-12-19T08:30:34+09:00"
 }
