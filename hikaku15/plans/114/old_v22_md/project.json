@@ -1,0 +1,184 @@
+{
+ "plan_no": 114,
+ "folder": "114",
+ "base_url": "https://buzz-report.pages.dev/hikaku15/plans/114/",
+ "project": "結婚式場のプランナーが、絶対に言えない裏話25選",
+ "created": "2026-12-05",
+ "made_by": "Claude",
+ "format": "aruaru",
+ "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・25枚",
+ "image_count": 25,
+ "aspect_ratio": "1:1",
+ "initial_mode": "wait_for_explicit_generate_command",
+ "generator": "チャッピー",
+ "bot_instruction": "業界ディープ編。既存25枚はimages/old_v1（使用済みなら次の番号）に保存。最新common.mdとref/deep_01.jpgを確認し、01.md〜25.mdを順に読み、解説帯込みの正方形25枚をimages/01.jpg〜20.jpgへ保存。",
+ "fiction_notice": "架空の創作。登場人物はすべて架空の成人。実在の店・人物とは無関係。性的な描写・露出なし。",
+ "reference_posts": [
+  {
+   "no": 174,
+   "used_for": "正方形の1枚絵＋主人公の従業員＋吹き出しの20枚の形式"
+  },
+  "投稿案No.107（職場を替えた別バージョン）"
+ ],
+ "style": {
+  "gafu_id": "plan-046",
+  "name": "つやっぽい大人向け青年漫画（投稿案No.107と同じ）",
+  "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/114/ref/deep_01.jpg"
+ },
+ "wording_fallback": {
+  "不倫": "画像の中には出さない"
+ },
+ "pages": [
+  {
+   "page": 1,
+   "label": "1/25",
+   "title": "試食の肉は、別料金",
+   "file": "01.md"
+  },
+  {
+   "page": 2,
+   "label": "2/25",
+   "title": "最初の見積もりは、いちばん安い",
+   "file": "02.md"
+  },
+  {
+   "page": 3,
+   "label": "3/25",
+   "title": "その日が、安い理由",
+   "file": "03.md"
+  },
+  {
+   "page": 4,
+   "label": "4/25",
+   "title": "10人減って、高くなる",
+   "file": "04.md"
+  },
+  {
+   "page": 5,
+   "label": "5/25",
+   "title": "無料のドレス",
+   "file": "05.md"
+  },
+  {
+   "page": 6,
+   "label": "6/25",
+   "title": "サイズは、聞かない",
+   "file": "06.md"
+  },
+  {
+   "page": 7,
+   "label": "7/25",
+   "title": "背中は、編み上げで",
+   "file": "07.md"
+  },
+  {
+   "page": 8,
+   "label": "8/25",
+   "title": "気にしている所は、先に",
+   "file": "08.md"
+  },
+  {
+   "page": 9,
+   "label": "9/25",
+   "title": "持ち込み料、払います",
+   "file": "09.md"
+  },
+  {
+   "page": 10,
+   "label": "10/25",
+   "title": "椅子を替えただけ",
+   "file": "10.md"
+  },
+  {
+   "page": 11,
+   "label": "11/25",
+   "title": "飲み放題の盲点",
+   "file": "11.md"
+  },
+  {
+   "page": 12,
+   "label": "12/25",
+   "title": "お父様、その見積書は",
+   "file": "12.md"
+  },
+  {
+   "page": 13,
+   "label": "13/25",
+   "title": "席次表にない席順",
+   "file": "13.md"
+  },
+  {
+   "page": 14,
+   "label": "14/25",
+   "title": "引出物の袋は全部同じ",
+   "file": "14.md"
+  },
+  {
+   "page": 15,
+   "label": "15/25",
+   "title": "写真は、斜め45度",
+   "file": "15.md"
+  },
+  {
+   "page": 16,
+   "label": "16/25",
+   "title": "役職は、絶対に間違えられない",
+   "file": "16.md"
+  },
+  {
+   "page": 17,
+   "label": "17/25",
+   "title": "乾杯まであと何分？",
+   "file": "17.md"
+  },
+  {
+   "page": 18,
+   "label": "18/25",
+   "title": "特別料理の方は、席を動かないで",
+   "file": "18.md"
+  },
+  {
+   "page": 19,
+   "label": "19/25",
+   "title": "花嫁が消える合図",
+   "file": "19.md"
+  },
+  {
+   "page": 20,
+   "label": "20/25",
+   "title": "食事の前に、ゆるめる",
+   "file": "20.md"
+  },
+  {
+   "page": 21,
+   "label": "21/25",
+   "title": "父の手紙は映らない",
+   "file": "21.md"
+  },
+  {
+   "page": 22,
+   "label": "22/25",
+   "title": "サプライズが二つ",
+   "file": "22.md"
+  },
+  {
+   "page": 23,
+   "label": "23/25",
+   "title": "お開き後のもう一仕事",
+   "file": "23.md"
+  },
+  {
+   "page": 24,
+   "label": "24/25",
+   "title": "二人は何も食べてない",
+   "file": "24.md"
+  },
+  {
+   "page": 25,
+   "label": "25/25",
+   "title": "二人分だけ、今焼いて",
+   "file": "25.md"
+  }
+ ],
+ "post_note": "Xは1投稿20枚まで。25枚は「本文に1〜20枚目＋セルフリプに21〜25枚目」の想定"
+}
