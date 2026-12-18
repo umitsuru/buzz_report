@@ -1,0 +1,195 @@
+{
+ "plan_no": 249,
+ "folder": "249",
+ "project": "【選考用】大人の2コマ漫画・Gemini（Neon）案20枚",
+ "created": "2026-12-18",
+ "made_by": "Gemini（Neon）（案）／画像は本人が用意",
+ "images_only": true,
+ "image_count": 20,
+ "aspect_ratio": "3:4",
+ "img_ext": "png",
+ "source": "Gemini（Neon）",
+ "memo": "選考用。案の出所：Gemini（Neon）。元のPNGを再生成・改変せず、元の番号順（01〜20）に並べています。3つのAI（Gemini・Claude・ChatGPT）の案60枚の中から、本人が20枚を選びます。選ぶ前に削除・選別はしません。まだ投稿しません。",
+ "files": [
+  {
+   "page": 1,
+   "file": "images/01.png",
+   "source": "Gemini（Neon）",
+   "source_no": 1,
+   "title": "傘の忘れ物",
+   "original_filename": "01_傘の忘れ物.png",
+   "sha256": "b6b3ebdda95c64a1a421388392a4ca6a10c889be91e39e73fcb6290f0031150f"
+  },
+  {
+   "page": 2,
+   "file": "images/02.png",
+   "source": "Gemini（Neon）",
+   "source_no": 2,
+   "title": "カップルシート",
+   "original_filename": "02_カップルシート.png",
+   "sha256": "e5672569931a22b722888dcef5384641ea9a5bd3aad2ae2213ac10eac98108fc"
+  },
+  {
+   "page": 3,
+   "file": "images/03.png",
+   "source": "Gemini（Neon）",
+   "source_no": 3,
+   "title": "実家のクール便",
+   "original_filename": "03_実家のクール便.png",
+   "sha256": "b8f0b85506842a9e8e62cac231c1f31894893a0b6da1d5a8fdd376866800e01a"
+  },
+  {
+   "page": 4,
+   "file": "images/04.png",
+   "source": "Gemini（Neon）",
+   "source_no": 4,
+   "title": "駐車券の時刻",
+   "original_filename": "04_駐車券の時刻.png",
+   "sha256": "0a9f5672ad60f4e78479c66d3f202fe332a9137f6cca3dd6713b09a91e9fe1e6"
+  },
+  {
+   "page": 5,
+   "file": "images/05.png",
+   "source": "Gemini（Neon）",
+   "source_no": 5,
+   "title": "今夜は一晩中",
+   "original_filename": "05_今夜は一晩中.png",
+   "sha256": "40d04d25408782789a4bfe9f82508a603674463617e293b1041c61601fdeed4f"
+  },
+  {
+   "page": 6,
+   "file": "images/06.png",
+   "source": "Gemini（Neon）",
+   "source_no": 6,
+   "title": "犬の散歩",
+   "original_filename": "06_犬の散歩.png",
+   "sha256": "1afd2608518c782cefa67afd4da74d8d507ca68cec4b09cb672453516bd70b05"
+  },
+  {
+   "page": 7,
+   "file": "images/07.png",
+   "source": "Gemini（Neon）",
+   "source_no": 7,
+   "title": "10年ぶりの抱っこ",
+   "original_filename": "07_10年ぶりの抱っこ.png",
+   "sha256": "9f12ea5da02f6f6a68e9d30db00453df1637025a2127efb4d1728638d02d3c8f"
+  },
+  {
+   "page": 8,
+   "file": "images/08.png",
+   "source": "Gemini（Neon）",
+   "source_no": 8,
+   "title": "冷凍庫の氷",
+   "original_filename": "08_冷凍庫の氷.png",
+   "sha256": "b3fd6f4638b28189e471c8c37eb4acc3cd040bfc7ef52720da7e6d1dd2223957"
+  },
+  {
+   "page": 9,
+   "file": "images/09.png",
+   "source": "Gemini（Neon）",
+   "source_no": 9,
+   "title": "空港の手荷物検査",
+   "original_filename": "09_空港の手荷物検査.png",
+   "sha256": "c565c97f6d320ce5c0c656c0ed35e7039b232f7720224219c9cd38679677752f"
+  },
+  {
+   "page": 10,
+   "file": "images/10.png",
+   "source": "Gemini（Neon）",
+   "source_no": 10,
+   "title": "もっと強く",
+   "original_filename": "10_もっと強く.png",
+   "sha256": "4672a4301090c26db64467eb08b6ebc36fe26bdf75fa5899da057b16f6c2793a"
+  },
+  {
+   "page": 11,
+   "file": "images/11.png",
+   "source": "Gemini（Neon）",
+   "source_no": 11,
+   "title": "後部座席の忘れ物",
+   "original_filename": "11_後部座席の忘れ物.png",
+   "sha256": "7d07f300c5f0d3b914a2ecad9e5c6d2568a7b26f3238625d485b814a5c792755"
+  },
+  {
+   "page": 12,
+   "file": "images/12.png",
+   "source": "Gemini（Neon）",
+   "source_no": 12,
+   "title": "温泉旅館の夜",
+   "original_filename": "12_温泉旅館の夜.png",
+   "sha256": "5be8d14ddfcbeb2e0dc02c590f39d4d9e95a0651054a65f3f9a46c5c403e4dce"
+  },
+  {
+   "page": 13,
+   "file": "images/13.png",
+   "source": "Gemini（Neon）",
+   "source_no": 13,
+   "title": "新居の内見",
+   "original_filename": "13_新居の内見.png",
+   "sha256": "b9423b6eea7bb99fb7210bf94529a6100827e19a6dd76d45c00da6f28dfc3006"
+  },
+  {
+   "page": 14,
+   "file": "images/14.png",
+   "source": "Gemini（Neon）",
+   "source_no": 14,
+   "title": "2本の充電ケーブル",
+   "original_filename": "14_2本の充電ケーブル.png",
+   "sha256": "074914c682ca105baf763c2a5232168d22b0c2afb6662ea14ebf4d2dd1fc609f"
+  },
+  {
+   "page": 15,
+   "file": "images/15.png",
+   "source": "Gemini（Neon）",
+   "source_no": 15,
+   "title": "夜景のプロポーズ",
+   "original_filename": "15_夜景のプロポーズ.png",
+   "sha256": "48b19fa1c4d9d1783d3310051cad46d3ac550b69c538e5618c7185499b601f0e"
+  },
+  {
+   "page": 16,
+   "file": "images/16.png",
+   "source": "Gemini（Neon）",
+   "source_no": 16,
+   "title": "初めてなの",
+   "original_filename": "16_初めてなの.png",
+   "sha256": "7c4c19fbfc84096ae30a2a40886e0cbd055ec122e56ffbec5e7b38e2f48902f1"
+  },
+  {
+   "page": 17,
+   "file": "images/17.png",
+   "source": "Gemini（Neon）",
+   "source_no": 17,
+   "title": "トイレ帰り",
+   "original_filename": "17_トイレ帰り.png",
+   "sha256": "338e8892ee70e3589836320ba670c4ba072b3285d771d90ff5c4f85b8a2e45c3"
+  },
+  {
+   "page": 18,
+   "file": "images/18.png",
+   "source": "Gemini（Neon）",
+   "source_no": 18,
+   "title": "曇った鏡",
+   "original_filename": "18_曇った鏡.png",
+   "sha256": "14a478cfe4f4eb8e9c04b4cb686cf85162049689b27c04004ba46a5124909b15"
+  },
+  {
+   "page": 19,
+   "file": "images/19.png",
+   "source": "Gemini（Neon）",
+   "source_no": 19,
+   "title": "値段を見ずに",
+   "original_filename": "19_値段を見ずに.png",
+   "sha256": "f457c187d5d7510dab3ee91bb02cbea4125b9c877c35e1c2f8942fe28ff51f76"
+  },
+  {
+   "page": 20,
+   "file": "images/20.png",
+   "source": "Gemini（Neon）",
+   "source_no": 20,
+   "title": "15年目の寝室",
+   "original_filename": "20_15年目の寝室.png",
+   "sha256": "0050329dd1b2c2362860491556225150020a6cff9752ffa39a17ba5fefcc02cd"
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "plan_no": 250,
+ "folder": "250",
+ "project": "【選考用】大人の2コマ漫画・Claude（Fable 5.2）案20枚",
+ "created": "2026-12-18",
+ "made_by": "Claude（Fable 5.2）（案）／画像は本人が用意",
+ "images_only": true,
+ "image_count": 20,
+ "aspect_ratio": "3:4",
+ "img_ext": "png",
+ "source": "Claude（Fable 5.2）",
+ "memo": "選考用。案の出所：Claude（Fable 5.2）。元のPNGを再生成・改変せず、元の番号順（01〜20）に並べています。3つのAI（Gemini・Claude・ChatGPT）の案60枚の中から、本人が20枚を選びます。選ぶ前に削除・選別はしません。まだ投稿しません。",
+ "files": [
+  {
+   "page": 1,
+   "file": "images/01.png",
+   "source": "Claude（Fable 5.2）",
+   "source_no": 1,
+   "title": "激しい運動",
+   "original_filename": "01_激しい運動.png",
+   "sha256": "53fd44c4557d0d719b5d13f8c3e0770eefd1989cc3f489f40ca105313503c3ba"
+  },
+  {
+   "page": 2,
+   "file": "images/02.png",
+   "source": "Claude（Fable 5.2）",
+   "source_no": 2,
+   "title": "かしこい体重計",
+   "original_filename": "02_かしこい体重計.png",
+   "sha256": "b1aff1330c92dd1f01fa6a88168ff308fd087a34d0bf90f2728c98913fae0c5d"
+  },
+  {
+   "page": 3,
+   "file": "images/03.png",
+   "source": "Claude（Fable 5.2）",
+   "source_no": 3,
+   "title": "ロボット掃除機",
+   "original_filename": "03_ロボット掃除機.png",
+   "sha256": "4e2b78f0051e56446ecc894c201aadc416ede6d81fc36212d9da429ef7419338"
+  },
+  {
+   "page": 4,
+   "file": "images/04.png",
+   "source": "Claude（Fable 5.2）",
+   "source_no": 4,
+   "title": "マッチング",
+   "original_filename": "04_マッチング.png",
+   "sha256": "cccf29717e26cea2c486e18cffcbc95607f299b770b55f45cca3f1b88695b9e1"
+  },
+  {
+   "page": 5,
+   "file": "images/05.png",
+   "source": "Claude（Fable 5.2）",
+   "source_no": 5,
+   "title": "ドライブレコーダー",
+   "original_filename": "05_ドライブレコーダー.png",
+   "sha256": "9b8a400ed07c95d1cc1b67585f624b88978e64cc2b25d117ffad4755aa712d69"
+  },
+  {
+   "page": 6,
+   "file": "images/06.png",
+   "source": "Claude（Fable 5.2）",
+   "source_no": 6,
+   "title": "鉢合わせ",
+   "original_filename": "06_鉢合わせ.png",
+   "sha256": "019648c38ee6e4dbd66755c8976c59f87dc14d8c7a6c19ac23b2b13abff5455c"
+  },
+  {
+   "page": 7,
+   "file": "images/07.png",
+   "source": "Claude（Fable 5.2）",
+   "source_no": 7,
+   "title": "サプライズ帰宅",
+   "original_filename": "07_サプライズ帰宅.png",
+   "sha256": "02e8547870071807aa166dbd3991424407432face0cb8db700d6cbd6e3f8639f"
+  },
+  {
+   "page": 8,
+   "file": "images/08.png",
+   "source": "Claude（Fable 5.2）",
+   "source_no": 8,
+   "title": "新しいポーズ",
+   "original_filename": "08_新しいポーズ.png",
+   "sha256": "f8ae58036180dcfa87d8b81e0c289247cfe1cd71fd4538d3af31eaac97cabf7b"
+  },
+  {
+   "page": 9,
+   "file": "images/09.png",
+   "source": "Claude（Fable 5.2）",
+   "source_no": 9,
+   "title": "何でも券",
+   "original_filename": "09_何でも券.png",
+   "sha256": "56bde4a8b14a850ef6d368aafaca8dc1ee2bbd73d8ee1d3b16f9dc7a8d4527b7"
+  },
+  {
+   "page": 10,
+   "file": "images/10.png",
+   "source": "Claude（Fable 5.2）",
+   "source_no": 10,
+   "title": "マッサージチェア",
+   "original_filename": "10_マッサージチェア.png",
+   "sha256": "662c37a243090e403d02d83433cf90f41ed6abc0dbe962d5fd60ee9b5e794bbc"
+  },
+  {
+   "page": 11,
+   "file": "images/11.png",
+   "source": "Claude（Fable 5.2）",
+   "source_no": 11,
+   "title": "精のつく晩ごはん",
+   "original_filename": "11_精のつく晩ごはん.png",
+   "sha256": "44bcfb708b13da7c444f4db46b703f42ef5787b381250ddc95941ee81ec4fa76"
+  },
+  {
+   "page": 12,
+   "file": "images/12.png",
+   "source": "Claude（Fable 5.2）",
+   "source_no": 12,
+   "title": "延長",
+   "original_filename": "12_延長.png",
+   "sha256": "63e81593d5ff6cc916fa7f10cf49968d836cf03be8041af3afe0a44d528f6256"
+  },
+  {
+   "page": 13,
+   "file": "images/13.png",
+   "source": "Claude（Fable 5.2）",
+   "source_no": 13,
+   "title": "指輪のあと",
+   "original_filename": "13_指輪のあと.png",
+   "sha256": "d3fe2ee12aed1d7f3d2c18848faf01a1fea0ea6fd58dfce82450bf8c27d49925"
+  },
+  {
+   "page": 14,
+   "file": "images/14.png",
+   "source": "Claude（Fable 5.2）",
+   "source_no": 14,
+   "title": "寝室を別に",
+   "original_filename": "14_寝室を別に.png",
+   "sha256": "d5bd360aa14da7346dc6d4712f45f3da2eb06a0d4160032773159fa59b571f96"
+  },
+  {
+   "page": 15,
+   "file": "images/15.png",
+   "source": "Claude（Fable 5.2）",
+   "source_no": 15,
+   "title": "歯ブラシ",
+   "original_filename": "15_歯ブラシ.png",
+   "sha256": "b2dcd65d5aafa5b48e44b43fbcdba8ce249c2d611d522bb23f4f6caadc194320"
+  },
+  {
+   "page": 16,
+   "file": "images/16.png",
+   "source": "Claude（Fable 5.2）",
+   "source_no": 16,
+   "title": "口コミ",
+   "original_filename": "16_口コミ.png",
+   "sha256": "c0bd9c04b74b0b8c57f8bd1091b587bf2393e56fb82c7430cdb3cbb87ff6a6d1"
+  },
+  {
+   "page": 17,
+   "file": "images/17.png",
+   "source": "Claude（Fable 5.2）",
+   "source_no": 17,
+   "title": "何も着ない派",
+   "original_filename": "17_何も着ない派.png",
+   "sha256": "b60e33e8e301f7980365fba3e5ac36b2fd30b646589640e4dc7ffd17374ba3a2"
+  },
+  {
+   "page": 18,
+   "file": "images/18.png",
+   "source": "Claude（Fable 5.2）",
+   "source_no": 18,
+   "title": "ラブシーン",
+   "original_filename": "18_ラブシーン.png",
+   "sha256": "0a8078397e4b76208e3d0f7eeb5104f23d8669be29b8c046220915b5a6d362e1"
+  },
+  {
+   "page": 19,
+   "file": "images/19.png",
+   "source": "Claude（Fable 5.2）",
+   "source_no": 19,
+   "title": "ギシギシ",
+   "original_filename": "19_ギシギシ.png",
+   "sha256": "8ab93dc2f360e0772426e8ceb52bebd9a2c561ab9c31b565080ba180d488fb4f"
+  },
+  {
+   "page": 20,
+   "file": "images/20.png",
+   "source": "Claude（Fable 5.2）",
+   "source_no": 20,
+   "title": "血圧",
+   "original_filename": "20_血圧.png",
+   "sha256": "36915d87c477d0ee711eb12d5b76f19af6ef21e7c229c23dd968175e5848da6e"
+  }
+ ]
+}

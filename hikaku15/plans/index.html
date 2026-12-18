@@ -162,14 +162,14 @@ async function genImages(p,force){
   const saved=force?null:imgSaved(p); if(saved)return imgCache[p.no]=saved;
   const r=[];
   // 1枚ずつ確かめる。通信の一時的な失敗で「未作成」と出ないよう、失敗したら少し待って2回までやり直す
-  for(let i=0;i<p.pages;i++){const u=`./${p.folder}/images/${pad2(i+1)}.jpg`;let ok=false;for(let k=0;k<3&&!ok;k++){if(k)await new Promise(z=>setTimeout(z,600*k));try{ok=(await fetch(u,{method:'HEAD',cache:'no-store'})).ok}catch(e){}}r.push(ok?u:null)}
+  for(let i=0;i<p.pages;i++){const u=`./${p.folder}/images/${pad2(i+1)}.${p.img_ext||'jpg'}`;let ok=false;for(let k=0;k<3&&!ok;k++){if(k)await new Promise(z=>setTimeout(z,600*k));try{ok=(await fetch(u,{method:'HEAD',cache:'no-store'})).ok}catch(e){}}r.push(ok?u:null)}
   // 未作成のページがあるときは覚えておかない（次に開いたとき、もう一度確かめる）
   if(r.every(Boolean)){try{sessionStorage.setItem('img:'+p.folder,JSON.stringify({t:Date.now(),r}))}catch(e){}}
   return imgCache[p.no]=r;
 }
 let lbSet=[],lbI=0;
 // 拡大表示の上に「No.17　7枚目 / 全10枚」のように投稿案の番号とページを出す
-function lbLabel(u){const m=/(\d{3})\/images\/(\d{2})\.jpg/.exec(u||'');if(!m)return '画風の参考';const no=+m[1],pg=+m[2];const p=(plans||[]).find(x=>x.folder===m[1]||+x.no===no);return `No.${no}　${pg}枚目`+(p&&p.pages?` / 全${p.pages}枚`:'')+(p&&p.title?`　${p.title}`:'')}
+function lbLabel(u){const m=/(\d{3})\/images\/(\d{2})\.(?:jpg|png)/.exec(u||'');if(!m)return '画風の参考';const no=+m[1],pg=+m[2];const p=(plans||[]).find(x=>x.folder===m[1]||+x.no===no);return `No.${no}　${pg}枚目`+(p&&p.pages?` / 全${p.pages}枚`:'')+(p&&p.page_labels&&p.page_labels[pg-1]?`　［${p.page_labels[pg-1]}］`:'')+(p&&p.title?`　${p.title}`:'')}
 const lbShow=()=>{const im=document.getElementById('lbi');im.src=lbSet[lbI];document.getElementById('lbc').textContent=lbLabel(lbSet[lbI]);if(window.zReset)zReset()};
 function lbOpen(set,i){lbSet=set;lbI=i;lbShow();document.getElementById('lb').classList.add('open')}
 function lbClose(){document.getElementById('lb').classList.remove('open');document.getElementById('lbi').src=''}
@@ -254,7 +254,7 @@ function renderList(){
   } else pt.hidden=true;
   plansEl.innerHTML = shown.map(p=>`
     <button class="plan ${cur&&cur.no===p.no?'on':''}" data-no="${p.no}">
-      <img src="${esc(p.folder)}/images/01.jpg" alt="" style="object-position:${p.format==='LINE'?'left top':'center top'}" loading="lazy" data-fb="${esc(cover(p))}" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb=''}else{this.style.visibility='hidden';this.onerror=null}">
+      <img src="${esc(p.folder)}/images/01.${esc(p.img_ext||'jpg')}" alt="" style="object-position:${p.format==='LINE'?'left top':'center top'}" loading="lazy" data-fb="${esc(cover(p))}" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb=''}else{this.style.visibility='hidden';this.onerror=null}">
       <span><b><span class="no">No.${p.no}</span>${accBadge(p)}${makerBadge(p)}${imgGenBadge(p)}${esc(p.title)}</b>${simHTML(p)}${textSrcHTML(p)} <span data-ed="${p.no}">${editorBadges(p.no)}</span>
       <small>${isOther(p)?`画像のみ・${p.pages}枚・${esc(p.created)}`:`形式${esc(p.format||'')}・${esc(p.gafu_id||p.style_name)}・${p.pages}枚・${esc(p.aspect_ratio)}・${esc(p.created)}`}</small>
       ${p.posted?postedHTML(p):`<small>${esc(p.status||'')} <span class="pill" data-gc="${p.no}"></span></small>`}</span>
@@ -339,7 +339,7 @@ async function open(no,push){
   const showGen=force=>genImages(cur,force).then(g=>{
     const have=g.filter(Boolean), n=have.length;
     document.getElementById('gcount').textContent=n+' / '+cur.pages; document.getElementById('gcount').classList.toggle('full',n===cur.pages);
-    document.getElementById('gen').innerHTML=g.map((u,i)=>u?`<button data-gi="${i}"><img src="${u}" alt="${i+1}枚目" loading="lazy"><span>${i+1}</span></button>`:`<div class="none"><span>${i+1}</span>未生成</div>`).join('');
+    document.getElementById('gen').innerHTML=g.map((u,i)=>u?`<button data-gi="${i}"><img src="${u}" alt="${i+1}枚目" loading="lazy"><span>${i+1}${cur.page_labels&&cur.page_labels[i]?'｜'+esc(cur.page_labels[i]):''}</span></button>`:`<div class="none"><span>${i+1}</span>未生成</div>`).join('');
     const groups=[];for(let i=0;i<cur.pages;i+=4)groups.push([i+1,Math.min(i+4,cur.pages)]);
     document.getElementById('xposts').innerHTML=groups.map((g,k)=>`<span>${k===0?'<b>元の投稿</b>':'<b>セルフリプ'+k+'</b>'}：${g[0]}〜${g[1]}枚目</span>`).join('<span>→</span>');
     document.getElementById('gen').onclick=e=>{const b=e.target.closest('[data-gi]');if(!b)return;const list=g.filter(Boolean);lbOpen(list,list.indexOf(g[+b.dataset.gi]))};
