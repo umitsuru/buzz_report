@@ -3767,9 +3767,9 @@
     "aspect_ratio": "3:4",
     "format": "story_age",
     "format_name": "縦長3:4・つやっぽい大人向け青年漫画（No.107の画風）・年齢ラベル＋下の帯（2行）・30枚",
-    "status": "全30枚作成済み（チャッピー）・チェック済み。本文20枚＋セルフリプ10枚",
+    "status": "投稿済み",
     "maker": "claude",
-    "acc": "うみつる",
+    "acc": "やまつる",
     "similar": [
       112,
       126,
@@ -3779,7 +3779,17 @@
     "img_gen_src": "記録（チャット）",
     "img_gen_note": "まとめてチャッピーに依頼（作り直した枚の作り手は未確認）",
     "standby": true,
-    "standby_at": "2026-12-15"
+    "standby_at": "2026-12-15",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-18T09:14:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxs84b3k0aw5pn077lzcxa3b",
+      "url": "https://x.com/yamatsullu/status/2133717708113846564",
+      "text": "高校を中退して16歳で母になった女の末路",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 139,
