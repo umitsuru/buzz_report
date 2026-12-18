@@ -7,15 +7,15 @@
  "made_by": "Mitsuruさんの案をもとに、Claude（Fable 5.2）が構成と指示文",
  "maker": "claude",
  "format": "photo_updown",
- "format_name": "実写風・縦長2:3・上下2段（平成／令和）・字幕1行ずつ・25枚",
- "image_count": 25,
+ "format_name": "実写風・縦長2:3・上下2段（平成／令和）・字幕1行ずつ・20枚",
+ "image_count": 20,
  "aspect_ratio": "2:3",
  "initial_mode": "wait_for_explicit_generate_command",
  "generator": "普通のChatGPT（アストラ）",
- "bot_instruction": "common.md を読み（この段階では生成しない）、明示の生成依頼を受けてから 01.md〜25.md を順に読み、縦長2:3・上下2段で1ページ1枚ずつ、全25枚を生成して images/NN.jpg に保存する。指定の文字は1文字も変えない。",
+ "bot_instruction": "common.md を読み（この段階では生成しない）、明示の生成依頼を受けてから 01.md〜20.md を順に読み、縦長2:3・上下2段で1ページ1枚ずつ、全20枚を生成して images/NN.jpg に保存する。指定の文字は1文字も変えない。",
  "fiction_notice": "架空の創作。人物は全員架空。実在の店・ブランド・ロゴ・番組・芸能人なし。露出・性的描写なし。",
  "acc": "やまつる",
- "post_note": "Xは1投稿20枚まで。25枚は「本文に1〜20枚目＋セルフリプに21〜25枚目」で出す想定",
+ "post_note": "20枚なので本文1つに全部付けられる",
  "post_text_ideas": [
   "クリスマス、平成と令和で変わりすぎ"
  ],
@@ -38,253 +38,335 @@
  "pages": [
   {
    "page": 1,
-   "label": "1/25",
+   "label": "1/20",
    "file": "01.md",
    "title": "商店街の様子",
    "date_stamp": "'90 12 1",
    "heisei_line": "「もうジングルベル 鳴ってる！」",
    "reiwa_line": "「……やってる店 ある？」",
-   "heading": "商店街の様子"
+   "heading": "商店街の様子",
+   "original_page": 1
   },
   {
    "page": 2,
-   "label": "2/25",
+   "label": "2/20",
    "file": "02.md",
-   "title": "クリスマスイベント",
-   "date_stamp": "'90 12 5",
-   "heisei_line": "「1等 ハワイだって！」",
-   "reiwa_line": "「抽選は アプリで」",
-   "heading": "クリスマスイベント"
-  },
-  {
-   "page": 3,
-   "label": "3/25",
-   "file": "03.md",
    "title": "クリスマス商戦",
    "date_stamp": "'90 12 8",
    "heisei_line": "「最後の1個！」",
    "reiwa_line": "「アプリで 買っとく」",
-   "heading": "クリスマス商戦"
+   "heading": "クリスマス商戦",
+   "original_page": 3
   },
   {
-   "page": 4,
-   "label": "4/25",
-   "file": "04.md",
+   "page": 3,
+   "label": "3/20",
+   "file": "03.md",
    "title": "サンタへのお願い",
    "date_stamp": "'90 12 10",
    "heisei_line": "「サンタさんへ」",
    "reiwa_line": "「このURLの やつ」",
-   "heading": "サンタへのお願い"
+   "heading": "サンタへのお願い",
+   "original_page": 4
   },
   {
-   "page": 5,
-   "label": "5/25",
-   "file": "05.md",
+   "page": 4,
+   "label": "4/20",
+   "file": "04.md",
    "title": "クリスマスツリー",
    "date_stamp": "'90 12 12",
    "heisei_line": "「てっぺんは 僕が！」",
    "reiwa_line": "「出すの 30秒」",
-   "heading": "クリスマスツリー"
+   "heading": "クリスマスツリー",
+   "original_page": 5
   },
   {
-   "page": 6,
-   "label": "6/25",
-   "file": "06.md",
+   "page": 5,
+   "label": "5/20",
+   "file": "05.md",
    "title": "家の飾りつけ",
    "date_stamp": "'90 12 14",
    "heisei_line": "「近所に 負けるな！」",
    "reiwa_line": "「電気代がね……」",
-   "heading": "家の飾りつけ"
+   "heading": "家の飾りつけ",
+   "original_page": 6
   },
   {
-   "page": 7,
-   "label": "7/25",
-   "file": "07.md",
-   "title": "クリスマスケーキ",
-   "date_stamp": "'90 12 15",
-   "heisei_line": "「予約の方 こちらー！」",
-   "reiwa_line": "「1人用を 1つ」",
-   "heading": "クリスマスケーキ"
-  },
-  {
-   "page": 8,
-   "label": "8/25",
-   "file": "08.md",
-   "title": "クリスマスのあいさつ",
-   "date_stamp": "'90 12 18",
-   "heisei_line": "「あと 20枚……」",
-   "reiwa_line": "「スタンプ 送った」",
-   "heading": "クリスマスのあいさつ"
-  },
-  {
-   "page": 9,
-   "label": "9/25",
-   "file": "09.md",
+   "page": 6,
+   "label": "6/20",
+   "file": "06.md",
    "title": "クリスマスの飲み会",
    "date_stamp": "'90 12 20",
    "heisei_line": "「2次会 行くぞ！」",
    "reiwa_line": "「お疲れさまでした」",
-   "heading": "クリスマスの飲み会"
+   "heading": "クリスマスの飲み会",
+   "original_page": 9
   },
   {
-   "page": 10,
-   "label": "10/25",
-   "file": "10.md",
+   "page": 7,
+   "label": "7/20",
+   "file": "07.md",
    "title": "プレゼントの包装",
    "date_stamp": "'90 12 22",
    "heisei_line": "「リボンは 赤で」",
    "reiwa_line": "「箱のままで いい？」",
-   "heading": "プレゼントの包装"
+   "heading": "プレゼントの包装",
+   "original_page": 10
   },
   {
-   "page": 11,
-   "label": "11/25",
-   "file": "11.md",
+   "page": 8,
+   "label": "8/20",
+   "file": "08.md",
    "title": "街のサンタ",
    "date_stamp": "'90 12 23",
    "heisei_line": "「ちょうだい！」",
    "reiwa_line": "「……誰も 取らない」",
-   "heading": "街のサンタ"
+   "heading": "街のサンタ",
+   "original_page": 11
   },
   {
-   "page": 12,
-   "label": "12/25",
-   "file": "12.md",
+   "page": 9,
+   "label": "9/20",
+   "file": "09.md",
    "title": "クリスマスの行列",
    "date_stamp": "'90 12 24",
    "heisei_line": "「1時間待ち です！」",
    "reiwa_line": "「受け取り 17時です」",
-   "heading": "クリスマスの行列"
+   "heading": "クリスマスの行列",
+   "original_page": 12
   },
   {
-   "page": 13,
-   "label": "13/25",
-   "file": "13.md",
+   "page": 10,
+   "label": "10/20",
+   "file": "10.md",
    "title": "イブの夕方の会社",
    "date_stamp": "'90 12 24",
    "heisei_line": "「お先に 失礼します！」",
    "reiwa_line": "「今日って 何日だっけ」",
-   "heading": "イブの夕方の会社"
+   "heading": "イブの夕方の会社",
+   "original_page": 13
   },
   {
-   "page": 14,
-   "label": "14/25",
-   "file": "14.md",
+   "page": 11,
+   "label": "11/20",
+   "file": "11.md",
    "title": "イブの待ち合わせ",
    "date_stamp": "'90 12 24",
    "heisei_line": "「ごめん、待った？」",
    "reiwa_line": "「今から 帰る」",
-   "heading": "イブの待ち合わせ"
+   "heading": "イブの待ち合わせ",
+   "original_page": 14
   },
   {
-   "page": 15,
-   "label": "15/25",
-   "file": "15.md",
+   "page": 12,
+   "label": "12/20",
+   "file": "12.md",
    "title": "イブのディナー",
    "date_stamp": "'90 12 24",
    "heisei_line": "「半年前から 予約したんだ」",
    "reiwa_line": "「さっき アプリで 取れた」",
-   "heading": "イブのディナー"
+   "heading": "イブのディナー",
+   "original_page": 15
   },
   {
-   "page": 16,
-   "label": "16/25",
-   "file": "16.md",
-   "title": "プレゼント",
-   "date_stamp": "'90 12 24",
-   "heisei_line": "「開けてみて」",
-   "reiwa_line": "「欲しいもの 送って」",
-   "heading": "プレゼント"
-  },
-  {
-   "page": 17,
-   "label": "17/25",
-   "file": "17.md",
+   "page": 13,
+   "label": "13/20",
+   "file": "13.md",
    "title": "イブの食卓",
    "date_stamp": "'90 12 24",
    "heisei_line": "「ロウソク 消すぞ！」",
    "reiwa_line": "「置き配 きた」",
-   "heading": "イブの食卓"
+   "heading": "イブの食卓",
+   "original_page": 17
   },
   {
-   "page": 18,
-   "label": "18/25",
-   "file": "18.md",
+   "page": 14,
+   "label": "14/20",
+   "file": "14.md",
    "title": "イブの夜のテレビ",
    "date_stamp": "'90 12 24",
    "heisei_line": "「始まるよ、早く！」",
    "reiwa_line": "「…………」",
-   "heading": "イブの夜のテレビ"
+   "heading": "イブの夜のテレビ",
+   "original_page": 18
   },
   {
-   "page": 19,
-   "label": "19/25",
-   "file": "19.md",
+   "page": 15,
+   "label": "15/20",
+   "file": "15.md",
    "title": "サンタ登場",
    "date_stamp": "'90 12 24",
    "heisei_line": "「メリークリスマース！」",
    "reiwa_line": "「サンタは 動画で 見た」",
-   "heading": "サンタ登場"
+   "heading": "サンタ登場",
+   "original_page": 19
   },
   {
-   "page": 20,
-   "label": "20/25",
-   "file": "20.md",
+   "page": 16,
+   "label": "16/20",
+   "file": "16.md",
    "title": "イブの深夜",
    "date_stamp": "'90 12 24",
    "heisei_line": "「起きるなよ……」",
    "reiwa_line": "「サンタは親って AIが 言ってた」",
-   "heading": "イブの深夜"
+   "heading": "イブの深夜",
+   "original_page": 20
   },
   {
-   "page": 21,
-   "label": "21/25",
-   "file": "21.md",
+   "page": 17,
+   "label": "17/20",
+   "file": "17.md",
    "title": "25日の朝",
    "date_stamp": "'90 12 25",
    "heisei_line": "「サンタさん 来たー！」",
    "reiwa_line": "「アマギフだ」",
-   "heading": "25日の朝"
+   "heading": "25日の朝",
+   "original_page": 21
   },
   {
-   "page": 22,
-   "label": "22/25",
-   "file": "22.md",
+   "page": 18,
+   "label": "18/20",
+   "file": "18.md",
    "title": "学校の話題",
    "date_stamp": "'90 12 25",
    "heisei_line": "「オレ、ゲーム機！」",
    "reiwa_line": "「うちは 何もしてない」",
-   "heading": "学校の話題"
+   "heading": "学校の話題",
+   "original_page": 22
   },
   {
-   "page": 23,
-   "label": "23/25",
-   "file": "23.md",
+   "page": 19,
+   "label": "19/20",
+   "file": "19.md",
    "title": "クリスマス翌日のケーキ",
    "date_stamp": "'90 12 26",
    "heisei_line": "「半額だよー！」",
    "reiwa_line": "「もう いつも通り」",
-   "heading": "クリスマス翌日のケーキ"
+   "heading": "クリスマス翌日のケーキ",
+   "original_page": 23
   },
   {
-   "page": 24,
-   "label": "24/25",
-   "file": "24.md",
+   "page": 20,
+   "label": "20/20",
+   "file": "20.md",
    "title": "クリスマス翌日の商店街",
    "date_stamp": "'90 12 26",
    "heisei_line": "「もう 正月！？」",
    "reiwa_line": "「あ、もう 26日か」",
-   "heading": "クリスマス翌日の商店街"
-  },
-  {
-   "page": 25,
-   "label": "25/25",
-   "file": "25.md",
-   "title": "ツリーの片づけ",
-   "date_stamp": "'90 12 26",
-   "heisei_line": "「来年も やろうね」",
-   "reiwa_line": "「来年も やろうね……？」",
-   "heading": "ツリーの片づけ"
+   "heading": "クリスマス翌日の商店街",
+   "original_page": 24
   }
- ]
+ ],
+ "selection_2026_12_18": {
+  "note": "本人の指示で、元の25枚から元番号2・7・8・16・25を除外し、残り20枚を元の順番で並べた。画像は改変していない（ファイル名の番号だけ変更）。元の25枚は images/old_v2/（元番号のまま）、元の指示文は old_v2_md/ に保管",
+  "excluded_original": [
+   {
+    "original": 2,
+    "file": "images/old_v2/02.jpg",
+    "sha256": "cff19762a1113a526139ead0d7cab9c6c3bebd2021fcf80c59a5e25520c33de6"
+   },
+   {
+    "original": 7,
+    "file": "images/old_v2/07.jpg",
+    "sha256": "71586111721f5b81adb0993d39433ba3c6276e6898eac37b92528241e7266ec4"
+   },
+   {
+    "original": 8,
+    "file": "images/old_v2/08.jpg",
+    "sha256": "bb44ac7075e7ca69305b370ccd5e38896e745e6c73d1ff5bf6969ad98328e78d"
+   },
+   {
+    "original": 16,
+    "file": "images/old_v2/16.jpg",
+    "sha256": "97d49ad3da13e3d9cc10f93e1734c99d5bdf26e8242b6a9a747184dec189867a"
+   },
+   {
+    "original": 25,
+    "file": "images/old_v2/25.jpg",
+    "sha256": "1a7926818ab14005617699be08f796e7a27b9103b3f0d5a535b42f337b485141"
+   }
+  ],
+  "map_new_to_original": [
+   {
+    "new": 1,
+    "original": 1
+   },
+   {
+    "new": 2,
+    "original": 3
+   },
+   {
+    "new": 3,
+    "original": 4
+   },
+   {
+    "new": 4,
+    "original": 5
+   },
+   {
+    "new": 5,
+    "original": 6
+   },
+   {
+    "new": 6,
+    "original": 9
+   },
+   {
+    "new": 7,
+    "original": 10
+   },
+   {
+    "new": 8,
+    "original": 11
+   },
+   {
+    "new": 9,
+    "original": 12
+   },
+   {
+    "new": 10,
+    "original": 13
+   },
+   {
+    "new": 11,
+    "original": 14
+   },
+   {
+    "new": 12,
+    "original": 15
+   },
+   {
+    "new": 13,
+    "original": 17
+   },
+   {
+    "new": 14,
+    "original": 18
+   },
+   {
+    "new": 15,
+    "original": 19
+   },
+   {
+    "new": 16,
+    "original": 20
+   },
+   {
+    "new": 17,
+    "original": 21
+   },
+   {
+    "new": 18,
+    "original": 22
+   },
+   {
+    "new": 19,
+    "original": 23
+   },
+   {
+    "new": 20,
+    "original": 24
+   }
+  ]
+ }
 }
