@@ -6814,7 +6814,7 @@
     "aspect_ratio": "2:3",
     "format": "photo_updown",
     "format_name": "実写風・縦長2:3・上下2段（平成／令和）・字幕1行ずつ・20枚",
-    "status": "全20枚（元の25枚から元2・7・8・16・25を除外）。元4・18・20の修正版は別途作成中",
+    "status": "投稿済み",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
@@ -6823,7 +6823,17 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "アストラ（普通のChatGPT）",
-    "memo": "12/19 18時40分：札を「20年前」（オレンジ）「現在」（緑）に変えて大きくした。日付は'90→'06。見出しの帯は札に合わせて描き直し。2枚目の下の字幕を「ネットで買っとく」に。Claudeが手元で加工（写真は描き直していない）。前の版は images/old_v4、old_v3_md"
+    "memo": "12/19 18時40分：札を「20年前」（オレンジ）「現在」（緑）に変えて大きくした。日付は'90→'06。見出しの帯は札に合わせて描き直し。2枚目の下の字幕を「ネットで買っとく」に。Claudeが手元で加工（写真は描き直していない）。前の版は images/old_v4、old_v3_md",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-19T18:44:00+09:00",
+      "via": "postiz",
+      "postiz_id": "cmxu8cs0r0k2dpm07ihijii6p",
+      "url": "https://x.com/yamatsullu/status/2134223570117046428",
+      "text": "20年前とクリスマスの様子が激変した。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "gafu_id": "S-14",
