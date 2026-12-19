@@ -12,7 +12,7 @@
   "aspect_ratio": "2:3",
   "width": 1200,
   "height": 1800,
-  "status": "１枚目のみ作成済み・全20枚の原稿あり",
+  "status": "全20枚作成済み",
   "style": {
     "gafu_id": "参考投稿No.451",
     "name": "20年前の記録写真と今のスナップを上下に比較",
@@ -21,7 +21,26 @@
   },
   "image_count": 20,
   "generated_pages": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "similar": [
     247,
@@ -37,7 +56,7 @@
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "画像作成を明示されたときだけ common.md と該当番号の原稿を読み、指定された番号を１枚ずつ作る。Xには投稿しない。",
   "generator": "chatgpt",
-  "memo": "１枚目は会場外まで続く焼香待ちとドライブスルー焼香。最初の試作は images/old_v1 に保存。地域や家族による違いがあり、珍しい事例も含む誇張した再現。マナーの新旧や全国の標準を示すものではない。２〜20枚目は原稿のみ。",
+  "memo": "１枚目は会場外まで続く焼香待ちとドライブスルー焼香。最初の試作は images/old_v1 に保存。地域や家族による違いがあり、珍しい事例も含む誇張した再現。マナーの新旧や全国の標準を示すものではない。１枚目を残して２〜20枚目を追加。",
   "post_text_ideas": [
     "焼香待ちで外まで行列。今は、車を降りずにお焼香できるところもある。\n\n20年前と今、日本のお葬式を比べてみた。\n※地域や家族によって異なります。珍しい例も交えた再現です。"
   ],
@@ -95,7 +114,7 @@
       },
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 3,
@@ -114,7 +133,7 @@
       },
       "file": "03.md",
       "image": "images/03.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 4,
@@ -133,7 +152,7 @@
       },
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 5,
@@ -152,7 +171,7 @@
       },
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 6,
@@ -171,7 +190,7 @@
       },
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 7,
@@ -190,7 +209,7 @@
       },
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 8,
@@ -209,7 +228,7 @@
       },
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 9,
@@ -228,7 +247,7 @@
       },
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 10,
@@ -247,7 +266,7 @@
       },
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 11,
@@ -266,7 +285,7 @@
       },
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 12,
@@ -285,7 +304,7 @@
       },
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 13,
@@ -304,7 +323,7 @@
       },
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 14,
@@ -323,7 +342,7 @@
       },
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 15,
@@ -342,7 +361,7 @@
       },
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 16,
@@ -361,7 +380,7 @@
       },
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 17,
@@ -380,7 +399,7 @@
       },
       "file": "17.md",
       "image": "images/17.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 18,
@@ -399,7 +418,7 @@
       },
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 19,
@@ -418,7 +437,7 @@
       },
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 20,
@@ -437,7 +456,7 @@
       },
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false
+      "generated": true
     }
   ]
 }

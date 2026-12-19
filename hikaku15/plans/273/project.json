@@ -12,7 +12,7 @@
   "aspect_ratio": "1:1",
   "format": "station_photo",
   "format_name": "正方形1:1・駅名＋実写風の１場面＋見出しと２行・全17駅",
-  "status": "指示文作成済み・画像未作成",
+  "status": "全17枚作成済み",
   "memo": "東京から新大阪まで、東海道新幹線の全17駅を１駅ずつ。乗客の思い込みを笑いにして、帰省を出迎える父で締める。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/273/",
   "made_by": "ChatGPT",
@@ -49,7 +49,9 @@
       "lines": [
         "新幹線の予約は３分。",
         "駅弁の決勝戦が、もう20分。"
-      ]
+      ],
+      "generated": true,
+      "image": "images/01.jpg"
     },
     {
       "page": 2,
@@ -63,7 +65,9 @@
       "lines": [
         "そっと上着を置いた瞬間、",
         "「すみません、そこです」"
-      ]
+      ],
+      "generated": true,
+      "image": "images/02.jpg"
     },
     {
       "page": 3,
@@ -77,7 +81,9 @@
       "lines": [
         "満員の車内をよく見たら、",
         "全員、うちわの中で笑ってる。"
-      ]
+      ],
+      "generated": true,
+      "image": "images/03.jpg"
     },
     {
       "page": 4,
@@ -91,7 +97,9 @@
       "lines": [
         "母に電話したのは、小田原。",
         "今夜の宿は、まだ山の向こう。"
-      ]
+      ],
+      "generated": true,
+      "image": "images/04.jpg"
     },
     {
       "page": 5,
@@ -105,7 +113,9 @@
       "lines": [
         "「宿でゆっくりしたいね」",
         "そう言って並んで、もう40分。"
-      ]
+      ],
+      "generated": true,
+      "image": "images/05.jpg"
     },
     {
       "page": 6,
@@ -119,7 +129,9 @@
       "lines": [
         "「もう着いたよ。南口だよ」",
         "北口を出た彼が、急に黙った。"
-      ]
+      ],
+      "generated": true,
+      "image": "images/06.jpg"
     },
     {
       "page": 7,
@@ -133,7 +145,9 @@
       "lines": [
         "Ｅ席は１か月前に予約した。",
         "雲は今朝、予約なしで来た。"
-      ]
+      ],
+      "generated": true,
+      "image": "images/07.jpg"
     },
     {
       "page": 8,
@@ -147,7 +161,9 @@
       "lines": [
         "「今どこ？」「静岡」",
         "ひと眠りして、同じ返事をした。"
-      ]
+      ],
+      "generated": true,
+      "image": "images/08.jpg"
     },
     {
       "page": 9,
@@ -161,7 +177,9 @@
       "lines": [
         "愛野までの行き方を調べてたら、",
         "同じツアーＴが50人、右に曲がった。"
-      ]
+      ],
+      "generated": true,
+      "image": "images/09.jpg"
     },
     {
       "page": 10,
@@ -175,7 +193,9 @@
       "lines": [
         "一曲弾いて、拍手を浴びて、",
         "鞄を持ったら、また会社員。"
-      ]
+      ],
+      "generated": true,
+      "image": "images/10.jpg"
     },
     {
       "page": 11,
@@ -189,7 +209,9 @@
       "lines": [
         "丼の底から、とろろとご飯。",
         "大盛りを頼んだ自分と話がしたい。"
-      ]
+      ],
+      "generated": true,
+      "image": "images/11.jpg"
     },
     {
       "page": 12,
@@ -203,7 +225,9 @@
       "lines": [
         "その名が聞こえた瞬間、",
         "名古屋で降りる人が一斉に靴を履く。"
-      ]
+      ],
+      "generated": true,
+      "image": "images/12.jpg"
     },
     {
       "page": 13,
@@ -217,7 +241,9 @@
       "lines": [
         "初めての人は、時計を見てる。",
         "慣れた人は、もう食券を買ってる。"
-      ]
+      ],
+      "generated": true,
+      "image": "images/13.jpg"
     },
     {
       "page": 14,
@@ -231,7 +257,9 @@
       "lines": [
         "「岐阜に着いたよ」「俺もやぞ」",
         "父は岐阜駅。私は岐阜羽島駅。"
-      ]
+      ],
+      "generated": true,
+      "image": "images/14.jpg"
     },
     {
       "page": 15,
@@ -245,7 +273,9 @@
       "lines": [
         "窓の外の吹雪を、大阪の同僚に送った。",
         "青空の写真が返ってきた。"
-      ]
+      ],
+      "generated": true,
+      "image": "images/15.jpg"
     },
     {
       "page": 16,
@@ -259,7 +289,9 @@
       "lines": [
         "「清水寺行き、ここですか？」",
         "「はい。最後尾はあの角の向こうです」"
-      ]
+      ],
+      "generated": true,
+      "image": "images/16.jpg"
     },
     {
       "page": 17,
@@ -273,7 +305,9 @@
       "lines": [
         "「たまたま近くにおってん」",
         "お父さん、家から１時間半やで。"
-      ]
+      ],
+      "generated": true,
+      "image": "images/17.jpg"
     }
   ],
   "fact_check": {
@@ -290,5 +324,25 @@
     "熱海の駅前": "https://www.jtb.co.jp/news/list/kokunai/tokai/shizuoka/news_ap_m_tsuchida320_002",
     "岐阜羽島駅": "https://www.city.hashima.lg.jp/7062.html",
     "箱根への乗り換え": "https://goura-kanko.jp/access/"
-  }
+  },
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "generator": "chatgpt"
 }
