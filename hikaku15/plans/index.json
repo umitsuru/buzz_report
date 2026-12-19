@@ -5059,7 +5059,9 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "写真はチャッピー、文字と配置はClaudeがプログラムで重ねた",
-    "cover": "182/images/01.jpg"
+    "cover": "182/images/01.jpg",
+    "botsu": true,
+    "botsu_at": "2026-12-19T21:32:42+09:00"
   },
   {
     "no": 183,
@@ -5293,7 +5295,9 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "普通のChatGPTで写真、文字はClaude",
-    "cover": "190/images/01.jpg"
+    "cover": "190/images/01.jpg",
+    "botsu": true,
+    "botsu_at": "2026-12-19T21:32:42+09:00"
   },
   {
     "no": 191,
@@ -6293,7 +6297,9 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "チャッピー",
-    "cover": "226/images/01.jpg"
+    "cover": "226/images/01.jpg",
+    "botsu": true,
+    "botsu_at": "2026-12-19T21:32:42+09:00"
   },
   {
     "no": 227,
@@ -6479,7 +6485,9 @@
     "status": "指示文のみ（画像はまだ）。2026/12/16 13枚目の手と20枚目（2:3の1枚絵）を作り直し・確認済み",
     "maker": "gemini",
     "acc": "うみつる",
-    "similar": []
+    "similar": [],
+    "botsu": true,
+    "botsu_at": "2026-12-19T21:32:42+09:00"
   },
   {
     "no": 234,
@@ -6568,7 +6576,9 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "チャッピー",
-    "cover": "237/images/01.jpg"
+    "cover": "237/images/01.jpg",
+    "botsu": true,
+    "botsu_at": "2026-12-19T21:32:42+09:00"
   },
   {
     "gafu_id": "S-14",
