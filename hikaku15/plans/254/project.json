@@ -7,7 +7,7 @@
  "images_only": true,
  "image_count": 20,
  "aspect_ratio": "3:4",
- "img_ext": "png",
+ "img_ext": "jpg",
  "selected_from": [
   249,
   250,
@@ -248,5 +248,6 @@
    "sha256": "6204fccb75a5368a2da3e9d6c00993351d1c15d543d97b2f6f6e2d73e8446ae3"
   }
  ],
- "generator": "普通のChatGPT（アストラ）"
+ "generator": "普通のChatGPT（アストラ）",
+ "revision_2026_12_19": "No.94風の丸っこい画風で全20枚を作り直し。前の版は images/old_v2"
 }
