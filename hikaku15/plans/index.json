@@ -5536,25 +5536,25 @@
     "botsu_at": "2026-12-14"
   },
   {
-    "gafu_id": "No.378",
-    "style_name": "つやっぽい大人向けカラー青年漫画（下の帯なし・吹き出しのセリフ）",
+    "gafu_id": "No.251",
+    "style_name": "細い主線と柔らかな光のアニメ調カラー漫画",
     "pages": 20,
-    "aspect_ratio": "1:1",
-    "format": "matsuro_fukidashi",
-    "format_name": "正方形1:1・1枚絵＋吹き出し（下の帯なし）・つやっぽい大人向け青年漫画・20枚",
+    "aspect_ratio": "2:3",
+    "format": "上下2コマ",
+    "format_name": "縦長2:3・上下2コマ・全20枚",
     "no": 200,
     "folder": "200",
     "title": "70歳で、デリヘルの送迎ドライバーになった男の末路",
     "created": "2026-12-14",
-    "status": "全20枚作成済み（チャッピー）。年齢の札・ページ番号・下の黒帯の解説テロップは手元で追加（元は images/raw、帯なし版は old_v2）。7枚目は2026/12/16に腕を直して再作成",
+    "status": "全20枚作成済み",
     "maker": "claude",
     "acc": "やまつる",
     "similar": [
       46
     ],
-    "img_gen": "chappy",
+    "img_gen": "part",
     "img_gen_src": "記録",
-    "img_gen_note": "チャッピー。札と番号はClaudeが追加",
+    "img_gen_note": "2026-12-19 ChatGPTで1・3・4・7・10・12・14・18枚目の語りを白地に黒の明朝体に変更。19枚目はレイのセリフを上のコマに移し、20枚目は二人が朝食を食べる場面に修正。変更前の10枚は images/old_v6 に保存。",
     "cover": "200/images/01.jpg"
   },
   {
