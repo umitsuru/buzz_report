@@ -7,25 +7,25 @@
  "images_only": true,
  "image_count": 20,
  "aspect_ratio": "1:1",
- "memo": "本人が用意した画像20枚（ZIP「妻の怒りのポイントカード 01〜20」）を、再生成・改変せず番号順に並べています。参考投稿No.431の型。まだ投稿しません。 2026-12-18 チャッピーが全20枚を作り直し（正方形・萌えアニメ寄り）。前の画像は images/old_v1",
+ "memo": "本人が用意した画像20枚（ZIP「妻の怒りのポイントカード 01〜20」）を、再生成・改変せず番号順に並べています。参考投稿No.431の型。まだ投稿しません。 2026-12-18 チャッピーが全20枚を作り直し（正方形・萌えアニメ寄り）。前の画像は images/old_v1 2026-12-19 1枚目から妻の怒りポイントを見せ、靴下で6→7、麦茶で7→9、朝食で9/10、上着で10点となる構成に変更。16枚目は妻の発言を外し、心の声だけを残した。旧1〜3・16枚目はimages/old_v2に保存。",
  "files": [
   {
    "page": 1,
    "file": "images/01.jpg",
    "original_filename": "01.jpg",
-   "sha256": "d5ea255a3ae9aaa88b5c1fec0d76776f287c45a09f74b04ba6337e9c7758210d"
+   "sha256": "d00af830337752127e8c16492ca0ef7774370fd46a620c44a134ba3202181869"
   },
   {
    "page": 2,
    "file": "images/02.jpg",
    "original_filename": "02.jpg",
-   "sha256": "8e8fdad09b28b257fb2baddfcdac2da04e98f94ac9e63b06e3d60f155eccc9ba"
+   "sha256": "0c4fa0ce2a8bbccc7de6e8343c167e103917d578431ea0a5c3edb42adbd2d969"
   },
   {
    "page": 3,
    "file": "images/03.jpg",
    "original_filename": "03.jpg",
-   "sha256": "f0a4be833a0de6d1a954258e6a3e4a497d16eeabd2e0ad3d03d39df6bbcb8f2b"
+   "sha256": "b49e4623194b7c951bf12554d0794d2aaf5a7791a294f7f917c22bc0204be745"
   },
   {
    "page": 4,
@@ -103,7 +103,7 @@
    "page": 16,
    "file": "images/16.jpg",
    "original_filename": "16.jpg",
-   "sha256": "2e58f6bd32ca99f4052bc6aea8728ce76d8109c0e403a0c7d8ecc884404bf308"
+   "sha256": "15412d4210272395fbc7d09a912e6cbb2e74dfa925bb64915bfe6c11af7e30a2"
   },
   {
    "page": 17,
@@ -128,6 +128,47 @@
    "file": "images/20.jpg",
    "original_filename": "20.jpg",
    "sha256": "58bdc9410e4fd1486c882cb8bc2414496ce72d4e176431cc7b762272325e9ba4"
+  }
+ ],
+ "generator": "chatgpt",
+ "maker": "chatgpt",
+ "backup": {
+  "images": "images/old_v2",
+  "image_count": 4,
+  "pages": [
+   1,
+   2,
+   3,
+   16
+  ]
+ },
+ "revisions": [
+  {
+   "page": 1,
+   "day": 1,
+   "points": "6→7",
+   "scene": "夫の脱ぎっぱなしの靴下。妻の頭上に初めて怒りポイントが浮かび、夫が振り返る。",
+   "thought": "……なにこれ"
+  },
+  {
+   "page": 2,
+   "day": 3,
+   "points": "7→9",
+   "scene": "空の麦茶のポットを見せる夫と、自分で作ってと怒る妻。"
+  },
+  {
+   "page": 3,
+   "day": 4,
+   "points": "9/10",
+   "scene": "いつもどおり朝食を作る妻の頭上を見て、夫が残りの枠に気づく。",
+   "line": "……あと１個？"
+  },
+  {
+   "page": 16,
+   "day": 50,
+   "points": "5→2",
+   "scene": "電話で夫が親に自分たちの意思を伝える。妻は声に出さず胸の前で手を合わせる。",
+   "thought": "今度は味方でいてくれた"
   }
  ]
 }
