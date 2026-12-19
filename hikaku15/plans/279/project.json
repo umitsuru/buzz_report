@@ -1,0 +1,389 @@
+{
+  "plan_no": 279,
+  "project": "修学旅行のバスガイドが、うちの母だった。",
+  "folder": "279",
+  "created": "2026-12-19",
+  "maker": "chatgpt",
+  "made_by": "ChatGPT",
+  "acc": "やまつる",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/279/",
+  "format": "story_1koma",
+  "format_name": "縦長3:4・フルカラー漫画・１枚１コマ・全20枚",
+  "aspect_ratio": "3:4",
+  "width": 1080,
+  "height": 1440,
+  "status": "全20枚作成済み",
+  "style": {
+    "gafu_id": "参考投稿No.434",
+    "name": "青空と海、青いシートの観光バス。表情に緩急のある日本のフルカラー青春漫画。",
+    "defined_in": "common.md",
+    "reference_image": "images/01.jpg"
+  },
+  "image_count": 20,
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "similar": [
+    278
+  ],
+  "reference_posts": [
+    {
+      "no": 434,
+      "folder": "hikaku15/posts/20261218_2133691213312327998/",
+      "used_for": "強烈な出来事から学生時代の話を始める。１枚１場面、上に会話、下に短い語り。"
+    }
+  ],
+  "initial_mode": "wait_for_explicit_generate_command",
+  "bot_instruction": "画像作成を明示されたときだけ common.md と該当番号の原稿を読み、指定された番号を１枚ずつ作る。Xには投稿しない。",
+  "generator": "chatgpt",
+  "memo": "高校の修学旅行に母がバスガイドの代役で現れた。息子だと隠したい陸と、窓が開いたバス。同級生が見守る家族写真までの一日。全20枚の創作。",
+  "post_text_ideas": [
+    "修学旅行のバスガイドが、うちの母だった。\n\n「俺が息子って、絶対言うなよ」\n「かしこまりました。お客様。」"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "ガイドの正体",
+      "scene": "青い座席の観光バス。左手前の陸は顎が外れそうなほど驚き、右の真由美はマイクを持ち満面の営業スマイル。",
+      "lines": [
+        {
+          "speaker": "真由美",
+          "text": "皆様、おはようございます！"
+        },
+        {
+          "speaker": "陸の心の声",
+          "text": "……母ちゃん！？"
+        }
+      ],
+      "caption": "修学旅行のバスガイドが、うちの母だった。",
+      "file": "01.md",
+      "image": "images/01.jpg",
+      "generated": true
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "急な代役",
+      "scene": "校庭、発車前。左の陸が真由美をバスの陰に引っぱり出して小声で詰め寄る。右の母は両手で謝る。",
+      "lines": [
+        {
+          "speaker": "陸",
+          "text": "なんで言わないんだよ！"
+        },
+        {
+          "speaker": "真由美",
+          "text": "今朝、急に代役でね。"
+        }
+      ],
+      "caption": "よりによって、俺のクラスの一号車。",
+      "file": "02.md",
+      "image": "images/02.jpg",
+      "generated": true
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "口止め",
+      "scene": "右の陸が赤い顔で人差し指を口元に立てる。左の母は少し目を見開く。",
+      "lines": [
+        {
+          "speaker": "陸",
+          "text": "俺が息子って、絶対言うなよ。"
+        }
+      ],
+      "caption": "卒業しても、ずっといじられる。",
+      "file": "03.md",
+      "image": "images/03.jpg",
+      "generated": true
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "お客様",
+      "scene": "扉の前できちんと一礼する母。左の陸が拍子抜けした顔。",
+      "lines": [
+        {
+          "speaker": "真由美",
+          "text": "かしこまりました。お客様。"
+        }
+      ],
+      "caption": "母は一瞬で、他人になった。",
+      "file": "04.md",
+      "image": "images/04.jpg",
+      "generated": true
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "案内開始",
+      "scene": "観光バスの中央通路から前を見る。右で真由美が海辺を案内し、同級生たちが窓際で歓声。左手前の陸は顔を隠す。",
+      "lines": [
+        {
+          "speaker": "真由美",
+          "text": "右手に海が見えてまいります。"
+        }
+      ],
+      "caption": "よそ行きの声を聞くだけで、耳が熱い。",
+      "file": "05.md",
+      "image": "images/05.jpg",
+      "generated": true
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "左手には",
+      "scene": "ガイドが左の席で寝ている担任を手のひらで示しながら面白おかしく話し、同級生が大笑い。陸も吹き出しそう。",
+      "lines": [
+        {
+          "speaker": "真由美",
+          "text": "ちなみに左手には……"
+        },
+        {
+          "speaker": "真由美",
+          "text": "寝ている担任の先生です。"
+        }
+      ],
+      "caption": "バス中が、どっと沸いた。",
+      "file": "06.md",
+      "image": "images/06.jpg",
+      "generated": true
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "隣の席",
+      "scene": "左の陸と隣の丸眼鏡の坂本が青い座席に座る。坂本が満面の笑顔で陸の肩をたたく。",
+      "lines": [
+        {
+          "speaker": "坂本",
+          "text": "あの人、うちの母ちゃんになってほしい。"
+        }
+      ],
+      "caption": "危うく「やるよ」と言いかけた。",
+      "file": "07.md",
+      "image": "images/07.jpg",
+      "generated": true
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "気づく人",
+      "scene": "山道の車内。青ざめる同級生の男子に右の真由美が前方の席を勧める。左の陸はその様子を見ている。",
+      "lines": [
+        {
+          "speaker": "真由美",
+          "text": "前の席、空けてありますよ。"
+        }
+      ],
+      "caption": "誰かが酔う前に、母はその顔に気づいた。",
+      "file": "08.md",
+      "image": "images/08.jpg",
+      "generated": true
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "撮影係",
+      "scene": "昼の海沿いの休憩所。母が生徒たちのスマホを預かり写真を撮る。陸と坂本が背景の仲間たちと笑う。",
+      "lines": [
+        {
+          "speaker": "真由美",
+          "text": "はい、もう一枚！"
+        }
+      ],
+      "caption": "母は全員の写真を撮った。",
+      "file": "09.md",
+      "image": "images/09.jpg",
+      "generated": true
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "写らない人",
+      "scene": "陸の手元のスマホに、陸と坂本たちの集合写真１枚を大きく。遠くで真由美は次のグループの撮影係。",
+      "lines": [],
+      "caption": "どの写真にも、母はいなかった。",
+      "file": "10.md",
+      "image": "images/10.jpg",
+      "generated": true
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "家族旅行",
+      "scene": "売店わき。右の坂本がお土産の小箱を手に問いかける。左の陸は海を見て考える。",
+      "lines": [
+        {
+          "speaker": "坂本",
+          "text": "お前、家族旅行で来たことある？"
+        },
+        {
+          "speaker": "陸",
+          "text": "いや、一回も。"
+        }
+      ],
+      "caption": "言ってから、気づいた。",
+      "file": "11.md",
+      "image": "images/11.jpg",
+      "generated": true
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "すれ違う休み",
+      "scene": "回想。早朝、ささやかな自宅の玄関。制服の母が旅の鞄を持ち振り返る。18歳の陸がスウェットで眠そうに見送る。",
+      "lines": [
+        {
+          "speaker": "真由美",
+          "text": "今度、休みが合ったら行こうね。"
+        }
+      ],
+      "caption": "俺が休みの日は、母がいちばん忙しい日だった。",
+      "file": "12.md",
+      "image": "images/12.jpg",
+      "generated": true
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "初めての旅",
+      "scene": "夕方、海辺の展望台。陸が少し離れた場所で一人、母の背中と夕陽の海を眺める。母はガイドの旗を畳んでいる。",
+      "lines": [],
+      "caption": "今日が、生まれて初めての母との旅行だ。",
+      "file": "13.md",
+      "image": "images/13.jpg",
+      "generated": true
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "お願い",
+      "scene": "右の真由美が振り向く。左の陸が顔を赤くして、おずおずとスマホを差し出す。",
+      "lines": [
+        {
+          "speaker": "陸",
+          "text": "あの、写真……いいですか？"
+        }
+      ],
+      "caption": "俺はガイドさんに声をかけた。",
+      "file": "14.md",
+      "image": "images/14.jpg",
+      "generated": true
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "そうじゃない",
+      "scene": "真由美がいつもの営業スマイルでスマホを受け取り、スマホを陸の方に向けて撮ろうとする。",
+      "lines": [
+        {
+          "speaker": "真由美",
+          "text": "皆さん、こちらに集まって！"
+        }
+      ],
+      "caption": "そうじゃない。",
+      "file": "15.md",
+      "image": "images/15.jpg",
+      "generated": true
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "呼びかけ",
+      "scene": "海辺。右の陸が口を大きく開け、思い切って母に呼びかける。左の真由美が驚いてスマホを下げる。",
+      "lines": [
+        {
+          "speaker": "陸",
+          "text": "母ちゃんも、入れよ。"
+        }
+      ],
+      "caption": "一号車の全員に聞こえた。",
+      "file": "16.md",
+      "image": "images/16.jpg",
+      "generated": true
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "やっと",
+      "scene": "丸眼鏡の坂本が右で噴き出し、左の陸が振り向く。後ろで同級生たちもニヤニヤしている。",
+      "lines": [
+        {
+          "speaker": "坂本",
+          "text": "やっと言った。"
+        },
+        {
+          "speaker": "陸",
+          "text": "は！？"
+        }
+      ],
+      "caption": "驚いたのは俺だけだった。",
+      "file": "17.md",
+      "image": "images/17.jpg",
+      "generated": true
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "開いた窓",
+      "scene": "朝の回想。坂本目線で、観光バスの開いた窓越しに校庭の陸と真由美を見下ろす。陸は口元に指を立てている。",
+      "lines": [
+        {
+          "speaker": "坂本",
+          "text": "朝、バスの窓、全開だったぞ。"
+        }
+      ],
+      "caption": "「絶対言うなよ」から、全部聞かれていた。",
+      "file": "18.md",
+      "image": "images/18.jpg",
+      "generated": true
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "二人並んで",
+      "scene": "海辺の夕日。坂本がスマホを横に構える。前方で母が陸の隣に固く立ち、目を潤ませてぎこちない。",
+      "lines": [
+        {
+          "speaker": "坂本",
+          "text": "お母さーん、もっと息子さんに寄って！"
+        }
+      ],
+      "caption": "一日中しゃべっていた人が、何も言えなくなった。",
+      "file": "19.md",
+      "image": "images/19.jpg",
+      "generated": true
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "一枚の家族写真",
+      "scene": "海と夕日を背景にした記念写真そのもの。肩をぴったり寄せ、目元に涙のある笑顔で同じように口を開けて笑う真由美と陸。写真の主役は２人のみ。",
+      "lines": [],
+      "caption": "初めての家族旅行に、クラス全員が付き合ってくれた。",
+      "file": "20.md",
+      "image": "images/20.jpg",
+      "generated": true
+    }
+  ]
+}

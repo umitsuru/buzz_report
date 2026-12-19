@@ -1,0 +1,416 @@
+{
+  "plan_no": 280,
+  "project": "もしも、有休の人の仕事を代わると１万円もらえる会社があったら。",
+  "folder": "280",
+  "created": "2026-12-19",
+  "maker": "chatgpt",
+  "made_by": "ChatGPT",
+  "acc": "うみつる",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/280/",
+  "format": "story_1koma",
+  "format_name": "縦長3:4・フルカラー漫画・１枚１コマ・全20枚",
+  "aspect_ratio": "3:4",
+  "width": 1080,
+  "height": 1440,
+  "status": "全20枚作成済み",
+  "style": {
+    "gafu_id": "参考投稿No.420",
+    "name": "明るく読みやすい会社員のフルカラー漫画。昼のオフィスは自然光と青、夕方の小さな店は琥珀色。",
+    "defined_in": "common.md",
+    "reference_image": "images/01.jpg"
+  },
+  "image_count": 20,
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "similar": [
+    279
+  ],
+  "reference_posts": [
+    {
+      "no": 420,
+      "folder": "hikaku15/posts/20261218_2133509627568677005/",
+      "used_for": "架空の職場のルールが意外な行動を生む仕組み。１枚１場面、上に会話、下に短い語り。"
+    }
+  ],
+  "initial_mode": "wait_for_explicit_generate_command",
+  "bot_instruction": "画像作成を明示されたときだけ common.md と該当番号の原稿を読み、指定された番号を１枚ずつ作る。Xには投稿しない。",
+  "generator": "chatgpt",
+  "memo": "休む人に代わって仕事をした人が一日計１万円もらえる架空の職場。全員の代わりができる先輩を休ませるために４人が動く。制度と登場人物は創作。",
+  "post_text_ideas": [
+    "有休の人の仕事を代わると、会社が１万円くれる。\n一番稼いでいた先輩が、初めて「休みたい」と言った。"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "一斉に挙手",
+      "scene": "昼のオフィス。右で有休の申請用紙を持って仰天する葵。左に勢いよく手を挙げる藤田。後ろの同僚も一斉に挙手。",
+      "lines": [
+        {
+          "speaker": "葵",
+          "text": "来週、１日休んでも……？"
+        },
+        {
+          "speaker": "藤田",
+          "text": "俺が代わる！"
+        }
+      ],
+      "caption": "うちの会社では、有休の人の仕事を代わると１万円もらえる。",
+      "file": "01.md",
+      "image": "images/01.jpg",
+      "generated": true
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "取り合い",
+      "scene": "手を挙げたまま競う藤田と同僚。右の葵が白い紙を握り締める。",
+      "lines": [
+        {
+          "speaker": "同僚",
+          "text": "先月は藤田さんがやったでしょ！"
+        }
+      ],
+      "caption": "私の有休を巡って、先輩たちが揉め始めた。",
+      "file": "02.md",
+      "image": "images/02.jpg",
+      "generated": true
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "支払うのは",
+      "scene": "右の葵が財布を開いて不安顔、左の部長が手のひらを振って即否定する。",
+      "lines": [
+        {
+          "speaker": "葵",
+          "text": "私の給料からですか？"
+        },
+        {
+          "speaker": "部長",
+          "text": "会社が出すんだよ。"
+        }
+      ],
+      "caption": "もちろん、休む人の給料は減らない。",
+      "file": "03.md",
+      "image": "images/03.jpg",
+      "generated": true
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "山分け",
+      "scene": "朝会。部長が人さし指を１本立て、３人の社員の前で制度を説明。",
+      "lines": [
+        {
+          "speaker": "部長",
+          "text": "一日分で一万円。分担したら山分けだ。"
+        }
+      ],
+      "caption": "お金は、実際に引き受けた人に出る。",
+      "file": "04.md",
+      "image": "images/04.jpg",
+      "generated": true
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "ありがとう",
+      "scene": "事務所で若い女性の同僚が硬い笑顔で別の男性先輩に書類を渡す。後ろから優しく見る葵。",
+      "lines": [
+        {
+          "speaker": "同僚",
+          "text": "明日、すみません……"
+        },
+        {
+          "speaker": "先輩",
+          "text": "むしろ、ありがとう。"
+        }
+      ],
+      "caption": "休む人が謝る光景は、すぐに消えた。",
+      "file": "05.md",
+      "image": "images/05.jpg",
+      "generated": true
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "引き継ぎ",
+      "scene": "藤田が葵のパソコンの横で真剣に業務を教わる。右の葵が手順を指さす。",
+      "lines": [
+        {
+          "speaker": "藤田",
+          "text": "その処理、俺にも教えて。"
+        }
+      ],
+      "caption": "一万円欲しさに、全員が人の仕事を覚え始めた。",
+      "file": "06.md",
+      "image": "images/06.jpg",
+      "generated": true
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "五回",
+      "scene": "昼休み。藤田の机の周りには数人の同僚。左で藤田が誇らしげに弁当の蓋を開け、右の葵が呆れる。",
+      "lines": [
+        {
+          "speaker": "葵",
+          "text": "今月、何回代わったんですか？"
+        },
+        {
+          "speaker": "藤田",
+          "text": "もう５回。"
+        }
+      ],
+      "caption": "一番稼いでいたのは、藤田さんだった。",
+      "file": "07.md",
+      "image": "images/07.jpg",
+      "generated": true
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "有休ゼロ",
+      "scene": "夕暮れ。作業中の藤田に葵が右からカレンダーを持って笑いかける。藤田の笑顔が少し曇る。",
+      "lines": [
+        {
+          "speaker": "葵",
+          "text": "で、先輩はいつ休むんですか？"
+        }
+      ],
+      "caption": "今年、彼が有休を取った日はゼロだった。",
+      "file": "08.md",
+      "image": "images/08.jpg",
+      "generated": true
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "閉店",
+      "scene": "デスクの藤田が財布に入れていた町中華の写真を取り出す。写真に緑の暖簾と白い料理服の父。",
+      "lines": [
+        {
+          "speaker": "藤田",
+          "text": "来週の金曜、休みたいんだけどな。"
+        }
+      ],
+      "caption": "実家の中華屋が、その日で店を閉めるという。",
+      "file": "09.md",
+      "image": "images/09.jpg",
+      "generated": true
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "二人の厨房",
+      "scene": "回想。緑の暖簾の町中華。調理服の父が鍋を振り、私服に眼鏡の藤田がカウンターから見ている。",
+      "lines": [
+        {
+          "speaker": "藤田",
+          "text": "最後くらい、一緒に鍋を振りたいんだ。"
+        }
+      ],
+      "caption": "学生時代は、毎晩二人で厨房に立ったそうだ。",
+      "file": "10.md",
+      "image": "images/10.jpg",
+      "generated": true
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "沈黙",
+      "scene": "朝会。右でおずおずと挙手する藤田。左で社員たちが一斉に俯き目をそらす。",
+      "lines": [
+        {
+          "speaker": "藤田",
+          "text": "金曜の月末処理、誰か代われる？"
+        }
+      ],
+      "caption": "初めて、一本も手が挙がらなかった。",
+      "file": "11.md",
+      "image": "images/11.jpg",
+      "generated": true
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "代わりがいない",
+      "scene": "会議机の上に納品伝票、電卓、ノートパソコン、電話。左で藤田だけが全てを処理、右の葵が見つめる。",
+      "lines": [
+        {
+          "speaker": "葵",
+          "text": "あれ全部できるの、藤田さんだけだよ。"
+        }
+      ],
+      "caption": "全員の代わりができる人の、代わりがいなかった。",
+      "file": "12.md",
+      "image": "images/12.jpg",
+      "generated": true
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "断りの電話",
+      "scene": "夕方の空いた休憩室。右で藤田が半笑いのままスマホで父に断りの電話。左奥で葵が聞いている。",
+      "lines": [
+        {
+          "speaker": "藤田",
+          "text": "ごめん、親父。やっぱ無理だわ。"
+        }
+      ],
+      "caption": "笑って切ったあと、しばらく画面を見ていた。",
+      "file": "13.md",
+      "image": "images/13.jpg",
+      "generated": true
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "四色の付箋",
+      "scene": "右の葵が彼のデスクに４色の無地の付箋を置く。左の藤田が驚いて顔を上げる。",
+      "lines": [
+        {
+          "speaker": "葵",
+          "text": "その一万円、何人まで割れますか？"
+        }
+      ],
+      "caption": "私にできるのは、納品書の照合だけだった。",
+      "file": "14.md",
+      "image": "images/14.jpg",
+      "generated": true
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "立候補",
+      "scene": "朝会。右の葵が納品書を持って挙手。左の若い男性も電話を手に挙手。",
+      "lines": [
+        {
+          "speaker": "葵",
+          "text": "照合、私がやります。"
+        },
+        {
+          "speaker": "同僚",
+          "text": "じゃあ取引先への確認は俺。"
+        }
+      ],
+      "caption": "請求データの入力と、最後の承認にも手が挙がった。",
+      "file": "15.md",
+      "image": "images/15.jpg",
+      "generated": true
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "四人の分担",
+      "scene": "会議室で部長と葵を含む４人の引き継ぎチームに藤田がノートパソコンで教える。",
+      "lines": [
+        {
+          "speaker": "藤田",
+          "text": "一人二千五百円だぞ？"
+        },
+        {
+          "speaker": "葵",
+          "text": "ちょうどいいんです。"
+        }
+      ],
+      "caption": "金曜までの四日間で、四人が一つずつ覚えた。",
+      "file": "16.md",
+      "image": "images/16.jpg",
+      "generated": true
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "処理完了",
+      "scene": "金曜のオフィス、右の葵と部長と二人の同僚だけ。部長が最終承認を終え、葵がほっと顔を上げる。窓の夕焼け。",
+      "lines": [
+        {
+          "speaker": "部長",
+          "text": "よし、今月分、完了。"
+        }
+      ],
+      "caption": "藤田さんのスマホを一度も鳴らさずに済んだ。",
+      "file": "17.md",
+      "image": "images/17.jpg",
+      "generated": true
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "最後の客",
+      "scene": "当日金曜の夜。緑の暖簾の小さな町中華。葵、部長と同僚２人の４人が扉を開ける。中で藤田は眼鏡と白い調理服に藍の前掛けで父の隣。",
+      "lines": [
+        {
+          "speaker": "葵",
+          "text": "四人です。まだ入れますか？"
+        },
+        {
+          "speaker": "藤田",
+          "text": "お前ら……！"
+        }
+      ],
+      "caption": "私たち四人の一万円は、ここで使うと決めていた。",
+      "file": "18.md",
+      "image": "images/18.jpg",
+      "generated": true
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "同じ横顔",
+      "scene": "厨房で藤田と白髪混じりの父が白い調理服に藍の前掛けをして二人並んで中華鍋を振る。同じ横顔、目尻に涙。",
+      "lines": [
+        {
+          "speaker": "父",
+          "text": "お前、腕落ちたな。"
+        },
+        {
+          "speaker": "藤田",
+          "text": "うるせえよ。"
+        }
+      ],
+      "caption": "お父さんはずっと、隣を見て笑っていた。",
+      "file": "19.md",
+      "image": "images/19.jpg",
+      "generated": true
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "まかない",
+      "scene": "閉店後。緑の暖簾を下ろした店舗の中。藤田と父が向かい合い、二人分の炒飯を食べて笑う。作業後の白い調理服のまま。",
+      "lines": [
+        {
+          "speaker": "父",
+          "text": "最後のまかないだ。"
+        }
+      ],
+      "caption": "会社での代役は四人いた。この席だけは、誰にも代われない。",
+      "file": "20.md",
+      "image": "images/20.jpg",
+      "generated": true
+    }
+  ]
+}

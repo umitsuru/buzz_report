@@ -1,0 +1,403 @@
+{
+  "plan_no": 278,
+  "project": "美術の先生が、私の絵に自分の娘の名前を書いた。",
+  "folder": "278",
+  "created": "2026-12-19",
+  "maker": "chatgpt",
+  "made_by": "ChatGPT",
+  "acc": "うみつる",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/278/",
+  "format": "story_1koma",
+  "format_name": "縦長3:4・フルカラー漫画・１枚１コマ・全20枚",
+  "aspect_ratio": "3:4",
+  "width": 1080,
+  "height": 1440,
+  "status": "全20枚作成済み",
+  "style": {
+    "gafu_id": "参考投稿No.434",
+    "name": "夕日の美術室と雨に輝く屋台の色を軸にした、表情豊かな日本のフルカラー漫画。",
+    "defined_in": "common.md",
+    "reference_image": "images/01.jpg"
+  },
+  "image_count": 20,
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "similar": [
+    140
+  ],
+  "reference_posts": [
+    {
+      "no": 434,
+      "folder": "hikaku15/posts/20261218_2133691213312327998/",
+      "used_for": "強烈な出来事から学生時代の話を始める。１枚１場面、上に会話、下に短い語り。"
+    }
+  ],
+  "initial_mode": "wait_for_explicit_generate_command",
+  "bot_instruction": "画像作成を明示されたときだけ common.md と該当番号の原稿を読み、指定された番号を１枚ずつ作る。Xには投稿しない。",
+  "generator": "chatgpt",
+  "memo": "先生の娘が、絵を奪われた結衣と一緒に立ち上がる。亡き父の屋台に一席だけあった予約席と、青い木彫りの小鳥。全20枚の創作。",
+  "post_text_ideas": [
+    "美術の先生が、私の絵に自分の娘の名前を書いた。\n「お前はまた描けばいい」\nもう二度と、描けない絵だった。"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "勝手な署名",
+      "scene": "放課後、左の教師が中央の屋台の油絵に太い黒マーカーを当てる。右の結衣は目を見開く。",
+      "lines": [
+        {
+          "speaker": "結衣",
+          "text": "先生、何を書いてるんですか？"
+        },
+        {
+          "speaker": "高木",
+          "text": "うちの娘の名前。"
+        }
+      ],
+      "caption": "美術の先生が、私の絵に自分の娘の名前を書いた。",
+      "file": "01.md",
+      "image": "images/01.jpg",
+      "generated": true
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "代表作",
+      "scene": "左で結衣が絵の前に割って入る。右の高木がキャップを閉め、冷ややかな目で見下ろす。",
+      "lines": [
+        {
+          "speaker": "高木",
+          "text": "お前、進学しないんだろ？"
+        }
+      ],
+      "caption": "県の高校美術展に出す、学校代表の作品だ。",
+      "file": "02.md",
+      "image": "images/02.jpg",
+      "generated": true
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "推薦",
+      "scene": "右の高木が美大のパンフレットを脇に抱え、左で結衣が硬直している。",
+      "lines": [
+        {
+          "speaker": "高木",
+          "text": "澪には推薦がかかってる。"
+        },
+        {
+          "speaker": "高木",
+          "text": "お前はまた描けばいい。"
+        }
+      ],
+      "caption": "娘の澪さんは、隣のクラスにいた。",
+      "file": "03.md",
+      "image": "images/03.jpg",
+      "generated": true
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "代わりはない",
+      "scene": "美術室。右の結衣が涙をこらえ教師の前で絵を抱きしめる。教師は手を出す。",
+      "lines": [
+        {
+          "speaker": "結衣",
+          "text": "これだけは、だめです。"
+        }
+      ],
+      "caption": "同じ絵なんて、もう描けない。",
+      "file": "04.md",
+      "image": "images/04.jpg",
+      "generated": true
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "屋台の灯",
+      "scene": "回想。雨の夜、赤い暖簾の屋台の前。制服にベージュのコートの結衣が傘を閉じる。白鉢巻の父が鍋の奥で笑う。黄色い丸椅子。",
+      "lines": [
+        {
+          "speaker": "父",
+          "text": "おかえり。今日は塩だぞ。"
+        }
+      ],
+      "caption": "去年の冬まで、ここが私の晩ごはんの場所だった。",
+      "file": "05.md",
+      "image": "images/05.jpg",
+      "generated": true
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "黄色い丸椅子",
+      "scene": "左の父が軒下で、黄色い丸椅子を布で拭く。右に父を見つめる結衣。近くの他の席は満員。",
+      "lines": [
+        {
+          "speaker": "客",
+          "text": "親父さん、ここ空いてる？"
+        },
+        {
+          "speaker": "父",
+          "text": "そこ、予約席なんだ。"
+        }
+      ],
+      "caption": "父は私が塾から帰るまで、一席だけ空けていた。",
+      "file": "06.md",
+      "image": "images/06.jpg",
+      "generated": true
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "空き地",
+      "scene": "冬の雨。屋台がなくなった空き地。一人だけの結衣が傘をさし、黄色い丸椅子を見下ろす。台詞なし。",
+      "lines": [],
+      "caption": "父が急に亡くなって、屋台は人に譲った。",
+      "file": "07.md",
+      "image": "images/07.jpg",
+      "generated": true
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "半年",
+      "scene": "自室。携帯の屋台の写真と何冊もの素描帳を横に並べ、結衣が筆で黄色い丸椅子を塗る。",
+      "lines": [
+        {
+          "speaker": "結衣",
+          "text": "お父さん、ここで合ってる？"
+        }
+      ],
+      "caption": "半年かけて、あの帰り道を描いた。",
+      "file": "08.md",
+      "image": "images/08.jpg",
+      "generated": true
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "持ち去られた絵",
+      "scene": "現在。オリーブのエプロンの高木が絵を抱えて美術室を出ていく。残った結衣の震える手前の肩。",
+      "lines": [
+        {
+          "speaker": "高木",
+          "text": "もう出品者の登録は済んでる。"
+        }
+      ],
+      "caption": "絵はそのまま、運び出された。",
+      "file": "09.md",
+      "image": "images/09.jpg",
+      "generated": true
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "娘のもとへ",
+      "scene": "夕方の学校の階段。左の結衣がスケッチブックを抱えて走る。右の踊り場に澪が立っている。",
+      "lines": [
+        {
+          "speaker": "結衣",
+          "text": "澪さん！"
+        }
+      ],
+      "caption": "私は、先生の娘に会いに行った。",
+      "file": "10.md",
+      "image": "images/10.jpg",
+      "generated": true
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "初対面",
+      "scene": "踊り場で右の澪がスマホで父から来た作品写真を確認し、顔を青くする。左の結衣が見つめる。",
+      "lines": [
+        {
+          "speaker": "澪",
+          "text": "これ……私の出品作なの？"
+        }
+      ],
+      "caption": "澪さんも、その日初めて見た絵だった。",
+      "file": "11.md",
+      "image": "images/11.jpg",
+      "generated": true
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "青い鳥",
+      "scene": "澪の自室での短い回想。黒い長髪に白カチューシャの澪が手製の青い小鳥の彫刻を両手に載せる。奥に教師の父。",
+      "lines": [
+        {
+          "speaker": "澪",
+          "text": "私が出したの、これだよ。"
+        }
+      ],
+      "caption": "彼女は一年かけて、木を彫っていた。",
+      "file": "12.md",
+      "image": "images/12.jpg",
+      "generated": true
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "二人分",
+      "scene": "学校階段。澪が自分の青い小鳥の写真を結衣に見せ、静かに怒りをこらえる。",
+      "lines": [
+        {
+          "speaker": "澪",
+          "text": "父に「こんなのじゃ勝てない」って。"
+        }
+      ],
+      "caption": "あの人は、二人分の作品を奪っていた。",
+      "file": "13.md",
+      "image": "images/13.jpg",
+      "generated": true
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "校長室",
+      "scene": "翌朝。校長室で、右の澪が真剣に話し、隣の結衣が素描帳を机に開く。左に白髪の女性校長。",
+      "lines": [
+        {
+          "speaker": "澪",
+          "text": "出品を止めてください。"
+        }
+      ],
+      "caption": "二人で、審査が始まる前に学校に訴えた。",
+      "file": "14.md",
+      "image": "images/14.jpg",
+      "generated": true
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "制作記録",
+      "scene": "校長室。机上に同じ屋台の制作途中の写真数枚、下絵の束とスケッチブック。奥に結衣と澪。",
+      "lines": [
+        {
+          "speaker": "結衣",
+          "text": "描き始めた日から、全部あります。"
+        }
+      ],
+      "caption": "美術部の記録係が、毎週写真を撮ってくれていた。",
+      "file": "15.md",
+      "image": "images/15.jpg",
+      "generated": true
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "私の鳥",
+      "scene": "校長室。右の父・高木が椅子に座り気まずく眼鏡をずらす。左の澪が立って父を真正面から見る。",
+      "lines": [
+        {
+          "speaker": "高木",
+          "text": "お前の将来のために……"
+        },
+        {
+          "speaker": "澪",
+          "text": "私の鳥、どこにやったの。"
+        }
+      ],
+      "caption": "澪さんが初めて、お父さんの言葉を遮った。",
+      "file": "16.md",
+      "image": "images/16.jpg",
+      "generated": true
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "返却",
+      "scene": "夕方の美術準備室。高木が棚から布にくるまれた青い木彫りの鳥を取り出して澪に返す。隣の結衣も額を受け取る。",
+      "lines": [
+        {
+          "speaker": "高木",
+          "text": "二人とも、本当にすまなかった。"
+        }
+      ],
+      "caption": "学校は出品を取り下げ、先生は顧問を外れた。",
+      "file": "17.md",
+      "image": "images/17.jpg",
+      "generated": true
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "文化祭",
+      "scene": "秋の文化祭、校内の展示室。壁に赤い暖簾の絵、隣の小台に青い鳥。右で澪が釘打ちを終え、左で結衣が微笑む。",
+      "lines": [
+        {
+          "speaker": "澪",
+          "text": "隣、いい？"
+        },
+        {
+          "speaker": "結衣",
+          "text": "もちろん。"
+        }
+      ],
+      "caption": "文化祭。偽の署名は塗りつぶして、自分の名前を入れた。",
+      "file": "18.md",
+      "image": "images/18.jpg",
+      "generated": true
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "一脚",
+      "scene": "文化祭の教室。絵の前に家から持ち込んだ本物の黄色い丸椅子。右の澪が指さし、左の結衣に尋ねる。",
+      "lines": [
+        {
+          "speaker": "澪",
+          "text": "この椅子、座ってもいい？"
+        }
+      ],
+      "caption": "家に残った、あの一脚も展示した。",
+      "file": "19.md",
+      "image": "images/19.jpg",
+      "generated": true
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "予約席",
+      "scene": "夕日の美術室。黄色い丸椅子に座ってこちらを見上げる澪と、その隣で素描帳に彼女を描き始める結衣。奥に屋台の絵と青い鳥。",
+      "lines": [
+        {
+          "speaker": "結衣",
+          "text": "そこ、予約席なんだ。"
+        },
+        {
+          "speaker": "結衣",
+          "text": "澪さんの。"
+        }
+      ],
+      "caption": "父の口ぐせが、初めて私の口から出た。",
+      "file": "20.md",
+      "image": "images/20.jpg",
+      "generated": true
+    }
+  ]
+}
