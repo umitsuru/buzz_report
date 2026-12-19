@@ -7039,7 +7039,7 @@
     "aspect_ratio": "3:4",
     "maker": "user",
     "images_only": true,
-    "status": "全18枚（3枚目・5枚目を削除し並べ替え・未投稿）",
+    "status": "投稿済み",
     "acc": "やまつる",
     "page_labels": [
       "No.250 Fable案14 寝室を別に",
@@ -7073,7 +7073,18 @@
     ],
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "アストラ（普通のChatGPT）で全20枚を作り直し（No.94風）"
+    "img_gen_note": "アストラ（普通のChatGPT）で全20枚を作り直し（No.94風）",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-19T10:52:00+09:00",
+      "via": "Chrome（引用ポスト）",
+      "postiz_id": null,
+      "url": "https://x.com/yamatsullu/status/2134103626423619737",
+      "text": "ちょっぴり大人な２コマ漫画（第４回）",
+      "quote_of": "https://x.com/yamatsullu/status/2133333759332339781",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 255,
