@@ -11,17 +11,17 @@
     245
   ],
   "format": "story_age",
-  "format_name": "全21枚・1〜20枚目は縦長2:3の上下2コマ・21枚目は縦長9:16の一枚絵",
-  "image_count": 21,
+  "format_name": "全30枚・1〜29枚目は縦長2:3の上下2コマ・30枚目は横長16:9の一枚絵",
+  "image_count": 30,
   "aspect_ratio": "2:3",
   "width": 1080,
   "height": 1620,
-  "status": "全21枚作成済み",
+  "status": "全30枚作成済み",
   "initial_mode": "wait_for_explicit_generate_command",
   "generator": "ChatGPT",
-  "bot_instruction": "common.md と images/01.jpg で人物と画風を確認し、各ページの原稿に従う。1〜20枚目は縦長2:3の上下2コマ。21枚目だけは縦長9:16の一枚絵。指定の札、セリフ、地の文、下書き、心の声、完の文字は変えない。",
+  "bot_instruction": "common.md と images/01.jpg で人物と画風を確認し、各ページの原稿に従う。1〜29枚目は縦長2:3の上下2コマ。30枚目だけは横長16:9の一枚絵。右上にページ番号、20枚目の右下端にだけ案内を入れる。指定の札、セリフ、地の文、下書き、心の声、完、ページ番号、案内の文字は変えない。",
   "fiction_notice": "人物、施設、出来事はすべて架空。子どもの場面は健全な日常のみ。",
-  "memo": "2年間の片思いが実ったケンは、交際10日目に美咲の妊娠を知る。美咲を自分のものにしようとする元彼。ケンはひなが自分から「パパ」と呼ぶ日を何年も待つ。1枚目の青と黄色のマグの間に、21枚目でひなの小さな赤いカップが加わる。構成は outline_2koma.md。",
+  "memo": "2年間の片思いが実ったケンは、交際10日目に美咲の妊娠を知る。美咲を自分のものにしようとする元彼。ケンは美咲と結婚せず、三人で暮らしながら、ひなが自分から「パパ」と呼ぶ日を何年も待つ。1枚目の青と黄色のマグの間に、30枚目でひなの小さな赤いカップが加わる。構成は outline_2koma.md。旧版の画像21枚は images/old_v3/ に保存。",
   "post_text_ideas": [
     "元彼の子を妊娠していたとわかった女の末路。"
   ],
@@ -43,7 +43,7 @@
   ],
   "style": {
     "gafu_id": "No.245",
-    "name": "細い線と柔らかな光のカラーアニメ調。時期の切り替わりに左上の札、回想は黒い縁。最終ページは一枚絵。",
+    "name": "細い線と柔らかな光のカラーアニメ調。時期の切り替わりに左上の札、回想は黒い縁。全ページ右上に番号。最終ページは横長の一枚絵。",
     "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/268/images/01.jpg",
     "reference_images": [
       "https://buzz-report.pages.dev/hikaku15/plans/268/images/01.jpg",
@@ -54,7 +54,7 @@
   "pages": [
     {
       "page": 1,
-      "label": "1/21",
+      "label": "1/30",
       "file": "01.md",
       "title": "交際10日目",
       "age": "27歳",
@@ -70,11 +70,12 @@
       "aspect_ratio": "2:3",
       "width": 1080,
       "height": 1620,
-      "panels": 2
+      "panels": 2,
+      "label_position": "右上"
     },
     {
       "page": 2,
-      "label": "2/21",
+      "label": "2/30",
       "file": "02.md",
       "title": "2年間の片思い",
       "age": "交際前",
@@ -90,11 +91,12 @@
       "aspect_ratio": "2:3",
       "width": 1080,
       "height": 1620,
-      "panels": 2
+      "panels": 2,
+      "label_position": "右上"
     },
     {
       "page": 3,
-      "label": "3/21",
+      "label": "3/30",
       "file": "03.md",
       "title": "10日前",
       "age": "27歳",
@@ -112,11 +114,12 @@
       "aspect_ratio": "2:3",
       "width": 1080,
       "height": 1620,
-      "panels": 2
+      "panels": 2,
+      "label_position": "右上"
     },
     {
       "page": 4,
-      "label": "4/21",
+      "label": "4/30",
       "file": "04.md",
       "title": "合鍵",
       "age": "27歳",
@@ -134,11 +137,12 @@
       "aspect_ratio": "2:3",
       "width": 1080,
       "height": 1620,
-      "panels": 2
+      "panels": 2,
+      "label_position": "右上"
     },
     {
       "page": 5,
-      "label": "5/21",
+      "label": "5/30",
       "file": "05.md",
       "title": "3日前",
       "age": "27歳",
@@ -154,11 +158,12 @@
       "aspect_ratio": "2:3",
       "width": 1080,
       "height": 1620,
-      "panels": 2
+      "panels": 2,
+      "label_position": "右上"
     },
     {
       "page": 6,
-      "label": "6/21",
+      "label": "6/30",
       "file": "06.md",
       "title": "まさか",
       "age": "27歳",
@@ -174,11 +179,12 @@
       "aspect_ratio": "2:3",
       "width": 1080,
       "height": 1620,
-      "panels": 2
+      "panels": 2,
+      "label_position": "右上"
     },
     {
       "page": 7,
-      "label": "7/21",
+      "label": "7/30",
       "file": "07.md",
       "title": "最低の理由",
       "age": "27歳",
@@ -196,11 +202,12 @@
       "aspect_ratio": "2:3",
       "width": 1080,
       "height": 1620,
-      "panels": 2
+      "panels": 2,
+      "label_position": "右上"
     },
     {
       "page": 8,
-      "label": "8/21",
+      "label": "8/30",
       "file": "08.md",
       "title": "決別",
       "age": "27歳",
@@ -217,11 +224,12 @@
       "aspect_ratio": "2:3",
       "width": 1080,
       "height": 1620,
-      "panels": 2
+      "panels": 2,
+      "label_position": "右上"
     },
     {
       "page": 9,
-      "label": "9/21",
+      "label": "9/30",
       "file": "09.md",
       "title": "現在",
       "age": "27歳",
@@ -237,11 +245,12 @@
       "aspect_ratio": "2:3",
       "width": 1080,
       "height": 1620,
-      "panels": 2
+      "panels": 2,
+      "label_position": "右上"
     },
     {
       "page": 10,
-      "label": "10/21",
+      "label": "10/30",
       "file": "10.md",
       "title": "別れ",
       "age": "27歳",
@@ -258,11 +267,12 @@
       "aspect_ratio": "2:3",
       "width": 1080,
       "height": 1620,
-      "panels": 2
+      "panels": 2,
+      "label_position": "右上"
     },
     {
       "page": 11,
-      "label": "11/21",
+      "label": "11/30",
       "file": "11.md",
       "title": "2年間",
       "age": "27歳",
@@ -278,11 +288,12 @@
       "aspect_ratio": "2:3",
       "width": 1080,
       "height": 1620,
-      "panels": 2
+      "panels": 2,
+      "label_position": "右上"
     },
     {
       "page": 12,
-      "label": "12/21",
+      "label": "12/30",
       "file": "12.md",
       "title": "3日後",
       "age": "27歳",
@@ -298,11 +309,12 @@
       "aspect_ratio": "2:3",
       "width": 1080,
       "height": 1620,
-      "panels": 2
+      "panels": 2,
+      "label_position": "右上"
     },
     {
       "page": 13,
-      "label": "13/21",
+      "label": "13/30",
       "file": "13.md",
       "title": "6日後",
       "age": "27歳",
@@ -319,11 +331,12 @@
       "aspect_ratio": "2:3",
       "width": 1080,
       "height": 1620,
-      "panels": 2
+      "panels": 2,
+      "label_position": "右上"
     },
     {
       "page": 14,
-      "label": "14/21",
+      "label": "14/30",
       "file": "14.md",
       "title": "1週間後",
       "age": "27歳",
@@ -340,12 +353,78 @@
       "aspect_ratio": "2:3",
       "width": 1080,
       "height": 1620,
-      "panels": 2
+      "panels": 2,
+      "label_position": "右上"
     },
     {
       "page": 15,
-      "label": "15/21",
+      "label": "15/30",
       "file": "15.md",
+      "title": "そばにいたい",
+      "age": "27歳",
+      "scene": "上段　玄関。ケンが顔を上げ、スマホに書けなかった言葉を、今度は美咲の目を見て話す。\n下段　二人は同じ高さで向き合う。ケンがようやく伝えた言葉に、美咲は涙ぐんでうなずく。",
+      "lines": [
+        "ケン「俺、まだ父親になれるかは分からない」",
+        "ケン「でも、美咲が好きなんだ。そばにいたい」",
+        "美咲「……うん。私も」"
+      ],
+      "label_text": "",
+      "flashback": false,
+      "composition": "14枚目のすぐあと。ケンの服と美咲のカーディガン、玄関をそろえる。プロポーズや結婚の演出は入れない。",
+      "image": "images/15.jpg",
+      "aspect_ratio": "2:3",
+      "width": 1080,
+      "height": 1620,
+      "panels": 2,
+      "label_position": "右上"
+    },
+    {
+      "page": 16,
+      "label": "16/30",
+      "file": "16.md",
+      "title": "つわり",
+      "age": "27歳",
+      "scene": "上段　美咲の部屋。つわりで食べ物を受けつけず、ソファで小さくなっている美咲に、ケンが尋ねる。\n下段　ケンがしゃがんで目線を合わせ、小さなガラスの器に入れた氷を差し出す。美咲の表情が少し和らぐ。",
+      "lines": [
+        "ケン「今、何なら食べられそう？」",
+        "美咲「……氷、ひとつだけ」",
+        "ケン「おかわり、いくらでもあるよ」"
+      ],
+      "label_text": "つわりの頃",
+      "flashback": false,
+      "composition": "お腹のふくらみはまだ目立たない。ケンの表情と、氷に室内灯が映る小さな器を見せる。",
+      "image": "images/16.jpg",
+      "aspect_ratio": "2:3",
+      "width": 1080,
+      "height": 1620,
+      "panels": 2,
+      "label_position": "右上"
+    },
+    {
+      "page": 17,
+      "label": "17/30",
+      "file": "17.md",
+      "title": "靴ひも",
+      "age": "27歳",
+      "scene": "上段　健診に出かける朝。美咲が玄関に腰を下ろす。大きくなったお腹で、スニーカーに手が届かない。\n下段　ケンは美咲の足元に膝をつき、白いひもを蝶結びにしながら、うれしそうに顔を上げる。",
+      "lines": [
+        "美咲「もう、靴ひもも結べないや」",
+        "ケン「じゃあ、明日も会いに来る理由ができた」"
+      ],
+      "label_text": "妊娠9か月",
+      "flashback": false,
+      "composition": "美咲が着たマタニティワンピースの上からお腹の丸みを見せる。下は結ぶ手と見上げるケンに寄る。",
+      "image": "images/17.jpg",
+      "aspect_ratio": "2:3",
+      "width": 1080,
+      "height": 1620,
+      "panels": 2,
+      "label_position": "右上"
+    },
+    {
+      "page": 18,
+      "label": "18/30",
+      "file": "18.md",
       "title": "ひなが生まれた日",
       "age": "28歳",
       "scene": "上段　明るい病室。美咲がおくるみに包まれた生まれたばかりの娘に、ケンを紹介する。\n下段　ケンが赤ちゃんに深々とお辞儀する。美咲は思わず笑う。",
@@ -357,36 +436,106 @@
       "label_text": "28歳・ひなが生まれた日",
       "flashback": false,
       "composition": "美咲の腕の中でひなの頭と体を支える。下はケンの丁寧なお辞儀と、美咲の笑い顔を同じ画面に。ケンがひなに挨拶する吹き出しは、しっぽをケンの口元へ向ける。",
-      "image": "images/15.jpg",
+      "image": "images/18.jpg",
       "aspect_ratio": "2:3",
       "width": 1080,
       "height": 1620,
-      "panels": 2
+      "panels": 2,
+      "label_position": "右上"
     },
     {
-      "page": 16,
-      "label": "16/21",
-      "file": "16.md",
+      "page": 19,
+      "label": "19/30",
+      "file": "19.md",
+      "title": "おむつ替え",
+      "age": "28歳",
+      "scene": "上段　朝早く、寝不足の美咲が目を覚ます。ケンはひなのそばで新しいおむつを手にしている。\n下段　おむつを替え終えたケンは、おくるみのひなを抱き、眠る美咲を起こさないように小声で話しかける。",
+      "lines": [
+        "美咲「ごめん、私、また寝ちゃってた？」",
+        "ケン「おむつは俺が替えるよ」",
+        "ケン「ママ、もう少し寝かせてあげような」"
+      ],
+      "label_text": "生後1か月",
+      "flashback": false,
+      "composition": "赤ちゃんは着衣で、肌を出さず、タオルとおむつで状況が伝わるようにする。抱っこは首と背中を支えて。",
+      "image": "images/19.jpg",
+      "aspect_ratio": "2:3",
+      "width": 1080,
+      "height": 1620,
+      "panels": 2,
+      "label_position": "右上"
+    },
+    {
+      "page": 20,
+      "label": "20/30",
+      "file": "20.md",
       "title": "一緒に暮らす前",
       "age": "29歳",
       "scene": "上段　新居。ケンが1歳頃のひなを抱っこしたまま、美咲に声をかける。\n下段　ケンがひなを大切に抱いたまま頼む。美咲が少し寂しそうな顔をする。",
       "lines": [
         "ケン「一つだけ、約束してくれる？」",
-        "ケン「あの子に、俺のこと、パパって呼ばせないで」"
+        "ケン「この子に、俺のこと、パパって呼ばせないで」"
       ],
       "label_text": "29歳・一緒に暮らす前",
       "flashback": false,
       "composition": "ケンのひなを支える手を見せる。下はケンが話していることを明確にし、美咲の表情も見せる。理由を説明する文字は足さない。",
-      "image": "images/16.jpg",
+      "image": "images/20.jpg",
       "aspect_ratio": "2:3",
       "width": 1080,
       "height": 1620,
-      "panels": 2
+      "panels": 2,
+      "continuation_text": "リプ欄に続きます",
+      "continuation_position": "右下端",
+      "label_position": "右上"
     },
     {
-      "page": 17,
-      "label": "17/21",
-      "file": "17.md",
+      "page": 21,
+      "label": "21/30",
+      "file": "21.md",
+      "title": "ひなが決めること",
+      "age": "29歳",
+      "scene": "上段　同じ新居。美咲が少し不安そうにケンを見上げる。\n下段　ケンは腕の中で眠るひなの顔を見つめたまま、ゆっくり答える。",
+      "lines": [
+        "美咲「……どうして？」",
+        "ケン「美咲は、俺を選んでくれたでしょ」",
+        "ケン「ひなにも、自分で選んでほしいんだ」"
+      ],
+      "label_text": "",
+      "flashback": false,
+      "composition": "20枚目と同じ服と夕日。ひなの呼び方は、美咲にもケンにも決めさせない。今はまだ、自分の願いを口にしない。",
+      "image": "images/21.jpg",
+      "aspect_ratio": "2:3",
+      "width": 1080,
+      "height": 1620,
+      "panels": 2,
+      "label_position": "右上"
+    },
+    {
+      "page": 22,
+      "label": "22/30",
+      "file": "22.md",
+      "title": "公園で",
+      "age": "30歳",
+      "scene": "上段　砂場で遊ぶひなを見守るケンに、近くにいた女性が何気なく話しかける。ケンは笑って答える。\n下段　遊ぶひなに視線を戻したケンの笑顔が、ほんの少しだけ揺れる。",
+      "lines": [
+        "近所の女性「ひなちゃんのお父さんですか？」",
+        "ケン「いえ、お父さんじゃないんです。お母さんのパートナーで……」",
+        "ケンの心の声「自分で言ったのに、なんでこんなに寂しいんだろう。」"
+      ],
+      "label_text": "30歳・ひな2歳",
+      "flashback": false,
+      "composition": "上は近所の女性の質問とケンの返事。下はふと気づいた寂しさをケンの目元に。心の声を白地に黒い細枠の横書きで入れる。",
+      "image": "images/22.jpg",
+      "aspect_ratio": "2:3",
+      "width": 1080,
+      "height": 1620,
+      "panels": 2,
+      "label_position": "右上"
+    },
+    {
+      "page": 23,
+      "label": "23/30",
+      "file": "23.md",
       "title": "いつもの日常",
       "age": "31歳",
       "scene": "上段　朝食中、3歳頃のひながパンの耳をケンの口元に差し出す。\n下段　夜、寝かしつけを終えたケンの服をひながつかむ。ケンが顔を近づけて答える。",
@@ -399,16 +548,80 @@
       "label_text": "31歳・いつもの日常",
       "flashback": false,
       "composition": "上は朝日の食卓。ひなの小さな指にパンの耳。下は静かな寝室で、ケンの服をつかむ手と目線を合わせるケンを見せる。上下ともひな、ケンの順。",
-      "image": "images/17.jpg",
+      "image": "images/23.jpg",
       "aspect_ratio": "2:3",
       "width": 1080,
       "height": 1620,
-      "panels": 2
+      "panels": 2,
+      "label_position": "右上"
     },
     {
-      "page": 18,
-      "label": "18/21",
-      "file": "18.md",
+      "page": 24,
+      "label": "24/30",
+      "file": "24.md",
+      "title": "熱を出した夜",
+      "age": "31歳",
+      "scene": "上段　夜中。熱を出したひなが眠るまで、ケンは布団の横に座っている。美咲がそっと声をかける。\n下段　ひなの小さな手がケンの指を握っている。ケンはその手を見つめ、静かに答える。",
+      "lines": [
+        "美咲「もう私が代わるよ。明日、仕事でしょ？」",
+        "ケン「……もう少し、俺がそばにいたいんだ」"
+      ],
+      "label_text": "ひなが熱を出した夜",
+      "flashback": false,
+      "composition": "23枚目の「ここにいて」を受ける。今度はケンのほうが離れたくない。ひなの手とケンの目元を隠さない。",
+      "image": "images/24.jpg",
+      "aspect_ratio": "2:3",
+      "width": 1080,
+      "height": 1620,
+      "panels": 2,
+      "label_position": "右上"
+    },
+    {
+      "page": 25,
+      "label": "25/30",
+      "file": "25.md",
+      "title": "お迎え",
+      "age": "32歳",
+      "scene": "上段　夕方の保育園。会社帰りのケンが、ひなの目線までしゃがんで話しかける。\n下段　ひなが驚くケンの首に飛びついて、うれしそうに教える。",
+      "lines": [
+        "ケン「今日のお迎え、ママじゃなくてごめんな」",
+        "ひな「けんちゃんがいいって、ひなが頼んだの！」"
+      ],
+      "label_text": "32歳・ひな4歳",
+      "flashback": false,
+      "composition": "赤い髪ゴムと小さな通園かばん。ひなが自分から選んで待っていた人だと伝わるように、二人の顔に寄る。",
+      "image": "images/25.jpg",
+      "aspect_ratio": "2:3",
+      "width": 1080,
+      "height": 1620,
+      "panels": 2,
+      "label_position": "右上"
+    },
+    {
+      "page": 26,
+      "label": "26/30",
+      "file": "26.md",
+      "title": "帰り道",
+      "age": "33歳",
+      "scene": "上段　仕事のあと、夕暮れの坂道を鞄を抱えて走って帰るケン。\n下段　玄関が開く。美咲が笑い、その前でひなが両腕をいっぱいに広げて駆け寄る。ケンの目に映る二人。",
+      "lines": [
+        "ケンの心の声「前は、美咲に会いたくて、急いでた。」",
+        "ケンの心の声「今は、二人に会いたくて、走ってる。」"
+      ],
+      "label_text": "33歳・ひな5歳",
+      "flashback": false,
+      "composition": "二つの心の声は白地に細い黒枠、明朝体で横書き。ひなの伸ばした腕と美咲の笑顔を隠さない。",
+      "image": "images/26.jpg",
+      "aspect_ratio": "2:3",
+      "width": 1080,
+      "height": 1620,
+      "panels": 2,
+      "label_position": "右上"
+    },
+    {
+      "page": 27,
+      "label": "27/30",
+      "file": "27.md",
       "title": "ひなの運動会",
       "age": "33歳",
       "scene": "上段　園の運動会。スタート位置に立つ5歳頃のひなが観客席を探し、カメラを構えるケンと目が合う。\n下段　ひながケンに向かって満面の笑みで初めて自分から呼ぶ。",
@@ -418,16 +631,17 @@
       "label_text": "33歳・ひなの運動会",
       "flashback": false,
       "composition": "上は無言のまま、ひなとケンの視線をつなぐ。下は呼びかけるひなの顔に寄り、セリフを大きく見せる。ケンの返事は次のページまで入れない。",
-      "image": "images/18.jpg",
+      "image": "images/27.jpg",
       "aspect_ratio": "2:3",
       "width": 1080,
       "height": 1620,
-      "panels": 2
+      "panels": 2,
+      "label_position": "右上"
     },
     {
-      "page": 19,
-      "label": "19/21",
-      "file": "19.md",
+      "page": 28,
+      "label": "28/30",
+      "file": "28.md",
       "title": "初めてなのに",
       "age": "33歳",
       "scene": "上段　ケンがカメラを下ろし、周りの誰よりも高く手を挙げて答える。\n下段　そばの美咲が涙ぐみながら笑う。",
@@ -437,17 +651,18 @@
       ],
       "label_text": "",
       "flashback": false,
-      "composition": "18枚目と同じ運動会。ケンは片手でカメラを支え、もう一方の手を高く挙げる。下は思わず笑みがこぼれた美咲の目に光る涙を見せる。",
-      "image": "images/19.jpg",
+      "composition": "27枚目と同じ運動会。ケンは片手でカメラを支え、もう一方の手を高く挙げる。下は思わず笑みがこぼれた美咲の目に光る涙を見せる。",
+      "image": "images/28.jpg",
       "aspect_ratio": "2:3",
       "width": 1080,
       "height": 1620,
-      "panels": 2
+      "panels": 2,
+      "label_position": "右上"
     },
     {
-      "page": 20,
-      "label": "20/21",
-      "file": "20.md",
+      "page": 29,
+      "label": "29/30",
+      "file": "29.md",
       "title": "待っていた言葉",
       "age": "33歳",
       "scene": "上段　運動会の観客席。ひなを見守る二人。美咲がケンに話しかけ、ケンが答える。\n下段　ひなを見つめるケンが、涙でくしゃくしゃに笑う。",
@@ -459,16 +674,17 @@
       "label_text": "",
       "flashback": false,
       "composition": "上のケンのセリフは二重かぎ括弧『』も描く。下はケンの目からあふれる涙と、嬉しくてたまらない笑顔に寄る。最後のセリフの後に説明を足さない。",
-      "image": "images/20.jpg",
+      "image": "images/29.jpg",
       "aspect_ratio": "2:3",
       "width": 1080,
       "height": 1620,
-      "panels": 2
+      "panels": 2,
+      "label_position": "右上"
     },
     {
-      "page": 21,
-      "label": "21/21",
-      "file": "21.md",
+      "page": 30,
+      "label": "30/30",
+      "file": "30.md",
       "title": "完",
       "age": "33歳",
       "scene": "朝日が差し込む、幸せな休日の食卓。ひながケンの鼻にクリームをつけ、美咲とひなとケンが大笑いしている。3人の中で、ケンが誰よりも幸せそうに笑っている。",
@@ -478,14 +694,20 @@
       ],
       "label_text": "",
       "flashback": false,
-      "composition": "1枚目の青と黄色のマグカップの間に、ひなの小さな赤いカップを置く。ケンの鼻先のクリーム、ひなの指先、三人の表情と三つのカップが見えるように。朝の光の中、ケンの笑顔が最も大きく弾ける瞬間を描く。",
-      "image": "images/21.jpg",
-      "aspect_ratio": "9:16",
-      "width": 1080,
-      "height": 1920,
-      "panels": 1
+      "composition": "横長の一枚絵。食卓に左からケンの青いマグ、ひなの小さな赤いカップ、美咲の黄色いマグを並べる。青と黄色は1枚目と同じ器。ケンの鼻先のクリーム、ひなの指先、三人の表情と三つのカップが見えるように。朝の光の中、ケンの笑顔が最も大きく弾ける瞬間を描く。心の声の最初の2行は上中央、2段落目は下に置き、右下に「完」を入れる。",
+      "image": "images/30.jpg",
+      "aspect_ratio": "16:9",
+      "width": 1920,
+      "height": 1080,
+      "panels": 1,
+      "label_position": "右上"
     }
   ],
-  "last_page_aspect_ratio": "9:16",
-  "last_page_height": 1920
+  "last_page_aspect_ratio": "16:9",
+  "last_page_height": 1080,
+  "last_page_width": 1920,
+  "backup": {
+    "images": "images/old_v3",
+    "image_count": 21
+  }
 }
