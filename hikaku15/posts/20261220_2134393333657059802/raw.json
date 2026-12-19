@@ -1,0 +1,53 @@
+{
+  "id": "2134393333657059802",
+  "url": "https://x.com/i_have_a_pun/status/2134393333657059802",
+  "own": false,
+  "collected_at": "2026-12-20T08:28:00+09:00",
+  "author": {
+    "name": "ぷん",
+    "handle": "@i_have_a_pun",
+    "followers": 486590
+  },
+  "posted_at": "2026-12-20T06:00:00+09:00",
+  "metrics": {
+    "views": 596361,
+    "likes": 637,
+    "reposts": 63,
+    "quotes": 17,
+    "replies": 36,
+    "bookmarks": 130
+  },
+  "text": "子供のために離婚\n\n↑離婚しなかった母\n↓離婚した母",
+  "thread": [
+    {
+      "id": "2134393333657059802",
+      "text": "子供のために離婚\n\n↑離婚しなかった母\n↓離婚した母",
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg",
+        "10.jpg",
+        "11.jpg",
+        "12.jpg",
+        "13.jpg",
+        "14.jpg",
+        "15.jpg",
+        "16.jpg",
+        "17.jpg",
+        "18.jpg",
+        "19.jpg",
+        "20.jpg"
+      ]
+    }
+  ],
+  "image_count": 20,
+  "top_replies": [],
+  "top_quotes": [],
+  "note": "画像20枚はすべて元投稿1件に添付されている（API の attachments に20件。01.jpg は JPEG で 960×1200、02〜20.jpg は元が PNG で 561×701。02〜20 は ?format=jpg&name=orig だと 404 になるため、同じ寸法のまま JPEG で取得できる ?format=jpg&name=large で取得した）。01.jpg は表紙で、上下2段のイラスト。上段の左上に「離婚しなかった母」、下段の左上に「離婚した母」のラベルがあり、それぞれ夫婦と泣いている子供が描かれている。02〜20.jpg は漫画のコマで、上下2段の比較になっている。上段の左上に「離婚しなかった母」、下段の左上に「離婚した母」のラベルがあり、吹き出しにセリフが入っている。画像内にページ番号はない。投稿者本人の画像付きセルフリプは検索で見つからなかった（会話検索の結果は元投稿のみで、次ページは result_count 0。from:i_have_a_pun to:i_have_a_pun の検索も result_count 0）。本文は display_text_range [0,26] の表示部分のみで、API本文末尾の画像リンク https://t.co/bzduGCVBup は除いた（lang は ja）。引用している投稿はない。手元にある同じ作者の過去の保存分（29件）の画像とは、MD5が1枚も一致しない。今回は投稿本体だけを保存し、返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-20 08:27頃 JST 時点。動画なし。"
+}
