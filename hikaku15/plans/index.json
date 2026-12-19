@@ -3239,7 +3239,7 @@
     "aspect_ratio": "1:1",
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・16枚",
-    "status": "全16枚作成済み（土曜の朝・週3パート・オチ追加版・チェック済み）。12/12 10枚目のセリフを「私の今日と、同じだけ」に修正（前の版は images/old_v9）",
+    "status": "投稿済み",
     "maker": "claude",
     "text_src": {
       "no": 8,
@@ -3251,7 +3251,17 @@
     "img_gen_src": "記録",
     "img_gen_note": "project.json：generator＝チャッピー",
     "standby": true,
-    "standby_at": "2026-12-15"
+    "standby_at": "2026-12-15",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-19T11:42:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxtp0xt00fh0pm078cvwcst7",
+      "url": "https://x.com/umitsuru_fire/status/2134117180266406142",
+      "text": "「土曜くらい、ゆっくりさせてよ」と旦那に言われた",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 119,
