@@ -18,8 +18,8 @@
   "height": 1920,
   "status": "1枚目の見本作成済み",
   "initial_mode": "wait_for_explicit_generate_command",
-  "bot_instruction": "common.md と 01.md、images/01.jpg を見本にする。現在はアメリカ編1枚だけの試作。",
-  "memo": "参考投稿No.401から、国名と白背景の構図を採用。各年代の魅力を架空の3人で描くファッション企画。男性の好みには個人差があり、統計に基づく順位ではありません。",
+  "bot_instruction": "common.md と 01.md に従い、最初から縦長9:16で構図を決めて生成する。画像は images/01.jpg が見本。現在はアメリカ編1枚だけの試作。",
+  "memo": "参考投稿No.401から、国名と白背景の構図を採用。各年代の魅力を架空の3人で描くファッション企画。男性の好みには個人差があり、統計に基づく順位ではありません。 初版は images/old_v1/01.jpg に保存。",
   "fiction_notice": "全員が実在の人物に似せていない架空の成人。",
   "reference_posts": [
     {
@@ -32,7 +32,7 @@
   ],
   "style": {
     "gafu_id": "photo",
-    "name": "白背景のスタジオ写真と上部の国名",
+    "name": "白背景の全身写真・上部に国名と国旗・足元に英語の年代",
     "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/269/images/01.jpg"
   },
   "pages": [
@@ -41,9 +41,15 @@
       "label": "USA",
       "file": "01.md",
       "title": "アメリカ",
-      "scene": "白いスタジオに、左から白いタンクトップとデニムの24歳、黒いワンピースの35歳、赤いラップワンピースの47歳の女性。全員の顔と全身を一つの縦長の写真に収める。",
+      "scene": "白いスタジオに、左からおへそが見える白いクロップド丈のトップスとデニムショートパンツの24歳、黒のワンピースの35歳、赤いラップワンピースの47歳。上部にUSAと星条旗、各人の足元に左から20s、30s、40s。",
       "label_text": "USA",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "flag": "🇺🇸",
+      "age_labels": [
+        "20s",
+        "30s",
+        "40s"
+      ]
     }
   ],
   "img_ext": "jpg",
