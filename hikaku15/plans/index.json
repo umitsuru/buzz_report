@@ -7164,7 +7164,7 @@
     "aspect_ratio": "1:1",
     "format": "aruaru",
     "format_name": "正方形1:1・うみつるの接客と心の声・後付け黒帯・全20枚",
-    "status": "全20枚作成済み",
+    "status": "投稿済み",
     "pages": 20,
     "gafu_id": "plan-046",
     "style_name": "No.146のつやのあるカラー青年漫画",
@@ -7173,7 +7173,17 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで全20枚を生成。原画にNo.146と同じ黒い下帯を追加。",
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-19T13:09:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxtweffm0h9mpm0765uj9bon",
+      "url": "https://x.com/umitsuru_fire/status/2134139340120859092",
+      "text": "カジノのディーラーをしてたときの裏話。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 258,
