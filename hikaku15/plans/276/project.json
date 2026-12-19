@@ -1,0 +1,449 @@
+{
+  "plan_no": 276,
+  "project": "ギャップ男女まとめ（社会人編４）",
+  "folder": "276",
+  "created": "2026-12-19",
+  "maker": "chatgpt",
+  "made_by": "ChatGPT",
+  "acc": "うみつる",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/276/",
+  "format": "gap_trio",
+  "format_name": "縦長3:4・ギャップ男女（男→女→2人きり）3枚1組×5組・15枚",
+  "aspect_ratio": "3:4",
+  "width": 1080,
+  "height": 1440,
+  "status": "１〜３枚目作成済み・全15枚の原稿あり",
+  "style": {
+    "gafu_id": "投稿済みNo.154",
+    "name": "細いモノクロのペン線と淡い１色の背景の恋愛漫画",
+    "defined_in": "common.md",
+    "reference_image": "images/01.jpg"
+  },
+  "image_count": 15,
+  "generated_pages": [
+    1,
+    2,
+    3
+  ],
+  "similar": [
+    103,
+    154,
+    179
+  ],
+  "reference_posts": [
+    {
+      "no": 154,
+      "folder": "hikaku15/plans/154/",
+      "used_for": "３枚１組の紹介と２人きりの場面、細いペン線、背景色、札、ラベルと小コマの配置。"
+    }
+  ],
+  "initial_mode": "wait_for_explicit_generate_command",
+  "bot_instruction": "画像作成を明示されたときだけ common.md と該当番号の原稿を読み、指定された番号を１枚ずつ作る。Xには投稿しない。",
+  "generator": "chatgpt",
+  "memo": "No.154の形式で新しい５組。最初の３枚は恋愛ドラマの人気俳優と人見知りの衣装さん。４〜15枚目は原稿のみ。",
+  "post_text_ideas": [
+    "ギャップ男女まとめ（社会人編４）\n\n人を照れさせるのが仕事の彼が、毎朝わざとネクタイを曲げる理由。"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/15",
+      "title": "恋愛ドラマの人気俳優",
+      "group": 1,
+      "scene": "29歳。黒いセンター分けの短いウェーブ、切れ長の目、左目の下に小さな泣きぼくろ。白シャツ、結び目がまっすぐな細い黒ネクタイ、濃いスーツ。ドラマ撮影所でカメラを見つめ余裕の微笑み。",
+      "labels": [
+        "甘い低音",
+        "絶対に目をそらさない",
+        "告白は一発ＯＫ"
+      ],
+      "lines": [
+        {
+          "vignette": "撮影中、共演者を見つめる俳優",
+          "text": "こっち見て"
+        },
+        {
+          "vignette": "監督が笑って合図",
+          "text": "カット！"
+        }
+      ],
+      "closing": "人を照れさせるのが仕事です",
+      "background": "薄紫",
+      "file": "01.md",
+      "image": "images/01.jpg",
+      "generated": true
+    },
+    {
+      "page": 2,
+      "label": "2/15",
+      "title": "人見知りの衣装さん",
+      "group": 1,
+      "scene": "27歳。丸眼鏡、薄い前髪、黒いあご丈ボブ、小さなピアス。白いタートルに黒い仕事エプロン、首にメジャー。衣装部屋でハンガーの白シャツを抱いてはにかむ。",
+      "labels": [
+        "声が小さい",
+        "目を合わせるのが苦手",
+        "曲がった襟は見逃さない"
+      ],
+      "lines": [
+        {
+          "vignette": "女性の先輩に小さくお辞儀",
+          "text": "おはようございます…"
+        },
+        {
+          "vignette": "トルソーに着せた上着の襟を調整",
+          "text": "あと１ミリ"
+        }
+      ],
+      "closing": "そんな2人ですが…",
+      "background": "薄紫",
+      "file": "02.md",
+      "image": "images/02.jpg",
+      "generated": true
+    },
+    {
+      "page": 3,
+      "label": "3/15",
+      "title": "曲がったネクタイ",
+      "group": 1,
+      "scene": "撮影前の衣装部屋。右の彼女が左の彼のネクタイの結び目を片手で直す。彼女は眼鏡越しに目を見て微笑み、彼のほうが先に目をそらす。",
+      "labels": [
+        "耳まで真っ赤",
+        "気づいてる"
+      ],
+      "lines": [
+        {
+          "speaker": "衣装さん",
+          "text": "また、曲がってますよ"
+        },
+        {
+          "speaker": "俳優",
+          "text": "…明日も直してくれる？"
+        }
+      ],
+      "closing": "…毎朝、自分で曲げています。",
+      "background": "薄紫",
+      "file": "03.md",
+      "image": "images/03.jpg",
+      "generated": true
+    },
+    {
+      "page": 4,
+      "label": "4/15",
+      "title": "気弱な動物看護師",
+      "group": 2,
+      "scene": "28歳。ふわっとした明るい髪とたれ目の長身男性。スクラブに長ズボン。動物病院で大型犬に頬をなめられ困り顔。",
+      "labels": [
+        "押しに弱い",
+        "大声が出ない",
+        "犬にはモテる"
+      ],
+      "lines": [
+        {
+          "vignette": "吠える小型犬に謝る",
+          "text": "すみません…"
+        },
+        {
+          "vignette": "膝から動かない大型犬に",
+          "text": "そろそろ降りて？"
+        }
+      ],
+      "closing": "いつも、押し切られます",
+      "background": "ミント",
+      "file": "04.md",
+      "image": "images/04.jpg",
+      "generated": false
+    },
+    {
+      "page": 5,
+      "label": "5/15",
+      "title": "鬼の営業部長",
+      "group": 2,
+      "scene": "36歳。肩までの黒髪を片側に流し、切れ長の目、パンツスーツに細い腕時計。会議室で部下を見渡す。",
+      "labels": [
+        "即断即決",
+        "交渉は連戦連勝",
+        "甘え方を知らない"
+      ],
+      "lines": [
+        {
+          "vignette": "会議で腕時計を見て",
+          "text": "結論は？"
+        },
+        {
+          "vignette": "条件の悪い契約を断る",
+          "text": "お断りします"
+        }
+      ],
+      "closing": "そんな2人ですが…",
+      "background": "ミント",
+      "file": "05.md",
+      "image": "images/05.jpg",
+      "generated": false
+    },
+    {
+      "page": 6,
+      "label": "6/15",
+      "title": "もう少しだけ",
+      "group": 2,
+      "scene": "ソファに座る男性の膝に女性が頭を預ける。仕事中の鋭さはどこにもなく、彼のセーターの裾をそっとつまむ。彼は優しく困り笑い。",
+      "labels": [
+        "大型犬２匹目",
+        "交渉中"
+      ],
+      "lines": [
+        {
+          "speaker": "動物看護師",
+          "text": "そろそろ起きる？"
+        },
+        {
+          "speaker": "営業部長",
+          "text": "…あと５分だけ"
+        }
+      ],
+      "closing": "…家では、いちばん甘えん坊です。",
+      "background": "ミント",
+      "file": "06.md",
+      "image": "images/06.jpg",
+      "generated": false
+    },
+    {
+      "page": 7,
+      "label": "7/15",
+      "title": "無口な花火師",
+      "group": 3,
+      "scene": "34歳。短い黒髪、少し太い眉、落ち着いた顔。無地の作業着姿で、花火大会の夜空を見上げる。",
+      "labels": [
+        "口数は最小限",
+        "電話は３秒",
+        "花火の音は特大"
+      ],
+      "lines": [
+        {
+          "vignette": "スタッフに準備を聞かれて",
+          "text": "おう"
+        },
+        {
+          "vignette": "着信に出て即答",
+          "text": "今行く"
+        }
+      ],
+      "closing": "しゃべるより、打ち上げます",
+      "background": "淡いローズ",
+      "file": "07.md",
+      "image": "images/07.jpg",
+      "generated": false
+    },
+    {
+      "page": 8,
+      "label": "8/15",
+      "title": "おしゃべりなバスガイド",
+      "group": 3,
+      "scene": "30歳。明るいセミロングの髪を後ろでまとめ、丸い目。小さな帽子にスカーフ、観光バス内でマイクを持ってにっこり。",
+      "labels": [
+        "話題が尽きない",
+        "沈黙が苦手",
+        "休憩中もしゃべる"
+      ],
+      "lines": [
+        {
+          "vignette": "車窓を示して案内",
+          "text": "右手をご覧ください"
+        },
+        {
+          "vignette": "休憩中の運転手に",
+          "text": "それでね！"
+        }
+      ],
+      "closing": "そんな2人ですが…",
+      "background": "淡いローズ",
+      "file": "08.md",
+      "image": "images/08.jpg",
+      "generated": false
+    },
+    {
+      "page": 9,
+      "label": "9/15",
+      "title": "いちばん静かな夜",
+      "group": 3,
+      "scene": "打ち上げが終わった川辺。普段は無口な彼が真正面から言い切る。彼女は驚いて頬を染め、口元を手で覆ったまま声が出ない。夜空に花火の煙。",
+      "labels": [
+        "練習は半年",
+        "人生初の絶句"
+      ],
+      "lines": [
+        {
+          "speaker": "花火師",
+          "text": "来年は、夫婦で見よう"
+        },
+        {
+          "speaker": "バスガイド",
+          "text": "……っ"
+        }
+      ],
+      "closing": "…この日だけ、彼女が無口でした。",
+      "background": "淡いローズ",
+      "file": "09.md",
+      "image": "images/09.jpg",
+      "generated": false
+    },
+    {
+      "page": 10,
+      "label": "10/15",
+      "title": "冷静すぎる救急救命士",
+      "group": 4,
+      "scene": "32歳。短い刈り上げと精悍な輪郭。救急車のそばで無地の活動服を着て、落ち着いて声をかける。",
+      "labels": [
+        "慌てない",
+        "判断が速い",
+        "声も低く安定"
+      ],
+      "lines": [
+        {
+          "vignette": "困った成人を安心させる",
+          "text": "大丈夫ですよ"
+        },
+        {
+          "vignette": "隊員に静かに指示",
+          "text": "行こう"
+        }
+      ],
+      "closing": "どんな時も、冷静です",
+      "background": "淡い橙",
+      "file": "10.md",
+      "image": "images/10.jpg",
+      "generated": false
+    },
+    {
+      "page": 11,
+      "label": "11/15",
+      "title": "のんびり雑貨店員",
+      "group": 4,
+      "scene": "28歳。くせ毛の長い三つ編み、眠そうなたれ目、シンプルな生成りのシャツとチェックのスカート。雑貨店でマグを紙で包む。",
+      "labels": [
+        "歩くのもゆっくり",
+        "返事もゆっくり",
+        "行動は突然"
+      ],
+      "lines": [
+        {
+          "vignette": "レジで丁寧に品物を包み",
+          "text": "お待たせしました〜"
+        },
+        {
+          "vignette": "思いついたように決断",
+          "text": "あ、これにしよ"
+        }
+      ],
+      "closing": "そんな2人ですが…",
+      "background": "淡い橙",
+      "file": "11.md",
+      "image": "images/11.jpg",
+      "generated": false
+    },
+    {
+      "page": 12,
+      "label": "12/15",
+      "title": "初めての手つなぎ",
+      "group": 4,
+      "scene": "帰り道、横断歩道の手前。女性がごく自然に彼の手を取った。彼は赤くなって立ち止まり、つながれていないほうの手で自分の首の脈を確かめる。手と指ははっきり。",
+      "labels": [
+        "平静を装う",
+        "自分の脈が心配"
+      ],
+      "lines": [
+        {
+          "speaker": "雑貨店員",
+          "text": "手、つなごっか"
+        },
+        {
+          "speaker": "救急救命士",
+          "text": "…ちょっと待って"
+        }
+      ],
+      "closing": "…救命士、初めて自分の脈に焦る。",
+      "background": "淡い橙",
+      "file": "12.md",
+      "image": "images/12.jpg",
+      "generated": false
+    },
+    {
+      "page": 13,
+      "label": "13/15",
+      "title": "人たらしの美容師",
+      "group": 5,
+      "scene": "31歳。毛先の遊ぶ明るい髪とやわらかい目。白シャツと黒の腰道具。鏡の横で余裕の笑顔。",
+      "labels": [
+        "褒め上手",
+        "指名は満席",
+        "距離感が近い"
+      ],
+      "lines": [
+        {
+          "vignette": "椅子に座った常連客に",
+          "text": "似合ってますよ"
+        },
+        {
+          "vignette": "同僚の髪色の変化に即座に気づく",
+          "text": "色、変えた？"
+        }
+      ],
+      "closing": "毎日、何十人も褒めます",
+      "background": "水色",
+      "file": "13.md",
+      "image": "images/13.jpg",
+      "generated": false
+    },
+    {
+      "page": 14,
+      "label": "14/15",
+      "title": "辛口な校正者",
+      "group": 5,
+      "scene": "33歳。黒いストレートロングヘア、涼しい目に四角い眼鏡。黒いハイネック姿。原稿を鉛筆で細かく確認している。",
+      "labels": [
+        "誤字は見逃さない",
+        "お世辞は嫌い",
+        "無駄な一言を削る"
+      ],
+      "lines": [
+        {
+          "vignette": "長い文章に線を引いて",
+          "text": "ここ、いりません"
+        },
+        {
+          "vignette": "同じ表現を見つける",
+          "text": "重複です"
+        }
+      ],
+      "closing": "そんな2人ですが…",
+      "background": "水色",
+      "file": "14.md",
+      "image": "images/14.jpg",
+      "generated": false
+    },
+    {
+      "page": 15,
+      "label": "15/15",
+      "title": "重複は例外",
+      "group": 5,
+      "scene": "二人の洗面台。彼が彼女の髪を整え、お世辞のない優しい顔で声をかける。彼女は眼鏡を外し、照れながら袖をつまんで引き止める。",
+      "labels": [
+        "本日５回目",
+        "削除しません"
+      ],
+      "lines": [
+        {
+          "speaker": "美容師",
+          "text": "今日も、かわいい"
+        },
+        {
+          "speaker": "校正者",
+          "text": "…そこ、もう一回"
+        }
+      ],
+      "closing": "…この一言だけは、何度でも。",
+      "background": "水色",
+      "file": "15.md",
+      "image": "images/15.jpg",
+      "generated": false
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "plan_no": 275,
+  "project": "20年で、日本のお葬式はここまで変わった。",
+  "folder": "275",
+  "created": "2026-12-19",
+  "maker": "chatgpt",
+  "made_by": "ChatGPT",
+  "acc": "やまつる",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/275/",
+  "format": "photo_updown",
+  "format_name": "実写風・縦長2:3・上下２段（20年前／今）・全20枚",
+  "aspect_ratio": "2:3",
+  "width": 1200,
+  "height": 1800,
+  "status": "１枚目のみ作成済み・全20枚の原稿あり",
+  "style": {
+    "gafu_id": "参考投稿No.451",
+    "name": "20年前の記録写真と今のスナップを上下に比較",
+    "defined_in": "common.md",
+    "reference_image": "images/01.jpg"
+  },
+  "image_count": 20,
+  "generated_pages": [
+    1
+  ],
+  "similar": [
+    247,
+    260
+  ],
+  "reference_posts": [
+    {
+      "no": 451,
+      "folder": "hikaku15/posts/20261219_2134121575163347130/",
+      "used_for": "婚礼の時代比較のように、１枚目の上下で目を引く光景をぶつける。赤と青の時代札、過去の写真の日付、白い太字字幕の配置。"
+    }
+  ],
+  "initial_mode": "wait_for_explicit_generate_command",
+  "bot_instruction": "画像作成を明示されたときだけ common.md と該当番号の原稿を読み、指定された番号を１枚ずつ作る。Xには投稿しない。",
+  "generator": "chatgpt",
+  "memo": "１枚目は会場外まで続く焼香待ちとドライブスルー焼香。最初の試作は images/old_v1 に保存。地域や家族による違いがあり、珍しい事例も含む誇張した再現。マナーの新旧や全国の標準を示すものではない。２〜20枚目は原稿のみ。",
+  "post_text_ideas": [
+    "焼香待ちで外まで行列。今は、車を降りずにお焼香できるところもある。\n\n20年前と今、日本のお葬式を比べてみた。\n※地域や家族によって異なります。珍しい例も交えた再現です。"
+  ],
+  "source_links": {
+    "葬儀の規模の変化": "https://www.jftc.go.jp/houdou/pressrelease/h29/mar/170322_2.html",
+    "葬儀形式の調査": "https://prtimes.com/main/html/rd/p/000000129.000009951.html",
+    "車上焼香": "https://www.aeonlife.jp/hallguide/%E9%95%B7%E9%87%8E%E7%9C%8C_%E4%B8%8A%E7%94%B0%E5%B8%82_42506",
+    "宮型の霊柩車": "https://trafficnews.jp/post/78477",
+    "ミニバン": "https://ike-sogi.co.jp/topics/583/",
+    "家族葬の案内": "https://www.aeonlife.jp/knowledge/mosyu/kazokusou_ippansou_difference",
+    "近隣の手伝い": "https://kotobank.jp/word/%E8%91%AC%E5%BC%8F%E7%B5%84-89394",
+    "記帳と配信": "https://onlinesogi.net/",
+    "花のジョッキ": "https://celebrationlife.co.jp/plan/joint/",
+    "野球のお別れ会": "https://e-stories.jp/case/case_3/",
+    "音楽葬": "https://sp-kouekisha.co.jp/plan/farewell/",
+    "生前ビデオ": "https://newsdig.tbs.co.jp/articles/mbs/1443055?display=1",
+    "愛車が先導": "https://www.saien-ffines.jp/case/%E3%83%90%E3%82%A4%E3%82%AF%E3%81%A8%E5%85%B1%E3%81%AB",
+    "宇宙葬": "https://org.saitama.sagamitenrei.com/news/121/"
+  },
+  "previous_image": "images/old_v1/01.jpg",
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "お焼香",
+      "top": {
+        "era": "20年前",
+        "date": "'06 11 3",
+        "scene": "大きな斎場。手前で黒い喪服の参列者が焼香台に向かって手を合わせる。大きな供花と、開いた扉の外まで途切れず続く黒い行列。",
+        "caption": "焼香待ちで外まで行列"
+      },
+      "bottom": {
+        "era": "今",
+        "scene": "車上焼香を取り入れた会館。屋根の下に停車した車の開いた窓。黒い喪服の女性が降車せず、横の焼香台に向かって静かに合掌する。車の窓枠、ミラー、抹香の煙を一緒に写す。",
+        "caption": "ドライブスルーで焼香"
+      },
+      "file": "01.md",
+      "image": "images/01.jpg",
+      "generated": true
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "出棺",
+      "top": {
+        "era": "20年前",
+        "date": "'06 10 7",
+        "scene": "低い視点。金の鳳凰、龍の彫刻、反り返る屋根を載せた黒塗りの宮型霊柩車が大きく迫る。道の両側に喪服の人。",
+        "caption": "金ピカの霊柩車"
+      },
+      "bottom": {
+        "era": "今",
+        "scene": "よく似た黒いミニバンが斎場の玄関前に４台。奥の１台にだけ係員が深くお辞儀。遺族はそちらを見送っている。",
+        "caption": "どれが霊柩車？"
+      },
+      "file": "02.md",
+      "image": "images/02.jpg",
+      "generated": false
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "参列者",
+      "top": {
+        "era": "20年前",
+        "date": "'06 9 16",
+        "scene": "祭壇を後ろから見た大ホール。何列もの喪服姿で満員の会場。係員がさらに折り畳み椅子を運ぶ。",
+        "caption": "椅子を足しても足りない"
+      },
+      "bottom": {
+        "era": "今",
+        "scene": "同じ角度。小さな花祭壇の前に家族５人が一列だけ。余った椅子は置かず、両端の人まで近くにいる。",
+        "caption": "家族全員、最前列"
+      },
+      "file": "03.md",
+      "image": "images/03.jpg",
+      "generated": false
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "訃報",
+      "top": {
+        "era": "20年前",
+        "date": "'06 3 2",
+        "scene": "受話器を耳に押し当てる長男。固定電話の周りに親戚の住所録、束ねた年賀状、書き込みだらけの連絡メモ。",
+        "caption": "電話の横に、分厚い名簿"
+      },
+      "bottom": {
+        "era": "今",
+        "scene": "同じ食卓に姉と弟。姉は手の中のスマホで親族に知らせ、弟はそっと肩に手を添える。端末は背面だけ。",
+        "caption": "家族のグループに一斉送信"
+      },
+      "file": "04.md",
+      "image": "images/04.jpg",
+      "generated": false
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "会社の対応",
+      "top": {
+        "era": "20年前",
+        "date": "'06 2 17",
+        "scene": "夕方、黒ネクタイに替えた上司を先頭に十数人が一斉に事務所から出ていく。",
+        "caption": "部長以下、全員でお通夜へ"
+      },
+      "bottom": {
+        "era": "今",
+        "scene": "休み明け。黒い職場用の上着を腕に掛けた社員が、無人の会議室で上司にだけ静かに伝える。",
+        "caption": "「葬儀は昨日、済ませました」"
+      },
+      "file": "05.md",
+      "image": "images/05.jpg",
+      "generated": false
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "受付",
+      "top": {
+        "era": "20年前",
+        "date": "'06 4 8",
+        "scene": "玄関に長机が３台並び、近所の人が揃いの腕章をつけ、芳名帳を広げて待つ。",
+        "caption": "ご近所総出でお手伝い"
+      },
+      "bottom": {
+        "era": "今",
+        "scene": "小さな貸切式場の玄関。受付台そのものがない。出迎えた娘が叔母の手を取って、そのまま祭壇の前へ。",
+        "caption": "受付なし、玄関で「久しぶり」"
+      },
+      "file": "06.md",
+      "image": "images/06.jpg",
+      "generated": false
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "香典",
+      "top": {
+        "era": "20年前",
+        "date": "'06 5 10",
+        "scene": "受付の奥。水引をかけた香典袋が幾重にも重なり、係が二人で帳面と照合。金額や名前は読めない。",
+        "caption": "香典袋が山積み"
+      },
+      "bottom": {
+        "era": "今",
+        "scene": "事前の案内で辞退を知った男性が、自宅で黒い袱紗をそっと引き出しに戻す。",
+        "caption": "「お香典は辞退します」"
+      },
+      "file": "07.md",
+      "image": "images/07.jpg",
+      "generated": false
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "記帳",
+      "top": {
+        "era": "20年前",
+        "date": "'06 12 5",
+        "scene": "次の人が後ろに並ぶ。芳名帳に筆ペンを下ろす寸前、手に汗をかく男性を斜め上から。",
+        "caption": "筆ペン、緊張の一発勝負"
+      },
+      "bottom": {
+        "era": "今",
+        "scene": "事前に会葬登録を済ませた女性が受付の読み取り機にスマホをかざす。機器が小さく光る。画面やコードは描かない。",
+        "caption": "受付でＱＲコードをピッ"
+      },
+      "file": "08.md",
+      "image": "images/08.jpg",
+      "generated": false
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "式の日数",
+      "top": {
+        "era": "20年前",
+        "date": "'06 1 27",
+        "scene": "夜の斎場の灯り。親族が翌日も使う黒い上着を和室の鴨居に何着も掛ける。",
+        "caption": "通夜と告別式で２日間"
+      },
+      "bottom": {
+        "era": "今",
+        "scene": "朝日が差すホール。近しい人たちが既に揃い、祭壇の前で一日の式が始まる。",
+        "caption": "お通夜なしの一日葬"
+      },
+      "file": "09.md",
+      "image": "images/09.jpg",
+      "generated": false
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "食事",
+      "top": {
+        "era": "20年前",
+        "date": "'06 4 3",
+        "scene": "自宅の通夜。台所から大広間へ寿司桶や大皿を次々に運ぶ白い割烹着の親戚たち。",
+        "caption": "割烹着で、寿司桶を運ぶ"
+      },
+      "bottom": {
+        "era": "今",
+        "scene": "親しい家族の小さな食卓。故人の写真の前にも、枝豆と焼き鳥、泡立つビールを一人分。写真と同じ笑顔の娘がグラスを上げる。",
+        "caption": "父の席にはビールと焼き鳥"
+      },
+      "file": "10.md",
+      "image": "images/10.jpg",
+      "generated": false
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "祭壇",
+      "top": {
+        "era": "20年前",
+        "date": "'06 8 14",
+        "scene": "豪華な宮造りの白木祭壇を下から見上げる。彫刻の細かい幾重もの屋根と白菊。",
+        "caption": "天井まで届く白木の祭壇"
+      },
+      "bottom": {
+        "era": "今",
+        "scene": "黄色い花の胴と白い花の泡、持ち手まで生花で作った特大ジョッキの花祭壇。遺影の横に置き、手前の家族の肩で大きさを示す。",
+        "caption": "生花で特大ビールジョッキ"
+      },
+      "file": "11.md",
+      "image": "images/11.jpg",
+      "generated": false
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "服装",
+      "top": {
+        "era": "20年前",
+        "date": "'06 6 2",
+        "scene": "集まった男女を後ろから。黒い背中、白い真珠、黒ネクタイで一面が黒い。",
+        "caption": "見渡す限り、黒い喪服"
+      },
+      "bottom": {
+        "era": "今",
+        "scene": "草野球の監督のお別れ会。本人の希望で集まった往年の選手たちが同じ縦縞の野球ユニフォームで一礼する。ロゴなし。",
+        "caption": "全員、野球のユニフォーム"
+      },
+      "file": "12.md",
+      "image": "images/12.jpg",
+      "generated": false
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "お別れの作法",
+      "top": {
+        "era": "20年前",
+        "date": "'06 6 2",
+        "scene": "参列者がひとり静かに白いカーネーションを台に置く。花を持つ手を大きく。",
+        "caption": "一人ずつ、白い花を供える"
+      },
+      "bottom": {
+        "era": "今",
+        "scene": "前のページの監督のお別れ会。ユニフォームの教え子が野球ボールをグローブの前に置く。同じ手の位置で、白球が何十個も並ぶ。",
+        "caption": "一人ずつ、白い球を供える"
+      },
+      "file": "13.md",
+      "image": "images/13.jpg",
+      "generated": false
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "遠くの親戚",
+      "top": {
+        "era": "20年前",
+        "date": "'06 4 12",
+        "scene": "朝の駅。喪服を入れたガーメントバッグを抱えた姉妹が新幹線ホームで最初の列車を待つ。",
+        "caption": "始発に乗って、駆けつけた"
+      },
+      "bottom": {
+        "era": "今",
+        "scene": "時差のある夜の部屋。ノートパソコンに映る式場の生中継を見ながら日本人の姉妹が合掌。表示は祭壇だけ。",
+        "caption": "海外の自宅から、手を合わせた"
+      },
+      "file": "14.md",
+      "image": "images/14.jpg",
+      "generated": false
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "遺影",
+      "top": {
+        "era": "20年前",
+        "date": "'06 2 3",
+        "scene": "引き出しから出した集合写真を、きょうだいが虫眼鏡でのぞき込む。端に小さく父が写っている。",
+        "caption": "集合写真から一人を切り抜く"
+      },
+      "bottom": {
+        "era": "今",
+        "scene": "生前撮影会。お気に入りの赤いストールと丸眼鏡の年配女性が大笑いした瞬間、カメラマンがシャッターを切る。",
+        "caption": "生前に、遺影の撮影会"
+      },
+      "file": "15.md",
+      "image": "images/15.jpg",
+      "generated": false
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "式場に響く音",
+      "top": {
+        "era": "20年前",
+        "date": "'06 8 19",
+        "scene": "静かな仏式の式場。僧侶の横顔と手前の木魚、整然と手を合わせる親族。",
+        "caption": "静まり返る中、木魚の音"
+      },
+      "bottom": {
+        "era": "今",
+        "scene": "無宗教のお別れ会。年配の仲間が黒いスーツでギターとドラムを演奏。中央には故人のギターと空のマイク。",
+        "caption": "昔のバンド仲間が再結成"
+      },
+      "file": "16.md",
+      "image": "images/16.jpg",
+      "generated": false
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "お礼の言葉",
+      "top": {
+        "era": "20年前",
+        "date": "'06 12 3",
+        "scene": "長男が震える手で折り畳んだ紙を押さえ、父の遺影の隣で喪主挨拶をする。",
+        "caption": "喪主「本日は父のために…」"
+      },
+      "bottom": {
+        "era": "今",
+        "scene": "父が生前に撮ったお礼のビデオを壁一面に大きく映す。画面の中の父が陽気に手を振り、最前列の長男が涙をぬぐいながら笑う。",
+        "caption": "本人が動画で「今日はありがとう」"
+      },
+      "file": "17.md",
+      "image": "images/17.jpg",
+      "generated": false
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "最後の道のり",
+      "top": {
+        "era": "20年前",
+        "date": "'06 5 6",
+        "scene": "霊柩車の後ろに親族の乗ったマイクロバスが二台続く。沿道の人が頭を下げる。",
+        "caption": "霊柩車の後ろに親族バス"
+      },
+      "bottom": {
+        "era": "今",
+        "scene": "父の大切なバイクをヘルメット姿の年配の親友が運転し、黒い霊柩車を先導する。緑の並木と見送りの家族。",
+        "caption": "先頭は、親友が乗る父のバイク"
+      },
+      "file": "18.md",
+      "image": "images/18.jpg",
+      "generated": false
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "その先の行き先",
+      "top": {
+        "era": "20年前",
+        "date": "'06 10 8",
+        "scene": "石のお墓が並ぶ墓地。家族が花と手桶を持って墓前に立つ。文字は読めない。",
+        "caption": "代々のお墓へ"
+      },
+      "bottom": {
+        "era": "今",
+        "scene": "家族が居間の大画面で見守る宇宙葬の打ち上げ映像。白い噴煙の中をロケットが昇り、手前の娘が父の写真を抱く。",
+        "caption": "遺灰の一部が、宇宙へ"
+      },
+      "file": "19.md",
+      "image": "images/19.jpg",
+      "generated": false
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "変わらないひと言",
+      "top": {
+        "era": "20年前",
+        "date": "'06 11 11",
+        "scene": "白木祭壇の前。成人の娘が目を潤ませ、白い花をそっと手向ける。手前の花と、奥の父の遺影が目に入る。",
+        "caption": "「お父さん、ありがとう」"
+      },
+      "bottom": {
+        "era": "今",
+        "scene": "小さな家族葬。上と同じ位置、同じ大きさで別の成人の娘が目を潤ませ、同じ白い花を手向ける。最後は一言だけで終える。",
+        "caption": "「お父さん、ありがとう」"
+      },
+      "file": "20.md",
+      "image": "images/20.jpg",
+      "generated": false
+    }
+  ]
+}
