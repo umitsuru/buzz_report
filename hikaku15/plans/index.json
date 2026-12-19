@@ -6823,7 +6823,7 @@
     "folder": "248",
     "title": "ジョージ・オーウェル「1984年」を1分で読む（ゆるい絵で）",
     "created": "2026-12-18",
-    "status": "全20枚作成済み（30枚版から10枚を削除）・チェック済み",
+    "status": "投稿済み",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
@@ -6833,7 +6833,17 @@
     ],
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "アストラ（普通のChatGPT）"
+    "img_gen_note": "アストラ（普通のChatGPT）",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-19T09:39:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxtowht20ffzpm077kcdu8y4",
+      "url": "https://x.com/umitsuru_fire/status/2134086388484075532",
+      "text": "１分で分かる、ジョージ・オーウェルの『１９８４年』",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 249,
