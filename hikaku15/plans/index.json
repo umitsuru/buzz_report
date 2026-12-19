@@ -7212,7 +7212,9 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "アストラ（普通のChatGPT）で全20枚を作成",
-    "cover": "258/images/01.jpg"
+    "cover": "258/images/01.jpg",
+    "botsu": true,
+    "botsu_at": "2026-12-19T17:02:59+09:00"
   },
   {
     "no": 259,
@@ -7239,7 +7241,9 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで全20枚を生成。",
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "botsu": true,
+    "botsu_at": "2026-12-19T17:02:59+09:00"
   },
   {
     "no": 260,
@@ -7266,7 +7270,9 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで全20枚を生成。",
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "botsu": true,
+    "botsu_at": "2026-12-19T17:02:59+09:00"
   },
   {
     "no": 261,
@@ -7314,7 +7320,9 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで全20枚を生成。",
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "botsu": true,
+    "botsu_at": "2026-12-19T17:02:59+09:00"
   },
   {
     "no": 263,
@@ -7339,7 +7347,9 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで全20枚を生成。",
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "botsu": true,
+    "botsu_at": "2026-12-19T17:02:59+09:00"
   },
   {
     "no": 264,
