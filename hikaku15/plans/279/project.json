@@ -8,14 +8,14 @@
   "acc": "やまつる",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/279/",
   "format": "story_1koma",
-  "format_name": "縦長3:4・フルカラー漫画・１枚１コマ・全20枚",
-  "aspect_ratio": "3:4",
-  "width": 1080,
-  "height": 1440,
+  "format_name": "１〜３枚目は正方形1:1の確認版、４〜20枚目は従来の縦長3:4・１枚１コマ",
+  "aspect_ratio": "1:1",
+  "width": 1254,
+  "height": 1254,
   "status": "全20枚作成済み",
   "style": {
     "gafu_id": "参考投稿No.434",
-    "name": "青空と海、青いシートの観光バス。表情に緩急のある日本のフルカラー青春漫画。",
+    "name": "１〜３枚目はNo.278のカラー場面に合わせた、繊細な線と朝の光が印象的な青春漫画。",
     "defined_in": "common.md",
     "reference_image": "images/01.jpg"
   },
@@ -55,7 +55,7 @@
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "画像作成を明示されたときだけ common.md と該当番号の原稿を読み、指定された番号を１枚ずつ作る。Xには投稿しない。",
   "generator": "chatgpt",
-  "memo": "高校の修学旅行に母がバスガイドの代役で現れた。息子だと隠したい陸と、窓が開いたバス。同級生が見守る家族写真までの一日。全20枚の創作。",
+  "memo": "高校の修学旅行に母がバスガイドの代役で現れた。息子だと隠したい陸と、窓が開いたバス。同級生が見守る家族写真までの一日。全20枚の創作。 2026-12-20 １〜３枚目のみNo.278のカラー漫画風で正方形に再制作。１枚目は奥まで生徒が座った車内。旧版は images/old_v1。４〜20枚目と画風比較４案はそのまま。",
   "post_text_ideas": [
     "修学旅行のバスガイドが、うちの母だった。\n\n「俺が息子って、絶対言うなよ」\n「かしこまりました。お客様。」"
   ],
@@ -64,7 +64,7 @@
       "page": 1,
       "label": "1/20",
       "title": "ガイドの正体",
-      "scene": "青い座席の観光バス。左手前の陸は顎が外れそうなほど驚き、右の真由美はマイクを持ち満面の営業スマイル。",
+      "scene": "正方形1:1。No.278のカラー場面を手本に、朝日が差し込む青い座席の観光バス。奥まで両側の座席が制服の同級生で埋まっている。左手前の陸はガイドを見上げて驚きで口を開け、右の真由美はマイクを持ち満面の笑みで挨拶する。陸の心の声は小さな丸を連ねる。",
       "lines": [
         {
           "speaker": "真由美",
@@ -78,13 +78,16 @@
       "caption": "修学旅行のバスガイドが、うちの母だった。",
       "file": "01.md",
       "image": "images/01.jpg",
-      "generated": true
+      "generated": true,
+      "aspect_ratio": "1:1",
+      "width": 1254,
+      "height": 1254
     },
     {
       "page": 2,
       "label": "2/20",
       "title": "急な代役",
-      "scene": "校庭、発車前。左の陸が真由美をバスの陰に引っぱり出して小声で詰め寄る。右の母は両手で謝る。",
+      "scene": "正方形1:1。発車前の校庭、朝日が反射する観光バスの脇。左の陸が顔を赤らめ、口元に手を添えて小声で詰め寄る。右の真由美は困ったように笑い、両手を合わせて謝る。",
       "lines": [
         {
           "speaker": "陸",
@@ -98,13 +101,16 @@
       "caption": "よりによって、俺のクラスの一号車。",
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": true
+      "generated": true,
+      "aspect_ratio": "1:1",
+      "width": 1254,
+      "height": 1254
     },
     {
       "page": 3,
       "label": "3/20",
       "title": "口止め",
-      "scene": "右の陸が赤い顔で人差し指を口元に立てる。左の母は少し目を見開く。",
+      "scene": "正方形1:1。校庭のバスの脇。朝日を背にした二人を反対側から寄って描く。右の陸が顔を赤くし、人差し指を口元に立てて口止めする。左の真由美は少し目を見開いて息子を見る。",
       "lines": [
         {
           "speaker": "陸",
@@ -114,7 +120,10 @@
       "caption": "卒業しても、ずっといじられる。",
       "file": "03.md",
       "image": "images/03.jpg",
-      "generated": true
+      "generated": true,
+      "aspect_ratio": "1:1",
+      "width": 1254,
+      "height": 1254
     },
     {
       "page": 4,
@@ -130,7 +139,10 @@
       "caption": "母は一瞬で、他人になった。",
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": true
+      "generated": true,
+      "aspect_ratio": "3:4",
+      "width": 1080,
+      "height": 1440
     },
     {
       "page": 5,
@@ -146,7 +158,10 @@
       "caption": "よそ行きの声を聞くだけで、耳が熱い。",
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": true
+      "generated": true,
+      "aspect_ratio": "3:4",
+      "width": 1080,
+      "height": 1440
     },
     {
       "page": 6,
@@ -166,7 +181,10 @@
       "caption": "バス中が、どっと沸いた。",
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": true
+      "generated": true,
+      "aspect_ratio": "3:4",
+      "width": 1080,
+      "height": 1440
     },
     {
       "page": 7,
@@ -182,7 +200,10 @@
       "caption": "危うく「やるよ」と言いかけた。",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": true
+      "generated": true,
+      "aspect_ratio": "3:4",
+      "width": 1080,
+      "height": 1440
     },
     {
       "page": 8,
@@ -198,7 +219,10 @@
       "caption": "誰かが酔う前に、母はその顔に気づいた。",
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": true
+      "generated": true,
+      "aspect_ratio": "3:4",
+      "width": 1080,
+      "height": 1440
     },
     {
       "page": 9,
@@ -214,7 +238,10 @@
       "caption": "母は全員の写真を撮った。",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": true
+      "generated": true,
+      "aspect_ratio": "3:4",
+      "width": 1080,
+      "height": 1440
     },
     {
       "page": 10,
@@ -225,7 +252,10 @@
       "caption": "どの写真にも、母はいなかった。",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": true
+      "generated": true,
+      "aspect_ratio": "3:4",
+      "width": 1080,
+      "height": 1440
     },
     {
       "page": 11,
@@ -245,7 +275,10 @@
       "caption": "言ってから、気づいた。",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": true
+      "generated": true,
+      "aspect_ratio": "3:4",
+      "width": 1080,
+      "height": 1440
     },
     {
       "page": 12,
@@ -261,7 +294,10 @@
       "caption": "俺が休みの日は、母がいちばん忙しい日だった。",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": true
+      "generated": true,
+      "aspect_ratio": "3:4",
+      "width": 1080,
+      "height": 1440
     },
     {
       "page": 13,
@@ -272,7 +308,10 @@
       "caption": "今日が、生まれて初めての母との旅行だ。",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": true
+      "generated": true,
+      "aspect_ratio": "3:4",
+      "width": 1080,
+      "height": 1440
     },
     {
       "page": 14,
@@ -288,7 +327,10 @@
       "caption": "俺はガイドさんに声をかけた。",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": true
+      "generated": true,
+      "aspect_ratio": "3:4",
+      "width": 1080,
+      "height": 1440
     },
     {
       "page": 15,
@@ -304,7 +346,10 @@
       "caption": "そうじゃない。",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": true
+      "generated": true,
+      "aspect_ratio": "3:4",
+      "width": 1080,
+      "height": 1440
     },
     {
       "page": 16,
@@ -320,7 +365,10 @@
       "caption": "一号車の全員に聞こえた。",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": true
+      "generated": true,
+      "aspect_ratio": "3:4",
+      "width": 1080,
+      "height": 1440
     },
     {
       "page": 17,
@@ -340,7 +388,10 @@
       "caption": "驚いたのは俺だけだった。",
       "file": "17.md",
       "image": "images/17.jpg",
-      "generated": true
+      "generated": true,
+      "aspect_ratio": "3:4",
+      "width": 1080,
+      "height": 1440
     },
     {
       "page": 18,
@@ -356,7 +407,10 @@
       "caption": "「絶対言うなよ」から、全部聞かれていた。",
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": true
+      "generated": true,
+      "aspect_ratio": "3:4",
+      "width": 1080,
+      "height": 1440
     },
     {
       "page": 19,
@@ -372,7 +426,10 @@
       "caption": "一日中しゃべっていた人が、何も言えなくなった。",
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": true
+      "generated": true,
+      "aspect_ratio": "3:4",
+      "width": 1080,
+      "height": 1440
     },
     {
       "page": 20,
@@ -383,7 +440,10 @@
       "caption": "初めての家族旅行に、クラス全員が付き合ってくれた。",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": true
+      "generated": true,
+      "aspect_ratio": "3:4",
+      "width": 1080,
+      "height": 1440
     }
   ]
 }
