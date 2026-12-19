@@ -78,7 +78,7 @@
   .ig{display:inline-block;font-size:11px;font-weight:700;padding:0 6px;border-radius:4px;margin-right:4px;vertical-align:middle;white-space:nowrap;border:1.5px solid;background:#161616;line-height:16px}
   .ig.chappy{color:#ff8fb1;border-color:#ff8fb1}.ig.chatgpt{color:#4fd1a5;border-color:#4fd1a5}.ig.mix,.ig.part{color:#ffc857;border-color:#ffc857}.ig.claude{color:#f0a07c;border-color:#f0a07c}.ig.unknown{color:#aaa;border-color:#777}
   .ig.est{border-style:dashed;opacity:.85}
-  .ptabs{display:flex;gap:8px;margin:0 0 12px}
+  .ptabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
   .ptabs button{font:inherit;font-size:14px;font-weight:700;padding:8px 16px;border-radius:999px;border:1px solid #444;background:#1b1b1b;color:#ccc;cursor:pointer}
   .ptabs button.on{background:#eee;color:#111;border-color:#eee}
   .posted{display:inline-flex;flex-wrap:wrap;gap:4px 8px;align-items:center;font-size:12px;color:#ddd;background:#1f2a1f;border:1px solid #2f5a2f;border-radius:8px;padding:3px 8px;margin-top:4px}
@@ -236,6 +236,8 @@ function postedHTML(p){const q=p.posted;if(!q)return '';
   const link=q.url?` <a href="${esc(q.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">ポストを開く</a>`:'';
   return `<span class="posted"><b>投稿済み</b>${q.deleted?'<span class="deleted">削除済み</span>':''}${esc(q.account||'')}・${fmtT(q.at)}<span class="imp">表示 ${fmtN(q.impressions)}</span>${q.impressions_at?`<span style="color:#999">（${fmtT(q.impressions_at)}時点）</span>`:''}${link}</span>`}
 let MILL=/[?&]m=1\b/.test(location.search);
+// 「100万以上」の並び：投稿日の新しい順（ふつう）／表示回数の多い順（&s=imp）。2026/12/19
+let MSORT=/[?&]s=imp\b/.test(location.search)?'imp':'date';
 function renderList(){
   const done=plans.filter(p=>p.posted).length;
   const nd=document.getElementById('nav-done'),nt=document.getElementById('nav-todo');
@@ -248,9 +250,10 @@ function renderList(){
     const imp=p=>+(p.posted&&p.posted.impressions)||0;
     const nBig=shown.filter(p=>imp(p)>=1e6).length;
     pt.hidden=false;
-    pt.innerHTML=`<button data-m="0" class="${MILL?'':'on'}">新しい順（${shown.length}）</button><button data-m="1" class="${MILL?'on':''}">100万以上（${nBig}）</button>`;
-    pt.onclick=e=>{const b=e.target.closest('[data-m]');if(!b)return;MILL=b.dataset.m==='1';history.replaceState(null,'',MILL?'./?posted&m=1':'./?posted');renderList()};
-    if(MILL)shown=shown.filter(p=>imp(p)>=1e6).sort((a,b)=>imp(b)-imp(a));
+    const url=()=>MILL?('./?posted&m=1'+(MSORT==='imp'?'&s=imp':'')):'./?posted';
+    pt.innerHTML=`<button data-m="0" class="${MILL?'':'on'}">新しい順（${shown.length}）</button><button data-m="1" class="${MILL?'on':''}">100万以上（${nBig}）</button>`+(MILL?`<div style="flex-basis:100%;display:flex;gap:8px;align-items:center;margin-top:6px"><span style="color:#aaa;font-size:13px;white-space:nowrap">並び替え：</span><button data-s="date" class="${MSORT==='date'?'on':''}" style="white-space:nowrap">投稿日順</button><button data-s="imp" class="${MSORT==='imp'?'on':''}" style="white-space:nowrap">インプ順</button></div>`:'');
+    pt.onclick=e=>{const s=e.target.closest('[data-s]');if(s){MSORT=s.dataset.s;history.replaceState(null,'',url());renderList();return}const b=e.target.closest('[data-m]');if(!b)return;MILL=b.dataset.m==='1';history.replaceState(null,'',url());renderList()};
+    if(MILL){shown=shown.filter(p=>imp(p)>=1e6);if(MSORT==='imp')shown.sort((a,b)=>imp(b)-imp(a))}
   } else pt.hidden=true;
   plansEl.innerHTML = shown.map(p=>`
     <button class="plan ${cur&&cur.no===p.no?'on':''}" data-no="${p.no}">
