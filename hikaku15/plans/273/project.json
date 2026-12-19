@@ -13,7 +13,7 @@
   "format": "station_photo",
   "format_name": "正方形1:1・駅名＋実写風写真＋ひと言と会話・駅の解説１文・全17駅",
   "status": "全17枚作成済み",
-  "memo": "2026-12-20 全17駅を実写風の新しい場面に改訂。各駅の利用者のあるあるに、初めての人もわかる駅の事情を１文ずつ添えた。品川のネタは維持。初版は images/old_v1。",
+  "memo": "2026-12-20 全17駅を実写風の新しい場面に改訂。各駅の利用者のあるあるに、初めての人もわかる駅の事情を１文ずつ添えた。品川のネタは維持。初版は images/old_v1。 2026-12-20 15〜17枚目を米原の雪、国際空港のような京都駅、博多行きでの新大阪の寝過ごしに差し替え。旧３枚は images/old_v2。末尾のタイトル枠なし。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/273/",
   "made_by": "ChatGPT",
   "style": {
@@ -280,51 +280,51 @@
       "label": "15/17",
       "title": "米原駅",
       "file": "15.md",
-      "scene": "在来線の特急しらさぎの車内。立ち上がった乗客がピンク系の２人掛け座席を途中まで回す。",
-      "subtitle": "（名古屋発の特急しらさぎ）",
+      "scene": "冬の米原駅の新幹線ホーム。ネイビーのコートにえんじのマフラーの出張客が、髪や肩に積もった雪に驚いて空を見上げる。背後に白と青の東海道新幹線と雪景色。",
+      "subtitle": "（冬の新幹線ホーム）",
       "color": "#435985",
-      "headline": "降りない人まで、急に立ち上がる",
+      "headline": "ここだけ、冬の本気度が違う",
       "lines": [
-        "「みんな、ここで降りるの？」",
-        "「いや、椅子を回すの」"
+        "「さっきの名古屋、晴れてたよね？」",
+        "「うん。京都も晴れてるって」"
       ],
       "generated": true,
       "image": "images/15.jpg",
-      "note": "名古屋発・敦賀行きの特急しらさぎは米原で進行方向が変わる。"
+      "note": "米原から関ケ原にかけては、日本海側から雪雲が流れ込む。"
     },
     {
       "page": 16,
       "label": "16/17",
       "title": "京都駅",
       "file": "16.md",
-      "scene": "下から見上げた京都駅ビルの大階段。ガラスの大空間と、階段を見上げて驚く旅行者の横顔。",
-      "subtitle": "（京都駅ビルの大階段）",
+      "scene": "京都駅ビルのガラスと鉄骨の大空間。大きなスーツケースを引いて談笑する各国の旅行者。手前で黄色い上着の女性が海外に来たようなにぎわいに驚いて笑う。",
+      "subtitle": "（駅ビルの南北自由通路）",
       "color": "#833452",
-      "headline": "京都で最初に息が切れるのは、駅",
+      "headline": "新幹線を降りたら、ほぼ国際空港",
       "lines": [
-        "「もう足がパンパンなんだけど」",
-        "「まだ一つもお寺に行ってないよ」"
+        "「エクスキューズミー……」",
+        "「あ、ごめん。通るんやね」"
       ],
       "generated": true,
       "image": "images/16.jpg",
-      "note": "京都駅ビルの大階段は１７１段、高低差は３５メートル。"
+      "note": "京都駅の観光案内所には、スペイン語やフランス語の地図もある。"
     },
     {
       "page": 17,
       "label": "17/17",
       "title": "新大阪駅",
       "file": "17.md",
-      "scene": "冷えた４個入り豚まんの白い箱を両手で持ち、驚く男性と隣で笑う妻。湯気、ロゴ、店名なし。",
-      "subtitle": "（帰りの新幹線改札内）",
+      "scene": "新大阪を出た博多行きのぞみの２人掛け席。寝過ごしたと気づいた女性が目を丸くして隣を向く。首枕をつけたままの男性も寝ぼけ顔で慌てている。",
+      "subtitle": "（東京発・博多行きのぞみ）",
       "color": "#BE422C",
-      "headline": "熱々の豚まんは、改札に入る前に",
+      "headline": "終点のはずが、次は新神戸",
       "lines": [
-        "「すぐ食べたいんで、温かいほうで」",
-        "「ここ、チルド専門なんです」"
+        "「新大阪で起こしてって言ったよね？」",
+        "「ごめん、俺も寝てた」"
       ],
       "generated": true,
       "image": "images/17.jpg",
-      "note": "新幹線の改札内にある５５１蓬莱の売店は、冷蔵商品専門。"
+      "note": "東海道新幹線は新大阪まで。博多行きはそのまま山陽新幹線へ。"
     }
   ],
   "fact_check": {
@@ -347,9 +347,11 @@
     "三河安城駅の通過放送": "https://www.jr-plus.co.jp/news/2025/04/000415/",
     "名古屋駅のきしめん": "https://tabelog.com/aichi/A2301/A230101/23007280/dtlmap/",
     "新羽島駅と岐阜羽島駅": "https://www.city.hashima.lg.jp/secure/6232/R7.1shiryo3.pdf#page=18",
-    "しらさぎの方向転換": "https://train-shiori.com/shirasagi-seat-rotation/",
-    "京都駅ビルの大階段": "https://www.kyoto-station-building.co.jp/service/square/",
-    "新大阪駅のチルド専門売店": "https://www.551horai.co.jp/shop/list/41/"
+    "米原・関ケ原の雪": "https://jr-central.co.jp/news/release/nws001337.html",
+    "関ケ原の雪雲": "https://www.toretabi.jp/railway_info/entry-3746.html",
+    "京都駅の観光案内所": "https://ja.kyoto.travel/information/",
+    "京都の外国語マップ": "https://global.kyoto.travel/ja/faq/detail.php?faq_id=3005",
+    "東京から新大阪・新神戸・博多への直通列車": "https://www.jr-odekake.net/railroad/service/barrierfree/pdf/wheelchair_space_shinkansen_260314.pdf#page=1"
   },
   "generated_pages": [
     1,
