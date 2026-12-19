@@ -31,9 +31,9 @@
     }
   ],
   "style": {
-    "gafu_id": "参考投稿No.432",
-    "name": "女性会社員のカラー漫画・白い見出しと吹き出し",
-    "reference_image": "https://buzz-report.pages.dev/hikaku15/posts/20261217_2133489783074906574/thumb/06.jpg"
+    "gafu_id": "No.261 D",
+    "name": "黒とピンクの網点を使ったラブコメ漫画・白い見出しと吹き出し",
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/261/images/try_anime/01_D.jpg"
   },
   "pages": [
     {
@@ -269,5 +269,5 @@
     "images/19.jpg",
     "images/20.jpg"
   ],
-  "image_note": "ChatGPTで全20枚を生成。"
+  "image_note": "1枚目にピンクのD案を採用。2〜20枚目も同じ画風で作成。差し替え前の20枚は images/old_v3/ に保存。"
 }
