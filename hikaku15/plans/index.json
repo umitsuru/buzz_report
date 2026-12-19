@@ -8017,7 +8017,7 @@
     "format": "story_1koma",
     "format_name": "縦長3:4・１枚１コマ・全20枚（５・６枚目は淡いセピアの回想）",
     "aspect_ratio": "3:4",
-    "status": "全20枚作成済み",
+    "status": "投稿済み",
     "memo": "先生の娘が、絵を奪われた結衣と一緒に立ち上がる。亡き父の屋台に一席だけあった予約席と、青い木彫りの小鳥。全20枚の創作。 2026-12-20 ５・６枚目を淡いセピアの回想に変更。６枚目は立った客が空席を指し、屋台の内側で調理中の父が答え、結衣が見守る構図に変更。旧版は images/old_v1。",
     "pages": 20,
     "img_gen": "chatgpt",
@@ -8046,7 +8046,17 @@
       "文化祭",
       "一脚",
       "予約席"
-    ]
+    ],
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-20T08:31:00+09:00",
+      "via": "postiz",
+      "postiz_id": "cmxv1wkx90vfop507o2uivd3q",
+      "url": "https://x.com/umitsuru_fire/status/2134431739749491189",
+      "text": "美術の先生が、私の絵に自分の娘の名前を書いた話。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 279,
