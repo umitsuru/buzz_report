@@ -5,7 +5,7 @@
  "created": "2026-12-18",
  "made_by": "案：Gemini（Neon）・Claude（Fable 5.2）・ChatGPT（Astra）／画像：ChatGPT（Astra）",
  "images_only": true,
- "image_count": 20,
+ "image_count": 18,
  "aspect_ratio": "3:4",
  "img_ext": "jpg",
  "selected_from": [
@@ -249,5 +249,32 @@
   }
  ],
  "generator": "普通のChatGPT（アストラ）",
- "revision_2026_12_19": "No.94風の丸っこい画風で全20枚を作り直し。前の版は images/old_v2"
+ "revision_2026_12_19": "No.94風の丸っこい画風で全20枚を作り直し。前の版は images/old_v2",
+ "order_2026_12_19": {
+  "new_from_old": [
+   7,
+   17,
+   1,
+   2,
+   4,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   18,
+   19,
+   20
+  ],
+  "removed": [
+   3,
+   5
+  ],
+  "backup": "images/old_v3"
+ }
 }
