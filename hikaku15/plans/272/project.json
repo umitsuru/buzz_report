@@ -33,7 +33,8 @@
     "gafu_id": "No.270",
     "name": "丸い顔と点の目、手描きの黒い線と淡いベタ塗り",
     "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/270/images/01.jpg",
-    "defined_in": "common.md"
+    "defined_in": "common.md",
+    "hair": "髪は人物ごとに、根元から前髪・毛先まで同じ色で均一にベタ塗りする。光の反射、淡い筋、グラデーション、部分的な色抜けを入れない。"
   },
   "memo": "恋人や夫婦の駆け引きを描く20本。中のコマのひと言や無言の仕草で、最後のセリフの意味が変わる。",
   "initial_mode": "wait_for_explicit_generate_command",
@@ -595,5 +596,33 @@
       "file": "20.md",
       "image": "images/20.jpg"
     }
-  ]
+  ],
+  "generator": "chatgpt",
+  "backup": {
+    "images": "images/old_v1",
+    "image_count": 20,
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ]
+  },
+  "revision_note": "2026-12-19 全20枚の上中下で、髪を人物ごとに均一な色に修正。旧20枚をimages/old_v1に保存。"
 }
