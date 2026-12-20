@@ -1,0 +1,517 @@
+{
+  "plan_no": 298,
+  "project": "今の高校生、アメリカ・日本・中国でどう違う？",
+  "folder": "298",
+  "created": "2026-12-20",
+  "maker": "chatgpt",
+  "acc": "うみつる",
+  "similar": [
+    286,
+    288
+  ],
+  "format": "photo_triptych",
+  "format_name": "現在の米国・日本・中国を縦３段の写真で比較・全20枚",
+  "aspect_ratio": "1200:2049",
+  "status": "見本１枚目作成済み・全20枚の原稿あり",
+  "memo": "参考投稿No.433の３段構成を国別にアレンジ。各国の一校を想定した架空の高校生活。全国一律の傾向を示すものではない。",
+  "made_by": "ChatGPT",
+  "style": {
+    "name": "自然光のスマートフォン写真風・縦３段",
+    "defined_in": "common.md"
+  },
+  "image_count": 20,
+  "generated_pages": [
+    1
+  ],
+  "generator": "chatgpt",
+  "reference_posts": [
+    {
+      "no": 433,
+      "folder": "hikaku15/posts/20261218_2133847243409224182/",
+      "used_for": "校門の全身写真、３段の構図、左上の色帯と下中央の字幕"
+    }
+  ],
+  "bot_instruction": "本人が明示したページだけを作成する。X投稿・予約は行わない。",
+  "pages": [
+    {
+      "page": 1,
+      "title": "校門前の３人",
+      "file": "01.md",
+      "panels": [
+        {
+          "country": "アメリカ",
+          "caption": "「今日もパーカー」",
+          "scene": "３人とも色違いのパーカーとゆったりしたジーンズ。レンガの高校とスクールバス"
+        },
+        {
+          "country": "日本",
+          "caption": "「制服にスニーカー」",
+          "scene": "紺ブレザーとチェックの膝丈スカート、白いスニーカー。金属の校門と校舎"
+        },
+        {
+          "country": "中国",
+          "caption": "「ジャージが制服」",
+          "scene": "白に青の切り替えの上下ジャージ制服。伸縮門と学校の建物"
+        }
+      ],
+      "generated": true,
+      "image": "images/01.jpg"
+    },
+    {
+      "page": 2,
+      "title": "朝の通学",
+      "file": "02.md",
+      "panels": [
+        {
+          "country": "アメリカ",
+          "caption": "「バス来たよ！」",
+          "scene": "黄色いスクールバスに乗り込む"
+        },
+        {
+          "country": "日本",
+          "caption": "「いつもの車両で」",
+          "scene": "駅のホームで待ち合わせる"
+        },
+        {
+          "country": "中国",
+          "caption": "「校門まで自転車」",
+          "scene": "自転車を降りて押す"
+        }
+      ],
+      "generated": false,
+      "image": "images/02.jpg"
+    },
+    {
+      "page": 3,
+      "title": "朝ごはん",
+      "file": "03.md",
+      "panels": [
+        {
+          "country": "アメリカ",
+          "caption": "「車でベーグル」",
+          "scene": "送迎の車の助手席で紙袋を開く"
+        },
+        {
+          "country": "日本",
+          "caption": "「駅前でおにぎり」",
+          "scene": "駅前のベンチで海苔を巻く"
+        },
+        {
+          "country": "中国",
+          "caption": "「熱々の肉まん」",
+          "scene": "通学路の蒸籠から袋を受け取る"
+        }
+      ],
+      "generated": false,
+      "image": "images/03.jpg"
+    },
+    {
+      "page": 4,
+      "title": "校舎に入ると",
+      "file": "04.md",
+      "panels": [
+        {
+          "country": "アメリカ",
+          "caption": "「ロッカー開かない！」",
+          "scene": "廊下の縦長ロッカーのダイヤルを回す"
+        },
+        {
+          "country": "日本",
+          "caption": "「上履きどこ？」",
+          "scene": "靴箱をのぞく"
+        },
+        {
+          "country": "中国",
+          "caption": "「机の上が本棚」",
+          "scene": "机上のブックスタンドに教科書を立てる"
+        }
+      ],
+      "generated": false,
+      "image": "images/04.jpg"
+    },
+    {
+      "page": 5,
+      "title": "１時間目の前",
+      "file": "05.md",
+      "panels": [
+        {
+          "country": "アメリカ",
+          "caption": "「教室どっち？」",
+          "scene": "時間割を手に廊下で道を尋ねる"
+        },
+        {
+          "country": "日本",
+          "caption": "「朝のホームルーム」",
+          "scene": "教壇の担任からプリントが回る"
+        },
+        {
+          "country": "中国",
+          "caption": "「声に出して暗記」",
+          "scene": "机で英語の教科書を両手で開いて音読"
+        }
+      ],
+      "generated": false,
+      "image": "images/05.jpg"
+    },
+    {
+      "page": 6,
+      "title": "授業の相棒",
+      "file": "06.md",
+      "panels": [
+        {
+          "country": "アメリカ",
+          "caption": "「貸し出しパソコン」",
+          "scene": "小型ノートPCを開く手"
+        },
+        {
+          "country": "日本",
+          "caption": "「色分けしたノート」",
+          "scene": "蛍光ペンを持ち替える手"
+        },
+        {
+          "country": "中国",
+          "caption": "「書き込んだ問題集」",
+          "scene": "解き直すページに付箋を貼る手"
+        }
+      ],
+      "generated": false,
+      "image": "images/06.jpg"
+    },
+    {
+      "page": 7,
+      "title": "休み時間",
+      "file": "07.md",
+      "panels": [
+        {
+          "country": "アメリカ",
+          "caption": "「次の教室まで小走り」",
+          "scene": "教材を抱えて廊下を急ぐ"
+        },
+        {
+          "country": "日本",
+          "caption": "「隣のクラスに集合」",
+          "scene": "引き戸から友達を呼ぶ"
+        },
+        {
+          "country": "中国",
+          "caption": "「廊下で羽根蹴り」",
+          "scene": "外廊下で羽根を靴先で蹴って遊ぶ"
+        }
+      ],
+      "generated": false,
+      "image": "images/07.jpg"
+    },
+    {
+      "page": 8,
+      "title": "昼ごはん",
+      "file": "08.md",
+      "panels": [
+        {
+          "country": "アメリカ",
+          "caption": "「ピザとリンゴ」",
+          "scene": "カフェテリアでトレーを運ぶ"
+        },
+        {
+          "country": "日本",
+          "caption": "「おかず交換しよ」",
+          "scene": "弁当箱のふたを開いて見せ合う"
+        },
+        {
+          "country": "中国",
+          "caption": "「ご飯におかず３品」",
+          "scene": "食堂の仕切り付き金属トレーに盛ってもらう"
+        }
+      ],
+      "generated": false,
+      "image": "images/08.jpg"
+    },
+    {
+      "page": 9,
+      "title": "飲み物",
+      "file": "09.md",
+      "panels": [
+        {
+          "country": "アメリカ",
+          "caption": "「氷たっぷり」",
+          "scene": "大きなストロー付きタンブラー"
+        },
+        {
+          "country": "日本",
+          "caption": "「水筒に麦茶」",
+          "scene": "水筒から琥珀色のお茶を注ぐ"
+        },
+        {
+          "country": "中国",
+          "caption": "「お湯を足しに」",
+          "scene": "給湯器で耐熱ボトルに注ぐ"
+        }
+      ],
+      "generated": false,
+      "image": "images/09.jpg"
+    },
+    {
+      "page": 10,
+      "title": "昼休みの後半",
+      "file": "10.md",
+      "panels": [
+        {
+          "country": "アメリカ",
+          "caption": "「芝生でおしゃべり」",
+          "scene": "中庭の芝生で談笑"
+        },
+        {
+          "country": "日本",
+          "caption": "「図書室でひと息」",
+          "scene": "図書室の窓辺で漫画を開く"
+        },
+        {
+          "country": "中国",
+          "caption": "「机でお昼寝」",
+          "scene": "机に小さな枕を置いて休む"
+        }
+      ],
+      "generated": false,
+      "image": "images/10.jpg"
+    },
+    {
+      "page": 11,
+      "title": "体育の時間",
+      "file": "11.md",
+      "panels": [
+        {
+          "country": "アメリカ",
+          "caption": "「フラッグフットボール」",
+          "scene": "腰の旗を取り合う"
+        },
+        {
+          "country": "日本",
+          "caption": "「体育館でバレー」",
+          "scene": "レシーブの練習"
+        },
+        {
+          "country": "中国",
+          "caption": "「校庭で一斉体操」",
+          "scene": "整列して体を伸ばす"
+        }
+      ],
+      "generated": false,
+      "image": "images/11.jpg"
+    },
+    {
+      "page": 12,
+      "title": "体育の応援",
+      "file": "12.md",
+      "panels": [
+        {
+          "country": "アメリカ",
+          "caption": "「学校カラーで集合」",
+          "scene": "スタンドで同色のＴシャツ"
+        },
+        {
+          "country": "日本",
+          "caption": "「手作りの横断幕」",
+          "scene": "グラウンドで布の幕を広げる"
+        },
+        {
+          "country": "中国",
+          "caption": "「クラス旗を先頭に」",
+          "scene": "運動会の入場行進"
+        }
+      ],
+      "generated": false,
+      "image": "images/12.jpg"
+    },
+    {
+      "page": 13,
+      "title": "放課後の音楽",
+      "file": "13.md",
+      "panels": [
+        {
+          "country": "アメリカ",
+          "caption": "「マーチングの練習」",
+          "scene": "校庭でドラムを抱えて行進"
+        },
+        {
+          "country": "日本",
+          "caption": "「吹奏楽部の合奏」",
+          "scene": "音楽室で管楽器の練習"
+        },
+        {
+          "country": "中国",
+          "caption": "「二胡のサークル」",
+          "scene": "教室で弓を動かす"
+        }
+      ],
+      "generated": false,
+      "image": "images/13.jpg"
+    },
+    {
+      "page": 14,
+      "title": "学校の一大イベント",
+      "file": "14.md",
+      "panels": [
+        {
+          "country": "アメリカ",
+          "caption": "「ダンスパーティー」",
+          "scene": "飾り付けた体育館で友人と踊る"
+        },
+        {
+          "country": "日本",
+          "caption": "「文化祭の喫茶店」",
+          "scene": "黒板に模様を描いた教室で接客"
+        },
+        {
+          "country": "中国",
+          "caption": "「文芸発表会」",
+          "scene": "講堂で合唱を披露"
+        }
+      ],
+      "generated": false,
+      "image": "images/14.jpg"
+    },
+    {
+      "page": 15,
+      "title": "試験前の追い込み",
+      "file": "15.md",
+      "panels": [
+        {
+          "country": "アメリカ",
+          "caption": "「出し合う単語カード」",
+          "scene": "友達がカードをめくる"
+        },
+        {
+          "country": "日本",
+          "caption": "「放課後の自習室」",
+          "scene": "塾の仕切り席で解く"
+        },
+        {
+          "country": "中国",
+          "caption": "「夜の教室でもう１問」",
+          "scene": "蛍光灯の教室で問題を見直す"
+        }
+      ],
+      "generated": false,
+      "image": "images/15.jpg"
+    },
+    {
+      "page": 16,
+      "title": "帰り道の寄り道",
+      "file": "16.md",
+      "panels": [
+        {
+          "country": "アメリカ",
+          "caption": "「ポテトを山分け」",
+          "scene": "テーブルにポテトを広げる"
+        },
+        {
+          "country": "日本",
+          "caption": "「コンビニの肉まん」",
+          "scene": "店先で紙をむく"
+        },
+        {
+          "country": "中国",
+          "caption": "「串焼き買ってく？」",
+          "scene": "屋台で串焼きを選ぶ"
+        }
+      ],
+      "generated": false,
+      "image": "images/16.jpg"
+    },
+    {
+      "page": 17,
+      "title": "写真を撮るなら",
+      "file": "17.md",
+      "panels": [
+        {
+          "country": "アメリカ",
+          "caption": "「ロッカー前で自撮り」",
+          "scene": "廊下でスマホを高く構える"
+        },
+        {
+          "country": "日本",
+          "caption": "「３人でプリクラ」",
+          "scene": "写真シール機のカーテンを開く"
+        },
+        {
+          "country": "中国",
+          "caption": "「校庭の卓球台で」",
+          "scene": "屋外の卓球台の横でラケットとピース"
+        }
+      ],
+      "generated": false,
+      "image": "images/17.jpg"
+    },
+    {
+      "page": 18,
+      "title": "進路を決める頃",
+      "file": "18.md",
+      "panels": [
+        {
+          "country": "アメリカ",
+          "caption": "「キャンパス見学」",
+          "scene": "大学の芝生を案内される"
+        },
+        {
+          "country": "日本",
+          "caption": "「赤本とにらめっこ」",
+          "scene": "赤い表紙の過去問を開く"
+        },
+        {
+          "country": "中国",
+          "caption": "「模試の解き直し」",
+          "scene": "模試の答案を隣の友達と見比べる"
+        }
+      ],
+      "generated": false,
+      "image": "images/18.jpg"
+    },
+    {
+      "page": 19,
+      "title": "卒業の寄せ書き",
+      "file": "19.md",
+      "panels": [
+        {
+          "country": "アメリカ",
+          "caption": "「イヤーブックに書いて」",
+          "scene": "厚い卒業アルバムを持ち寄る"
+        },
+        {
+          "country": "日本",
+          "caption": "「色紙の真ん中あけといて」",
+          "scene": "四角い色紙にイラスト"
+        },
+        {
+          "country": "中国",
+          "caption": "「制服の背中にサイン」",
+          "scene": "脱いで机に広げた白青の上着に署名"
+        }
+      ],
+      "generated": false,
+      "image": "images/19.jpg"
+    },
+    {
+      "page": 20,
+      "title": "最後の１枚",
+      "file": "20.md",
+      "panels": [
+        {
+          "country": "アメリカ",
+          "caption": "「もう１枚撮ろう！」",
+          "scene": "卒業ガウンと角帽"
+        },
+        {
+          "country": "日本",
+          "caption": "「もう１枚撮ろう！」",
+          "scene": "胸に花を付け筒を抱えた制服姿"
+        },
+        {
+          "country": "中国",
+          "caption": "「もう１枚撮ろう！」",
+          "scene": "白青ジャージに花束"
+        }
+      ],
+      "generated": false,
+      "image": "images/20.jpg"
+    }
+  ]
+}
