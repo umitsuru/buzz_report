@@ -8830,7 +8830,7 @@
     "aspect_ratio": "108:121",
     "format": "aruaru",
     "format_name": "正方形1枚絵に黒帯・台詞と心の声・全20枚",
-    "status": "全20話の原稿作成済み",
+    "status": "1枚目作成済み・全20話の原稿あり",
     "maker": "chatgpt",
     "acc": "うみつる",
     "similar": [
@@ -8865,6 +8865,7 @@
     "img_ext": "jpg",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "全20話の原稿を保存。最初の見本は1枚目のみ。"
+    "img_gen_note": "見本の1枚目をChatGPTで作画。正方形に解説の下帯を追加。",
+    "cover": "294/images/01.jpg"
   }
 ]

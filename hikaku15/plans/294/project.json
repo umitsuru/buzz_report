@@ -21,10 +21,12 @@
   "art_aspect_ratio": "1:1",
   "image_count": 20,
   "planned_pages": 20,
-  "generated_pages": [],
-  "status": "全20話の原稿作成済み",
+  "generated_pages": [
+    1
+  ],
+  "status": "1枚目作成済み・全20話の原稿あり",
   "initial_mode": "wait_for_explicit_generate_command",
-  "bot_instruction": "最初は common.md と01.mdを読み、見本の1枚目を作る。",
+  "bot_instruction": "見本の1枚目は完成。続きの制作時は common.md と各原稿を読み、1枚目のうみつるに顔を合わせ、指示のあるページごとに別の構図で描く。",
   "style": {
     "name": "No.291のうみつる・カラー青年漫画＋下帯",
     "gafu_id": "plan-046",
@@ -74,7 +76,7 @@
       "title": "破れるまでが仕事",
       "file": "01.md",
       "image": "images/01.jpg",
-      "generated": false,
+      "generated": true,
       "scene": "中央低めの試験台から少し見上げた構図。明るい品質試験室の中央、透明な防護板の奥で、金属台の送気口に固定した半透明の淡い蜂蜜色の試料が大きな風船のように膨らんでいる。大人の頭より一回り以上大きい、丸みを帯びた縦長の楕円が主役。台には小さな丸い圧力計。左のうみつるは白衣の胸元が見える半身、慣れた手つきで装置を操作しつつ、視線だけ新人に向けて笑いをこらえる。右の眼鏡の新人はびっくりして腰を引き、片手で耳をふさぐ。膨らんだ試料はまだ破れていない。",
       "speaker": "新人の男性",
       "quote": "風船も作ってるんですか？",
