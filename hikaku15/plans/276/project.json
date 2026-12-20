@@ -12,7 +12,7 @@
   "aspect_ratio": "3:4",
   "width": 1080,
   "height": 1440,
-  "status": "イラスト版１〜３枚目作成済み（鬼のマナー講師と極悪レスラー）・全15枚の原稿あり",
+  "status": "全15枚作成済み",
   "style": {
     "gafu_id": "投稿済みNo.154",
     "name": "No.154風の繊細なモノクロ漫画・淡い背景と縦書きの見出し",
@@ -23,7 +23,19 @@
   "generated_pages": [
     1,
     2,
-    3
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
   ],
   "similar": [
     103,
@@ -40,7 +52,7 @@
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "画像作成を明示されたときだけ common.md と該当番号の原稿を読み、指定された番号を１枚ずつ作る。Xには投稿しない。",
   "generator": "chatgpt",
-  "memo": "No.154の画風。１組目は鬼のマナー講師→極悪レスラー→家では立場が逆転。俳優と衣装さんの初稿は images/old_v1、実写版は old_v2、再作画版は old_v3 に保存。４〜15枚目は原稿のみ。",
+  "memo": "No.154の画風。１組目は鬼のマナー講師→極悪レスラー→家では立場が逆転。俳優と衣装さんの初稿は images/old_v1、実写版は old_v2、再作画版は old_v3 に保存。４〜15枚目も同じ画風で描き下ろし、全５組が完成。",
   "post_text_ideas": [
     "ギャップ男女まとめ（社会人編４）\n\n人を照れさせるのが仕事の彼が、毎朝わざとネクタイを曲げる理由。"
   ],
@@ -150,7 +162,7 @@
       "background": "ミント",
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 5,
@@ -177,7 +189,7 @@
       "background": "ミント",
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 6,
@@ -203,7 +215,7 @@
       "background": "ミント",
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 7,
@@ -230,7 +242,7 @@
       "background": "淡いローズ",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 8,
@@ -257,7 +269,7 @@
       "background": "淡いローズ",
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 9,
@@ -283,7 +295,7 @@
       "background": "淡いローズ",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 10,
@@ -310,7 +322,7 @@
       "background": "淡い橙",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 11,
@@ -337,7 +349,7 @@
       "background": "淡い橙",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 12,
@@ -363,7 +375,7 @@
       "background": "淡い橙",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 13,
@@ -390,7 +402,7 @@
       "background": "水色",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 14,
@@ -417,7 +429,7 @@
       "background": "水色",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 15,
@@ -443,7 +455,7 @@
       "background": "水色",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false
+      "generated": true
     }
   ],
   "previous_images": [
