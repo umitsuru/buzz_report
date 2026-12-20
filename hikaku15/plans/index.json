@@ -9050,7 +9050,7 @@
     "format": "photo_triptych",
     "format_name": "現在の米国・日本・中国を縦３段の写真で比較・全20枚",
     "aspect_ratio": "1200:2049",
-    "status": "全20枚の原稿作成済み・見本は１枚目のみ作成予定",
+    "status": "見本１枚目作成済み・全20枚の原稿あり",
     "memo": "参考投稿No.433の３段構成を国別にアレンジ。各国の一校を想定した架空の高校生活。全国一律の傾向を示すものではない。",
     "pages": 20,
     "page_labels": [
@@ -9078,6 +9078,10 @@
     "img_ext": "jpg",
     "reference_posts": [
       433
-    ]
+    ],
+    "cover": "298/images/01.jpg",
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_gen_note": "ChatGPTで校門前の３校を１枚の実写風比較画像として作成。"
   }
 ]
