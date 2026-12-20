@@ -19,7 +19,7 @@
   "style": {
     "gafu_id": "plan-046",
     "name": "つやっぽい大人向け青年漫画（1枚目「3杯目のビール」に統一）",
-    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/239/images/raw/01.jpg"
+    "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/239/images/01.jpg"
   },
   "telop_spec": {
     "method": "raw（1080×1080）の下に帯を足す。_tools/telop_ura.py と同じ",
