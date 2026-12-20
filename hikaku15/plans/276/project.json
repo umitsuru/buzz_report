@@ -12,10 +12,10 @@
   "aspect_ratio": "3:4",
   "width": 1080,
   "height": 1440,
-  "status": "実写版１〜３枚目作成済み・全15枚の原稿あり",
+  "status": "イラスト版１〜３枚目作成済み・全15枚の原稿あり",
   "style": {
     "gafu_id": "投稿済みNo.154",
-    "name": "薄紫の背景と縦書きの見出し、１組目は実写風",
+    "name": "No.154風の繊細なモノクロ漫画・淡い背景と縦書きの見出し",
     "defined_in": "common.md",
     "reference_image": "images/01.jpg"
   },
@@ -40,7 +40,7 @@
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "画像作成を明示されたときだけ common.md と該当番号の原稿を読み、指定された番号を１枚ずつ作る。Xには投稿しない。",
   "generator": "chatgpt",
-  "memo": "No.154の形式で新しい５組。最初の３枚は恋愛ドラマの人気俳優と人見知りの衣装さん。１〜３枚目を実写風に制作。漫画版は images/old_v1 に保存。４〜15枚目は原稿のみ。",
+  "memo": "No.154の形式で新しい５組。最初の３枚は恋愛ドラマの人気俳優と人見知りの衣装さん。１〜３枚目をNo.154の画風で描き直し。初稿の漫画版は images/old_v1、実写版は images/old_v2 に保存。４〜15枚目は原稿のみ。",
   "post_text_ideas": [
     "ギャップ男女まとめ（社会人編４）\n\n人を照れさせるのが仕事の彼が、毎朝わざとネクタイを曲げる理由。"
   ],
@@ -449,6 +449,9 @@
   "previous_images": [
     "images/old_v1/01.jpg",
     "images/old_v1/02.jpg",
-    "images/old_v1/03.jpg"
+    "images/old_v1/03.jpg",
+    "images/old_v2/01.jpg",
+    "images/old_v2/02.jpg",
+    "images/old_v2/03.jpg"
   ]
 }
