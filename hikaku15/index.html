@@ -77,7 +77,6 @@
       <nav class="site-nav" aria-label="サイト内">
         <a href="./" class="on">参考投稿</a>
         <a href="./plans/" class="hl">投稿案</a>
-        <a href="./plans/?other">その他</a>
         <a href="./plans/?posted">投稿済</a>
         <a href="./plans/?botsu">ボツ</a>
         <a href="./studio/">画風参考</a>
@@ -93,6 +92,8 @@
       <button data-sort="likes">いいね順</button>
       <button data-sort="bm">ブックマーク順</button>
       <button data-filter="own">自分の投稿だけ</button>
+      <button data-filter="kiyo">きよさん</button>
+      <button data-filter="purupuru">ぷるぷるさん</button>
       <span class="count" id="count"></span>
     </div>
   </div>
@@ -116,7 +117,10 @@
   const count = document.getElementById('count');
   let posts = [];
   let sortKey = 'new';
-  let ownOnly = false;
+  let filt = '';   // '' / own / kiyo / purupuru
+  const WATCH = {kiyo: '@kiyo_money28', purupuru: '@nyp_qoo'};
+  const handleOf = p => ((p.raw.author || {}).handle || '').toLowerCase();
+  const match = p => filt === 'own' ? !!p.raw.own : (filt ? (p.raw.watch === filt || handleOf(p) === WATCH[filt]) : true);
 
   const el = (tag, cls, text) => {
     const e = document.createElement(tag);
@@ -326,14 +330,14 @@
 
   function render() {
     let arr = posts.slice();
-    if (ownOnly) arr = arr.filter(p => p.raw.own);
+    if (filt) arr = arr.filter(match);
     const key = {views: 'views', likes: 'likes', bm: 'bookmarks'}[sortKey];
     arr.sort((x, y) => key
       ? (num((y.raw.metrics || {})[key]) ?? -1) - (num((x.raw.metrics || {})[key]) ?? -1)
       : y.no - x.no);
     list.textContent = '';
     count.textContent = `${arr.length}件`;
-    if (!arr.length) { list.appendChild(el('p', 'msg', ownOnly ? '自分の投稿はまだありません。' : 'まだ投稿がありません。グロッキーが集めると、ここに並びます。')); return; }
+    if (!arr.length) { list.appendChild(el('p', 'msg', filt ? ({own:'自分の投稿', kiyo:'きよさんの投稿', purupuru:'ぷるぷるさんの投稿'}[filt] + 'はまだありません。') : 'まだ投稿がありません。グロッキーが集めると、ここに並びます。')); return; }
     // 重くならないよう、最初は10件だけ並べ、「もっと見る」で10件ずつ足す
     const PAGE = 10; let shown = 0;
     const more = el('button', 'more-posts');
@@ -354,7 +358,8 @@
       sortKey = b.dataset.sort;
       document.querySelectorAll('[data-sort]').forEach(x => x.classList.toggle('on', x === b));
     } else if (b.dataset.filter) {
-      ownOnly = !ownOnly; b.classList.toggle('on', ownOnly);
+      filt = filt === b.dataset.filter ? '' : b.dataset.filter;
+      document.querySelectorAll('[data-filter]').forEach(x => x.classList.toggle('on', x.dataset.filter === filt));
     }
     render();
   });
