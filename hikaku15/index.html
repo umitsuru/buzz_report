@@ -46,6 +46,14 @@
   .imgs span{position:absolute;right:4px;top:3px;font-size:12px;background:rgba(0,0,0,.7);color:#fff;border-radius:3px;padding:0 4px}
   details{margin-top:10px;border-top:1px solid #222;padding-top:8px}
   summary{cursor:pointer;font-size:13px;color:#bbb}
+  .album{padding:0;border:0}
+  .album>summary{display:flex;align-items:center;gap:16px;padding:8px 16px 8px 8px;border:1px solid #333;border-radius:10px;background:#171717;color:#eee;font-size:14px;font-weight:600;list-style:none}
+  .album>summary::-webkit-details-marker{display:none}
+  .album>summary img{width:82px;aspect-ratio:1;object-fit:cover;border-radius:6px}
+  .album>summary::after{content:"";width:8px;height:8px;border:solid #aaa;border-width:0 2px 2px 0;transform:rotate(45deg);margin:-4px 3px 0 auto}
+  .album[open]>summary{padding:10px 16px;margin-bottom:8px}
+  .album[open]>summary::after{transform:rotate(225deg);margin-top:4px}
+  .album[open]>summary img,.album[open] .expand-label,.album:not([open]) .collapse-label{display:none}
   .txt{white-space:pre-wrap;word-break:break-word;font-size:14px;margin:8px 0 0;color:#ddd}
   .reps{margin:8px 0 0;padding:0;list-style:none}
   .reps li{font-size:13px;border-left:2px solid #333;padding:2px 0 2px 8px;margin:0 0 6px;white-space:pre-wrap;word-break:break-word}
@@ -114,7 +122,9 @@
   const REL = 'posts';             // このページから見た場所（データ読み込み用）
   const list = document.getElementById('list');
   const count = document.getElementById('count');
+  const FULL_PREVIEWS = 50;
   let posts = [];
+  let recent = new Set();
   let sortKey = 'new';
   let filt = '';   // '' / own / kiyo / purupuru
   const WATCH = {kiyo: '@kiyo_money28', purupuru: '@nyp_qoo'};
@@ -249,7 +259,7 @@
     if (Math.abs(dx) > 40) lbMove(dx < 0 ? 1 : -1);
   });
 
-  // Cloudflare Pages では投稿ごとに１ファイル。画面に近づいた投稿だけを読む。
+  // 2枚目以降は、開いた一覧が画面に近づいたときだけ投稿単位で読む。
   async function showThumbs(grid) {
     const base = grid.dataset.base;
     let thumbs = {};
@@ -258,7 +268,7 @@
       if (response.ok) thumbs = await response.json();
     } catch (e) {}
     if (!grid.isConnected) return;
-    for (const img of grid.querySelectorAll('img')) {
+    for (const img of grid.querySelectorAll('img[data-thumb]')) {
       const data = thumbs[img.dataset.thumb];
       img.src = data ? 'data:image/jpeg;base64,' + data : img.dataset.original;
     }
@@ -270,6 +280,52 @@
       showThumbs(entry.target);
     }
   }, {rootMargin:'600px'}) : null;
+
+  function coverImage(p, original) {
+    const img = el('img');
+    img.loading = 'lazy'; img.decoding = 'async'; img.alt = '';
+    img.onerror = () => { img.onerror = null; img.src = original; };
+    img.src = p.base + 'thumb/' + p.files[0].replace(/\.(png|webp|jpeg)$/i, '.jpg');
+    return img;
+  }
+
+  function imageGrid(p, set) {
+    const g = el('div', 'imgs');
+    g.dataset.base = p.base;
+    set.forEach((src, i) => {
+      const b = el('button');
+      b.setAttribute('aria-label', `${i + 1}枚目を拡大`);
+      const img = i === 0 ? coverImage(p, src) : el('img');
+      if (i > 0) {
+        img.loading = 'lazy'; img.decoding = 'async'; img.alt = '';
+        img.dataset.original = src;
+        img.dataset.thumb = p.files[i].replace(/\.(png|webp|jpeg)$/i, '.jpg');
+        img.onerror = () => { img.onerror = null; img.src = src; };
+      }
+      b.append(img, el('span', null, i + 1));
+      b.onclick = () => lbOpen(set, i);
+      g.appendChild(b);
+    });
+    if (set.length > 1) {
+      if (nearby) nearby.observe(g);
+      else showThumbs(g);
+    }
+    return g;
+  }
+
+  function postImages(p) {
+    const set = p.files.map(f => p.base + 'img/' + f);
+    if (recent.has(p) || set.length === 1) return imageGrid(p, set);
+    const album = el('details', 'album');
+    const summary = el('summary');
+    summary.append(coverImage(p, set[0]), el('span', 'expand-label', `全${set.length}枚を見る`),
+      el('span', 'collapse-label', `画像をたたむ（全${set.length}枚）`));
+    album.appendChild(summary);
+    album.addEventListener('toggle', () => {
+      if (album.open && !album.querySelector('.imgs')) album.appendChild(imageGrid(p, set));
+    });
+    return album;
+  }
 
   function card(p) {
     const raw = p.raw, m = raw.metrics || {}, a = raw.author || {};
@@ -292,25 +348,7 @@
     });
     box.appendChild(kpi);
 
-    if (p.files.length) {
-      const set = p.files.map(f => p.base + 'img/' + f);
-      const g = el('div', 'imgs');
-      g.dataset.base = p.base;
-      set.forEach((src, i) => {
-        const b = el('button');
-        b.setAttribute('aria-label', `${i + 1}枚目を拡大`);
-        const img = el('img'); img.loading = 'lazy'; img.decoding = 'async'; img.alt = `${i + 1}枚目`;
-        img.dataset.original = src;
-        img.dataset.thumb = p.files[i].replace(/\.(png|webp|jpeg)$/i, '.jpg');
-        img.onerror = () => { img.onerror = null; img.src = src; };
-        b.appendChild(img); b.appendChild(el('span', null, i + 1));
-        b.onclick = () => lbOpen(set, i);
-        g.appendChild(b);
-      });
-      box.appendChild(g);
-      if (nearby) nearby.observe(g);
-      else showThumbs(g);
-    }
+    if (p.files.length) box.appendChild(postImages(p));
 
     if (p.analysis) {
       const d = el('details'); d.open = true;
@@ -363,12 +401,13 @@
     list.textContent = '';
     count.textContent = `${arr.length}件`;
     if (!arr.length) { list.appendChild(el('p', 'msg', filt ? ({own:'自分の投稿', kiyo:'きよさんの投稿', purupuru:'ぷるぷるさんの投稿'}[filt] + 'はまだありません。') : 'まだ投稿がありません。グロッキーが集めると、ここに並びます。')); return; }
-    // 重くならないよう、最初は10件だけ並べ、「もっと見る」で10件ずつ足す
-    const PAGE = 10; let shown = 0;
+    // 初期表示は新着50件。絞り込みや追加分は10件ずつ。
+    let shown = 0;
     const more = el('button', 'more-posts');
     const addMore = () => {
-      arr.slice(shown, shown + PAGE).forEach(p => list.insertBefore(card(p), more));
-      shown = Math.min(arr.length, shown + PAGE);
+      const batch = !shown && !filt && sortKey === 'new' ? FULL_PREVIEWS : 10;
+      arr.slice(shown, shown + batch).forEach(p => list.insertBefore(card(p), more));
+      shown = Math.min(arr.length, shown + batch);
       more.textContent = `もっと見る（残り${arr.length - shown}件）`;
       more.style.display = shown < arr.length ? '' : 'none';
     };
@@ -418,6 +457,8 @@
         let mx = Math.max(0, ...Object.values(fixed));
         posts.slice().sort((x, y) => (x.raw.collected_at || '').localeCompare(y.raw.collected_at || '') || x.folder.localeCompare(y.folder))
           .forEach(p => { p.no = fixed[p.folder] || ++mx; });
+        // 新着順の先頭50件を全体から選ぶ。並べ替え・絞り込みで対象を変えない。
+        recent = new Set(posts.slice().sort((x, y) => y.no - x.no).slice(0, FULL_PREVIEWS));
       };
       numberAll();
       render();

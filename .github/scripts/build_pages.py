@@ -45,12 +45,19 @@ def build(root):
             dirs[:] = [d for d in dirs if d == "ref"]
             continue
         if rel.parent == POSTS and "thumb" in dirs:
-            # 一覧用 JPEG を投稿単位にまとめる。拡大用 img/ は個別のまま。
+            # 1枚目だけで一覧を表示できるようにし、残りは投稿ごとにまとめる。
             dirs.remove("thumb")
-            thumbnails = {p.name: base64.b64encode(p.read_bytes()).decode("ascii")
-                          for p in sorted((root / rel / "thumb").glob("*.jpg")) if not p.is_symlink()}
-            if thumbnails:
-                dump(out / rel / "thumbs.json", thumbnails)
+            images = [p for p in sorted((root / rel / "thumb").glob("*.jpg"))
+                      if p.is_file() and not p.is_symlink()]
+            if images:
+                cover, *others = images
+                dest = out / rel / "thumb"
+                dest.mkdir(parents=True, exist_ok=True)
+                copyfile(cover, dest / cover.name)
+                if others:
+                    dump(out / rel / "thumbs.json", {
+                        p.name: base64.b64encode(p.read_bytes()).decode("ascii") for p in others
+                    })
         for name in names:
             path = rel / name
             if path == index or path in CATALOG:
