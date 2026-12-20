@@ -12,7 +12,7 @@
   "format": "photo_triptych",
   "format_name": "３か国のスマホ写真風３段比較・女子→男子の順に10位から１位まで",
   "aspect_ratio": "9:16",
-  "status": "１〜３枚目作成済み・全20枚の原稿あり",
+  "status": "全20枚作成済み",
   "memo": "参考投稿No.433の縦３段構成。架空の３校で仲間の輪が広がる様子を描く創作。実際の国別ランキングではない。旧案の写真は images/old_v1、原稿は old_v1_md に保存。",
   "made_by": "ChatGPT",
   "style": {
@@ -23,7 +23,24 @@
   "generated_pages": [
     1,
     2,
-    3
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "generator": "chatgpt",
   "reference_posts": [
@@ -136,7 +153,7 @@
           "scene": "中国将棋の盤を挟む２人"
         }
       ],
-      "generated": false,
+      "generated": true,
       "image": "images/04.jpg"
     },
     {
@@ -162,7 +179,7 @@
           "scene": "毛糸の花束を編む"
         }
       ],
-      "generated": false,
+      "generated": true,
       "image": "images/05.jpg"
     },
     {
@@ -188,7 +205,7 @@
           "scene": "立体パズルを解く"
         }
       ],
-      "generated": false,
+      "generated": true,
       "image": "images/06.jpg"
     },
     {
@@ -214,7 +231,7 @@
           "scene": "黒板に色チョークで花を描く"
         }
       ],
-      "generated": false,
+      "generated": true,
       "image": "images/07.jpg"
     },
     {
@@ -240,7 +257,7 @@
           "scene": "照明を調整する"
         }
       ],
-      "generated": false,
+      "generated": true,
       "image": "images/08.jpg"
     },
     {
@@ -266,7 +283,7 @@
           "scene": "一行の解き方を説明"
         }
       ],
-      "generated": false,
+      "generated": true,
       "image": "images/09.jpg"
     },
     {
@@ -292,7 +309,7 @@
           "scene": "水筒をマイクにして実況"
         }
       ],
-      "generated": false,
+      "generated": true,
       "image": "images/10.jpg"
     },
     {
@@ -318,7 +335,7 @@
           "scene": "部室の鏡の前で踊る"
         }
       ],
-      "generated": false,
+      "generated": true,
       "image": "images/11.jpg"
     },
     {
@@ -344,7 +361,7 @@
           "scene": "バトンを手にゴールする"
         }
       ],
-      "generated": false,
+      "generated": true,
       "image": "images/12.jpg"
     },
     {
@@ -370,7 +387,7 @@
           "scene": "行事の役割を説明"
         }
       ],
-      "generated": false,
+      "generated": true,
       "image": "images/13.jpg"
     },
     {
@@ -396,7 +413,7 @@
           "scene": "舞台袖で合図"
         }
       ],
-      "generated": false,
+      "generated": true,
       "image": "images/14.jpg"
     },
     {
@@ -422,7 +439,7 @@
           "scene": "手作りチャームを配る"
         }
       ],
-      "generated": false,
+      "generated": true,
       "image": "images/15.jpg"
     },
     {
@@ -448,7 +465,7 @@
           "scene": "広場でステップ"
         }
       ],
-      "generated": false,
+      "generated": true,
       "image": "images/16.jpg"
     },
     {
@@ -474,7 +491,7 @@
           "scene": "マイクを手に踊り出す"
         }
       ],
-      "generated": false,
+      "generated": true,
       "image": "images/17.jpg"
     },
     {
@@ -500,7 +517,7 @@
           "scene": "表彰後にトロフィーを掲げる"
         }
       ],
-      "generated": false,
+      "generated": true,
       "image": "images/18.jpg"
     },
     {
@@ -526,7 +543,7 @@
           "scene": "１枚目の食堂。女子３人が笑顔で眼鏡の子の向かいに座る"
         }
       ],
-      "generated": false,
+      "generated": true,
       "image": "images/19.jpg"
     },
     {
@@ -552,7 +569,7 @@
           "scene": "２枚目の壁の前。ラケットを持ったもう一人が来て二人で笑う"
         }
       ],
-      "generated": false,
+      "generated": true,
       "image": "images/20.jpg"
     }
   ],
