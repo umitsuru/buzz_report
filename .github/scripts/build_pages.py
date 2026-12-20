@@ -1,0 +1,70 @@
+"""Cloudflare Pages 用の公開ファイルだけを新しい _site に集める。原本は変更しない。"""
+import base64
+import json
+import os
+from pathlib import Path
+from shutil import copyfile
+
+ROOT = Path(__file__).resolve().parents[2]
+PLANS = Path("hikaku15/plans")
+POSTS = Path("hikaku15/posts")
+SKIP = {".git", ".github", ".agents", "_site", "raw"}
+# カタログは廃止。既存の投稿案から参照される画風画像と styles.json は残す。
+CATALOG = {Path("hikaku15/studio") / n for n in ("index.html", "original_styles.json", "README.md")}
+
+
+def public_plans(plans):
+    rejected = [p for p in plans if p.get("botsu") and not p.get("posted")]
+    rejected.sort(key=lambda p: (p.get("botsu_at") or p.get("created") or "", p["no"]),
+                  reverse=True)
+    hidden = {p["folder"] for p in rejected[20:]}
+    visible = [p for p in plans if p["folder"] not in hidden]
+    return visible, hidden
+
+
+def dump(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
+def build(root):
+    out = root / "_site"
+    out.mkdir()  # 必ず新規作成。古いファイルがあるディレクトリは使い回さない
+    index = PLANS / "index.json"
+    plans, hidden = public_plans(json.loads((root / index).read_text(encoding="utf-8")))
+    dump(out / index, plans)
+    print(f"ボツ公開 {sum(bool(p.get('botsu')) for p in plans)}件、公開対象外 {len(hidden)}件")
+
+    # No.107 などから他の案の ref/ を参照している場合、共有の見本だけは維持する。
+    covers = {(PLANS / p["cover"]) for p in plans if p.get("cover")}
+    hidden_dirs = {PLANS / name for name in hidden}
+    for parent, dirs, names in os.walk(root):
+        rel = Path(parent).relative_to(root)
+        dirs[:] = [d for d in dirs if d not in SKIP and not d.startswith("old_v")]
+        if rel in hidden_dirs:
+            dirs[:] = [d for d in dirs if d == "ref"]
+            continue
+        if rel.parent == POSTS and "thumb" in dirs:
+            # 一覧用 JPEG を投稿単位にまとめる。拡大用 img/ は個別のまま。
+            dirs.remove("thumb")
+            thumbnails = {p.name: base64.b64encode(p.read_bytes()).decode("ascii")
+                          for p in sorted((root / rel / "thumb").glob("*.jpg")) if not p.is_symlink()}
+            if thumbnails:
+                dump(out / rel / "thumbs.json", thumbnails)
+        for name in names:
+            path = rel / name
+            if path == index or path in CATALOG:
+                continue
+            if hidden_dirs.intersection(rel.parents) and path not in covers:
+                continue
+            src = root / path
+            if src.is_symlink() or src.stat().st_size > 24 * 1024 * 1024:
+                continue
+            dest = out / path
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            copyfile(src, dest)
+    print(f"公開ファイル数: {sum(p.is_file() for p in out.rglob('*'))}")
+
+
+if __name__ == "__main__":
+    build(ROOT)

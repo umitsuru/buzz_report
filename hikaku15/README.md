@@ -4,7 +4,7 @@ Xの「上下で比べる15枚の画像シリーズ」の参考投稿を集め�
 
 サイト（上のメニューで行き来できます）
 - 参考投稿：https://buzz-report.pages.dev/hikaku15/ （`posts/` の中身を自動で読み込んで表示）
-- 画風カタログ：https://buzz-report.pages.dev/hikaku15/studio/ （GAFU-01〜10）
+- ボツ：https://buzz-report.pages.dev/hikaku15/plans/?botsu （ボツにした順で直近20件。日時未記録は作成日、同じ日時は番号の大きい順）
 - 投稿案：https://buzz-report.pages.dev/hikaku15/plans/ （Claudeが作った10枚漫画のプロンプト。説明は `plans/README.md`）
 
 ## 役割分担
@@ -24,7 +24,7 @@ hikaku15/
 ├─ index.html           閲覧ページ（Claudeが管理）
 ├─ catalog.md           全投稿の一覧と傾向（Claudeが更新）
 ├─ neta.md              既出ネタ・制作中ネタ・提案済みネタ（Claudeが更新）
-├─ studio/              画風カタログ（GAFU-01〜10）
+├─ studio/              画風資料の保管場所（画風参考タブは廃止）
 ├─ plans/               投稿案（10枚漫画のプロンプト。Claudeが管理）
 ├─ posts/numbers.json  参考投稿の固定番号（No.）。一度付けた番号は変えない
 └─ posts/
@@ -102,3 +102,12 @@ hikaku15/
 - 番号は `posts/numbers.json` に記録した固定番号。投稿を整理で消しても、番号は詰めずに欠番にする
 - グロッキーは新しい投稿を保存したら、`numbers.json` の `numbers` に「フォルダ名: 今の最大の番号+1」を1行追加する（ほかの行は変えない）
 - 書き忘れた投稿も、サイトでは最大の番号の次から仮の番号で表示される。Claudeが気づいたときに numbers.json に追記する
+
+
+## Cloudflare Pages の公開対象
+
+`.github/scripts/build_pages.py` が毎回、新しい `_site/` に公開用のファイルを集めます。
+
+- ボツは直近20件を残し、それより古い案は公開用の一覧とファイルから外します。他の投稿案が表紙に使う共有の参考画像は残します。GitHub の原稿・画像・記録はそのままです。
+- 画風参考のページは公開しません。既存の投稿案で使っている画風資料は残します。
+- 参考投稿は上記の整理ルールを維持します。公開時に一覧用の小さい画像を投稿ごとの `thumbs.json` にまとめます。拡大用の画像は従来どおり `img/` から読み込みます。

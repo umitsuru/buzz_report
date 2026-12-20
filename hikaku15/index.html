@@ -79,7 +79,6 @@
         <a href="./plans/" class="hl">投稿案</a>
         <a href="./plans/?posted">投稿済</a>
         <a href="./plans/?botsu">ボツ</a>
-        <a href="./studio/">画風参考</a>
       </nav>
       <div class="links">
         <a href="https://github.com/umitsuru/buzz_report/blob/main/hikaku15/catalog.md" target="_blank" rel="noopener noreferrer">一覧と傾向</a>
@@ -250,6 +249,28 @@
     if (Math.abs(dx) > 40) lbMove(dx < 0 ? 1 : -1);
   });
 
+  // Cloudflare Pages では投稿ごとに１ファイル。画面に近づいた投稿だけを読む。
+  async function showThumbs(grid) {
+    const base = grid.dataset.base;
+    let thumbs = {};
+    try {
+      const response = await fetch(base + 'thumbs.json');
+      if (response.ok) thumbs = await response.json();
+    } catch (e) {}
+    if (!grid.isConnected) return;
+    for (const img of grid.querySelectorAll('img')) {
+      const data = thumbs[img.dataset.thumb];
+      img.src = data ? 'data:image/jpeg;base64,' + data : img.dataset.original;
+    }
+  }
+  const nearby = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      nearby.unobserve(entry.target);
+      showThumbs(entry.target);
+    }
+  }, {rootMargin:'600px'}) : null;
+
   function card(p) {
     const raw = p.raw, m = raw.metrics || {}, a = raw.author || {};
     const box = el('article', 'post' + (raw.own ? ' own' : ''));
@@ -274,18 +295,21 @@
     if (p.files.length) {
       const set = p.files.map(f => p.base + 'img/' + f);
       const g = el('div', 'imgs');
+      g.dataset.base = p.base;
       set.forEach((src, i) => {
         const b = el('button');
         b.setAttribute('aria-label', `${i + 1}枚目を拡大`);
-        // 一覧には小さいサムネイル（thumb/）を使い、大きい画像は拡大したときだけ読み込む。サムネイルがなければ元の画像
         const img = el('img'); img.loading = 'lazy'; img.decoding = 'async'; img.alt = `${i + 1}枚目`;
-        img.src = p.base + 'thumb/' + p.files[i].replace(/\.(png|webp|jpeg)$/i, '.jpg');
+        img.dataset.original = src;
+        img.dataset.thumb = p.files[i].replace(/\.(png|webp|jpeg)$/i, '.jpg');
         img.onerror = () => { img.onerror = null; img.src = src; };
         b.appendChild(img); b.appendChild(el('span', null, i + 1));
         b.onclick = () => lbOpen(set, i);
         g.appendChild(b);
       });
       box.appendChild(g);
+      if (nearby) nearby.observe(g);
+      else showThumbs(g);
     }
 
     if (p.analysis) {
@@ -335,6 +359,7 @@
     arr.sort((x, y) => key
       ? (num((y.raw.metrics || {})[key]) ?? -1) - (num((x.raw.metrics || {})[key]) ?? -1)
       : y.no - x.no);
+    if (nearby) nearby.disconnect();
     list.textContent = '';
     count.textContent = `${arr.length}件`;
     if (!arr.length) { list.appendChild(el('p', 'msg', filt ? ({own:'自分の投稿', kiyo:'きよさんの投稿', purupuru:'ぷるぷるさんの投稿'}[filt] + 'はまだありません。') : 'まだ投稿がありません。グロッキーが集めると、ここに並びます。')); return; }
@@ -408,6 +433,7 @@
         } catch (e) {}
       }, 1500);
     } catch (e) {
+      if (nearby) nearby.disconnect();
       list.textContent = '';
       list.appendChild(el('p', 'msg', '一覧を読み込めませんでした。少し時間をおいて開き直してください。（' + e.message + '）'));
     }
