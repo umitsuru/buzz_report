@@ -20,12 +20,41 @@
   "image_count": 30,
   "planned_pages": 30,
   "generated_pages": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
   ],
-  "status": "全30枚の指示文作成済み・1枚目作成済み",
+  "status": "全30枚作成済み",
   "initial_mode": "wait_for_explicit_generate_command",
-  "bot_instruction": "1枚目のみ完成。続きは依頼のあった番号を、共通設定と各ページの原稿に沿って作る。",
-  "memo": "参考投稿No.456のように、短い会話と娘の語りでつなぐ全30枚の創作。父の無実が判明したあと、娘は拡散したことを父に告白する。7〜9枚目と27〜30枚目は、駅とラーメン屋で迎える側と迎えられる側が入れ替わる。画像は1枚目のみ作成済み。",
+  "bot_instruction": "全30枚完成。修正時は指定のページだけを、共通設定と現在の番号の原稿に合わせて制作。",
+  "memo": "参考投稿No.456のように、短い会話と娘の語りでつなぐ全30枚の創作。父の無実が判明したあと、娘は拡散したことを父に告白する。7〜9枚目と27〜30枚目は、駅とラーメン屋で迎える側と迎えられる側が入れ替わる。全30枚作成済み。",
   "fiction_notice": "実在の事件や人物とは関係のない創作です。",
   "reference_posts": [
     {
@@ -76,7 +105,7 @@
       "caption": "動画の最後に、一瞬だけ父のかばんが映った。",
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 3,
@@ -96,7 +125,7 @@
       "caption": "父はその日から、毎日つけていた。",
       "file": "03.md",
       "image": "images/03.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 4,
@@ -112,7 +141,7 @@
       "caption": "父にかけた電話は、ずっとつながらなかった。",
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 5,
@@ -128,7 +157,7 @@
       "caption": "私が消せたのは、私の投稿だけだった。",
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 6,
@@ -144,7 +173,7 @@
       "caption": "電車の中で何があったか、私は一秒も見ていない。",
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 7,
@@ -160,7 +189,7 @@
       "caption": "三年前、私も電車で痴漢に遭った。",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 8,
@@ -180,7 +209,7 @@
       "caption": "父は、息を切らしていた。",
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 9,
@@ -196,7 +225,7 @@
       "caption": "父は一度も「なんで」と聞かなかった。",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 10,
@@ -212,7 +241,7 @@
       "caption": "そう思った。そこから先は、考えなかった。",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 11,
@@ -228,7 +257,7 @@
       "caption": "父の話を聞いたのは、拡散した翌日だった。",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 12,
@@ -244,7 +273,7 @@
       "caption": "八秒の動画に映っていたのは、駅員さんと歩く父だけ。",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 13,
@@ -264,7 +293,7 @@
       "caption": "やっと、二つを一緒に考えられた。",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 14,
@@ -280,7 +309,7 @@
       "caption": "今度は、動画をつけずに投稿した。",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 15,
@@ -296,7 +325,7 @@
       "caption": "あとで知った。女性も、何度もそう伝えていた。",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 16,
@@ -312,7 +341,7 @@
       "caption": "振り返った先に、父がいた。",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 17,
@@ -332,7 +361,7 @@
       "caption": "女性の声は、周りの声にかき消された。",
       "file": "17.md",
       "image": "images/17.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 18,
@@ -352,7 +381,7 @@
       "caption": "女性が覚えていたのは、顔よりも手だった。",
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 19,
@@ -368,7 +397,7 @@
       "caption": "片手はつり革。もう片方は、あのかばん。",
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 20,
@@ -388,7 +417,7 @@
       "caption": "父は家に帰ってきた。\n後日、手首に傷のある別の男が犯行を認めた。",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 21,
@@ -404,7 +433,7 @@
       "caption": "今度は、被害に遭った女性が嘘つきと呼ばれていた。",
       "file": "21.md",
       "image": "images/21.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 22,
@@ -420,7 +449,7 @@
       "caption": "ずっと言えなかったことを、やっと言った。",
       "file": "22.md",
       "image": "images/22.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 23,
@@ -436,7 +465,7 @@
       "caption": "言った瞬間、言い直したくなった。",
       "file": "23.md",
       "image": "images/23.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 24,
@@ -452,7 +481,7 @@
       "caption": "私は、首を横に振ることしかできなかった。",
       "file": "24.md",
       "image": "images/24.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 25,
@@ -468,7 +497,7 @@
       "caption": "女性が「この人だ」と言ったという噂も、一件ずつ訂正した。",
       "file": "25.md",
       "image": "images/25.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 26,
@@ -484,7 +513,7 @@
       "caption": "駅は、実家から歩いて五分だ。",
       "file": "26.md",
       "image": "images/26.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 27,
@@ -500,7 +529,7 @@
       "caption": "一時間後。三年前に私が送ったのと同じ五文字が、父から届いた。",
       "file": "27.md",
       "image": "images/27.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 28,
@@ -516,7 +545,7 @@
       "caption": "三年前の私と、同じ柱の陰にいた。",
       "file": "28.md",
       "image": "images/28.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 29,
@@ -532,7 +561,7 @@
       "caption": "私も、「なんで」とは聞かなかった。",
       "file": "29.md",
       "image": "images/29.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 30,
@@ -552,7 +581,7 @@
       "caption": "翌日も、父は電車に乗れなかった。\n私たちは、またラーメンを食べた。",
       "file": "30.md",
       "image": "images/30.jpg",
-      "generated": false
+      "generated": true
     }
   ]
 }
