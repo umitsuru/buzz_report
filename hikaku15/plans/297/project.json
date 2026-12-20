@@ -17,12 +17,31 @@
   "image_count": 20,
   "planned_pages": 20,
   "generated_pages": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
-  "status": "全20枚の指示文作成済み・1枚目作成済み",
+  "status": "全20枚作成済み",
   "initial_mode": "wait_for_explicit_generate_command",
-  "bot_instruction": "1枚目のみ完成。続きは依頼のあったページを、共通設定と各ページの原稿に沿って制作。",
-  "memo": "参考投稿No.469の3段比較を、複数の男性とデートする架空の社会人女性の恋愛コメディにアレンジ。予定管理から始め、19枚目で本命にだけ弱いところを見せ、20枚目は同じ一言で締める。全20枚の原稿と1枚目の画像を作成。",
+  "bot_instruction": "全20枚完成。修正時は指定の番号を共通設定と各ページの原稿に沿って制作。",
+  "memo": "参考投稿No.469の3段比較を、複数の男性とデートする架空の社会人女性の恋愛コメディにアレンジ。予定管理から始め、19枚目で本命にだけ弱いところを見せ、20枚目は同じ一言で締める。全20枚の原稿と画像を作成。",
   "fiction_notice": "登場人物は全員架空の成人。恋愛を題材にした創作コメディ。",
   "reference_posts": [
     {
@@ -76,7 +95,7 @@
       "title": "出会いの場",
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -101,7 +120,7 @@
       "title": "今夜、空いてる？",
       "file": "03.md",
       "image": "images/03.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -126,7 +145,7 @@
       "title": "電話帳の登録名",
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -151,7 +170,7 @@
       "title": "名前を忘れた夜",
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -176,7 +195,7 @@
       "title": "本命だけの着信",
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -201,7 +220,7 @@
       "title": "写真に残る男",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -226,7 +245,7 @@
       "title": "お泊まりの支度",
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -251,7 +270,7 @@
       "title": "合鍵の見分け方",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -276,7 +295,7 @@
       "title": "急なキャンセル",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -301,7 +320,7 @@
       "title": "朝、目が覚めると",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -326,7 +345,7 @@
       "title": "彼の部屋で忘れ物",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -351,7 +370,7 @@
       "title": "鉢合わせ",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -376,7 +395,7 @@
       "title": "バレンタイン",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -401,7 +420,7 @@
       "title": "クリスマスイブ",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -426,7 +445,7 @@
       "title": "昨夜のお礼",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -451,7 +470,7 @@
       "title": "何人と付き合った？",
       "file": "17.md",
       "image": "images/17.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -476,7 +495,7 @@
       "title": "友達に恋バナ",
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -501,7 +520,7 @@
       "title": "本気で好きになったら",
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -526,7 +545,7 @@
       "title": "30年変わらない一言",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
