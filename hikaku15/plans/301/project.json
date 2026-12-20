@@ -20,11 +20,30 @@
   "image_count": 20,
   "planned_pages": 20,
   "generated_pages": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
-  "status": "１枚目作成済み・全20枚の原稿あり",
+  "status": "全20枚作成済み",
   "initial_mode": "wait_for_explicit_generate_command",
-  "bot_instruction": "common.mdと該当番号の原稿を確認。１ページに３時代の写真を縦に並べ、指定の字幕を１行ずつ入れる。",
+  "bot_instruction": "全20枚完成。修正する場合は対象の旧画像を先に退避し、共通設定と該当番号の原稿に従う。",
   "memo": "小学１年生の娘がいる35歳の母を、入学式から秋の運動会まで追います。1996年の専業主婦、2011年のパート勤務、2026年のフルタイム勤務という、架空の３家庭の物語です。",
   "fiction_notice": "実写風のAI画像による創作。各年代の一例として描いた架空の場面です。",
   "reference_posts": [
@@ -91,7 +110,7 @@
       "title": "平日のお昼",
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -116,7 +135,7 @@
       "title": "朝の玄関",
       "file": "03.md",
       "image": "images/03.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -141,7 +160,7 @@
       "title": "給食が始まる前",
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -166,7 +185,7 @@
       "title": "雨が降ってきた",
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -191,7 +210,7 @@
       "title": "ただいまの場所",
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -216,7 +235,7 @@
       "title": "今日の大ニュース",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -241,7 +260,7 @@
       "title": "音読の時間",
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -266,7 +285,7 @@
       "title": "明日、箱がいる",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -291,7 +310,7 @@
       "title": "学校からの電話",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -316,7 +335,7 @@
       "title": "保健室のドア",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -341,7 +360,7 @@
       "title": "夏休みの昼ごはん",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -366,7 +385,7 @@
       "title": "朝顔が咲いた",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -391,7 +410,7 @@
       "title": "絵日記に描いた母",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -416,7 +435,7 @@
       "title": "運動会のお知らせ",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -441,7 +460,7 @@
       "title": "かけっこの特訓",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -466,7 +485,7 @@
       "title": "当日の朝",
       "file": "17.md",
       "image": "images/17.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -491,7 +510,7 @@
       "title": "どこにいるの？",
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -516,7 +535,7 @@
       "title": "スタート直前",
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -541,7 +560,7 @@
       "title": "見つけた",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",

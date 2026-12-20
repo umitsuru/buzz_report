@@ -20,11 +20,30 @@
   "image_count": 20,
   "planned_pages": 20,
   "generated_pages": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
-  "status": "１枚目作成済み・全20枚の原稿あり",
+  "status": "全20枚作成済み",
   "initial_mode": "wait_for_explicit_generate_command",
-  "bot_instruction": "common.mdと該当番号の原稿を確認。１ページに３時代の写真を縦に並べ、指定の字幕を１行ずつ入れる。",
+  "bot_instruction": "全20枚完成。修正する場合は対象の旧画像を先に退避し、共通設定と該当番号の原稿に従う。",
   "memo": "いちばん怖いのは、笑ってる人。レジから見えた３人の手元と、駆けつけた店長のひと言。年代ごとの身近な店を舞台にした創作です。",
   "fiction_notice": "実写風のAI画像による創作。各年代の一例として描いた架空の場面です。",
   "reference_posts": [
@@ -84,7 +103,7 @@
       "title": "その顔の下で",
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -109,7 +128,7 @@
       "title": "ラーメンの温度",
       "file": "03.md",
       "image": "images/03.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -134,7 +153,7 @@
       "title": "美容室で見せたお手本",
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -159,7 +178,7 @@
       "title": "行列の先頭",
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -184,7 +203,7 @@
       "title": "レジ袋",
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -209,7 +228,7 @@
       "title": "映画館の暗がり",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -234,7 +253,7 @@
       "title": "富士山の見える宿",
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -259,7 +278,7 @@
       "title": "回転寿司",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -284,7 +303,7 @@
       "title": "カラオケのせい",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -309,7 +328,7 @@
       "title": "喫茶店のにおい",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -334,7 +353,7 @@
       "title": "返品したい服",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -359,7 +378,7 @@
       "title": "タクシーの後部座席",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -384,7 +403,7 @@
       "title": "アイスコーヒー",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -409,7 +428,7 @@
       "title": "宅配便の玄関先",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -434,7 +453,7 @@
       "title": "仕上がった写真",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -459,7 +478,7 @@
       "title": "お誕生日のサプライズ",
       "file": "17.md",
       "image": "images/17.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -484,7 +503,7 @@
       "title": "お会計",
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -509,7 +528,7 @@
       "title": "気になる店長のこと",
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -534,7 +553,7 @@
       "title": "駆けつけた店長のひと言",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",

@@ -9147,7 +9147,7 @@
     "aspect_ratio": "1200:2049",
     "format": "compare",
     "format_name": "縦長・30年前／15年前／今の写真を上中下に並べる3段比較・全20枚",
-    "status": "１枚目作成済み・全20枚の原稿あり",
+    "status": "全20枚作成済み",
     "maker": "chatgpt",
     "acc": "やまつる",
     "similar": [
@@ -9183,7 +9183,7 @@
     "cover": "300/images/01.jpg",
     "img_gen": "mix",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで３時代の写真を１枚ずつ生成し、年代札と白い黒縁字幕を原稿どおりに組版。1枚作成済み。"
+    "img_gen_note": "ChatGPTで３時代の写真を１枚ずつ生成し、年代札と白い黒縁字幕を原稿どおりに組版。全20枚完成。"
   },
   {
     "no": 301,
@@ -9197,7 +9197,7 @@
     "aspect_ratio": "1200:2049",
     "format": "compare",
     "format_name": "縦長・30年前／15年前／今の写真を上中下に並べる3段比較・全20枚",
-    "status": "１枚目作成済み・全20枚の原稿あり",
+    "status": "全20枚作成済み",
     "maker": "chatgpt",
     "acc": "うみつる",
     "similar": [
@@ -9233,7 +9233,7 @@
     "cover": "301/images/01.jpg",
     "img_gen": "mix",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで３時代の写真を１枚ずつ生成し、年代札と白い黒縁字幕を原稿どおりに組版。1枚作成済み。"
+    "img_gen_note": "ChatGPTで３時代の写真を１枚ずつ生成し、年代札と白い黒縁字幕を原稿どおりに組版。全20枚完成。"
   },
   {
     "no": 302,
@@ -9247,7 +9247,7 @@
     "aspect_ratio": "1200:2049",
     "format": "compare",
     "format_name": "縦長・30年前／15年前／今の写真を上中下に並べる3段比較・全20枚",
-    "status": "１枚目作成済み・全20枚の原稿あり",
+    "status": "全20枚作成済み",
     "maker": "chatgpt",
     "acc": "うみつる",
     "similar": [
@@ -9283,7 +9283,7 @@
     "cover": "302/images/01.jpg",
     "img_gen": "mix",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで３時代の写真を１枚ずつ生成し、年代札と白い黒縁字幕を原稿どおりに組版。1枚作成済み。"
+    "img_gen_note": "ChatGPTで３時代の写真を１枚ずつ生成し、年代札と白い黒縁字幕を原稿どおりに組版。全20枚完成。"
   },
   {
     "no": 303,
@@ -9297,7 +9297,7 @@
     "aspect_ratio": "1200:2049",
     "format": "compare",
     "format_name": "縦長・30年前／15年前／今の写真を上中下に並べる3段比較・全20枚",
-    "status": "１枚目作成済み・全20枚の原稿あり",
+    "status": "全20枚作成済み",
     "maker": "chatgpt",
     "acc": "やまつる",
     "similar": [
@@ -9333,6 +9333,6 @@
     "cover": "303/images/01.jpg",
     "img_gen": "mix",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで３時代の写真を１枚ずつ生成し、年代札と白い黒縁字幕を原稿どおりに組版。1枚作成済み。"
+    "img_gen_note": "ChatGPTで３時代の写真を１枚ずつ生成し、年代札と白い黒縁字幕を原稿どおりに組版。全20枚完成。"
   }
 ]
