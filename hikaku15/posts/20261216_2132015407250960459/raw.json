@@ -112,5 +112,6 @@
       "likes": 3
     }
   ],
-  "note": "1投稿に画像20枚。セルフリプなし。top_replies・top_quotes は取得できた範囲（関連度順で取得）"
+  "note": "1投稿に画像20枚。セルフリプなし。top_replies・top_quotes は取得できた範囲（関連度順で取得）",
+  "watch": "purupuru"
 }
