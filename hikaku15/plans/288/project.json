@@ -18,15 +18,18 @@
   "height": 1491,
   "image_count": 20,
   "planned_pages": 20,
-  "generated_pages": [],
-  "status": "全20枚の指示文作成済み・画像はまだ",
+  "generated_pages": [
+    1
+  ],
+  "status": "全20枚の指示文作成済み・1枚目作成済み",
   "initial_mode": "wait_for_explicit_generate_command",
-  "bot_instruction": "初回は共通設定と01.mdで1枚目だけを作る。続きは依頼のあった番号を1枚ずつ作成。",
+  "bot_instruction": "1枚目のみ完成。2〜20枚目は依頼が来た番号だけ生成する。現行の1枚目に合わせ、英語と日本語の見出し・国旗と写真2段。",
   "style": {
     "name": "英日見出しと米日2段のスマホ写真",
     "gafu_id": "photo",
     "reference_image": "../../posts/20261220_2134034719700332878/img/01.jpg",
-    "defined_in": "common.md"
+    "defined_in": "common.md",
+    "first_image": "images/01.jpg"
   },
   "reference_posts": [
     {
@@ -52,7 +55,7 @@
       "focus": "何試合同時に見るのか。下では夕飯まで二重になっている。",
       "file": "01.md",
       "image": "images/01.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 2,
@@ -282,5 +285,6 @@
       "image": "images/20.jpg",
       "generated": false
     }
-  ]
+  ],
+  "generator": "ChatGPT"
 }
