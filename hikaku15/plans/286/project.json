@@ -33,12 +33,29 @@
   "generated_pages": [
     1,
     2,
-    3
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
-  "status": "１〜３枚目作成済み・全20枚の原稿あり",
+  "status": "全20枚作成済み",
   "format_name": "縦2:3・日本、中国、韓国の順に写真３段・全20枚",
   "generator": "mix",
-  "bot_instruction": "上から日本、中国、韓国。各組の顔を１枚目に合わせ、本人が指定した画像だけ作成。国名・字幕は原稿の表記どおり。",
+  "bot_instruction": "全20枚完成。上から日本、中国、韓国の順。修正する前に旧画像を退避し、指定されたページだけを共通設定と原稿に従って作り直す。",
   "source_file": "sources.md",
   "history": "旧「学校生活」の全20枚を images/old_v4、原稿と資料を old_v4_md に退避。",
   "pages": [
@@ -149,7 +166,7 @@
       "title": "翌朝の第一声",
       "highlight": "第一声",
       "file": "04.md",
-      "generated": false,
+      "generated": true,
       "image": "images/04.jpg",
       "bands": [
         {
@@ -183,7 +200,7 @@
       "title": "付き合う条件",
       "highlight": "条件",
       "file": "05.md",
-      "generated": false,
+      "generated": true,
       "image": "images/05.jpg",
       "bands": [
         {
@@ -217,7 +234,7 @@
       "title": "ホテル、いくら？",
       "highlight": "いくら？",
       "file": "06.md",
-      "generated": false,
+      "generated": true,
       "image": "images/06.jpg",
       "bands": [
         {
@@ -251,7 +268,7 @@
       "title": "付き合って100日",
       "highlight": "100日",
       "file": "07.md",
-      "generated": false,
+      "generated": true,
       "image": "images/07.jpg",
       "bands": [
         {
@@ -285,7 +302,7 @@
       "title": "結婚の決め手",
       "highlight": "決め手",
       "file": "08.md",
-      "generated": false,
+      "generated": true,
       "image": "images/08.jpg",
       "bands": [
         {
@@ -319,7 +336,7 @@
       "title": "結婚式の夜",
       "highlight": "夜",
       "file": "09.md",
-      "generated": false,
+      "generated": true,
       "image": "images/09.jpg",
       "bands": [
         {
@@ -353,7 +370,7 @@
       "title": "新婚の誘い方",
       "highlight": "誘い方",
       "file": "10.md",
-      "generated": false,
+      "generated": true,
       "image": "images/10.jpg",
       "bands": [
         {
@@ -387,7 +404,7 @@
       "title": "結婚３年目の夜",
       "highlight": "３年目",
       "file": "11.md",
-      "generated": false,
+      "generated": true,
       "image": "images/11.jpg",
       "bands": [
         {
@@ -421,7 +438,7 @@
       "title": "一番冷めた瞬間",
       "highlight": "冷めた",
       "file": "12.md",
-      "generated": false,
+      "generated": true,
       "image": "images/12.jpg",
       "bands": [
         {
@@ -455,7 +472,7 @@
       "title": "浮気を疑った夜",
       "highlight": "浮気",
       "file": "13.md",
-      "generated": false,
+      "generated": true,
       "image": "images/13.jpg",
       "bands": [
         {
@@ -489,7 +506,7 @@
       "title": "夫婦げんかの火種",
       "highlight": "火種",
       "file": "14.md",
-      "generated": false,
+      "generated": true,
       "image": "images/14.jpg",
       "bands": [
         {
@@ -523,7 +540,7 @@
       "title": "別居初日",
       "highlight": "別居",
       "file": "15.md",
-      "generated": false,
+      "generated": true,
       "image": "images/15.jpg",
       "bands": [
         {
@@ -557,7 +574,7 @@
       "title": "離婚で揉めたもの",
       "highlight": "揉めた",
       "file": "16.md",
-      "generated": false,
+      "generated": true,
       "image": "images/16.jpg",
       "bands": [
         {
@@ -591,7 +608,7 @@
       "title": "離婚を決めてから",
       "highlight": "決めてから",
       "file": "17.md",
-      "generated": false,
+      "generated": true,
       "image": "images/17.jpg",
       "bands": [
         {
@@ -625,7 +642,7 @@
       "title": "最後の共同作業",
       "highlight": "最後",
       "file": "18.md",
-      "generated": false,
+      "generated": true,
       "image": "images/18.jpg",
       "bands": [
         {
@@ -659,7 +676,7 @@
       "title": "元夫からの連絡",
       "highlight": "元夫",
       "file": "19.md",
-      "generated": false,
+      "generated": true,
       "image": "images/19.jpg",
       "bands": [
         {
@@ -693,7 +710,7 @@
       "title": "離婚、その後",
       "highlight": "その後",
       "file": "20.md",
-      "generated": false,
+      "generated": true,
       "image": "images/20.jpg",
       "bands": [
         {
