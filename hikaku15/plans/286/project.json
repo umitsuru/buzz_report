@@ -1,0 +1,77 @@
+{
+  "plan_no": 286,
+  "folder": "286",
+  "project": "日本・韓国・中国の学校生活",
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/286/",
+  "created": "2026-12-20",
+  "summary": "小学校・中学校・高校の生活を3か国で比べる全20枚予定の企画。1枚目の「小学校の入学式」のみ制作。共通タイトルを外した修正版。各地の学校の一例を紹介する。",
+  "made_by": "ChatGPT",
+  "maker": "chatgpt",
+  "generator": "chatgpt",
+  "acc": "どちらでも",
+  "similar": [],
+  "format": "compare",
+  "format_name": "縦2:3・3か国を上中下で比較・全20枚予定",
+  "image_count": 1,
+  "planned_pages": 20,
+  "generated_pages": [
+    1
+  ],
+  "aspect_ratio": "2:3",
+  "width": 1024,
+  "height": 1536,
+  "status": "見本1枚作成済み（全20枚予定）",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "bot_instruction": "見本は1枚。続きの依頼があればcommon.mdと見本を参照し、上部には各回の見出しとページ番号だけを入れる。",
+  "style": {
+    "name": "実写風・国旗付きの縦3段比較",
+    "gafu_id": "photo",
+    "reference_image": "images/01.jpg",
+    "defined_in": "common.md"
+  },
+  "reference_posts": [
+    {
+      "no": 458,
+      "folder": "hikaku15/posts/20261220_2134034719700332878",
+      "url": "https://x.com/i_have_a_pun/status/2134034719700332878",
+      "used_for": "各国の国旗を添えて同じテーマの写真を縦に並べる構成"
+    }
+  ],
+  "history": "初版をimages/old_v1に保存。1枚目の上からシリーズ名を削除。",
+  "fiction_notice": "各地の学校の一例を基にしたイメージ。人物はすべて架空。",
+  "source_file": "sources.md",
+  "suggested_text": "日本・韓国・中国の学校生活の違い。\n\n上　日本\n中　韓国\n下　中国",
+  "post_text_ideas": [
+    "日本・韓国・中国の学校生活の違い。\n\n上　日本\n中　韓国\n下　中国"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "title": "小学校の入学式",
+      "bands": [
+        {
+          "country": "日本",
+          "time": "4月",
+          "text": "大阪｜桜の下で記念撮影",
+          "scene": "校門と満開の桜を背景に、赤いランドセルを背負った新1年生の女の子が母と記念撮影。親子の笑顔を大きく。"
+        },
+        {
+          "country": "韓国",
+          "time": "3月",
+          "text": "釜山｜チョコの首飾り",
+          "scene": "水色と黄色の風船で飾った講堂。上級生が、新1年生の男の子に個包装のチョコをつないだ首飾りを贈る。"
+        },
+        {
+          "country": "中国",
+          "time": "9月",
+          "text": "雲南省｜おでこに赤い点",
+          "scene": "夏服で教室の前に立つ女の子。先生が小さな赤い点を額に一つつけ、筆先を離した瞬間。"
+        }
+      ],
+      "label": "1/20",
+      "file": "01.md",
+      "image": "images/01.jpg",
+      "generated": true
+    }
+  ]
+}
