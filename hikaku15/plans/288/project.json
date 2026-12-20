@@ -19,11 +19,30 @@
   "image_count": 20,
   "planned_pages": 20,
   "generated_pages": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
-  "status": "全20枚の指示文作成済み・1枚目作成済み",
+  "status": "全20枚作成済み",
   "initial_mode": "wait_for_explicit_generate_command",
-  "bot_instruction": "1枚目のみ完成。2〜20枚目は依頼が来た番号だけ生成する。現行の1枚目に合わせ、英語と日本語の見出し・国旗と写真2段。",
+  "bot_instruction": "全20枚完成。修正の依頼があったページだけ、common.md と対象ページの原稿を確認して修正する。英日見出しと国旗、アメリカが上で日本が下の写真2段。",
   "style": {
     "name": "英日見出しと米日2段のスマホ写真",
     "gafu_id": "photo",
@@ -39,7 +58,7 @@
       "used_for": "白い見出し欄の英語・日本語、上下2枚の写真と国旗、現場の空気感"
     }
   ],
-  "memo": "参考投稿No.458の形式で描く、手持ち無沙汰に耐えられない大人の20場面。各国を舞台にした架空のあるある。登場人物は全員成人。",
+  "memo": "参考投稿No.458の形式で描く、手持ち無沙汰に耐えられない大人の20場面。各国を舞台にした架空のあるある。登場人物は全員成人。 2026-12-20 1枚目を維持し、2〜20枚目をChatGPTで制作。全20枚を英日見出しと国旗付きの上下比較に統一。",
   "fiction_notice": "日米の生活を題材にした創作。実写風AI画像で、国や人の傾向を示す調査、医学的な診断ではありません。",
   "post_text_ideas": [
     "アメリカと日本のドパガキの違い。\n\n↑ アメリカ\n↓ 日本\n\nあなたが最後にスマホを置いてご飯を食べたのは、いつ？（AIで再現した創作です）"
@@ -67,7 +86,7 @@
       "focus": "洗面台の鏡を使う余地がない。",
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 3,
@@ -79,7 +98,7 @@
       "focus": "旅の景色は窓の中にも画面の中にも。",
       "file": "03.md",
       "image": "images/03.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 4,
@@ -91,7 +110,7 @@
       "focus": "どちらも列が止まった原因は手元。",
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 5,
@@ -103,7 +122,7 @@
       "focus": "3人で1画面と、3人で3画面。",
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 6,
@@ -115,7 +134,7 @@
       "focus": "買い物かごまで動画スタンド。",
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 7,
@@ -127,7 +146,7 @@
       "focus": "靴下と一緒にスマホまで干してある。",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 8,
@@ -139,7 +158,7 @@
       "focus": "見続けるため、ケープにまで窓がある。",
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 9,
@@ -151,7 +170,7 @@
       "focus": "運動しているのは脚だけ。",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 10,
@@ -163,7 +182,7 @@
       "focus": "焼ける待ち時間も、麺が戻る3分も待てない。",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 11,
@@ -175,7 +194,7 @@
       "focus": "最高の席で、わざわざ画面を見る。",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 12,
@@ -187,7 +206,7 @@
       "focus": "目の前の絶景を別の景色で隠す。",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 13,
@@ -199,7 +218,7 @@
       "focus": "本物が上がるたびに、見るのは撮った方。",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 14,
@@ -211,7 +230,7 @@
       "focus": "一緒にいるのに目が合わない。",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 15,
@@ -223,7 +242,7 @@
       "focus": "結末を先に見て、やっと落ち着く。",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 16,
@@ -235,7 +254,7 @@
       "focus": "遊ぶための画面を、また増やす。",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 17,
@@ -247,7 +266,7 @@
       "focus": "見るのをやめる選択肢だけがない。",
       "file": "17.md",
       "image": "images/17.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 18,
@@ -259,7 +278,7 @@
       "focus": "両手を休めても、目は休ませない。",
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 19,
@@ -271,7 +290,7 @@
       "focus": "起きた用事を忘れている。",
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 20,
@@ -283,7 +302,7 @@
       "focus": "スマホに触っていない。そこだけは守った。",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false
+      "generated": true
     }
   ],
   "generator": "ChatGPT"
