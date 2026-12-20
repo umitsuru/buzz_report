@@ -12,7 +12,7 @@
   "aspect_ratio": "2:3",
   "width": 1200,
   "height": 1800,
-  "status": "全20枚の原稿作成済み",
+  "status": "１枚目作成済み・全20枚の原稿あり",
   "style": {
     "gafu_id": "photo",
     "name": "投稿済みNo.275の上下２段。20年前の記録写真と今のスマホ写真",
@@ -22,7 +22,9 @@
   },
   "image_count": 20,
   "planned_pages": 20,
-  "generated_pages": [],
+  "generated_pages": [
+    1
+  ],
   "similar": [
     275,
     260
@@ -37,7 +39,7 @@
     }
   ],
   "initial_mode": "wait_for_explicit_generate_command",
-  "bot_instruction": "１枚目を先に制作。２枚目以降は追加指示を待つ。",
+  "bot_instruction": "１枚目まで完成。２〜20枚目は追加指示を待つ。各段の顔は場面ごとに新規に生成。修正前に旧画像をバックアップする。",
   "memo": "同じモール、同じ日曜の午後２時。かつて人で埋まった広場を、今はガチャが埋め尽くす。８歳だったユイが28歳の母になり、家族と同じ場所を巡る。架空のモールを舞台にした創作で、全国の傾向を示すものではありません。",
   "post_text_ideas": [
     "20年で、日本のショッピングモールはここまで変わった。\n\nどっちも、日曜の午後２時。\n\n※架空のショッピングモールを描いたAI画像です。"
@@ -61,7 +63,7 @@
       },
       "file": "01.md",
       "image": "images/01.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 2,
@@ -424,5 +426,6 @@
       "image": "images/20.jpg",
       "generated": false
     }
-  ]
+  ],
+  "generator": "mix"
 }
