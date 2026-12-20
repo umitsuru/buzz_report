@@ -6264,8 +6264,9 @@
     ],
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "原画チャッピー、下のテロップはClaude（telop_ura.py）",
-    "cover": "225/images/01.jpg"
+    "img_gen_note": "原画チャッピー、下のテロップはClaude（telop_ura.py） 16・20枚目の原画とテロップをChatGPTで更新。",
+    "cover": "225/images/01.jpg",
+    "memo": "2026-12-20 16枚目の女性客が体の前で壁をたたく向きに修正。20枚目は9枚目のカップルが2週間で再来店する話に差し替え。旧画像と原画は images/old_v1、旧原稿は old_v1_md。"
   },
   {
     "no": 226,
