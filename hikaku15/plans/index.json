@@ -8332,7 +8332,7 @@
     "aspect_ratio": "1:1",
     "format": "S14_story",
     "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
-    "status": "全20枚作成済み",
+    "status": "投稿済み",
     "maker": "chatgpt",
     "acc": "うみつる",
     "similar": [
@@ -8366,7 +8366,17 @@
       "いま、給料は口座へ。"
     ],
     "memo": "1968年12月10日の東京・府中。銀行員が現金輸送車を奪った男を見送った理由、翌日のボーナス、7年間の捜査と給与振込が広まった背景をたどる。 原稿と出典はsources.md。",
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-20T10:01:38+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxv54v0i0w6bp507mkprfuuj",
+      "url": null,
+      "text": "１分で分かる、『三億円事件』",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 285,
