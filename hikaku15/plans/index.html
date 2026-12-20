@@ -119,7 +119,6 @@
     <nav class="site-nav" aria-label="サイト内">
       <a href="../">参考投稿</a>
       <a href="./" id="nav-todo" class="hl">投稿案</a>
-      <a href="./?standby" id="nav-standby">スタンバイ</a>
       <a href="./?posted" id="nav-done">投稿済</a>
       <a href="./?botsu" id="nav-botsu">ボツ</a>
       <a href="../studio/">画風参考</a>
@@ -213,12 +212,11 @@ function histHTML(no){const list=histOf(no);if(!HIST)return '<p class="msg">履�
 
 // 投稿済み：index.json の posted（account, at, url, impressions, impressions_at）。表示回数はグロッキーが1日2回、投稿から48時間まで更新する
 // 上のメニューの「投稿案」＝未投稿、「投稿済み」＝ ?posted のページ
-// 「スタンバイ」＝ ?standby のページ（ブラッシュアップが済み、いつでも投稿できる投稿案。index.json で standby:true）。投稿すると「投稿済み」に移る（2026/12/15、「その他」タブの代わりに新設）
+// 「スタンバイ」タブは2026/12/20に廃止。?standby・?other は投稿案タブとして表示する
 // 「ボツ」＝ ?botsu のページ（index.json で botsu:true の投稿案。ほかのタブには出さない）
-let tab=/[?&]botsu\b/.test(location.search)?'botsu':(/[?&]posted\b/.test(location.search)?'done':(/[?&](standby|other)\b/.test(location.search)?'standby':'todo'));
-document.getElementById({done:'nav-done',standby:'nav-standby',todo:'nav-todo',botsu:'nav-botsu'}[tab]).classList.add('on');
+let tab=/[?&]botsu\b/.test(location.search)?'botsu':(/[?&]posted\b/.test(location.search)?'done':'todo');
+document.getElementById({done:'nav-done',todo:'nav-todo',botsu:'nav-botsu'}[tab]).classList.add('on');
 if(tab==='done')document.title='投稿済み｜'+document.title;
-if(tab==='standby')document.title='スタンバイ｜'+document.title;
 if(tab==='botsu')document.title='ボツ｜'+document.title;
 const isOther=p=>p.tab==='other'||p.maker==='grok'||!!p.images_only;
 const fmtN=v=>v==null?'—':(v>=10000?(Math.round(v/1000)/10)+'万':Number(v).toLocaleString('ja-JP'));
@@ -243,7 +241,7 @@ function renderList(){
   const nd=document.getElementById('nav-done'),nt=document.getElementById('nav-todo');
   // 一覧では画像を調べない（開いたことのある投稿案だけ、おぼえている枚数を出す）
   setTimeout(()=>plans.forEach(p=>{const g=imgSaved(p),el=document.querySelector(`[data-gc="${p.no}"]`);if(el){if(!g){el.textContent='';return}const n=g.filter(Boolean).length;el.textContent='画像 '+n+'/'+p.pages;el.classList.toggle('full',n===p.pages)}}));
-  let shown = plans.filter(p=>tab==='botsu'?!!p.botsu:(p.botsu?false:(tab==='done'?!!p.posted:(tab==='standby'?(!p.posted&&!!p.standby):(!p.posted&&!p.standby))))).sort((a,b)=>tab==='done'?String(b.posted.at).localeCompare(String(a.posted.at)):b.no-a.no);
+  let shown = plans.filter(p=>tab==='botsu'?!!p.botsu:(p.botsu?false:(tab==='done'?!!p.posted:!p.posted))).sort((a,b)=>tab==='done'?String(b.posted.at).localeCompare(String(a.posted.at)):b.no-a.no);
   // 投稿済みタブ：「100万以上」で、表示回数100万以上だけを多い順に並べる（?posted&m=1）
   const pt=document.getElementById('ptabs');
   if(tab==='done'){
@@ -261,7 +259,7 @@ function renderList(){
       <span><b><span class="no">No.${p.no}</span>${accBadge(p)}${makerBadge(p)}${imgGenBadge(p)}${esc(p.title)}</b>${simHTML(p)}${textSrcHTML(p)} <span data-ed="${p.no}">${editorBadges(p.no)}</span>
       <small>${isOther(p)?`画像のみ・${p.pages}枚・${esc(p.created)}`:`形式${esc(p.format||'')}・${esc(p.gafu_id||p.style_name)}・${p.pages}枚・${esc(p.aspect_ratio)}・${esc(p.created)}`}</small>
       ${p.posted?postedHTML(p):`<small>${esc(p.status||'')} <span class="pill" data-gc="${p.no}"></span></small>`}</span>
-    </button>`).join('') || `<p class="msg">${tab==='botsu'?'ボツにした投稿案はありません。':tab==='done'?''+(MILL?'表示回数100万以上の投稿はまだありません。':'投稿済みの投稿案はまだありません。')+'':(tab==='standby'?'スタンバイの投稿案はありません。':'未投稿の投稿案はありません。')}</p>`;
+    </button>`).join('') || `<p class="msg">${tab==='botsu'?'ボツにした投稿案はありません。':tab==='done'?''+(MILL?'表示回数100万以上の投稿はまだありません。':'投稿済みの投稿案はまだありません。')+'':'未投稿の投稿案はありません。'}</p>`;
 }
 
 function command(from, to){

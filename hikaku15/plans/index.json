@@ -3250,8 +3250,6 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "project.json：generator＝チャッピー",
-    "standby": true,
-    "standby_at": "2026-12-15",
     "posted": {
       "account": "うみつる",
       "at": "2026-12-19T11:42:00+09:00",
@@ -3788,8 +3786,6 @@
     "img_gen": "chappy",
     "img_gen_src": "記録（チャット）",
     "img_gen_note": "まとめてチャッピーに依頼（作り直した枚の作り手は未確認）",
-    "standby": true,
-    "standby_at": "2026-12-15",
     "posted": {
       "account": "やまつる",
       "at": "2026-12-18T09:14:00+09:00",
@@ -5082,8 +5078,6 @@
     "img_gen_src": "記録",
     "img_gen_note": "写真は普通のChatGPT、下の帯の国旗と国名はClaudeがプログラムで追加",
     "cover": "183/images/01.jpg",
-    "standby": true,
-    "standby_at": "2026-12-15",
     "posted": {
       "account": "うみつる",
       "at": "2026-12-17T20:38:00+09:00",
@@ -5148,8 +5142,6 @@
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで作成",
     "cover": "185/images/01.jpg",
-    "standby": true,
-    "standby_at": "2026-12-15",
     "botsu": true,
     "botsu_at": "2026-12-18"
   },
@@ -5208,8 +5200,6 @@
     "img_gen_src": "記録",
     "img_gen_note": "普通のChatGPTで作成、見出しの帯と収入カードはClaude",
     "cover": "187/images/01.jpg",
-    "standby": true,
-    "standby_at": "2026-12-15",
     "botsu": true,
     "botsu_at": "2026-12-18"
   },
@@ -7729,9 +7719,7 @@
     "img_gen_note": "No.270の1枚目を画風の見本にして、ChatGPTで全20枚を1話ずつ作画。 2026-12-19 6枚目はバスの後ろ姿、9枚目は女性の両目、12枚目は玄関の構図を修正。13・14・15・19枚目の話を作り直し、元の7枚は images/old_v1 に保存。 2026-12-19 2・5・7枚目の髪色、7枚目のズボン、9枚目の顔を修正。13〜15枚目を「コインランドリー」「雪だるま」「布団」に変更。旧7枚をimages/old_v2に保存。",
     "cover": "271/images/01.jpg",
     "memo": "日常のちいさな違和感が、下のコマで怖さに変わる17本。セリフのないオチも交え、最後は読んでいる人に話しかける。 ／ 12/20 8時：並べ替え（旧2「留守番」→1、旧6「最終バス」→2、残りは元の順）。ページ番号を描き直し。前の順の画像は images/old_v3、指示文は old_v3_md ／ 12/20 8時15分：弱い3本（忘れ物・雨やどり・雪だるま）を外して17枚に。ページ番号を n/17 に描き直し。外した3枚と元の20枚は images/old_v3",
-    "img_ext": "jpg",
-    "standby": true,
-    "standby_at": "2026-12-20"
+    "img_ext": "jpg"
   },
   {
     "no": 272,
