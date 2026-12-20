@@ -21,15 +21,18 @@
   "art_aspect_ratio": "1:1",
   "image_count": 20,
   "planned_pages": 20,
-  "generated_pages": [],
-  "status": "全20枚の指示文作成済み・画像はまだ",
+  "generated_pages": [
+    1
+  ],
+  "status": "全20枚の指示文作成済み・1枚目作成済み",
   "initial_mode": "wait_for_explicit_generate_command",
-  "bot_instruction": "投稿済みNo.223の画風を確認し、初回は1枚目だけ制作する。1080px正方形の漫画に130pxの黒帯を下に加えて納品。以後は制作を依頼された番号に限る。",
+  "bot_instruction": "1枚目のみ完成。2〜20枚目は依頼が来た番号だけ生成する。現行の1枚目に合わせ、正方形の漫画と下に130pxのテロップ。",
   "style": {
     "name": "No.223のうみつる・カラー青年漫画＋下帯",
     "gafu_id": "plan-046",
     "reference_image": "https://buzz-report.pages.dev/hikaku15/plans/223/images/01.jpg",
-    "defined_in": "common.md"
+    "defined_in": "common.md",
+    "first_image": "images/01.jpg"
   },
   "reference_posts": [
     {
@@ -73,7 +76,7 @@
       "title": "火葬場から金が出る？",
       "file": "01.md",
       "image": "images/01.jpg",
-      "generated": false,
+      "generated": true,
       "scene": "午後の市営火葬場。磨いた石壁に木目の大きな閉じた炉前扉、脇に一輪の白菊。左の５０代の男性が、白い布で包んだ骨箱を胸に抱き、驚いて振り向く。右のうみつるは静かに目を合わせる。金の延べ棒、現金、遺骨は見せない。",
       "speaker": "故人の息子",
       "quote": "残った灰から、金が？",
