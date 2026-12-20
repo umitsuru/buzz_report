@@ -9307,7 +9307,7 @@
     "aspect_ratio": "1200:2049",
     "format": "compare",
     "format_name": "縦長・30年前／15年前／今の写真を上中下に並べる3段比較・全20枚",
-    "status": "全20枚作成済み",
+    "status": "投稿済み",
     "maker": "chatgpt",
     "acc": "やまつる",
     "similar": [
@@ -9343,6 +9343,16 @@
     "cover": "303/images/01.jpg",
     "img_gen": "mix",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで３時代の写真を１枚ずつ生成し、年代札と白い黒縁字幕を原稿どおりに組版。全20枚完成。"
+    "img_gen_note": "ChatGPTで３時代の写真を１枚ずつ生成し、年代札と白い黒縁字幕を原稿どおりに組版。全20枚完成。",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-21T07:27:00+09:00",
+      "via": "postiz",
+      "postiz_id": "cmxwf29f90b9drt075zt0kvwb",
+      "url": "https://x.com/yamatsullu/status/2134778087308984756",
+      "text": "たった30年で「クレーマー」変わりすぎ。",
+      "impressions": null,
+      "impressions_at": null
+    }
   }
 ]
