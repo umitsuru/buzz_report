@@ -7732,7 +7732,7 @@
     "aspect_ratio": "9:16",
     "format": "3koma",
     "format_name": "縦長9:16・タイトル枠＋上中下3コマ・1枚1本・全18枚",
-    "status": "全18枚作成済み",
+    "status": "投稿済み",
     "maker": "chatgpt",
     "acc": "やまつる",
     "similar": [
@@ -7768,7 +7768,17 @@
       "久しぶり",
       "パスワード",
       "手をつなぐ理由"
-    ]
+    ],
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-20T13:05:00+09:00",
+      "via": "postiz",
+      "postiz_id": "cmxvbole40y0sp5076396e9zd",
+      "url": "https://x.com/yamatsullu/status/2134500558220276127",
+      "text": "ちょっぴり大人な３コマ漫画。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 273,
