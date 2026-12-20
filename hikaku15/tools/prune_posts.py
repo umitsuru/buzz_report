@@ -1,34 +1,51 @@
 #!/usr/bin/env python3
-"""参考投稿の整理。残すもの：表示800万超えの投稿すべて＋きよ・ぷるぷるの投稿すべて＋それ以外の最新100件（番号の大きい順）。
-使い方：python3 hikaku15/tools/prune_posts.py        （消す対象を表示するだけ）
-        python3 hikaku15/tools/prune_posts.py --apply （実際に消す）"""
-import json, re, shutil, sys
+"""参考投稿をグループ別の新着順と表示回数で整理する。--apply を付けた場合だけ削除する。"""
+import argparse
+import json
+import re
+import shutil
 from pathlib import Path
-root = Path(__file__).resolve().parent.parent / "posts"
-KEEP, BIG = 100, 8_000_000
-WATCH = {"@kiyo_money28", "@nyp_qoo"}  # 必ず全部残すアカウント（2026/12/20〜）
-nums = json.loads((root / "numbers.json").read_text())["numbers"]
-def views(d):
-    try:
-        r = json.loads((d / "raw.json").read_text())
-    except Exception:
-        return None
-    if r.get("watch") or ((r.get("author") or {}).get("handle") or "").lower() in WATCH:
-        return None  # きよ・ぷるぷるは消さない
-    m = r.get("metrics") or {}
-    v = [x for k, x in m.items() if re.search("view|impression", k, re.I) and isinstance(x, (int, float))]
-    return max(v) if v else 0
-dirs = [d for d in root.iterdir() if d.is_dir()]
-rest = []
-for d in dirs:
-    v = views(d)
-    if v is None or v > BIG or d.name not in nums:  # 読めない・番号がまだない投稿は消さない
-        continue
-    rest.append((nums[d.name], d))
-rest.sort()
-drop = [d for _, d in rest[:-KEEP]] if len(rest) > KEEP else []
-print(f"全{len(dirs)}件 / 800万超え以外 {len(rest)}件 / 消す {len(drop)}件")
-for d in drop:
-    print(" -", nums[d.name], d.name)
-    if "--apply" in sys.argv:
-        shutil.rmtree(d)
+
+ROOT = Path(__file__).resolve().parent.parent / "posts"
+WATCH = {"@kiyo_money28": "kiyo", "@nyp_qoo": "purupuru"}
+
+
+def candidates(root):
+    nums = json.loads((root / "numbers.json").read_text(encoding="utf-8"))["numbers"]
+    groups = {"kiyo": [], "purupuru": [], "other": []}
+    for folder in root.iterdir():
+        if not folder.is_dir() or folder.is_symlink() or folder.name not in nums:
+            continue
+        try:
+            data = json.loads((folder / "raw.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        handle = ((data.get("author") or {}).get("handle") or "").lower()
+        group = WATCH.get(handle) or data.get("watch") or "other"
+        if group not in groups:
+            continue
+        metrics = data.get("metrics") or {}
+        views = max((v for k, v in metrics.items() if re.search("view|impression", k, re.I)
+                     and type(v) in (int, float) and v >= 0), default=None)
+        groups[group].append((nums[folder.name], folder, views))
+
+    for group, rows in groups.items():
+        keep = 100 if group == "other" else 20
+        # 高表示の投稿も直近の件数に含める。表示回数が不明なものは削除しない。
+        for no, folder, views in sorted(rows, reverse=True)[keep:]:
+            if views is None:
+                continue
+            if (views <= 5_000_000 if group == "other" else views < 1_000_000):
+                yield no, folder, views, group
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--apply", action="store_true", help="対象の参考投稿を削除する")
+    args = parser.parse_args()
+    drop = list(candidates(ROOT))
+    print(f"削除対象 {len(drop)}件")
+    for no, folder, views, group in drop:
+        print(" -", no, folder.name, group, views)
+        if args.apply:
+            shutil.rmtree(folder)
