@@ -19,8 +19,10 @@
   "height": 2049,
   "image_count": 20,
   "planned_pages": 20,
-  "generated_pages": [],
-  "status": "全20枚の原稿作成済み",
+  "generated_pages": [
+    1
+  ],
+  "status": "１枚目作成済み・全20枚の原稿あり",
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "common.mdと該当番号の原稿を確認。１ページに３時代の写真を縦に並べ、指定の字幕を１行ずつ入れる。",
   "memo": "同じ店の歴代No.1を、顔のアップから接客、仕事後の素顔まで比較。３人が最後に同じ言葉をささやく。",
@@ -57,7 +59,7 @@
       "title": "同じ店の歴代No.1",
       "file": "01.md",
       "image": "images/01.jpg",
-      "generated": false,
+      "generated": true,
       "panels": [
         {
           "era": "30年前",
@@ -551,5 +553,6 @@
         }
       ]
     }
-  ]
+  ],
+  "generator": "mix"
 }
