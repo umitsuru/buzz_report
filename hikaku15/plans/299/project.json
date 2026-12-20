@@ -22,7 +22,7 @@
   "format_name": "縦長9:16・タイトル枠＋上中下3コマ・1枚1本・全15枚",
   "image_count": 15,
   "planned_pages": 15,
-  "status": "全15枚の原稿作成済み",
+  "status": "全15枚作成済み",
   "similar": [
     272,
     270,
@@ -46,7 +46,7 @@
       "label": "1/15",
       "file": "01.md",
       "image": "images/01.jpg",
-      "generated": false,
+      "generated": true,
       "koma1": "デートの帰り、彼女の玄関先。右の赤茶色の外はねボブにピンクのコートの女性が自分の赤い唇を指す。左は黒髪の紺のスーツに赤いネクタイの彼。",
       "lines1": [
         [
@@ -75,7 +75,7 @@
       "label": "2/15",
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": false,
+      "generated": true,
       "koma1": "朝の玄関。右の黒縁眼鏡で紺スーツの夫は髪がぼさぼさ。左は黒髪を一つ結びにした緑のカーディガンの妻。",
       "lines1": [
         [
@@ -99,7 +99,7 @@
       "label": "3/15",
       "file": "03.md",
       "image": "images/03.jpg",
-      "generated": false,
+      "generated": true,
       "koma1": "カフェのテーブル席。右のハイネックの水色ニットに黒髪ショートの女性が、左の茶髪で前髪の長い白パーカーの男性に笑いかける。",
       "lines1": [
         [
@@ -128,7 +128,7 @@
       "label": "4/15",
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": false,
+      "generated": true,
       "koma1": "夜。リビングのソファで、右のお団子頭に黄色いスウェットの彼女がリモコンを構える。左はくせ毛で緑のトレーナーの彼。",
       "lines1": [
         [
@@ -160,7 +160,7 @@
       "label": "5/15",
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false,
+      "generated": true,
       "koma1": "夜の高層レストラン。右の短い黒髪でグレーのジャケットの彼が、左の長い黒髪に紫のワンピースの彼女の左手を取る。",
       "lines1": [
         [
@@ -184,7 +184,7 @@
       "label": "6/15",
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false,
+      "generated": true,
       "koma1": "中華料理店。右の紺のシャツで丸眼鏡の彼。左はオレンジの髪を一つに結んだ白いセーターの彼女。彼が餃子を口に入れ、ふと気づく。",
       "lines1": [
         [
@@ -208,7 +208,7 @@
       "label": "7/15",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false,
+      "generated": true,
       "koma1": "洒落たレストランのボックス席。右の栗色のロングヘアに白ブラウスの女性。左は眉の太い短髪で青いシャツの男性。",
       "lines1": [
         [
@@ -237,7 +237,7 @@
       "label": "8/15",
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false,
+      "generated": true,
       "koma1": "ホテルの部屋。二人とも服を着てベッドに腰掛けている。右は栗色の三つ編みに薄紫のワンピースの彼女。左は黒い短髪に茶色のニットの彼。",
       "lines1": [
         [
@@ -266,7 +266,7 @@
       "label": "9/15",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false,
+      "generated": true,
       "koma1": "自宅のリビング。左で腕組みをして怒る太い眉の夫は短いグレーの髪に紺の部屋着。右の赤いパジャマで白髪ボブの妻もぷりぷり。二人とも60代。",
       "lines1": [
         [
@@ -290,7 +290,7 @@
       "label": "10/15",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false,
+      "generated": true,
       "koma1": "紳士服店。右のカーキ色の上着に茶髪パーマの夫は鏡の前でネクタイを試す。左に黒いワンレンボブに赤いブラウスの妻。",
       "lines1": [
         [
@@ -319,7 +319,7 @@
       "label": "11/15",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false,
+      "generated": true,
       "koma1": "朝の集合住宅の廊下。右に紺のスウェットの短髪男性、左に丸眼鏡で灰色の髪の中年男性。お互いの玄関から出てきた。",
       "lines1": [
         [
@@ -348,7 +348,7 @@
       "label": "12/15",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false,
+      "generated": true,
       "koma1": "夕暮れの川沿い。右の背の低い女性は紺のショートコート、焦げ茶のマッシュヘア、白いひも靴。左のとても背の高い男性はニット帽にベージュのコート。",
       "lines1": [
         [
@@ -377,7 +377,7 @@
       "label": "13/15",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false,
+      "generated": true,
       "koma1": "夜のカウンターバー。右の七三分けに黒いスーツの男性が、左の緑のワンピースで髪をアップにした女性を口説く。",
       "lines1": [
         [
@@ -406,7 +406,7 @@
       "label": "14/15",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false,
+      "generated": true,
       "koma1": "夜の公園のベンチ。右の明るい茶髪で丸顔の男性が指輪の小箱を開け、左の黒髪に赤いマフラーの女性へ。",
       "lines1": [
         [
@@ -439,7 +439,7 @@
       "label": "15/15",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false,
+      "generated": true,
       "koma1": "夕暮れの海辺。白髪でベージュの帽子に水色のシャツの夫がベンチに腰掛ける。淡いピンクのカーディガンで白髪をお団子にした妻が近づく。二人とも70代。",
       "lines1": [
         [
@@ -463,5 +463,23 @@
       ]
     }
   ],
-  "generated_pages": []
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "generator": "chatgpt",
+  "img_ext": "jpg"
 }
