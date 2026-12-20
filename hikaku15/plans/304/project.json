@@ -18,10 +18,14 @@
   "height": 2049,
   "image_count": 20,
   "planned_pages": 20,
-  "generated_pages": [],
-  "status": "全20枚の原稿作成済み",
+  "generated_pages": [
+    1,
+    2,
+    3
+  ],
+  "status": "１〜３枚目作成済み・全20枚の原稿あり",
   "initial_mode": "wait_for_explicit_generate_command",
-  "bot_instruction": "原稿のみ。今回画像を制作するのは１〜３枚目。４枚目以降は追加指示を待つ。",
+  "bot_instruction": "１〜３枚目完成。４枚目以降は追加の制作指示を待つ。修正前に旧画像を退避する。",
   "memo": "街の顔役から、白い犬のアイコンへ。３つの時代の新入りが語る、ボスの素顔。逮捕のニュースが流れた夜、その顔をひと目で見分けたのは誰だったのか。",
   "fiction_notice": "架空の３組を描いたフィクションです。人物や団体は実在せず、画像はAIで制作しています。",
   "reference_posts": [
@@ -73,7 +77,7 @@
           "scene": "画面の中央に、にっこり笑う白いポメラニアンの丸いプロフィール写真が大写し。スマホの縁と背景にぼんやり写るソウタの不安な目。スマホ上の画像には文字を一切入れない。"
         }
       ],
-      "generated": false
+      "generated": true
     },
     {
       "page": 2,
@@ -98,7 +102,7 @@
           "scene": "昼の駅前。ソウタ、スーツの中年男性、茶髪の若い成人女性が互いに距離を空け、相手が誰か分からず同時にぎこちなくお辞儀。上半身と目線を捉える。"
         }
       ],
-      "generated": false
+      "generated": true
     },
     {
       "page": 3,
@@ -123,7 +127,7 @@
           "scene": "駅ビル脇。リュックを背負ったソウタが黒いスマホから顔を上げ、さっと血の気が引く。丸く見開いた目、半開きの口のアップ。スマホは背面。"
         }
       ],
-      "generated": false
+      "generated": true
     },
     {
       "page": 4,
@@ -550,5 +554,6 @@
       ],
       "generated": false
     }
-  ]
+  ],
+  "generator": "mix"
 }
