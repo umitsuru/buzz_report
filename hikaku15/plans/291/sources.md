@@ -123,6 +123,9 @@ NASAの模擬火星実験の第１回。４人がヒューストンの施設で�
 
 ## 20　月帰りの申告書
 
-アポロ１１号の申告書には、出発地は月、積み荷は月の石と砂の試料と記された。
+アポロ１１号の税関申告書は、本当にある。乗組員が正式に提出したかは、今も謎だ。
+
+NASAの史料集には出発地を月、積み荷を月の石と砂の試料とする申告書が収録されている。乗組員による正式な提出については、後年のNASAや米税関・国境警備局の歴史研究者が疑問を示している。英国国立宇宙センターの所蔵資料は複製で、原本は所在不明。
 
 - [NASA史料集第７巻 アポロ11号の申告書、737頁](https://www.nasa.gov/wp-content/uploads/2023/03/sp-4407-etuv7.pdf#page=765)
+- [英国国立宇宙センターの所蔵資料と検証記録](https://www.spacecentre.co.uk/collections/categories/apollo/us-customs-declaration-signed-by-the-returning-apollo-11-crew/)
