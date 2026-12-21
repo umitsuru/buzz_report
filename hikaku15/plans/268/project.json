@@ -849,10 +849,11 @@
   "last_page_height": 1080,
   "last_page_width": 1920,
   "backup": {
-    "images": "images/old_v5",
-    "image_count": 14,
-    "manuscripts": "old_v5_md",
-    "manuscript_count": 14
+    "images": "images/old_v6",
+    "image_count": 1,
+    "pages": [
+      33
+    ]
   },
   "previous_backups": [
     {
@@ -862,6 +863,12 @@
     {
       "images": "images/old_v4",
       "image_count": 30
+    },
+    {
+      "images": "images/old_v5",
+      "image_count": 14,
+      "manuscripts": "old_v5_md",
+      "manuscript_count": 14
     }
   ]
 }
