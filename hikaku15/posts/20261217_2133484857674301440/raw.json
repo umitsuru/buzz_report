@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-12-17T17:50:02+09:00",
   "metrics": {
-    "views": 1905385,
-    "likes": 3792,
-    "reposts": 178,
+    "views": 1908022,
+    "likes": 3791,
+    "reposts": null,
     "quotes": 35,
     "replies": 95,
-    "bookmarks": 417
+    "bookmarks": 413
   },
   "text": "「男で軽自動車とか、恥ずかしくない？」\nアルファードに乗ってる弟が言った。",
   "thread": [
@@ -50,5 +50,6 @@
   "top_replies": [],
   "top_quotes": [],
   "note": "画像20枚はすべて元投稿1件に添付されている（すべて写真）。 本文は全文で、末尾の画像リンク https://t.co/4z6YSiQMRL は除いた。 引用している投稿はない。 きよ・ぷるぷるの過去分さかのぼり収集（2026-12-20）で追加。今回は投稿本体と本人のセルフリプだけを対象にし、返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-20 21:21頃 JST 時点。動画なし。",
-  "watch": "kiyo"
+  "watch": "kiyo",
+  "views_updated_at": "2026-12-22T08:51:03+09:00"
 }

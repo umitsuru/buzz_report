@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-12-16T21:52:49+09:00",
   "metrics": {
-    "views": 1772983,
-    "likes": 2920,
-    "reposts": 155,
+    "views": 1773537,
+    "likes": 2919,
+    "reposts": null,
     "quotes": 37,
     "replies": 36,
-    "bookmarks": 866
+    "bookmarks": 860
   },
   "text": "耳が聞こえない母の話",
   "thread": [
@@ -66,5 +66,6 @@
   "top_replies": [],
   "top_quotes": [],
   "note": "画像30枚は、元投稿20枚と、投稿者本人の画像付きセルフリプ1件（2133183575998845148「耳が聞こえない母の話②」10枚）の合計。すべて写真（photo）。 本文は全文で、末尾の画像リンク https://t.co/JUExA4bBq9 https://t.co/0FzUXk4HOc は除いた。 引用している投稿はない。 きよ・ぷるぷるの過去分さかのぼり収集（2026-12-20）で追加。今回は投稿本体と本人のセルフリプだけを対象にし、返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-20 21:21頃 JST 時点。動画なし。",
-  "watch": "purupuru"
+  "watch": "purupuru",
+  "views_updated_at": "2026-12-22T08:51:03+09:00"
 }

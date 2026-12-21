@@ -10,9 +10,9 @@
   },
   "posted_at": "2026-12-11T22:27:43+09:00",
   "metrics": {
-    "views": 1115586,
-    "likes": 4395,
-    "reposts": 243,
+    "views": 1115845,
+    "likes": 4394,
+    "reposts": null,
     "quotes": 30,
     "replies": 55,
     "bookmarks": 794
@@ -50,5 +50,6 @@
   "top_replies": [],
   "top_quotes": [],
   "note": "画像20枚はすべて元投稿1件に添付されている（すべて写真）。 本文は全文で、末尾の画像リンク https://t.co/xJUJLN0uc7 は除いた。 引用している投稿はない。 きよ・ぷるぷるの過去分さかのぼり収集（2026-12-20）で追加。今回は投稿本体と本人のセルフリプだけを対象にし、返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-20 21:21頃 JST 時点。動画なし。",
-  "watch": "purupuru"
+  "watch": "purupuru",
+  "views_updated_at": "2026-12-22T08:51:03+09:00"
 }

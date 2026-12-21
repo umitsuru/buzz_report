@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-12-15T16:55:00+09:00",
   "metrics": {
-    "views": 3570151,
-    "likes": 6634,
-    "reposts": 301,
-    "quotes": 110,
+    "views": 3573230,
+    "likes": 6615,
+    "reposts": null,
+    "quotes": 111,
     "replies": 68,
-    "bookmarks": 3160
+    "bookmarks": 3147
   },
   "text": "Z世代の新卒ってマジでこれ… https://t.co/bLyMEuVFII",
   "thread": [
@@ -112,5 +112,5 @@
     }
   ],
   "note": "1投稿に画像20枚。セルフリプなし。top_replies・top_quotes は取得できた範囲（関連度順で取得）",
-  "views_updated_at": "2026-12-20T08:32:00+09:00"
+  "views_updated_at": "2026-12-22T08:51:03+09:00"
 }
