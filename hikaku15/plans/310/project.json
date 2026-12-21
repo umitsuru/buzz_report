@@ -17,12 +17,14 @@
   "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
   "aspect_ratio": "1:1",
   "planned_pages": 20,
-  "status": "全20枚の原稿作成済み",
+  "status": "１枚目作成済み・全20枚の原稿あり",
   "memo": "13歳の秦王・政が地図の上で欲しがったのは、よその国が六つ。韓・趙・魏・楚・燕・斉をどう攻め、統一したあと何に追われたのかを描く。",
   "width": 1254,
   "height": 1254,
   "image_count": 20,
-  "generated_pages": [],
+  "generated_pages": [
+    1
+  ],
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "common.mdと指定ページの原稿を確認し、１場面ごとに人物も背景も新規に描く。既存画像を変更する前に旧版を保存。",
   "fiction_notice": "歴史を題材にした漫画です。台詞・人物の表情と演出は創作で、史料からの直接の引用ではありません。",
@@ -60,7 +62,7 @@
       "caption": "秦王・政（せい）\nのちの始皇帝",
       "file": "01.md",
       "image": "images/01.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "秦王・政（せい）",
         "のちの始皇帝"
@@ -523,5 +525,6 @@
       ]
     }
   ],
+  "generator": "chatgpt",
   "source_file": "sources.md"
 }

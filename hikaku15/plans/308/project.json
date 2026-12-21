@@ -15,12 +15,14 @@
   "format_name": "縦長3:4・1枚1場面・全20枚",
   "aspect_ratio": "3:4",
   "planned_pages": 20,
-  "status": "全20枚の原稿作成済み",
+  "status": "１枚目作成済み・全20枚の原稿あり",
   "memo": "初めての告白。返事は「……誰か、撮ってる？」だった。文化祭のペンギンと、放課後に毎日ほどける靴ひも。結衣だけが知っている、小野くんの下手な芝居。",
   "width": 1080,
   "height": 1440,
   "image_count": 20,
-  "generated_pages": [],
+  "generated_pages": [
+    1
+  ],
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "common.mdと指定ページの原稿を確認し、１場面ごとに人物も背景も新規に描く。既存画像を変更する前に旧版を保存。",
   "fiction_notice": "登場人物も出来事も架空の物語です。",
@@ -54,7 +56,7 @@
       "caption": "生まれて初めて告白した。\n彼は、私の後ろを見た。",
       "file": "01.md",
       "image": "images/01.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 2,
@@ -403,5 +405,6 @@
       "image": "images/20.jpg",
       "generated": false
     }
-  ]
+  ],
+  "generator": "mix"
 }

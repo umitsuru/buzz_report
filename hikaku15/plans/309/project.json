@@ -15,12 +15,14 @@
   "format_name": "縦長3:4・1枚1場面・全20枚",
   "aspect_ratio": "3:4",
   "planned_pages": 20,
-  "status": "全20枚の原稿作成済み",
+  "status": "１枚目作成済み・全20枚の原稿あり",
   "memo": "革命で、俺の全財産は862円から86億２千万円になった。顔は昨日と同じ。立場の逆転した恋人に、俺は昔いちばん傷ついた言葉を口にする。",
   "width": 1080,
   "height": 1440,
   "image_count": 20,
-  "generated_pages": [],
+  "generated_pages": [
+    1
+  ],
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "common.mdと指定ページの原稿を確認し、１場面ごとに人物も背景も新規に描く。既存画像を変更する前に旧版を保存。",
   "fiction_notice": "登場人物も出来事も架空の物語です。",
@@ -58,7 +60,7 @@
       "caption": "昨日まで「生理的に無理」と言ってた二人が、\n今朝、俺を取り合った。",
       "file": "01.md",
       "image": "images/01.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 2,
@@ -391,5 +393,6 @@
       "image": "images/20.jpg",
       "generated": false
     }
-  ]
+  ],
+  "generator": "mix"
 }
