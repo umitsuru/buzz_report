@@ -15,13 +15,32 @@
   "format_name": "縦長3:4・1枚1場面・全20枚",
   "aspect_ratio": "3:4",
   "planned_pages": 20,
-  "status": "１枚目作成済み・全20枚の原稿あり",
+  "status": "全20枚作成済み",
   "memo": "９歳の誕生会に、招待した８人がひとりも来ない。８人の母親が送ってきた、句読点まで同じ断り文句。私には見覚えがあった。",
   "width": 1080,
   "height": 1440,
   "image_count": 20,
   "generated_pages": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "common.mdと指定ページの原稿を確認し、１場面ごとに人物も背景も新規に描く。既存画像を変更する前に旧版を保存。",
@@ -72,7 +91,7 @@
       "caption": "開始５分前から届いた８通。\n最後の句点まで、全部同じだった。",
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 3,
@@ -83,7 +102,7 @@
       "caption": "私はこの断り方を、よく知っていた。",
       "file": "03.md",
       "image": "images/03.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 4,
@@ -99,7 +118,7 @@
       "caption": "娘のダンス教室には、\n先生より発言力のあるママがいた。",
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 5,
@@ -115,7 +134,7 @@
       "caption": "送迎も、練習場所の手配も。\nみんな桐谷さんに頼っていた。",
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 6,
@@ -135,7 +154,7 @@
       "caption": "私の仕事は、舞台衣装の仕立てだ。",
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 7,
@@ -151,7 +170,7 @@
       "caption": "去年はタダで９着縫った。\n納品をひとつ、断ってまで。",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 8,
@@ -167,7 +186,7 @@
       "caption": "翌日。初めて、自分の見積書を渡した。",
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 9,
@@ -183,7 +202,7 @@
       "caption": "後ろにいたママたちの笑い声が止んだ。",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 10,
@@ -199,7 +218,7 @@
       "caption": "娘に聞こえていた。",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 11,
@@ -215,7 +234,7 @@
       "caption": "誕生会の夜。ひとりだけ電話をくれた。",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 12,
@@ -231,7 +250,7 @@
       "caption": "私のいないグループの画面が届いた。",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 13,
@@ -247,7 +266,7 @@
       "caption": "「次」って言葉に、返事ができなかった。",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 14,
@@ -263,7 +282,7 @@
       "caption": "娘は、ちゃんと覚えていた。",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 15,
@@ -279,7 +298,7 @@
       "caption": "１年前。桐谷さんと揉めたのは、\n花ちゃんのお母さんだった。",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 16,
@@ -295,7 +314,7 @@
       "caption": "あの断り文句を考えて、\nみんなに送ったのは、私だ。",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 17,
@@ -315,7 +334,7 @@
       "caption": "娘の前に、膝をついた。",
       "file": "17.md",
       "image": "images/17.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 18,
@@ -335,7 +354,7 @@
       "caption": "９歳の娘に、謝る相手を教わった。",
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 19,
@@ -351,7 +370,7 @@
       "caption": "花ちゃんのお母さんから、\n返事は来なかった。",
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 20,
@@ -367,7 +386,7 @@
       "caption": "娘が10歳で、最初に欲しがったのは、\n誰も待たなくていい誕生日だった。",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false
+      "generated": true
     }
   ],
   "generator": "mix"
