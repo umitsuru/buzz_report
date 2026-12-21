@@ -16,13 +16,32 @@
   "format_name": "１枚１場面・正方形19枚と横長１枚の青春漫画",
   "aspect_ratio": "1:1",
   "planned_pages": 20,
-  "status": "１枚目作成済み・全20枚の原稿あり",
+  "status": "全20枚作成済み",
   "memo": "美術部の俺が体育祭でいきなり１位。俺を好きになった女子は、挙手で17人。残るひとりは放送席にいた。",
   "width": 1254,
   "height": 1254,
   "image_count": 20,
   "generated_pages": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "GitHubの umitsuru/buzz_report のmain最新版から hikaku15/plans/313/common.md と各ページのNN.mdを読んでください。依頼対象はNo.313。１〜19枚目は正方形、20枚目は横長。 明示されたページだけを番号順に１場面１ファイルで新規生成。書かれた台詞・番号・語りを厳守。再生成前は旧画像を未使用のimages/old_v番号へ退避。投稿済み・ボツは変更しない。Xへの投稿・予約は禁止。",
@@ -80,7 +99,7 @@
       "caption": "今朝。美術部の俺は、\n応援の看板を描いていた。",
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": false,
+      "generated": true,
       "aspect_ratio": "1:1",
       "width": 1254,
       "height": 1254
@@ -103,7 +122,7 @@
       "caption": "推薦したのは、放送委員の朝倉さん。",
       "file": "03.md",
       "image": "images/03.jpg",
-      "generated": false,
+      "generated": true,
       "aspect_ratio": "1:1",
       "width": 1254,
       "height": 1254
@@ -122,7 +141,7 @@
       "caption": "見られてた。",
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": false,
+      "generated": true,
       "aspect_ratio": "1:1",
       "width": 1254,
       "height": 1254
@@ -145,7 +164,7 @@
       "caption": "急ぐ理由までは、言えなかった。",
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false,
+      "generated": true,
       "aspect_ratio": "1:1",
       "width": 1254,
       "height": 1254
@@ -168,7 +187,7 @@
       "caption": "人生で一番、強気に出た。",
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false,
+      "generated": true,
       "aspect_ratio": "1:1",
       "width": 1254,
       "height": 1254
@@ -187,7 +206,7 @@
       "caption": "勝たなくていいと言われたら、\nものすごく勝ちたくなった。",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false,
+      "generated": true,
       "aspect_ratio": "1:1",
       "width": 1254,
       "height": 1254
@@ -206,7 +225,7 @@
       "caption": "朝からずっと聞きたかった声が、\n俺の名前を呼んだ。",
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false,
+      "generated": true,
       "aspect_ratio": "1:1",
       "width": 1254,
       "height": 1254
@@ -225,7 +244,7 @@
       "caption": "合図は、ちゃんと鳴った。",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false,
+      "generated": true,
       "aspect_ratio": "1:1",
       "width": 1254,
       "height": 1254
@@ -248,7 +267,7 @@
       "caption": "放送委員が、感想を言った。",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false,
+      "generated": true,
       "aspect_ratio": "1:1",
       "width": 1254,
       "height": 1254
@@ -267,7 +286,7 @@
       "caption": "親友が、最悪のアンケートを始めた。",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false,
+      "generated": true,
       "aspect_ratio": "1:1",
       "width": 1254,
       "height": 1254
@@ -290,7 +309,7 @@
       "caption": "１７人。俺は、残りの１人を探した。",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false,
+      "generated": true,
       "aspect_ratio": "1:1",
       "width": 1254,
       "height": 1254
@@ -313,7 +332,7 @@
       "caption": "そこで初めて、心臓がバテた。",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false,
+      "generated": true,
       "aspect_ratio": "1:1",
       "width": 1254,
       "height": 1254
@@ -332,7 +351,7 @@
       "caption": "え、俺が？",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false,
+      "generated": true,
       "aspect_ratio": "1:1",
       "width": 1254,
       "height": 1254
@@ -351,7 +370,7 @@
       "caption": "１８人目が、いちばん最初だった。",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false,
+      "generated": true,
       "aspect_ratio": "1:1",
       "width": 1254,
       "height": 1254
@@ -374,7 +393,7 @@
       "caption": "マイクの電源は、切ったまま。",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false,
+      "generated": true,
       "aspect_ratio": "1:1",
       "width": 1254,
       "height": 1254
@@ -393,7 +412,7 @@
       "caption": "タイムも順位も、頭から飛んだ。",
       "file": "17.md",
       "image": "images/17.jpg",
-      "generated": false,
+      "generated": true,
       "aspect_ratio": "1:1",
       "width": 1254,
       "height": 1254
@@ -416,7 +435,7 @@
       "caption": "毎朝、あの坂を全力で走った。",
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": false,
+      "generated": true,
       "aspect_ratio": "1:1",
       "width": 1254,
       "height": 1254
@@ -439,7 +458,7 @@
       "caption": "彼女は、首を横に振った。",
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": false,
+      "generated": true,
       "aspect_ratio": "1:1",
       "width": 1254,
       "height": 1254
@@ -458,11 +477,12 @@
       "caption": "その朝、俺は初めて、あの坂を歩いた。",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false,
+      "generated": true,
       "aspect_ratio": "3:2",
       "width": 1536,
       "height": 1024
     }
   ],
-  "generator": "mix"
+  "generator": "mix",
+  "image_note": "１枚目を維持し、２〜20枚目は場面ごとにChatGPTで新規作画。１〜19枚目は正方形、20枚目は横長。番号・せりふ・地の文を組版。"
 }
