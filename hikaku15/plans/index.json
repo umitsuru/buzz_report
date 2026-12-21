@@ -3129,7 +3129,7 @@
     "aspect_ratio": "1:1",
     "format": "aruaru",
     "format_name": "正方形1:1・1枚絵＋吹き出し・つやっぽい大人向け青年漫画・20枚",
-    "status": "全20枚作成済み（各話の構図を変更）",
+    "status": "投稿済み",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
@@ -3162,7 +3162,17 @@
       "お開き後のもう一仕事",
       "二人は何も食べてない",
       "二人分だけ、今焼いて"
-    ]
+    ],
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-21T20:27:00+09:00",
+      "via": "postiz",
+      "postiz_id": "cmxx6wut300ykrs07ruo1ym0x",
+      "url": "https://x.com/umitsuru_fire/status/2134974223072309390",
+      "text": "結婚式場のプランナーをしていたときの裏話。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 115,
