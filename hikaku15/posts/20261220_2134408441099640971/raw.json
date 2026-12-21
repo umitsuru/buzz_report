@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-12-20T07:00:02+09:00",
   "metrics": {
-    "views": 79131,
-    "likes": 359,
-    "reposts": 13,
+    "views": 92297,
+    "likes": 457,
+    "reposts": 18,
     "quotes": 1,
     "replies": 5,
-    "bookmarks": 109
+    "bookmarks": 125
   },
   "text": "ドパガキ浪人生だったときの話",
   "thread": [
@@ -66,5 +66,6 @@
   "top_replies": [],
   "top_quotes": [],
   "note": "画像30枚は、元投稿20枚と、投稿者本人の画像付きセルフリプ1件（2134408441934327885「ドパガキ浪人生だったときの話②」10枚）の合計。すべて写真（photo）。 本文は全文で、末尾の画像リンク https://t.co/R2yCNiEMxk https://t.co/W0SlqqJAXI は除いた。 引用している投稿はない。 きよ・ぷるぷるの過去分さかのぼり収集（2026-12-20）で追加。今回は投稿本体と本人のセルフリプだけを対象にし、返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-20 21:21頃 JST 時点。動画なし。",
-  "watch": "purupuru"
+  "watch": "purupuru",
+  "views_updated_at": "2026-12-21T08:53:33+09:00"
 }
