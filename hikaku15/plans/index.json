@@ -8333,7 +8333,7 @@
     "pages": 20,
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "19枚目は父の言葉に息子が「だろ？　だから全員、大盛りだ。」と返す。20枚目は横長の絵を保ち、閉店の日を振り返る藤田の語りを下に２行。変更前の画像はimages/old_v3、原稿はold_v3_mdに保存。",
+    "img_gen_note": "20枚目の絵と番号札を保ち、下の語りだけを「この日、1万円でみんなが笑顔になれた。」に変更。変更前の20枚目はimages/old_v4、原稿はold_v4_mdに保存。",
     "cover": "280/images/01.jpg",
     "img_ext": "jpg",
     "page_labels": [
