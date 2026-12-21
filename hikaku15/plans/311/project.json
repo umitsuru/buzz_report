@@ -17,13 +17,32 @@
   "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
   "aspect_ratio": "1:1",
   "planned_pages": 20,
-  "status": "１枚目作成済み・全20枚の原稿あり",
+  "status": "全20枚作成済み",
   "memo": "姉の乙女に手紙を書き出すと、どうにも短くまとまらない。土佐から海へ、薩長の仲立ちから大政奉還へ。姉に伝えたかった龍馬の近況をたどる。",
   "width": 1254,
   "height": 1254,
   "image_count": 20,
   "generated_pages": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "common.mdと指定ページの原稿を確認し、１場面ごとに人物も背景も新規に描く。既存画像を変更する前に旧版を保存。",
@@ -82,7 +101,7 @@
       "caption": "１８３５年、土佐の高知城下\n５人きょうだいの末っ子",
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "１８３５年、土佐の高知城下",
         "５人きょうだいの末っ子"
@@ -102,7 +121,7 @@
       "caption": "１８５３年・千葉道場\n土佐からはるばる、打たれに来た。",
       "file": "03.md",
       "image": "images/03.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "１８５３年・千葉道場",
         "土佐からはるばる、打たれに来た。"
@@ -122,7 +141,7 @@
       "caption": "同じ年、ペリーの黒船が来航\n龍馬は品川の警備へ",
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "同じ年、ペリーの黒船が来航",
         "龍馬は品川の警備へ"
@@ -146,7 +165,7 @@
       "caption": "１８６２年・脱藩\n藩に無断で国を出る。",
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "１８６２年・脱藩",
         "藩に無断で国を出る。"
@@ -170,7 +189,7 @@
       "caption": "江戸で勝海舟に出会う。\n地図を広げると、話が早い。",
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "江戸で勝海舟に出会う。",
         "地図を広げると、話が早い。"
@@ -190,7 +209,7 @@
       "caption": "１８６３年・乙女宛ての手紙\n洗うもの、国。",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "１８６３年・乙女宛ての手紙",
         "洗うもの、国。"
@@ -210,7 +229,7 @@
       "caption": "１８６４年・神戸、勝の私塾\n航海には、計算もいる。",
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "１８６４年・神戸、勝の私塾",
         "航海には、計算もいる。"
@@ -234,7 +253,7 @@
       "caption": "１８６５年・亀山社中\n船で荷物を運び、商いもする。",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "１８６５年・亀山社中",
         "船で荷物を運び、商いもする。"
@@ -258,7 +277,7 @@
       "caption": "幕府と対立する長州\n頼み先は、犬猿の仲の薩摩。",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "幕府と対立する長州",
         "頼み先は、犬猿の仲の薩摩。"
@@ -282,7 +301,7 @@
       "caption": "１８６６年・京都、薩長同盟\n龍馬も仲立ちに加わった。",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "１８６６年・京都、薩長同盟",
         "龍馬も仲立ちに加わった。"
@@ -302,7 +321,7 @@
       "caption": "伏見の宿、寺田屋で襲われる。\n知らせに走った、お龍。",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "伏見の宿、寺田屋で襲われる。",
         "知らせに走った、お龍。"
@@ -322,7 +341,7 @@
       "caption": "木戸が書き留めた６か条\n龍馬の返事は、その紙の裏。",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "木戸が書き留めた６か条",
         "龍馬の返事は、その紙の裏。"
@@ -346,7 +365,7 @@
       "caption": "薩摩で、寺田屋の傷を癒やす。\nなぜか山登り。",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "薩摩で、寺田屋の傷を癒やす。",
         "なぜか山登り。"
@@ -366,7 +385,7 @@
       "caption": "１８６６年、姉に旅の報告\n絵を足した。紙も足した。",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "１８６６年、姉に旅の報告",
         "絵を足した。紙も足した。"
@@ -390,7 +409,7 @@
       "caption": "１８６７年、海援隊が発足\n土佐藩のもとで、船を動かす。",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "１８６７年、海援隊が発足",
         "土佐藩のもとで、船を動かす。"
@@ -414,7 +433,7 @@
       "caption": "土佐藩の後藤象二郎と\n船上で相談したと伝わる。",
       "file": "17.md",
       "image": "images/17.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "土佐藩の後藤象二郎と",
         "船上で相談したと伝わる。"
@@ -434,7 +453,7 @@
       "caption": "土佐藩などが働きかけた。\n１８６７年、徳川慶喜の大政奉還",
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "土佐藩などが働きかけた。",
         "１８６７年、徳川慶喜の大政奉還"
@@ -449,7 +468,7 @@
       "caption": "そのひと月後、龍馬はここで命を奪われた。\n数え年で３３歳。",
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "そのひと月後、龍馬はここで命を奪われた。",
         "数え年で３３歳。"
@@ -469,7 +488,7 @@
       "caption": "今も残る、乙女への手紙。\n坂本龍馬は、よくしゃべる弟だった。",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "今も残る、乙女への手紙。",
         "坂本龍馬は、よくしゃべる弟だった。"

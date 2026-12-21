@@ -15,13 +15,32 @@
   "format_name": "縦長3:4・1枚1場面・全20枚",
   "aspect_ratio": "3:4",
   "planned_pages": 20,
-  "status": "１枚目作成済み・全20枚の原稿あり",
+  "status": "全20枚作成済み",
   "memo": "革命で、俺の全財産は862円から86億２千万円になった。顔は昨日と同じ。立場の逆転した恋人に、俺は昔いちばん傷ついた言葉を口にする。",
   "width": 1080,
   "height": 1440,
   "image_count": 20,
   "generated_pages": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "common.mdと指定ページの原稿を確認し、１場面ごとに人物も背景も新規に描く。既存画像を変更する前に旧版を保存。",
@@ -76,7 +95,7 @@
       "caption": "午前０時、世界で「逆転革命」が起きた。\n大金持ちは一文無しに。貧乏人は大金持ちに。",
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 3,
@@ -92,7 +111,7 @@
       "caption": "ついでに、人の好みまで逆になった。\n顔そのものは、誰ひとり変わってない。",
       "file": "03.md",
       "image": "images/03.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 4,
@@ -112,7 +131,7 @@
       "caption": "昨日の全財産、862円。\n今朝、86億２千万円。",
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 5,
@@ -128,7 +147,7 @@
       "caption": "その日、俺は一人の女からの返事を、\nずっと待っていた。",
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 6,
@@ -144,7 +163,7 @@
       "caption": "ホテルのオーナーの娘、玲奈。\n誰も知らないけど、俺たちは２年つきあってる。",
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 7,
@@ -160,7 +179,7 @@
       "caption": "付き合って最初にもらったのは、\n彼女のマンションの裏口の鍵だった。",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 8,
@@ -180,7 +199,7 @@
       "caption": "部屋の中じゃ、あんなに手をつなぎたがるのに。",
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 9,
@@ -200,7 +219,7 @@
       "caption": "一度だけ、正面で鉢合わせた。",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 10,
@@ -216,7 +235,7 @@
       "caption": "自分でそう言ったら、もっとみじめになった。",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 11,
@@ -236,7 +255,7 @@
       "caption": "革命から三日目。やっと、返事が来た。",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 12,
@@ -252,7 +271,7 @@
       "caption": "昔、俺が一番好きだったワンピースで、\n玲奈は来た。",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 13,
@@ -268,7 +287,7 @@
       "caption": "元の職場で、俺は新オーナーとして祝われていた。",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 14,
@@ -279,7 +298,7 @@
       "caption": "たった十メートル。\n迎えに行くのが、恥ずかしかった。",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 15,
@@ -295,7 +314,7 @@
       "caption": "考えるより先に、口が動いた。",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 16,
@@ -315,7 +334,7 @@
       "caption": "電話の向こうで、彼女が一度だけ笑った。",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 17,
@@ -335,7 +354,7 @@
       "caption": "二年も言えなかったことが、やっと言えた。",
       "file": "17.md",
       "image": "images/17.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 18,
@@ -355,7 +374,7 @@
       "caption": "彼女が手を出すまで、俺は待った。",
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 19,
@@ -375,7 +394,7 @@
       "caption": "あの日、ケーキを持って立っていた俺に、\n聞かせてやりたかった。",
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 20,
@@ -391,7 +410,7 @@
       "caption": "二人でこの十メートルを歩くのに、\n世界が一度、ひっくり返った。",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false
+      "generated": true
     }
   ],
   "generator": "mix"

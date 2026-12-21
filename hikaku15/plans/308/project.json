@@ -15,13 +15,32 @@
   "format_name": "縦長3:4・1枚1場面・全20枚",
   "aspect_ratio": "3:4",
   "planned_pages": 20,
-  "status": "１枚目作成済み・全20枚の原稿あり",
+  "status": "全20枚作成済み",
   "memo": "初めての告白。返事は「……誰か、撮ってる？」だった。文化祭のペンギンと、放課後に毎日ほどける靴ひも。結衣だけが知っている、小野くんの下手な芝居。",
   "width": 1080,
   "height": 1440,
   "image_count": 20,
   "generated_pages": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "common.mdと指定ページの原稿を確認し、１場面ごとに人物も背景も新規に描く。既存画像を変更する前に旧版を保存。",
@@ -72,7 +91,7 @@
       "caption": "１か月前。クラスで一番可愛いのが私で、\n一番不細工なのが、小野くんだって。",
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 3,
@@ -88,7 +107,7 @@
       "caption": "あの場で笑えば、早く終わると思った。",
       "file": "03.md",
       "image": "images/03.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 4,
@@ -108,7 +127,7 @@
       "caption": "放課後、ひとりになるのを待って謝った。",
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 5,
@@ -128,7 +147,7 @@
       "caption": "「気にしてないよ」って言ってくれると、\n勝手に思ってた。",
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 6,
@@ -148,7 +167,7 @@
       "caption": "文化祭の水族館。私の机に、\n三人分の段ボールが積まれた。",
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 7,
@@ -164,7 +183,7 @@
       "caption": "二人きりになった途端、彼まで。",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 8,
@@ -184,7 +203,7 @@
       "caption": "ペンギンの陰で、片方のえくぼがへこんだ。",
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 9,
@@ -204,7 +223,7 @@
       "caption": "そう言いながら、もう切ってる。",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 10,
@@ -220,7 +239,7 @@
       "caption": "次の日も、その次の日も。\n昇降口で、ちょうど彼に会った。",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 11,
@@ -240,7 +259,7 @@
       "caption": "勇気を出したら、案外あっさり通じた。",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 12,
@@ -260,7 +279,7 @@
       "caption": "二人にしかわからない冗談が、\nひとつずつ増えていった。",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 13,
@@ -276,7 +295,7 @@
       "caption": "忘れ物を取りに戻って、見てしまった。",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 14,
@@ -287,7 +306,7 @@
       "caption": "彼は、ちゃんと結んである靴ひもを、\nわざわざ、ほどいた。",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 15,
@@ -303,7 +322,7 @@
       "caption": "ああ、私。この下手くそな芝居を、\n明日も見たい。",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 16,
@@ -323,7 +342,7 @@
       "caption": "文化祭の片づけが長引いた彼を、\n今日は私が待ってみた。",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 17,
@@ -343,7 +362,7 @@
       "caption": "練習した言葉は、一個も出てこなかった。",
       "file": "17.md",
       "image": "images/17.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 18,
@@ -363,7 +382,7 @@
       "caption": "あの日、私が笑った動画を、\n彼はまだ覚えていた。",
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 19,
@@ -383,7 +402,7 @@
       "caption": "初めて見るくらい、耳が赤かった。",
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 20,
@@ -403,7 +422,7 @@
       "caption": "次の日。みんなの前で、彼は私を待ってた。",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false
+      "generated": true
     }
   ],
   "generator": "mix"
