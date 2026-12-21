@@ -15,12 +15,14 @@
   "format_name": "縦長3:4・１枚１場面のフルカラー青春漫画・全26枚",
   "aspect_ratio": "3:4",
   "planned_pages": 26,
-  "status": "全26枚の原稿作成済み",
+  "status": "１枚目作成済み・全26枚の原稿あり",
   "memo": "いつも集合写真に写らない写真係の紬。修学旅行でアフリカ最高峰に挑んだ36人のうち、山頂まで来られたのは男子３人、女子４人。卒業アルバムに選ばれた一枚には、思わぬ仕掛けがあった。",
   "width": 1080,
   "height": 1440,
   "image_count": 26,
-  "generated_pages": [],
+  "generated_pages": [
+    1
+  ],
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "共通設定を読み、No.296の画風で個別に新規作画する。１枚１場面。指定のページだけを作成し旧版を必ず退避。",
   "fiction_notice": "登場人物と学校、修学旅行は架空です。",
@@ -55,7 +57,7 @@
       "caption": "高校の修学旅行で、キリマンジャロに来た。\nクラス３６人。残ったのは７人。",
       "file": "01.md",
       "image": "images/01.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 2,
@@ -505,5 +507,6 @@
       "image": "images/26.jpg",
       "generated": false
     }
-  ]
+  ],
+  "generator": "mix"
 }
