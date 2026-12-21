@@ -9103,7 +9103,7 @@
     "folder": "298",
     "created": "2026-12-20",
     "maker": "chatgpt",
-    "acc": "うみつる",
+    "acc": "やまつる",
     "similar": [
       286,
       288
@@ -9111,7 +9111,7 @@
     "format": "photo_triptych",
     "format_name": "３か国のスマホ写真風３段比較・女子→男子の順に10位から１位まで",
     "aspect_ratio": "9:16",
-    "status": "全20枚作成済み",
+    "status": "投稿済み",
     "memo": "参考投稿No.433の縦３段構成。架空の３校で仲間の輪が広がる様子を描く創作。実際の国別ランキングではない。旧案の写真は images/old_v1、原稿は old_v1_md に保存。19枚目の中国の字幕を修正。変更前の画像は images/old_v2、原稿は old_v2_md に保存。",
     "pages": 20,
     "page_labels": [
@@ -9143,7 +9143,17 @@
     "cover": "298/images/01.jpg",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで全20枚をスマホ写真風に作成。"
+    "img_gen_note": "ChatGPTで全20枚をスマホ写真風に作成。",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-21T19:34:00+09:00",
+      "via": "postiz",
+      "postiz_id": "cmxx51o1o0064k607gz7w8fto",
+      "url": "https://x.com/yamatsullu/status/2134961145098150178",
+      "text": "男女別のスクールカースト順位。\n↑アメリカ\n→日本\n↓中国",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 299,
