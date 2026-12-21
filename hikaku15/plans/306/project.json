@@ -16,11 +16,30 @@
   "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
   "aspect_ratio": "1:1",
   "planned_pages": 20,
-  "status": "１枚目作成済み・全20枚の原稿あり",
+  "status": "全20枚作成済み",
   "memo": "日本一まで、あと３アウト。ところが、塁にも３人いた。1979年の日本シリーズ第７戦、９回裏。三塁を蹴った藤瀬と江夏の左手から、運命の19球目を追う。",
   "image_count": 20,
   "generated_pages": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "width": 1254,
   "height": 1254,
@@ -63,18 +82,18 @@
       "label": "2/20",
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 3,
       "title": "９回裏、４対３。",
       "upper": "広島が１点リード。",
       "lower": "７回から投げているのは、左腕・江夏豊。",
-      "scene": "一塁側の地面すれすれから投球前の全身。捕手のサインを読む江夏が腰を折り、右手のグラブを膝に置く。背中の後ろに左手で白球を握り、顔は下向き、目だけを上げる。",
+      "scene": "投手の真後ろから低く、腰を折ってサインを読む江夏の全身をとらえる。背中を向け、左手の白球を画面左の腰に隠し、右手のグラブを画面右の膝に当てる。赤い帽子の下で顔は少し右へ。本塁の捕手に鋭い目を向ける。",
       "label": "3/20",
       "file": "03.md",
       "image": "images/03.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 4,
@@ -85,7 +104,7 @@
       "label": "4/20",
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 5,
@@ -96,7 +115,7 @@
       "label": "5/20",
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 6,
@@ -107,7 +126,7 @@
       "label": "6/20",
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 7,
@@ -118,29 +137,29 @@
       "label": "7/20",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 8,
       "title": "９球目、また走った。",
       "upper": "一塁の代走・吹石が二塁へ。",
       "lower": "ヒット１本で、逆転サヨナラもある。",
-      "scene": "二塁塁審の脇からやや俯瞰。右足でベースを押さえた吹石が三塁方向へ顔を上げて息をつく。土煙の向こうの三塁に藤瀬が小さく見える。",
+      "scene": "二塁塁審の脇、ベースのすぐ近くから。画面左で右足をベースに置く吹石が両手を膝について息をつき、顔を上げて三塁へ目をやる。右奥に赤い帽子の野手、土煙の向こうの三塁に藤瀬の黒いヘルメットが小さく見える。",
       "label": "8/20",
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 9,
       "title": "11球目、満塁。",
       "upper": "広島は平野を、わざと歩かせた。",
       "lower": "これで、次の四球は同点になる。",
-      "scene": "三塁側の高い客席から、ひし形の内野を一望。下に本塁、右に一塁、上に二塁、左に三塁。濃色のヘルメットの近鉄走者が各塁に１人ずつ。中央に小さな赤い帽子の投手が１人、下を向く。",
+      "scene": "本塁後方の高い席から、ひし形の内野全体を見下ろす。下に本塁、右に一塁、上に二塁、左に三塁。黒いヘルメットの近鉄走者を各塁に１人ずつ。中央の小さな赤い帽子の投手が、横を向き目を伏せる。走者の３人と本塁は字幕で隠さない。",
       "label": "9/20",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 10,
@@ -151,18 +170,18 @@
       "label": "10/20",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 11,
       "title": "白線の、ほんの外。",
       "upper": "判定は、ファウル。",
       "lower": "近鉄ベンチには、もう紙吹雪が舞っていた。",
-      "scene": "三塁の白いベース越しに白線の外へ転がる球を大写し。奥のベンチ付近で舞う細かな紙片。立ち上がった選手たちが塁審を見て動きを止める。守備の選手と球が触れたかは描かない。",
+      "scene": "三塁線を真上から大写し。縦に走る白線に右側から三塁ベースの左端が接している。左側には赤い縫い目の白球。白球と白線の間のわずかな土が、ファウルだと分かるようはっきり見える。人物は画面外。球と野手が触れたかは描かない。",
       "label": "11/20",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 12,
@@ -173,7 +192,7 @@
       "label": "12/20",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 13,
@@ -184,7 +203,7 @@
       "label": "13/20",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 14,
@@ -195,7 +214,7 @@
       "label": "14/20",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 15,
@@ -206,18 +225,18 @@
       "label": "15/20",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 16,
       "title": "同じ１球。江夏の左手。",
       "upper": "投げる直前、バントの構えが見えた。",
       "lower": "江夏はカーブの握りのまま外したという。",
-      "scene": "投手の左側から、左手の指先を球が離れる瞬間。指と赤い縫い目を手前に大きく、投球方向を見据える江夏の横顔を奥に。肩からひじ、手首のつながりを自然に。球は１個だけ。",
+      "scene": "投手の左側から横顔と左腕を大写し。画面左上に江夏の左手の指先を離れる白球と赤い縫い目。画面右に、左を向き本塁に目を据える横顔、こめかみに汗ひと粒。肩からひじ、手首のつながりを自然に。球は１個。打者は画面外。上の説明は球を避ける。",
       "label": "16/20",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 17,
@@ -228,7 +247,7 @@
       "label": "17/20",
       "file": "17.md",
       "image": "images/17.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 18,
@@ -239,7 +258,7 @@
       "label": "18/20",
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 19,
@@ -250,18 +269,18 @@
       "label": "19/20",
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 20,
       "title": "４対３のまま。",
       "upper": "広島カープ、球団初の日本一。",
       "lower": "あの３人は、誰もホームを踏めなかった。",
-      "scene": "本塁のすぐ後ろ、土の高さから静かに見上げる。手前に誰もいない五角形の白いホームベースを画面幅の半分ほどに大きく置く。奥のマウンドで、両腕を上げた江夏の背中を仲間が囲む。中心の帽子１つだけ朱赤。紙吹雪や説明文字は足さない。",
+      "scene": "本塁のすぐ後ろ、土の高さから静かに見上げる。手前いっぱいに誰もいない五角形の白いホームベース。奥のマウンドで、両腕を上げ、右手にはグラブをつけた江夏の背中を仲間が囲む。中心の帽子１つだけ朱赤。紙吹雪は足さない。下の説明は選手と本塁の間の土の部分に置く。",
       "label": "20/20",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false
+      "generated": true
     }
   ],
   "generator": "mix"
