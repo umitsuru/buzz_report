@@ -15,13 +15,38 @@
   "format_name": "縦長3:4・１枚１場面のフルカラー青春漫画・全26枚",
   "aspect_ratio": "3:4",
   "planned_pages": 26,
-  "status": "１枚目作成済み・全26枚の原稿あり",
+  "status": "全26枚作成済み",
   "memo": "いつも集合写真に写らない写真係の紬。修学旅行でアフリカ最高峰に挑んだ36人のうち、山頂まで来られたのは男子３人、女子４人。卒業アルバムに選ばれた一枚には、思わぬ仕掛けがあった。",
   "width": 1080,
   "height": 1440,
   "image_count": 26,
   "generated_pages": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
   ],
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "共通設定を読み、No.296の画風で個別に新規作画する。１枚１場面。指定のページだけを作成し旧版を必ず退避。",
@@ -77,7 +102,7 @@
       "caption": "半年前。うちの高校の創立１００周年で、\n修学旅行の行き先が変わった。",
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 3,
@@ -93,7 +118,7 @@
       "caption": "陸上部のエースが、真っ先に聞いた。",
       "file": "03.md",
       "image": "images/03.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 4,
@@ -113,7 +138,7 @@
       "caption": "半年かけて、山で歩く練習をした。\n母が一番悩んだのは、最後の持ち物だ。",
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 5,
@@ -133,7 +158,7 @@
       "caption": "私は３年間、ずっと写真係だった。",
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 6,
@@ -149,7 +174,7 @@
       "caption": "柚は、卒業アルバムの編集委員だ。",
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 7,
@@ -165,7 +190,7 @@
       "caption": "タンザニア。登山口までは全員そろっていた。",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 8,
@@ -185,7 +210,7 @@
       "caption": "「ゆっくり、ゆっくり」という意味らしい。\n陸が人生で初めて、足の遅さを褒められた。",
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 9,
@@ -201,7 +226,7 @@
       "caption": "山小屋の前で、４人が下山を選んだ。\nクラスのお調子者は、最後まで頼もしい。",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 10,
@@ -221,7 +246,7 @@
       "caption": "翌朝、教室の窓から見てたものが、\n全部、足の下にあった。",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 11,
@@ -241,7 +266,7 @@
       "caption": "さらに８人が下山。残り２４人。\n１班の班長は、自分の出欠を取った。",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 12,
@@ -257,7 +282,7 @@
       "caption": "下りる子が、次々に私の手袋に\n名前を書いていった。",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 13,
@@ -273,7 +298,7 @@
       "caption": "頭が痛くなった柚は、すぐガイドさんに伝えた。\nこの日、９人が山を下りた。",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 14,
@@ -293,7 +318,7 @@
       "caption": "私が差し出したのは、カメラだった。",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 15,
@@ -309,7 +334,7 @@
       "caption": "そう言って、柚は下山のガイドさんと歩き出した。\nあと１５人。",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 16,
@@ -329,7 +354,7 @@
       "caption": "最後の山小屋で、さらに８人が引き返した。\n出発する生徒は７人になった。",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 17,
@@ -349,7 +374,7 @@
       "caption": "おやつを分けた。そこだけだった。",
       "file": "17.md",
       "image": "images/17.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 18,
@@ -365,7 +390,7 @@
       "caption": "足元ばかり見てたから、\n自分がどこまで来たか知らなかった。",
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 19,
@@ -381,7 +406,7 @@
       "caption": "標高５８９５メートル。\n男子３人、女子４人、全員で着いた。",
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 20,
@@ -397,7 +422,7 @@
       "caption": "ファインダーの中には、６人。\nいつもの癖だった。",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 21,
@@ -417,7 +442,7 @@
       "caption": "真ん中に、私ひとり分の隙間があった。",
       "file": "21.md",
       "image": "images/21.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 22,
@@ -433,7 +458,7 @@
       "caption": "全員が無事に下山してホテルに集合。\n柚に、山頂の７人の写真を見せた。",
       "file": "22.md",
       "image": "images/22.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 23,
@@ -453,7 +478,7 @@
       "caption": "卒業アルバムに載せる、クラスの集合写真の話だ。",
       "file": "23.md",
       "image": "images/23.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 24,
@@ -473,13 +498,13 @@
       "caption": "私は、山頂の写真を使うと思ってた。",
       "file": "24.md",
       "image": "images/24.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 25,
       "label": "25/26",
       "title": "地上の多数決",
-      "scene": "帰国後の教室。紬が開く卒業アルバムの見本を大写しにする。プールサイドで学校の色違いのジャージ姿、笑顔の２９人が前１０人、中１０人、後ろ９人。中心に柚、緑の大地は水中眼鏡を頭に載せる。右上に白縁の大きな丸が一つ、その中に朝の山頂の７人を別途新規に描く。ページの端に驚いた紬の片目。顔のパーツを貼り付けない。文字は吹き出し以外なし。",
+      "scene": "帰国後の教室。紬が開く卒業アルバムの見本を大写しにする。プールサイドで学校の色違いのジャージ姿、笑顔の２９人が前９人、中１０人、後ろ１０人。中心に柚、緑の大地は水中眼鏡を頭に載せる。右上に白縁の大きな丸が一つ、その中に朝の山頂の７人を別途新規に描く。ページの端に驚いた紬の片目。顔のパーツを貼り付けない。文字は吹き出し以外なし。",
       "lines": [
         {
           "speaker": "紬",
@@ -489,7 +514,7 @@
       "caption": "メインは、ホテルのプールで笑う２９人。\n登頂した７人は、右上の丸にいた。",
       "file": "25.md",
       "image": "images/25.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 26,
@@ -505,7 +530,7 @@
       "caption": "３年２組、３６人。\n私が写ってる、初めての集合写真だ。",
       "file": "26.md",
       "image": "images/26.jpg",
-      "generated": false
+      "generated": true
     }
   ],
   "generator": "mix"
