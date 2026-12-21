@@ -88,11 +88,11 @@
 
 - [SUGARFISH　ロサンゼルスのディナー料金と加算額の説明](https://sugarfishsushi.com/losangeles-menu-dinner/)
 
-## 15　５人目で貸し切り
+## 15　１１歳の誕生日
 
-５人以上は貸し切り。予約を分けても同じ組なら適用する店も。
+テキサスのある店の寿司食べ放題は、１０歳なら１４.９９ドル、１１歳から３２.９９ドル。
 
-- [Sushi Noz（ニューヨーク）予約・遅刻・香水に関する規定](https://www.noz.global/faq)
+- [Sakura Japanese Restaurant（テキサス州ベンブルック）食べ放題の年齢別料金](https://sakura-benbrook.com/page/faq)
 
 ## 16　遅刻で消える一品
 
