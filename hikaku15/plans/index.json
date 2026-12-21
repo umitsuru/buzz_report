@@ -9556,7 +9556,7 @@
     "aspect_ratio": "1200:2161",
     "format": "compare",
     "format_name": "縦長・共通見出しと30年前／15年前／今の写真を上中下に並べる３段比較・全16枚",
-    "status": "全16枚作成済み",
+    "status": "投稿済み",
     "maker": "chatgpt",
     "acc": "やまつる",
     "similar": [
@@ -9587,7 +9587,17 @@
     "cover": "304/images/01.jpg",
     "img_gen": "mix",
     "img_gen_src": "記録",
-    "img_gen_note": "写真はChatGPTで生成。３段共通の見出しと字幕を保ち、旧５・11・12・13枚目を除いた全16枚。旧版はimages/old_v1とold_v1_mdに保存。"
+    "img_gen_note": "写真はChatGPTで生成。３段共通の見出しと字幕を保ち、旧５・11・12・13枚目を除いた全16枚。旧版はimages/old_v1とold_v1_mdに保存。",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-22T07:15:00+09:00",
+      "via": "postiz",
+      "postiz_id": "cmxxthepz0ee0k6070ciaceme",
+      "url": "https://x.com/yamatsullu/status/2135137298601672925",
+      "text": "犯罪グループの著しい変化。\n↑30年前\n→15年前\n↓現在",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 305,
