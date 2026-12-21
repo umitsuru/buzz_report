@@ -15,12 +15,14 @@
   "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
   "aspect_ratio": "1:1",
   "planned_pages": 20,
-  "status": "全20枚の原稿作成済み",
+  "status": "１枚目作成済み・全20枚の原稿あり",
   "memo": "「お母さん。刀って、反ってるよね？」近江屋で龍馬を守ろうとした一本の刀と、失われた鞘の行方。",
   "width": 1254,
   "height": 1254,
   "image_count": 20,
-  "generated_pages": [],
+  "generated_pages": [
+    1
+  ],
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "GitHubの umitsuru/buzz_report のmain最新版から hikaku15/plans/316/common.md と各ページのNN.mdを読んでください。依頼対象はNo.316。各画像は正方形1254×1254。 明示されたページだけを番号順に１場面１ファイルで新規生成。書かれた台詞・番号・語りを厳守。再生成前は旧画像を未使用のimages/old_v番号へ退避。投稿済み・ボツは変更しない。Xへの投稿・予約は禁止。",
   "fiction_notice": "史実をもとにした漫画。会話と細かな演出は創作。史料との区別は[sources.md](sources.md)を参照。",
@@ -55,7 +57,7 @@
       "caption": "坂本龍馬が襲われた夜の刀。\nなぜか、ほとんど反りがない。",
       "file": "01.md",
       "image": "images/01.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "坂本龍馬が襲われた夜の刀。",
         "なぜか、ほとんど反りがない。"
@@ -406,5 +408,7 @@
       ]
     }
   ],
-  "source_file": "sources.md"
+  "source_file": "sources.md",
+  "cover": "images/01.jpg",
+  "generator": "chappy"
 }
