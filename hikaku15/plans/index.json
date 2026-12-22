@@ -8842,7 +8842,7 @@
     "cover": "289/images/01.jpg",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "No.114を参考に、場面ごとに視点、距離、人物の配置と手元の見せ方を変更。全20場面をChatGPTで個別に描き直し。見出し、台詞、心の声と下の解説は維持。旧画像はimages/old_v1、旧原稿はold_v1_md。"
+    "img_gen_note": "No.114を参考に、場面ごとに視点、距離、人物の配置と手元の見せ方を変更。全20場面をChatGPTで個別に描き直し。旧画像はimages/old_v1、旧原稿はold_v1_md。 全20枚の下帯を短い１行に変更。絵、見出し、吹き出しはそのまま。旧版はimages/old_v2、old_v2_md。"
   },
   {
     "no": 290,
@@ -9107,7 +9107,7 @@
     "img_ext": "jpg",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "1枚目を基に工場の検査・製造・包装から仕事帰りの場面まで全20枚を完成",
+    "img_gen_note": "1枚目を基に工場の検査・製造・包装から仕事帰りの場面まで全20枚を完成 全20枚の下帯を短い１行に変更。絵、見出し、吹き出しはそのまま。旧版はimages/old_v2、old_v2_md。",
     "cover": "294/images/01.jpg"
   },
   {
