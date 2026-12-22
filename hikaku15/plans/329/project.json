@@ -12,7 +12,7 @@
   "aspect_ratio": "75:106",
   "format": "compare",
   "format_name": "縦長・上下２段の人生比較漫画・全20枚",
-  "status": "全20枚の原稿あり・画像は1〜3枚目まで作成済み",
+  "status": "全20枚作成済み",
   "memo": "商店街でケーキを買った日に、近所の人から投げられたひと言。箱を隠したい兄と、真っ赤なリボンを選んだ妹が、それぞれの人生を歩く。",
   "made_by": "ChatGPT",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/329/",
@@ -21,17 +21,36 @@
   "generated_pages": [
     1,
     2,
-    3
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "width": 1200,
   "height": 1696,
   "style": {
-    "gafu_id": "参考投稿No.849",
-    "name": "写実的な表情と緻密なペン線で描くフルカラーの家族漫画",
-    "defined_in": "common.md"
+    "gafu_id": "参考投稿No.844",
+    "name": "透明感のある光と繊細な線で描く、明るいアニメ調の家族漫画",
+    "defined_in": "common.md",
+    "reference_image": "../../posts/20261222_2135133219435757855/img/01.jpg"
   },
   "reference_posts": [
-    849
+    849,
+    844
   ],
   "reference_post_no": 849,
   "reference_post_url": "https://x.com/i_have_a_pun/status/2135205936922861825",
@@ -107,7 +126,7 @@
       "title": "遠回り",
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "息子の一生",
         "age": "9歳",
@@ -127,7 +146,7 @@
       "title": "父の背中",
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "息子の一生",
         "age": "10歳",
@@ -147,7 +166,7 @@
       "title": "卒業式の上着",
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "息子の一生",
         "age": "12歳",
@@ -167,7 +186,7 @@
       "title": "友達を呼ぶ日",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "息子の一生",
         "age": "14歳",
@@ -187,7 +206,7 @@
       "title": "初めての制服",
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "息子の一生",
         "age": "16歳",
@@ -207,7 +226,7 @@
       "title": "初任給",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "息子の一生",
         "age": "18歳",
@@ -227,7 +246,7 @@
       "title": "休憩室",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "息子の一生",
         "age": "21歳",
@@ -247,17 +266,17 @@
       "title": "恋人に言えたこと",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "息子の一生",
         "age": "25歳",
-        "scene": "夜の駅のベンチ。恋人と肩を並べ、兄は左下の線路を見つめて切り出す。背後のホームから斜めに寄り、膝の上の握った手とおびえた横顔を一緒に入れる。",
+        "scene": "夜の駅のベンチ。恋人と肩を並べ、兄は左下の線路を見つめて切り出す。背後のホームから斜めに寄り、膝の上の握った手とおびえた横顔を一緒に入れる。恋人は長く波打つ栗色の髪にピンクのコート。",
         "dialogue": "兄「うちの親のこと、聞いたら引く？」"
       },
       "bottom": {
         "label": "娘の一生",
         "age": "25歳",
-        "scene": "洋菓子店帰りの喫茶店。右の恋人は身を乗り出して手元の小さなケーキをのぞく。左の妹は右へ顔を上げ、生活保護を打ち明けた後の意外な質問に、紅茶を吹き出しそうになる。卓上のナイフ越し。",
+        "scene": "洋菓子店帰りの喫茶店。右の恋人は身を乗り出して手元の小さなケーキをのぞく。左の妹は右へ顔を上げ、生活保護を打ち明けた後の意外な質問に、紅茶を吹き出しそうになる。卓上のナイフ越し。恋人は明るい金髪、丸い黒縁眼鏡と薄いグレーのカーディガン。",
         "dialogue": "恋人「そのケーキ、四等分できたの？」"
       }
     },
@@ -267,17 +286,17 @@
       "title": "結婚式",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "息子の一生",
         "age": "28歳",
-        "scene": "披露宴。ケーキ台の横から。定規を胸ポケットからのぞかせた父が茶目っ気たっぷりに近づく。兄は白い礼服で右を振り向き、父を見て声を上げて笑う。新婦も笑っている。",
+        "scene": "披露宴。ケーキ台の横から。定規を胸ポケットからのぞかせた父が茶目っ気たっぷりに近づく。兄は白い礼服で右を振り向き、父を見て声を上げて笑う。新婦も笑っている。新婦は髪をまとめてベールをつける。",
         "dialogue": "兄「親父、そこだけは俺に切らせて」"
       },
       "bottom": {
         "label": "娘の一生",
         "age": "28歳",
-        "scene": "妹の披露宴。新郎側から広角で、白いドレスの妹が左下の父へナイフの柄を差し出し、父の驚いた顔を見ていたずらっぽく片眉を上げる。手前に大きな四角いケーキ。",
+        "scene": "妹の披露宴。新郎側から広角で、白いドレスの妹が左下の父へナイフの柄を差し出し、父の驚いた顔を見ていたずらっぽく片眉を上げる。手前に大きな四角いケーキ。奥にいる黒い礼服の男性は兄。",
         "dialogue": "妹「お父さん、今日は八十等分ね」"
       }
     },
@@ -287,7 +306,7 @@
       "title": "子供の誕生日",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "息子の一生",
         "age": "34歳",
@@ -307,7 +326,7 @@
       "title": "ほんとは、どっち？",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "息子の一生",
         "age": "42歳",
@@ -327,7 +346,7 @@
       "title": "母の誕生日",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "息子の一生",
         "age": "46歳",
@@ -347,7 +366,7 @@
       "title": "一番好きなもの",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "息子の一生",
         "age": "46歳",
@@ -367,7 +386,7 @@
       "title": "実家の片づけ",
       "file": "17.md",
       "image": "images/17.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "息子の一生",
         "age": "63歳",
@@ -387,7 +406,7 @@
       "title": "あの店の最後の日",
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "息子の一生",
         "age": "68歳",
@@ -407,7 +426,7 @@
       "title": "袋とリボン",
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "息子の一生",
         "age": "68歳",
@@ -427,7 +446,7 @@
       "title": "帰り道",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "息子の一生",
         "age": "68歳",
@@ -443,6 +462,6 @@
     }
   ],
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜3枚目を新規制作。息子と娘の場面を各段ごとに描き下ろし、上下に配置。",
+  "image_note": "比較の構成は参考投稿No.849、画風は参考投稿No.844。全20枚、上段と下段それぞれ別の場面として40コマをChatGPTで新しく作画。前の3枚はimages/old_v1に保存。",
   "cover": "329/images/01.jpg"
 }
