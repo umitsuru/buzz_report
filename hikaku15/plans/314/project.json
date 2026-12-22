@@ -15,12 +15,12 @@
   "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
   "aspect_ratio": "1:1",
   "planned_pages": 20,
-  "status": "5枚作成済み・全20枚の原稿あり",
+  "status": "9枚作成済み・全20枚の原稿あり",
   "memo": "霧島の山頂で二人は何をのぞき込み、何に大笑いしたのか。寺田屋から湯治の旅、そして姉の乙女へ送った絵入りの手紙まで。",
   "width": 1254,
   "height": 1254,
   "image_count": 20,
-  "generated_pages": [1,11,16,17,20],
+  "generated_pages": [1,2,10,11,12,15,16,17,20],
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "GitHubの umitsuru/buzz_report のmain最新版から hikaku15/plans/314/common.md と各ページのNN.mdを読んでください。依頼対象はNo.314。各画像は正方形1254×1254。 明示されたページだけを番号順に１場面１ファイルで新規生成。書かれた台詞・番号・語りを厳守。再生成前は旧画像を未使用のimages/old_v番号へ退避。投稿済み・ボツは変更しない。Xへの投稿・予約は禁止。",
   "fiction_notice": "史実をもとにした漫画。会話と細かな演出は創作。史料との区別は[sources.md](sources.md)を参照。",
@@ -79,7 +79,7 @@
       "caption": "１８６６年、伏見の寺田屋。\n宿を囲む、奉行所の役人。",
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "１８６６年、伏見の寺田屋。",
         "宿を囲む、奉行所の役人。"
@@ -266,7 +266,7 @@
       "caption": "想像以上の急な道。",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "想像以上の急な道。"
       ]
@@ -308,7 +308,7 @@
       "caption": "ようやく、山頂。",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "ようやく、山頂。"
       ]
@@ -360,7 +360,7 @@
       "caption": "龍馬の手紙に、ひと言。\n「大ニ二人りが笑たり」",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "龍馬の手紙に、ひと言。",
         "「大ニ二人りが笑たり」"
