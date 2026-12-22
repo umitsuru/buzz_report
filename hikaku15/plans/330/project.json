@@ -13,7 +13,7 @@
   "format_name": "縦3:4・上下比較のヘタウマ真顔漫画（S-14）・20枚",
   "gafu_id": "S-14",
   "style_name": "ヘタウマ真顔漫画（S-14）",
-  "status": "全20枚の原稿あり・画像は1〜4枚目まで作成済み",
+  "status": "全20枚作成済み",
   "memo": "投稿済みNo.89の画風。日本とアメリカの架空の御曹司に、実家の場所を聞いてみた。最終回は友達のワンルームへ。",
   "made_by": "ChatGPT",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/330/",
@@ -23,7 +23,23 @@
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "width": 1200,
   "height": 1600,
@@ -123,7 +139,7 @@
       "title": "初めてのバイト",
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "日本の上級国民",
         "scene": "コンビニのレジ側から寄る。丸眼鏡が紺のエプロン姿でお辞儀。左の店長は困り顔で窓の外の黒塗りの車を振り返る。",
@@ -143,7 +159,7 @@
       "title": "初めて買った車",
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "日本の上級国民",
         "scene": "車庫で車の正面から。左に友人、右に背広の運転手に後部ドアを開けてもらう丸眼鏡。運転席を不思議そうに見る。",
@@ -163,7 +179,7 @@
       "title": "「試着できますか？」",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "日本の上級国民",
         "scene": "閉店したデパートの入口で背後から中景。丸眼鏡は片手を合わせて困り顔、左の友人が暗い店内をのぞく。奥から店員が一斉にお辞儀。",
@@ -183,7 +199,7 @@
       "title": "いつもの席",
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "日本の上級国民",
         "scene": "小さなそば屋の小上がりを座布団の高さから。左の女将と右の丸眼鏡。彼は古い柱の背比べの傷を指でなぞる。",
@@ -203,7 +219,7 @@
       "title": "休日はゴルフ",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "日本の上級国民",
         "scene": "ゴルフ場で旗の横から引き。雨の中、左の友人の後ろに傘の列。丸眼鏡は傘の下から空を見て涼しい顔。",
@@ -223,7 +239,7 @@
       "title": "別荘の鍵",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "日本の上級国民",
         "scene": "玄関を内側から。左の友人の手に鍵。右の丸眼鏡は真顔でその梅の模様に目を落とす。庭に紅葉。",
@@ -243,7 +259,7 @@
       "title": "誕生日プレゼント",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "日本の上級国民",
         "scene": "茶室を真正面から。左の友人に、右の丸眼鏡が小さな茶碗を両手で渡そうとして手が止まる。後ろで白手袋の係員が待つ。",
@@ -263,7 +279,7 @@
       "title": "家族だけの結婚式",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "日本の上級国民",
         "scene": "神前式の控室をふすま越しに。左の新婦は巻物のように長い名簿を両手で開く。右の紋付き袴の丸眼鏡は下を見て平然としている。",
@@ -283,7 +299,7 @@
       "title": "子どもの習い事",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "日本の上級国民",
         "scene": "座敷の低い机から手元へ。左の子が書道用の筆を持つ。右の丸眼鏡の父は床の間の掛け軸を見上げ、小さくうなずく。",
@@ -303,7 +319,7 @@
       "title": "愛犬のお留守番",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "日本の上級国民",
         "scene": "宿の帳場で斜め上から。左の友人に旅館の写真を見せる右の丸眼鏡。写真には浴衣姿の小型犬。目を細くしてうらやましそう。",
@@ -323,7 +339,7 @@
       "title": "お隣さんにおすそ分け",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "日本の上級国民",
         "scene": "玄関の引き戸越しの中景。左に隣人、右に木箱のメロンを抱えた丸眼鏡。受け取る手に視線を落とす。",
@@ -343,7 +359,7 @@
       "title": "電気代を節約しよう",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "日本の上級国民",
         "scene": "豪邸の廊下を奥行き深く。左の友人は並ぶ無数のスイッチを前に汗をかく。右の丸眼鏡が壁の図面をたどり首をかしげる。",
@@ -363,7 +379,7 @@
       "title": "親からの仕送り",
       "file": "17.md",
       "image": "images/17.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "日本の上級国民",
         "scene": "台所で米びつ側からの寄り。左の友人は米袋を持ち、右の丸眼鏡は古い田んぼの権利証を両手で広げて真顔で読む。",
@@ -383,7 +399,7 @@
       "title": "何を相続する？",
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "日本の上級国民",
         "scene": "蔵の入口から。左の父が墨書きの家系図の末尾を指す。右の丸眼鏡が眼鏡を上げ、長い家系図の上の方を驚いた目で追う。",
@@ -403,7 +419,7 @@
       "title": "友達を家に呼んだ！",
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "日本の上級国民",
         "scene": "高層マンションの玄関を廊下から見る。手前に１枚目の鍵の束、右の丸眼鏡が眉を寄せて１本ずつ試している。白パーカーの友人が左で待つ。",
@@ -423,7 +439,7 @@
       "title": "今度は友達の家へ",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "日本の上級国民",
         "scene": "小さなワンルームの外、左に丸眼鏡が古い２階建てアパートを見上げ、右の白パーカーの友人が１本の鍵でドアを開けて振り返る。１枚目の逆の配置で少しアオリ。",
@@ -439,6 +455,6 @@
     }
   ],
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜4枚目を新規制作。投稿済みNo.89の画風で、日本とアメリカの場面を別々に新しく描き、縦3対4の上下比較にした。",
+  "image_note": "ChatGPTで1〜20枚目を新規制作。投稿済みNo.89の画風で、日本とアメリカの場面を別々に新しく描き、縦3対4の上下比較にした。",
   "cover": "330/images/01.jpg"
 }
