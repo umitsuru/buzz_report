@@ -10,12 +10,12 @@
   },
   "posted_at": "2026-12-17T09:53:27+09:00",
   "metrics": {
-    "views": 2311837,
-    "likes": 4250,
-    "reposts": null,
+    "views": 2312170,
+    "likes": 4248,
+    "reposts": 123,
     "quotes": 15,
     "replies": 24,
-    "bookmarks": 989
+    "bookmarks": 983
   },
   "text": "父が死ぬまでサバを読んでいた話",
   "thread": [
@@ -57,5 +57,5 @@
   "top_quotes": [],
   "note": "画像20枚は、元投稿13枚と、投稿者本人の画像付きセルフリプ1件（2133364930216947916「父が死ぬまでサバを読んでいた②」7枚）の合計。すべて写真（photo）。 本文は全文で、末尾の画像リンク https://t.co/IDzXdZjfSQ https://t.co/JshfvSKWb5 は除いた。 引用している投稿はない。 きよ・ぷるぷるの過去分さかのぼり収集（2026-12-20）で追加。今回は投稿本体と本人のセルフリプだけを対象にし、返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-20 21:21頃 JST 時点。動画なし。",
   "watch": "purupuru",
-  "views_updated_at": "2026-12-22T08:51:03+09:00"
+  "views_updated_at": "2026-12-23T08:28:46+09:00"
 }
