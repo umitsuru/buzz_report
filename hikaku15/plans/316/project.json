@@ -15,12 +15,12 @@
   "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
   "aspect_ratio": "1:1",
   "planned_pages": 20,
-  "status": "5枚作成済み・全20枚の原稿あり",
+  "status": "10枚作成済み・全20枚の原稿あり",
   "memo": "「お母さん。刀って、反ってるよね？」近江屋で龍馬を守ろうとした一本の刀と、失われた鞘の行方。",
   "width": 1254,
   "height": 1254,
   "image_count": 20,
-  "generated_pages": [1,2,4,5,14],
+  "generated_pages": [1,2,4,5,6,7,9,13,14,15],
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "GitHubの umitsuru/buzz_report のmain最新版から hikaku15/plans/316/common.md と各ページのNN.mdを読んでください。依頼対象はNo.316。各画像は正方形1254×1254。 明示されたページだけを番号順に１場面１ファイルで新規生成。書かれた台詞・番号・語りを厳守。再生成前は旧画像を未使用のimages/old_v番号へ退避。投稿済み・ボツは変更しない。Xへの投稿・予約は禁止。",
   "fiction_notice": "史実をもとにした漫画。会話と細かな演出は創作。史料との区別は[sources.md](sources.md)を参照。",
@@ -144,7 +144,7 @@
       "caption": "龍馬は鞘ごと、\n相手の刃を受けたと伝わる。",
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "龍馬は鞘ごと、",
         "相手の刃を受けたと伝わる。"
@@ -159,7 +159,7 @@
       "caption": "龍馬はその夜、\n慎太郎は二日後に亡くなった。",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "龍馬はその夜、",
         "慎太郎は二日後に亡くなった。"
@@ -193,7 +193,7 @@
       "caption": "刀を受け継いだ坂本家の人々は、\n北海道へ渡った。",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "刀を受け継いだ坂本家の人々は、",
         "北海道へ渡った。"
@@ -272,7 +272,7 @@
       "caption": "２０１５年。\n高知県立坂本龍馬記念館。",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "２０１５年。",
         "高知県立坂本龍馬記念館。"
@@ -302,7 +302,7 @@
       "caption": "鞘は焼けた。\n刀身は変形し、のちに研ぎ直された。",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "鞘は焼けた。",
         "刀身は変形し、のちに研ぎ直された。"
