@@ -10242,7 +10242,9 @@
     ],
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "チャッピーで20枚作成。表紙の旧版は images/old_v1 に保存。"
+    "img_gen_note": "チャッピーで20枚作成。表紙の旧版は images/old_v1 に保存。",
+    "botsu": true,
+    "botsu_at": "2026-12-22T21:31:58+09:00"
   },
   {
     "no": 316,
@@ -10419,7 +10421,9 @@
     "cover": "318/images/01.jpg",
     "img_gen": "mix",
     "img_gen_src": "記録",
-    "img_gen_note": "18枚目は３か国のネタと写真・字幕を刷新。19枚目は米国の女子を主役に上段の写真のみ再生成。旧画像はimages/old_v1、旧原稿はold_v1_mdに保存。"
+    "img_gen_note": "18枚目は３か国のネタと写真・字幕を刷新。19枚目は米国の女子を主役に上段の写真のみ再生成。旧画像はimages/old_v1、旧原稿はold_v1_mdに保存。",
+    "botsu": true,
+    "botsu_at": "2026-12-22T21:31:58+09:00"
   },
   {
     "no": 319,
@@ -10468,7 +10472,9 @@
     "cover": "319/images/01.jpg",
     "img_gen": "mix",
     "img_gen_src": "記録",
-    "img_gen_note": "１枚目を残し、２〜20枚目の３か国の写真風画像57点をChatGPTで１段ずつ新規生成。国名・順位・字幕を別途組版。"
+    "img_gen_note": "１枚目を残し、２〜20枚目の３か国の写真風画像57点をChatGPTで１段ずつ新規生成。国名・順位・字幕を別途組版。",
+    "botsu": true,
+    "botsu_at": "2026-12-22T21:31:58+09:00"
   },
   {
     "no": 320,
