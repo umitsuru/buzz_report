@@ -15,12 +15,12 @@
   "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
   "aspect_ratio": "1:1",
   "planned_pages": 20,
-  "status": "16枚作成済み・全20枚の原稿あり",
+  "status": "全20枚作成済み",
   "memo": "「……長いですか。」刀を置いた龍馬の前に、勝は湯のみを二つ並べる。勝が晩年に語った出会いから、弟子が師匠のまねをする日まで。",
   "width": 1254,
   "height": 1254,
   "image_count": 20,
-  "generated_pages": [1,2,3,5,6,7,8,10,11,12,13,15,16,17,19,20],
+  "generated_pages": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "GitHubの umitsuru/buzz_report のmain最新版から hikaku15/plans/315/common.md と各ページのNN.mdを読んでください。依頼対象はNo.315。各画像は正方形1254×1254。 明示されたページだけを番号順に１場面１ファイルで新規生成。書かれた台詞・番号・語りを厳守。再生成前は旧画像を未使用のimages/old_v番号へ退避。投稿済み・ボツは変更しない。Xへの投稿・予約は禁止。",
   "fiction_notice": "史実をもとにした漫画。会話と細かな演出は創作。史料との区別は[sources.md](sources.md)を参照。",
@@ -127,7 +127,7 @@
       "caption": "畳いっぱいの世界地図。",
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "畳いっぱいの世界地図。"
       ]
@@ -234,7 +234,7 @@
       "caption": "姉の乙女に、弟子入りを報告。\n手紙の内容を意訳。",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "姉の乙女に、弟子入りを報告。",
         "手紙の内容を意訳。"
@@ -347,7 +347,7 @@
       "caption": "大役を終えた、第一声。",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "大役を終えた、第一声。"
       ]
@@ -441,7 +441,7 @@
       "caption": "塾は閉まった。\n習ったことは、残った。",
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "塾は閉まった。",
         "習ったことは、残った。"
