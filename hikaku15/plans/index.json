@@ -8061,7 +8061,7 @@
     ],
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "元の台詞と１枚１コマの構成を維持し、No.287の透明水彩と鉛筆線を参考に全20枚をChatGPTで新規に作画。旧画像はimages/old_v1、旧原稿はold_v1_mdに保管。",
+    "img_gen_note": "元の台詞と１枚１コマの構成を維持し、No.287の透明水彩と鉛筆線を参考に全20枚をChatGPTで新規に作画。旧画像はimages/old_v1、旧原稿はold_v1_mdに保管。 20枚目の右下に「Fin.」を追加。変更前の20枚目はimages/old_v2、原稿はold_v2_mdに保存。",
     "cover": "274/images/01.jpg",
     "img_ext": "jpg"
   },
