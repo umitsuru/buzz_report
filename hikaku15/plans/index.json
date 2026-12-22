@@ -9039,7 +9039,7 @@
     "aspect_ratio": "3:7",
     "format": "4koma",
     "format_name": "縦長3:7・タイトル枠＋縦4コマ・1枚1本・全10枚",
-    "status": "全10枚作成済み",
+    "status": "投稿済み",
     "maker": "chatgpt",
     "acc": "やまつる",
     "similar": [
@@ -9066,7 +9066,15 @@
       "常連客"
     ],
     "cover": "293/images/01.jpg",
-    "planned_pages": 10
+    "planned_pages": 10,
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-23T07:51:07+09:00",
+      "via": "postiz",
+      "postiz_id": "cmxzardzl07jwo206yq9i8pqr",
+      "url": "https://x.com/yamatsullu/status/2135508460104032565",
+      "text": "ちょっぴり大人な４コマ漫画。"
+    }
   },
   {
     "no": 294,
