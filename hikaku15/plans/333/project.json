@@ -10,10 +10,10 @@
     328,
     330
   ],
-  "aspect_ratio": "75:106",
+  "aspect_ratio": "2:3",
   "format": "compare",
   "format_name": "縦長・上下2段で同じ年齢を並べる・全20枚",
-  "status": "全20枚の原稿あり・画像は1〜10枚目まで作成済み",
+  "status": "全20枚作成済み",
   "memo": "別々の家に生まれた男と女を、0歳から80歳まで同じ年齢で上下に並べ、男は「頼れない」、女は「しっかりしすぎる」という親の口ぐせを背負って別の道を歩く。最後は1枚目と同じ構図で、ひ孫に向かって口ぐせが一語だけ変わり、意味が反転する。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/333/",
   "made_by": "Claude",
@@ -29,10 +29,20 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "width": 1200,
-  "height": 1696,
+  "height": 1800,
   "style": {
     "gafu_id": "No.48",
     "name": "ざらっとした劇画風コメディ（投稿済みNo.51と同じ画風）",
@@ -45,7 +55,7 @@
   "reference_posts": [
     "参考投稿No.849（上下の構成だけ）"
   ],
-  "bot_instruction": "投稿案No.333の1〜20枚目（全20枚）を作る。common.mdと該当ページを読み、一度に１枚を個別生成して images/NN.jpg に保存する。18枚目は2枚目、20枚目は1枚目の完成画像を参照する。再制作前は必ず旧画像を退避する。",
+  "bot_instruction": "投稿案No.333の1〜20枚目（全20枚）を作る。common.mdと該当ページを読み、一度に１枚を個別生成して images/NN.jpg に保存する。18枚目は2枚目、20枚目は1枚目の完成画像を参照する。再制作前は必ず旧画像を退避する。上に各ページの見出しを入れ、全体は1200×1800pxにする。",
   "post_text_ideas": [
     "生活保護の家庭に生まれた子供の一生。\n\n↑ 男の一生\n↓ 女の一生",
     "生活保護の家庭に生まれた男と女の一生。\n\n最後の1枚で、親の口ぐせが一語だけ変わります。",
@@ -296,7 +306,7 @@
       "age": "20歳",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "男の一生",
         "age": "20歳",
@@ -317,7 +327,7 @@
       "age": "23歳",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "男の一生",
         "age": "23歳",
@@ -338,7 +348,7 @@
       "age": "28歳",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "男の一生",
         "age": "28歳",
@@ -359,7 +369,7 @@
       "age": "30歳",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "男の一生",
         "age": "30歳",
@@ -380,7 +390,7 @@
       "age": "38歳",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "男の一生",
         "age": "38歳",
@@ -401,7 +411,7 @@
       "age": "39歳",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "男の一生",
         "age": "39歳",
@@ -422,7 +432,7 @@
       "age": "50歳",
       "file": "17.md",
       "image": "images/17.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "男の一生",
         "age": "50歳",
@@ -443,7 +453,7 @@
       "age": "62歳",
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "男の一生",
         "age": "62歳",
@@ -464,7 +474,7 @@
       "age": "70歳",
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "男の一生",
         "age": "70歳",
@@ -485,7 +495,7 @@
       "age": "80歳",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "男の一生",
         "age": "80歳",
@@ -501,6 +511,6 @@
     }
   ],
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜10枚目を新規制作。投稿済みNo.51の劇画調で、息子と娘の場面を上下別々に作画。",
+  "image_note": "ChatGPTで全20枚の上下を個別に作画。投稿済みNo.51の劇画調。18枚目下段は2枚目下段、20枚目は1枚目の構図を参照。各ページ上に原稿の見出しを追加し、1200×1800pxに統一。",
   "cover": "333/images/01.jpg"
 }
