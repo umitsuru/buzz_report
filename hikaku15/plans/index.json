@@ -10181,7 +10181,7 @@
     "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
     "aspect_ratio": "1:1",
     "planned_pages": 20,
-    "status": "１枚目作り直し済み・全20枚の原稿あり",
+    "status": "5枚作成済み・全20枚の原稿あり",
     "memo": "「お母さん。刀って、反ってるよね？」近江屋で龍馬を守ろうとした一本の刀と、失われた鞘の行方。",
     "gafu_id": "S-14",
     "style_name": "ヘタウマ真顔漫画",
@@ -10211,12 +10211,10 @@
     ],
     "reference_note": "No.311から派生した独立案。No.158と311の絵柄、見出し、書き込みに合わせる。",
     "cover": "316/images/01.jpg",
-    "generated_pages": [
-      1
-    ],
+    "generated_pages": [1,2,4,5,14],
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "チャッピーで１枚目を描き直し。旧版は images/old_v1 に保存。"
+    "img_gen_note": "チャッピーで5枚作成。表紙の旧版は images/old_v1 に保存。"
   },
   {
     "no": 317,
