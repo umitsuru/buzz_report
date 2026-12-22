@@ -8790,7 +8790,9 @@
     "cover": "288/images/01.jpg",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "2026-12-20 1枚目を維持し、2〜20枚目をChatGPTで制作。全20枚を英日見出しと国旗付きの上下比較に統一。 全20枚の見出しで英語と日本語の間を20〜21pxに調整。写真と国旗は維持。旧画像は images/old_v1。"
+    "img_gen_note": "2026-12-20 1枚目を維持し、2〜20枚目をChatGPTで制作。全20枚を英日見出しと国旗付きの上下比較に統一。 全20枚の見出しで英語と日本語の間を20〜21pxに調整。写真と国旗は維持。旧画像は images/old_v1。",
+    "botsu": true,
+    "botsu_at": "2026-12-22T21:02:34+09:00"
   },
   {
     "no": 289,
@@ -9676,7 +9678,9 @@
     "cover": "305/images/01.jpg",
     "img_gen": "mix",
     "img_gen_src": "記録",
-    "img_gen_note": "１枚目の上下を個別に生成し、年代札と日付、字幕を組版。２〜20枚目は原稿のみ。"
+    "img_gen_note": "１枚目の上下を個別に生成し、年代札と日付、字幕を組版。２〜20枚目は原稿のみ。",
+    "botsu": true,
+    "botsu_at": "2026-12-22T21:02:34+09:00"
   },
   {
     "no": 306,
@@ -9940,7 +9944,9 @@
     "cover": "310/images/01.jpg",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "１〜３枚目を維持。４〜20枚目を韓・趙編に合わせて新規に作画。元の画像はimages/old_v2、原稿はold_v2_mdに保存。"
+    "img_gen_note": "１〜３枚目を維持。４〜20枚目を韓・趙編に合わせて新規に作画。元の画像はimages/old_v2、原稿はold_v2_mdに保存。",
+    "botsu": true,
+    "botsu_at": "2026-12-22T21:02:34+09:00"
   },
   {
     "no": 311,
@@ -9991,7 +9997,9 @@
     "cover": "311/images/01.jpg",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "No.158の画風と構成を参考に、全20場面をChatGPTで１枚ずつ新規に作画。見出し・台詞・書き込みを原稿と照合。"
+    "img_gen_note": "No.158の画風と構成を参考に、全20場面をChatGPTで１枚ずつ新規に作画。見出し・台詞・書き込みを原稿と照合。",
+    "botsu": true,
+    "botsu_at": "2026-12-22T21:02:34+09:00"
   },
   {
     "no": 312,
@@ -10161,7 +10169,9 @@
     ],
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "チャッピーで20枚作成。表紙の旧版は images/old_v1 に保存。"
+    "img_gen_note": "チャッピーで20枚作成。表紙の旧版は images/old_v1 に保存。",
+    "botsu": true,
+    "botsu_at": "2026-12-22T21:02:34+09:00"
   },
   {
     "no": 315,
@@ -10303,7 +10313,9 @@
     ],
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "チャッピーで20枚作成。表紙の旧版は images/old_v1 に保存。"
+    "img_gen_note": "チャッピーで20枚作成。表紙の旧版は images/old_v1 に保存。",
+    "botsu": true,
+    "botsu_at": "2026-12-22T21:02:34+09:00"
   },
   {
     "no": 317,
