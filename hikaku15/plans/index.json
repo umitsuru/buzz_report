@@ -8032,7 +8032,7 @@
     "aspect_ratio": "1:1",
     "format": "story_1koma",
     "format_name": "正方形1:1・１枚１コマの恋愛漫画・全20枚",
-    "status": "全20枚作成済み",
+    "status": "投稿済み",
     "memo": "会社が潰れて、結婚の挨拶を延期したい健太。別れを覚悟した夜、奈央の「もう待たない」の意味が逆転する。３年前のおにぎりを伏線にした20枚。",
     "gafu_id": "No.287",
     "style_name": "No.287の透明水彩と細い鉛筆線で描く大人の恋愛漫画",
@@ -8063,7 +8063,17 @@
     "img_gen_src": "記録",
     "img_gen_note": "元の台詞と１枚１コマの構成を維持し、No.287の透明水彩と鉛筆線を参考に全20枚をChatGPTで新規に作画。旧画像はimages/old_v1、旧原稿はold_v1_mdに保管。 20枚目の右下に「Fin.」を追加。変更前の20枚目はimages/old_v2、原稿はold_v2_mdに保存。",
     "cover": "274/images/01.jpg",
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-22T19:36:00+09:00",
+      "via": "postiz",
+      "postiz_id": "cmxykkb4w01ncrp06qw27eygq",
+      "url": "https://x.com/umitsuru_fire/status/2135323945201020957",
+      "text": "事業に失敗した男と５年付き合った女の恋の結末。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 275,
