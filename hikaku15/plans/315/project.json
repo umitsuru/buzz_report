@@ -15,14 +15,12 @@
   "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
   "aspect_ratio": "1:1",
   "planned_pages": 20,
-  "status": "１枚目作り直し済み・全20枚の原稿あり",
+  "status": "5枚作成済み・全20枚の原稿あり",
   "memo": "「……長いですか。」刀を置いた龍馬の前に、勝は湯のみを二つ並べる。勝が晩年に語った出会いから、弟子が師匠のまねをする日まで。",
   "width": 1254,
   "height": 1254,
   "image_count": 20,
-  "generated_pages": [
-    1
-  ],
+  "generated_pages": [1,2,3,11,12],
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "GitHubの umitsuru/buzz_report のmain最新版から hikaku15/plans/315/common.md と各ページのNN.mdを読んでください。依頼対象はNo.315。各画像は正方形1254×1254。 明示されたページだけを番号順に１場面１ファイルで新規生成。書かれた台詞・番号・語りを厳守。再生成前は旧画像を未使用のimages/old_v番号へ退避。投稿済み・ボツは変更しない。Xへの投稿・予約は禁止。",
   "fiction_notice": "史実をもとにした漫画。会話と細かな演出は創作。史料との区別は[sources.md](sources.md)を参照。",
@@ -81,7 +79,7 @@
       "caption": "松平春嶽の回想には、紹介状が登場。\n斬る気があったかは、わからない。",
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "松平春嶽の回想には、紹介状が登場。",
         "斬る気があったかは、わからない。"
@@ -105,7 +103,7 @@
       "caption": "一方は脱藩浪人。\nもう一方は幕府の軍艦奉行並。",
       "file": "03.md",
       "image": "images/03.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "一方は脱藩浪人。",
         "もう一方は幕府の軍艦奉行並。"
@@ -283,7 +281,7 @@
       "caption": "１８６４年、神戸。\n龍馬が学んだのは、併設された勝の私塾。",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "１８６４年、神戸。",
         "龍馬が学んだのは、併設された勝の私塾。"
@@ -303,7 +301,7 @@
       "caption": "陸を離れると、地図の話が少しわかった。",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "陸を離れると、地図の話が少しわかった。"
       ]
