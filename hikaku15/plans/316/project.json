@@ -15,12 +15,12 @@
   "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
   "aspect_ratio": "1:1",
   "planned_pages": 20,
-  "status": "10枚作成済み・全20枚の原稿あり",
+  "status": "17枚作成済み・全20枚の原稿あり",
   "memo": "「お母さん。刀って、反ってるよね？」近江屋で龍馬を守ろうとした一本の刀と、失われた鞘の行方。",
   "width": 1254,
   "height": 1254,
   "image_count": 20,
-  "generated_pages": [1,2,4,5,6,7,9,13,14,15],
+  "generated_pages": [1,2,3,4,5,6,7,8,9,10,11,13,14,15,16,19,20],
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "GitHubの umitsuru/buzz_report のmain最新版から hikaku15/plans/316/common.md と各ページのNN.mdを読んでください。依頼対象はNo.316。各画像は正方形1254×1254。 明示されたページだけを番号順に１場面１ファイルで新規生成。書かれた台詞・番号・語りを厳守。再生成前は旧画像を未使用のimages/old_v番号へ退避。投稿済み・ボツは変更しない。Xへの投稿・予約は禁止。",
   "fiction_notice": "史実をもとにした漫画。会話と細かな演出は創作。史料との区別は[sources.md](sources.md)を参照。",
@@ -95,7 +95,7 @@
       "caption": "土佐の坂本家に伝わる刀。\n陸奥守吉行（むつのかみよしゆき）。",
       "file": "03.md",
       "image": "images/03.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "土佐の坂本家に伝わる刀。",
         "陸奥守吉行（むつのかみよしゆき）。"
@@ -179,7 +179,7 @@
       "caption": "近江屋から、刀の行方を追う。",
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "近江屋から、刀の行方を追う。"
       ]
@@ -213,7 +213,7 @@
       "caption": "１９３１年。坂本家から\n京都の博物館へ寄贈された。",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "１９３１年。坂本家から",
         "京都の博物館へ寄贈された。"
@@ -233,7 +233,7 @@
       "caption": "刀の根元に、二文字。",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "刀の根元に、二文字。"
       ]
@@ -322,7 +322,7 @@
       "caption": "京都の博物館で、\n一人の学芸員が気づいた。",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "京都の博物館で、",
         "一人の学芸員が気づいた。"
@@ -381,7 +381,7 @@
       "caption": "展示室のすみで。",
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "展示室のすみで。"
       ]
@@ -400,7 +400,7 @@
       "caption": "少女が描いたのは、鞘だった。",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "少女が描いたのは、鞘だった。"
       ]
