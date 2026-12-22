@@ -15,12 +15,12 @@
   "format_name": "正方形1:1・1コマのヘタウマ真顔漫画（S-14）・20枚",
   "aspect_ratio": "1:1",
   "planned_pages": 20,
-  "status": "5枚作成済み・全20枚の原稿あり",
+  "status": "11枚作成済み・全20枚の原稿あり",
   "memo": "「……長いですか。」刀を置いた龍馬の前に、勝は湯のみを二つ並べる。勝が晩年に語った出会いから、弟子が師匠のまねをする日まで。",
   "width": 1254,
   "height": 1254,
   "image_count": 20,
-  "generated_pages": [1,2,3,11,12],
+  "generated_pages": [1,2,3,5,7,10,11,12,13,15,20],
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "GitHubの umitsuru/buzz_report のmain最新版から hikaku15/plans/315/common.md と各ページのNN.mdを読んでください。依頼対象はNo.315。各画像は正方形1254×1254。 明示されたページだけを番号順に１場面１ファイルで新規生成。書かれた台詞・番号・語りを厳守。再生成前は旧画像を未使用のimages/old_v番号へ退避。投稿済み・ボツは変更しない。Xへの投稿・予約は禁止。",
   "fiction_notice": "史実をもとにした漫画。会話と細かな演出は創作。史料との区別は[sources.md](sources.md)を参照。",
@@ -150,7 +150,7 @@
       "caption": "勝は咸臨丸で太平洋を渡っている。",
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "勝は咸臨丸で太平洋を渡っている。"
       ]
@@ -192,7 +192,7 @@
       "caption": "船を動かす人を育てたい。",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "船を動かす人を育てたい。"
       ]
@@ -258,7 +258,7 @@
       "caption": "神戸海軍操練所の開設に、龍馬も奔走。",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "神戸海軍操練所の開設に、龍馬も奔走。"
       ]
@@ -324,7 +324,7 @@
       "caption": "１８６４年、勝の使者に抜てき。",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "１８６４年、勝の使者に抜てき。"
       ]
@@ -370,7 +370,7 @@
       "caption": "勝が後に語った、龍馬の西郷評から。\n師匠は、この報告を気に入った。",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "勝が後に語った、龍馬の西郷評から。",
         "師匠は、この報告を気に入った。"
@@ -489,7 +489,7 @@
       "caption": "今度は龍馬が、湯のみを二つ。",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false,
+      "generated": true,
       "notes": [
         "今度は龍馬が、湯のみを二つ。"
       ]
