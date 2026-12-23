@@ -9209,7 +9209,7 @@
     "aspect_ratio": "3:4",
     "format": "story_1koma",
     "format_name": "縦長3:4・1枚1場面・全29枚",
-    "status": "全29枚作成済み",
+    "status": "投稿済み",
     "maker": "chatgpt",
     "acc": "うみつる",
     "similar": [
@@ -9252,7 +9252,18 @@
       "のれん",
       "味玉、半分"
     ],
-    "cover": "296/images/01.jpg"
+    "cover": "296/images/01.jpg",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-24T07:19:29+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmy0p2azm0dd6pc08vlcy1dqr",
+      "url": "https://x.com/umitsuru_fire/status/2135862886094250267",
+      "reply_url": "https://x.com/umitsuru_fire/status/2135863065144930536",
+      "text": "痴漢で捕まった父の動画を、拡散した娘の話。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 297,
