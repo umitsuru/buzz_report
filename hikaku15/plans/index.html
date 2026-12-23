@@ -100,7 +100,21 @@
   @media (max-width:640px){.hist li{grid-template-columns:auto 1fr}.hist li>span:last-child{grid-column:1/-1}}
   .hist .k{color:#999;font-size:11px;white-space:nowrap}
   #lb{touch-action:none;overflow:hidden}
-  #lb img{transform-origin:0 0;will-change:transform;user-select:none;-webkit-user-drag:none}
+  /* まとめ画像の拡大：本当の大きさを変える（transform で引き伸ばさない）ので、拡大しても文字がくっきり出る */
+  #sv{position:fixed;inset:0;background:#000;display:none;z-index:19;overflow:auto;touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch}
+  #sv.open{display:block}
+  #svg{display:grid;gap:6px;padding:58px 0 80px;align-items:start}
+  @media(min-width:900px){#sv.rd #svg{padding-left:max(0px,calc(50% - 420px));padding-right:max(0px,calc(50% - 420px))}}
+  #svg figure{margin:0;position:relative;background:#1a1a1c;cursor:pointer}
+  #svg img{width:100%;height:auto;display:block;user-select:none;-webkit-user-drag:none}
+  #svg figcaption{text-align:center;color:#fff;font-size:12px;line-height:20px;background:#18181a}
+  #svt,#svb{position:fixed;left:0;right:0;z-index:21;display:none;align-items:center;gap:10px;pointer-events:none}
+  #sv.open~#svt,#sv.open~#svb{display:flex}
+  #svt{top:8px;padding:0 8px;justify-content:space-between}#svb{bottom:14px;justify-content:center}
+  #svt span{font-size:14px;background:rgba(40,40,40,.88);padding:4px 12px;border-radius:999px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  #svt button,#svb button{pointer-events:auto;background:rgba(50,50,50,.92);color:#fff;border:0;border-radius:999px;min-width:46px;height:46px;font-size:20px;cursor:pointer;flex:none}
+  #svb button.w{font-size:14px;padding:0 16px}
+  #lb img{transform-origin:0 0;user-select:none;-webkit-user-drag:none}
   #lbh{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);font-size:12px;color:#888;pointer-events:none;white-space:nowrap}
   @media (max-width:640px){
     .gen{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
@@ -131,6 +145,7 @@
   <div class="plans" id="plans"><p class="msg">読み込み中…</p></div>
   <div id="detail"></div>
 </main>
+<div id="sv"><div id="svg"></div></div><div id="svt"><span id="svn"></span><button id="svx" aria-label="閉じる">×</button></div><div id="svb"><button id="svm" aria-label="縮小">－</button><button class="w" id="sva">全体</button><button id="svp" aria-label="拡大">＋</button></div>
 <div id="lb" aria-hidden="true"><span class="n" id="lbc"></span><span id="lbh">ダブルタップ・ピンチで拡大</span><button id="lbx" aria-label="閉じる">×</button><button id="lbp" aria-label="前へ">‹</button><img id="lbi" alt=""><button id="lbn2" aria-label="次へ">›</button></div>
 
 <script>
@@ -303,12 +318,12 @@ async function open(no,push){
   if(push!==false&&location.hash!=='#plan-'+no)history.pushState({plan:no},'','#plan-'+no);
   // まず「全部つなげた1枚」を出し、原稿と1枚ずつの画像はあとから読む
   const my=cur;
-  const sheet=(cur.posted||cur.botsu||cur.images_stale)?'':`<div class="sheet" data-sheet><img src="${RAW}${esc(cur.folder)}/sheet.jpg" alt="全ページをつなげた画像" data-fb="./${esc(cur.folder)}/sheet.jpg" onclick="lbOpen([this.src],0)" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb=''}else{this.parentNode.hidden=true;this.onerror=null}"></div>`;
+  const sheet=(cur.posted||cur.botsu||cur.images_stale)?'':`<div class="sheet" data-sheet><img src="${RAW}${esc(cur.folder)}/sheet.jpg" alt="全ページをつなげた画像" data-fb="./${esc(cur.folder)}/sheet.jpg" onclick="svTap(event)" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb=''}else{this.parentNode.hidden=true;this.onerror=null}"></div>`;
   detail.innerHTML=backBar()+`<section class="detail"><div class="dh"><h2><span class="no">No.${cur.no}</span>${esc(cur.title)}</h2><span>${esc(cur.status||'')}</span></div>${sheet}<p class="msg">原稿と1枚ずつの画像を読み込み中…</p></section>`;
   const sheetEl=detail.querySelector('[data-sheet]');
   // 軽い版（sheet.jpg）が出たら、文字まで読める高画質版（sheet_hd.webp）を裏で読み、届いたら入れ替える
   if(sheetEl){const im=sheetEl.querySelector('img');let begun=false;const hd=()=>{if(begun)return;begun=true;const go=list=>{if(!list.length)return;const x=new Image();
-    x.onload=()=>{const old=im.src;im.onerror=null;im.src=x.src;const lb=document.getElementById('lb'),li=document.getElementById('lbi');if(lb.classList.contains('open')&&li.src===old){lbSet=[x.src];lbI=0;li.src=x.src}};
+    x.onload=()=>{im.onerror=null;im.src=x.src};
     x.onerror=()=>go(list.slice(1));x.src=list[0]};go([RAW+my.folder+'/sheet_hd.webp','./'+my.folder+'/sheet_hd.webp'])};
     if(im.complete&&im.naturalWidth)hd();else im.addEventListener('load',hd)}
   const base='./'+cur.folder+'/';
@@ -375,6 +390,45 @@ async function open(no,push){
   document.getElementById('grecheck').onclick=()=>{document.getElementById('gcount').textContent='確認中…';showGen(true)};
 }
 
+// まとめ画像をタップすると、押したページが画面の幅いっぱいに開く（縦1列。下へ動かすと次のページ）。「全体」で並べた表示に戻る。ピンチ・＋－で大きさを変える
+(()=>{
+  const sv=document.getElementById('sv'), g=document.getElementById('svg'); let cols=5,n=0,z=1,p=null,moved=false; // moved：本人が動かし始めたら、位置を勝手に直さない
+  ['touchstart','wheel','pointerdown','keydown'].forEach(t=>sv.addEventListener(t,()=>{moved=true},{passive:true}));
+  const colsOf=n=>n<=3?n:n<=6?3:n<=8?4:5; // make_sheets.py と同じ並べ方
+  const minZ=()=>1, maxZ=()=>read?4:cols*3;
+  let read=true;const layout=r=>{read=r;sv.classList.toggle('rd',r);z=1;g.style.width='100%';g.style.maxWidth='';g.style.gridTemplateColumns=r?'minmax(0,1fr)':`repeat(${cols},minmax(0,1fr))`};
+  const all=()=>{layout(false);sv.scrollTo(0,0)};
+  // (fx,fy) は画面上の位置。そこにある絵が動かないように大きさを変える
+  const setZ=(nz,fx=innerWidth/2,fy=innerHeight/2)=>{nz=Math.max(minZ(),Math.min(maxZ(),nz));const x=(sv.scrollLeft+fx)/g.offsetWidth,y=(sv.scrollTop+fy-58)/Math.max(1,g.offsetHeight-138);z=nz;g.style.width=(z*100)+'%';
+    sv.scrollLeft=x*g.offsetWidth-fx;sv.scrollTop=y*Math.max(1,g.offsetHeight-138)+58-fy};
+  const cell=i=>g.children[i];
+  const toPage=i=>{const c=cell(i);if(!c)return;layout(true);sv.scrollLeft=0;sv.scrollTop=Math.max(0,c.offsetTop-58)};
+  window.svTap=e=>{const im=e.currentTarget||e.target,r=im.getBoundingClientRect();p=cur;
+    // できているページだけが並んでいる（gen で確認できていればそれ、まだなら全ページ）
+    const have=imgCache[p.no]?imgCache[p.no].map((u,i)=>u?i+1:0).filter(Boolean):Array.from({length:p.pages},(_,i)=>i+1);
+    n=have.length;cols=colsOf(n);const rows=Math.ceil(n/cols);
+    const ci=Math.min(cols-1,Math.floor((e.clientX-r.left)/r.width*cols)),ri=Math.min(rows-1,Math.floor((e.clientY-r.top)/r.height*rows)),hit=Math.min(n-1,ri*cols+ci);
+    const rat=String(p.aspect_ratio||'').match(/^(\d+)\s*:\s*(\d+)/);
+    g.innerHTML=have.map((pg,i)=>`<figure data-i="${i}"><img alt="${pg}枚目" ${Math.abs(i-hit)<=1?'fetchpriority="high"':''} ${rat?`style="aspect-ratio:${rat[1]}/${rat[2]}"`:''} data-q="${[RAW+p.folder+'/view/'+pad2(pg)+'.webp','./'+p.folder+'/images/'+pad2(pg)+'.'+(p.img_ext||'jpg'),RAW+p.folder+'/images/'+pad2(pg)+'.'+(p.img_ext||'jpg')].join('|')}"><figcaption>${pg}</figcaption></figure>`).join('');
+    // 押したページから近い順に読む
+    [...g.children].map((f,i)=>[Math.abs(i-hit),f.firstChild]).sort((a,b)=>a[0]-b[0]).forEach(([,m])=>{const q=m.dataset.q.split('|');m.onload=()=>{const c=cell(hit),keep=read&&!moved&&sv.classList.contains('open');m.style.aspectRatio='';if(keep)sv.scrollTop=Math.max(0,c.offsetTop-58)};m.onerror=()=>{q.length?m.src=q.shift():m.style.visibility='hidden'};m.src=q.shift()});
+    document.getElementById('svn').textContent=`No.${p.no}　${p.title}`;
+    moved=false;sv.classList.add('open');document.body.style.overflow='hidden';toPage(hit)};
+  const close=()=>{sv.classList.remove('open');document.body.style.overflow='';g.innerHTML=''};
+  document.getElementById('svx').onclick=close;
+  document.getElementById('sva').onclick=all;
+  document.getElementById('svp').onclick=()=>setZ(z*1.5);document.getElementById('svm').onclick=()=>setZ(z/1.5);
+  // 全体が見えているときはタップでそのページへ、大きいときは2回タップで全体へ
+  let last=0;g.addEventListener('click',e=>{const f=e.target.closest('figure');if(!f)return;const now=Date.now();if(!read)toPage(+f.dataset.i);else if(now-last<320)all();last=now});
+  let b=null;const d=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
+  sv.addEventListener('touchstart',e=>{if(e.touches.length===2)b={d:d(e.touches),z}},{passive:true});
+  sv.addEventListener('touchmove',e=>{if(e.touches.length===2&&b){e.preventDefault();const t=e.touches;setZ(b.z*d(t)/b.d,(t[0].clientX+t[1].clientX)/2,(t[0].clientY+t[1].clientY)/2)}},{passive:false});
+  sv.addEventListener('touchend',e=>{if(e.touches.length<2)b=null});
+  sv.addEventListener('gesturestart',e=>e.preventDefault());
+  sv.addEventListener('wheel',e=>{if(e.ctrlKey||e.metaKey){e.preventDefault();setZ(z*(e.deltaY<0?1.15:1/1.15),e.clientX,e.clientY)}},{passive:false});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&sv.classList.contains('open'))close()});
+  addEventListener('popstate',()=>{if(sv.classList.contains('open'))close()});
+})();
 document.getElementById('lbx').onclick=lbClose;
 document.getElementById('lbp').onclick=()=>{lbI=(lbI-1+lbSet.length)%lbSet.length;lbShow()};
 document.getElementById('lbn2').onclick=()=>{lbI=(lbI+1)%lbSet.length;lbShow()};

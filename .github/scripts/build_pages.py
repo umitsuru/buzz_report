@@ -8,7 +8,7 @@ from shutil import copyfile
 ROOT = Path(__file__).resolve().parents[2]
 PLANS = Path("hikaku15/plans")
 POSTS = Path("hikaku15/posts")
-SKIP = {".git", ".github", ".agents", "_site", "raw"}
+SKIP = {".git", ".github", ".agents", "_site", "raw", "view"}  # view は GitHub から直接読む
 # カタログは廃止。既存の投稿案から参照される画風画像と styles.json は残す。
 CATALOG = {Path("hikaku15/studio") / n for n in ("index.html", "original_styles.json", "README.md")}
 
