@@ -15,7 +15,7 @@
   "format_name": "縦3:4・上下2コマの漫画・20枚（下の解説なし）",
   "aspect_ratio": "3:4",
   "planned_pages": 20,
-  "status": "全20枚の原稿あり・1〜3枚目作成済み",
+  "status": "全20枚の原稿あり・1〜8枚目作成済み",
   "memo": "選べる修学旅行で「アマゾン・サバイバル体験」になった5人。先生3人が持参のおにぎりで全員ダウンし、ガイドは病人を運んで戻れない。学校で役に立たないと言われた特技だけで2晩を乗り切る。",
   "width": 1080,
   "height": 1440,
@@ -23,10 +23,15 @@
   "generated_pages": [
     1,
     2,
-    3
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
   ],
   "initial_mode": "wait_for_explicit_generate_command",
-  "bot_instruction": "common.md を読み、01.md〜20.md を順に1枚ずつ作る。",
+  "bot_instruction": "1〜8枚目は完成済み。9〜20枚目を順に作る。",
   "fiction_notice": "登場人物と学校、修学旅行は架空です。",
   "reference_plans": [
     296,
@@ -211,7 +216,8 @@
       },
       "label": "先生は3人",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -248,7 +254,8 @@
       },
       "label": "1日目の講習",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -290,7 +297,8 @@
       },
       "label": "明け方の声",
       "file": "06.md",
-      "image": "images/06.jpg"
+      "image": "images/06.jpg",
+      "generated": true
     },
     {
       "page": 7,
@@ -327,7 +335,8 @@
       },
       "label": "全員ダウン",
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "generated": true
     },
     {
       "page": 8,
@@ -364,7 +373,8 @@
       },
       "label": "出発",
       "file": "08.md",
-      "image": "images/08.jpg"
+      "image": "images/08.jpg",
+      "generated": true
     },
     {
       "page": 9,
@@ -867,5 +877,5 @@
     }
   ],
   "cover": "317/images/01.jpg",
-  "image_note": "アマゾン編の1〜3枚目を上下1コマずつ新しく描き、せりふと紬の語りを組版。旧版はimages/old_v1。"
+  "image_note": "アマゾン編の1〜8枚目を作成。1〜3枚目は変更せず、以降も上下1コマずつ描き下ろし、せりふと紬の語りを組版。旧版はimages/old_v1。"
 }

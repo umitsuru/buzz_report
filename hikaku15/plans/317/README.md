@@ -5,3 +5,7 @@
 | [京都がよかった](01.md) | [コースC](02.md) | [C班の5人](03.md) |
 |:---:|:---:|:---:|
 | [![京都がよかった](images/01.jpg)](images/01.jpg) | [![コースC](images/02.jpg)](images/02.jpg) | [![C班の5人](images/03.jpg)](images/03.jpg) |
+
+| [先生は3人](04.md) | [1日目の講習](05.md) | [明け方の声](06.md) | [全員ダウン](07.md) | [出発](08.md) |
+|:---:|:---:|:---:|:---:|:---:|
+| [![先生は3人](images/04.jpg)](images/04.jpg) | [![1日目の講習](images/05.jpg)](images/05.jpg) | [![明け方の声](images/06.jpg)](images/06.jpg) | [![全員ダウン](images/07.jpg)](images/07.jpg) | [![出発](images/08.jpg)](images/08.jpg) |
