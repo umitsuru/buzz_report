@@ -15,7 +15,7 @@
   "format_name": "縦3:4・上下2コマの漫画・20枚（下の解説なし）",
   "aspect_ratio": "3:4",
   "planned_pages": 20,
-  "status": "全20枚の原稿あり・1〜12枚目作成済み",
+  "status": "全20枚の原稿あり・1〜16枚目作成済み",
   "memo": "選べる修学旅行で「アマゾン・サバイバル体験」になった5人。先生3人が持参のおにぎりで全員ダウンし、ガイドは病人を運んで戻れない。学校で役に立たないと言われた特技だけで2晩を乗り切る。",
   "width": 1080,
   "height": 1440,
@@ -32,10 +32,14 @@
     9,
     10,
     11,
-    12
+    12,
+    13,
+    14,
+    15,
+    16
   ],
   "initial_mode": "wait_for_explicit_generate_command",
-  "bot_instruction": "1〜12枚目は完成済み。13〜20枚目を順に作る。",
+  "bot_instruction": "1〜16枚目は完成済み。17〜20枚目を順に作る。",
   "fiction_notice": "登場人物と学校、修学旅行は架空です。",
   "reference_plans": [
     296,
@@ -587,7 +591,8 @@
       },
       "label": "水",
       "file": "13.md",
-      "image": "images/13.jpg"
+      "image": "images/13.jpg",
+      "generated": true
     },
     {
       "page": 14,
@@ -624,7 +629,8 @@
       },
       "label": "補習は取り消す",
       "file": "14.md",
-      "image": "images/14.jpg"
+      "image": "images/14.jpg",
+      "generated": true
     },
     {
       "page": 15,
@@ -661,7 +667,8 @@
       },
       "label": "触らない",
       "file": "15.md",
-      "image": "images/15.jpg"
+      "image": "images/15.jpg",
+      "generated": true
     },
     {
       "page": 16,
@@ -698,7 +705,8 @@
       },
       "label": "川が来てる",
       "file": "16.md",
-      "image": "images/16.jpg"
+      "image": "images/16.jpg",
+      "generated": true
     },
     {
       "page": 17,
@@ -885,5 +893,5 @@
     }
   ],
   "cover": "317/images/01.jpg",
-  "image_note": "アマゾン編の1〜12枚目を作成。1〜3枚目は変更せず、以降も上下1コマずつ描き下ろし、せりふと紬の語りを組版。旧版はimages/old_v1。"
+  "image_note": "アマゾン編の1〜16枚目を作成。1〜3枚目は変更せず、以降も上下1コマずつ描き下ろし、せりふと紬の語りを組版。旧版はimages/old_v1。"
 }

@@ -13,3 +13,7 @@
 | [スコール](09.md) | [無線](10.md) | [全部、撮ってある](11.md) | [火](12.md) |
 |:---:|:---:|:---:|:---:|
 | [![スコール](images/09.jpg)](images/09.jpg) | [![無線](images/10.jpg)](images/10.jpg) | [![全部、撮ってある](images/11.jpg)](images/11.jpg) | [![火](images/12.jpg)](images/12.jpg) |
+
+| [水](13.md) | [補習は取り消す](14.md) | [触らない](15.md) | [川が来てる](16.md) |
+|:---:|:---:|:---:|:---:|
+| [![水](images/13.jpg)](images/13.jpg) | [![補習は取り消す](images/14.jpg)](images/14.jpg) | [![触らない](images/15.jpg)](images/15.jpg) | [![川が来てる](images/16.jpg)](images/16.jpg) |
