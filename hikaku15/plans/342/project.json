@@ -12,7 +12,7 @@
   "aspect_ratio": "3:4",
   "format": "photo",
   "format_name": "縦3:4の写真（カップル3組）の上に文字の帯を足す・10か国",
-  "status": "全10枚の原稿あり・1〜5枚目作成済み",
+  "status": "全10枚作成済み",
   "memo": "1枚に1か国、その国のカップル3組（6人）と「平均〇回」を見せる。数字は10か国を同じ聞き方で比べた2017年の会員調査の値。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/342/",
   "made_by": "Claude",
@@ -26,7 +26,12 @@
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
   ],
   "reference_posts": [
     "参考投稿No.368（国旗と国名・灰色の壁・1枚1か国の形だけ）"
@@ -36,7 +41,7 @@
     "defined_in": "common.md",
     "reference_image": "../../posts/20261214_2132399947341263119/img/01.jpg"
   },
-  "bot_instruction": "全10枚。1〜5枚目は完成済みなので作り直さない。6〜10枚目を作る。",
+  "bot_instruction": "全10枚完成済み。1〜5枚目の写真と完成版は初版のまま。",
   "post_text_ideas": [
     "国別、体の関係を持つまでのデートの平均回数。",
     "国別、体の関係を持つまでのデートの平均回数。\n\nいちばん少ない国と多い国、差は約1.9倍。",
@@ -335,7 +340,9 @@
       "label": "ベルギー",
       "title": "平均 2.69回",
       "file": "06.md",
-      "image": "images/06.jpg"
+      "image": "images/06.jpg",
+      "generated": true,
+      "photo_only": "images/photo/06.jpg"
     },
     {
       "page": 7,
@@ -369,7 +376,9 @@
       "label": "スペイン",
       "title": "平均 2.07回",
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "generated": true,
+      "photo_only": "images/photo/07.jpg"
     },
     {
       "page": 8,
@@ -403,7 +412,9 @@
       "label": "ノルウェー",
       "title": "平均 1.77回",
       "file": "08.md",
-      "image": "images/08.jpg"
+      "image": "images/08.jpg",
+      "generated": true,
+      "photo_only": "images/photo/08.jpg"
     },
     {
       "page": 9,
@@ -437,7 +448,9 @@
       "label": "オランダ",
       "title": "平均 2.24回",
       "file": "09.md",
-      "image": "images/09.jpg"
+      "image": "images/09.jpg",
+      "generated": true,
+      "photo_only": "images/photo/09.jpg"
     },
     {
       "page": 10,
@@ -471,10 +484,12 @@
       "label": "デンマーク",
       "title": "平均 1.58回",
       "file": "10.md",
-      "image": "images/10.jpg"
+      "image": "images/10.jpg",
+      "generated": true,
+      "photo_only": "images/photo/10.jpg"
     }
   ],
-  "image_note": "1〜5枚目を各国3組6人の全身写真で新規作成。写真の上に国旗・国名・平均回数・ハート・指定の札を白い帯で追加。旧版はimages/old_v1。",
+  "image_note": "各国3組6人の全身写真で全10枚作成。1〜5枚目は変更せず、6〜10枚目にも写真の上に同じ白帯で国旗・国名・平均回数・ハート・指定の札を追加。旧版はimages/old_v1。",
   "img_ext": "jpg",
   "generator": "ChatGPT",
   "revised_by": "Claude Fable 5.2（2026-12-23・3組版）",
