@@ -56,6 +56,7 @@
   .ref{display:flex;gap:10px;align-items:center;margin-top:10px;font-size:13px;color:#aaa}
   .gen{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:8px}
   .gen button{position:relative;padding:0;border:1px solid #2c2c2c;border-radius:8px;overflow:hidden;background:#111;cursor:zoom-in;aspect-ratio:1/1}
+  .sheet{margin:0 0 12px}.sheet img{width:100%;height:auto;display:block;border-radius:10px;background:#111;cursor:zoom-in}
   .gen img{width:100%;height:100%;object-fit:cover;display:block}
   .gen span{position:absolute;left:4px;top:3px;font-size:12px;font-weight:700;background:rgba(0,0,0,.75);color:#fff;border-radius:4px;padding:0 5px}
   .gen .none{position:relative;aspect-ratio:1/1;border-radius:8px;border:1px solid #222;display:grid;place-items:center;color:#666;font-size:12px;cursor:default;background:repeating-linear-gradient(45deg,#111 0 10px,#161616 10px 20px)}
@@ -140,7 +141,10 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;
 let plans = [], styles = {}, cur = null, files = [];
 
 async function getJSON(u){const r=await fetch(u,{cache:/index\.json$/.test(u)?'no-cache':'default'});if(!r.ok)throw new Error(u+' '+r.status);return r.json()}
-async function getText(u){const r=await fetch(u);if(!r.ok)throw new Error(u+' '+r.status);return r.text()}
+// サイトへの反映は push のあと5〜9分かかるので、まだ届いていないファイルは GitHub の原本から読む
+const RAW='https://raw.githubusercontent.com/umitsuru/buzz_report/main/hikaku15/plans/';
+const rawOf=u=>RAW+String(u).replace(/^\.\//,'');
+async function getText(u){let r=await fetch(u);if(!r.ok)r=await fetch(rawOf(u));if(!r.ok)throw new Error(u+' '+r.status);return r.text()}
 
 async function copy(text){
   try{await navigator.clipboard.writeText(text);return true}catch(e){}
@@ -158,16 +162,16 @@ async function genImages(p,force){
   if(!force&&imgCache[p.no])return imgCache[p.no];
   if(p.images_stale) return imgCache[p.no]=Array(p.pages).fill(null);
   const saved=force?null:imgSaved(p); if(saved)return imgCache[p.no]=saved;
-  const r=[];
-  // 1枚ずつ確かめる。通信の一時的な失敗で「未作成」と出ないよう、失敗したら少し待って2回までやり直す
-  for(let i=0;i<p.pages;i++){const u=`./${p.folder}/images/${pad2(i+1)}.${p.img_ext||'jpg'}`;let ok=false;for(let k=0;k<3&&!ok;k++){if(k)await new Promise(z=>setTimeout(z,600*k));try{ok=(await fetch(u,{method:'HEAD',cache:'no-store'})).ok}catch(e){}}r.push(ok?u:null)}
+  // 全ページを同時に確かめる。サイトにまだなければ GitHub の原本を見る。通信の一時的な失敗は、少し待って1回だけやり直す
+  const has=async u=>{for(let k=0;k<2;k++){if(k)await new Promise(z=>setTimeout(z,600));try{const x=await fetch(u,{method:'HEAD',cache:'no-store'});if(x.ok)return true;if(x.status===404)return false}catch(e){}}return false};
+  const r=await Promise.all(Array.from({length:p.pages},async(_,i)=>{const u=`./${p.folder}/images/${pad2(i+1)}.${p.img_ext||'jpg'}`;return await has(u)?u:await has(rawOf(u))?rawOf(u):null}));
   // 未作成のページがあるときは覚えておかない（次に開いたとき、もう一度確かめる）
   if(r.every(Boolean)){try{sessionStorage.setItem('img:'+p.folder,JSON.stringify({t:Date.now(),r}))}catch(e){}}
   return imgCache[p.no]=r;
 }
 let lbSet=[],lbI=0;
 // 拡大表示の上に「No.17　7枚目 / 全10枚」のように投稿案の番号とページを出す
-function lbLabel(u){const m=/(\d{3})\/images\/(\d{2})\.(?:jpg|png)/.exec(u||'');if(!m)return '画風の参考';const no=+m[1],pg=+m[2];const p=(plans||[]).find(x=>x.folder===m[1]||+x.no===no);return `No.${no}　${pg}枚目`+(p&&p.pages?` / 全${p.pages}枚`:'')+(p&&p.page_labels&&p.page_labels[pg-1]?`　［${p.page_labels[pg-1]}］`:'')+(p&&p.title?`　${p.title}`:'')}
+function lbLabel(u){const m=/(\d{3})\/images\/(\d{2})\.(?:jpg|png)/.exec(u||'');if(!m){const q=/(\d{3})\/sheet\.jpg/.exec(u||'');if(q){const p=(plans||[]).find(x=>x.folder===q[1]);return `No.${+q[1]}　全部まとめて`+(p?`　${p.title}`:'')}return '画風の参考'}const no=+m[1],pg=+m[2];const p=(plans||[]).find(x=>x.folder===m[1]||+x.no===no);return `No.${no}　${pg}枚目`+(p&&p.pages?` / 全${p.pages}枚`:'')+(p&&p.page_labels&&p.page_labels[pg-1]?`　［${p.page_labels[pg-1]}］`:'')+(p&&p.title?`　${p.title}`:'')}
 const lbShow=()=>{const im=document.getElementById('lbi');im.src=lbSet[lbI];document.getElementById('lbc').textContent=lbLabel(lbSet[lbI]);if(window.zReset)zReset()};
 function lbOpen(set,i){lbSet=set;lbI=i;lbShow();document.getElementById('lb').classList.add('open')}
 function lbClose(){document.getElementById('lb').classList.remove('open');document.getElementById('lbi').src=''}
@@ -263,7 +267,7 @@ function renderList(){
   } else pt.hidden=true;
   plansEl.innerHTML = shown.map(p=>`
     <button class="plan ${cur&&cur.no===p.no?'on':''}" data-no="${p.no}">
-      <img src="${esc(p.folder)}/images/01.${esc(p.img_ext||'jpg')}" alt="" style="object-position:${p.format==='LINE'?'left top':'center top'}" loading="lazy" data-fb="${esc(cover(p))}" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb=''}else{this.style.visibility='hidden';this.onerror=null}">
+      <img src="${esc(p.folder)}/thumb.jpg" alt="" style="object-position:${p.format==='LINE'?'left top':'center top'}" loading="lazy" data-fb="${esc([p.images_stale?'':RAW+p.folder+'/thumb.jpg',cover(p)].filter(Boolean).join('|'))}" onerror="const q=(this.dataset.fb||'').split('|').filter(Boolean);if(q.length){this.dataset.fb=q.slice(1).join('|');this.src=q[0]}else{this.style.visibility='hidden';this.onerror=null}">
       <span><b><span class="no">No.${p.no}</span>${accBadge(p)}${makerBadge(p)}${imgGenBadge(p)}${esc(p.title)}</b>${simHTML(p)}${textSrcHTML(p)} <span data-ed="${p.no}">${editorBadges(p.no)}</span>
       <small>${isOther(p)?`画像のみ・${p.pages}枚・${esc(p.created)}`:`形式${esc(p.format||'')}・${esc(p.gafu_id||p.style_name)}・${p.pages}枚・${esc(p.aspect_ratio)}・${esc(p.created)}`}</small>
       ${p.posted?postedHTML(p):`<small>${esc(p.status||'')} <span class="pill" data-gc="${p.no}"></span></small>`}</span>
@@ -297,12 +301,17 @@ async function open(no,push){
   if(document.body.classList.contains('v-list'))listScroll=window.scrollY;
   document.body.classList.remove('v-list');document.body.classList.add('v-detail');window.scrollTo(0,0);
   if(push!==false&&location.hash!=='#plan-'+no)history.pushState({plan:no},'','#plan-'+no);
-  detail.innerHTML='<p class="msg">読み込み中…</p>';
+  // まず「全部つなげた1枚」を出し、原稿と1枚ずつの画像はあとから読む
+  const my=cur;
+  const sheet=(cur.posted||cur.botsu||cur.images_stale)?'':`<div class="sheet" data-sheet><img src="${RAW}${esc(cur.folder)}/sheet.jpg" alt="全ページをつなげた画像" data-fb="./${esc(cur.folder)}/sheet.jpg" onclick="lbOpen([this.src],0)" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb=''}else{this.parentNode.hidden=true;this.onerror=null}"></div>`;
+  detail.innerHTML=backBar()+`<section class="detail"><div class="dh"><h2><span class="no">No.${cur.no}</span>${esc(cur.title)}</h2><span>${esc(cur.status||'')}</span></div>${sheet}<p class="msg">原稿と1枚ずつの画像を読み込み中…</p></section>`;
+  const sheetEl=detail.querySelector('[data-sheet]');
   const base='./'+cur.folder+'/';
   let proj={};try{proj=await getJSON(base+'project.json')}catch(e){}
   const imgOnly=!!(cur.images_only||cur.maker==='grok');
   const names=imgOnly?[]:['common',...Array.from({length:cur.pages},(_,i)=>String(i+1).padStart(2,'0'))];
   files = await Promise.all(names.map(async n=>{try{return {n,text:await getText(base+n+'.md')}}catch(e){return {n,text:'（読み込めませんでした）'}}}));
+  if(cur!==my)return; // 読み込み中に別の投稿案へ移ったときは描かない
   const opts=Array.from({length:cur.pages},(_,i)=>`<option value="${i+1}">${i+1}</option>`).join('');
   const st=styles[cur.gafu_id];
   detail.innerHTML=backBar()+`
@@ -310,6 +319,7 @@ async function open(no,push){
     <div class="dh"><h2><span class="no">No.${cur.no}</span>${accBadge(cur)}${makerBadge(cur)}${imgGenBadge(cur)}${esc(cur.title)}</h2>${simHTML(cur)}${textSrcHTML(cur)}${postedHTML(cur)}
       <span>画風 <b>${esc(cur.gafu_id||'')}</b> ${esc(cur.style_name)}</span><span>形式<b>${esc(cur.format||'')}</b>（${esc(cur.format_name||(cur.format==='B'?'正方形1枚絵':cur.format==='C'?'1人ずつの人物図鑑1枚絵':'3:4・3コマ'))}）</span><span><b>${esc(cur.aspect_ratio)}</b>・${cur.pages}枚</span><span>${esc(cur.status||'')}</span>
       <span><a href="https://github.com/umitsuru/buzz_report/tree/main/hikaku15/plans/${esc(cur.folder)}" target="_blank" rel="noopener noreferrer">GitHubで開く</a></span></div>
+    <div id="sheetslot"></div>
     ${cur.reference_note?`<p class="note">${esc(cur.reference_note)}</p>`:''}
     ${st?`<div class="ref"><img src="../studio/${esc(st.cover)}" alt="画風の参考" style="cursor:zoom-in" onclick="lbOpen([this.src],0)"><span>画風の参考：${esc(st.title)}（${esc(st.author||'')}）</span></div>`:(cur.cover?`<div class="ref"><img src="${esc(cover(cur))}" alt=""><span>${cur.reference_role==='composition'?'構成の参考':'画風の参考'}：${esc(cur.style_name)}<br><a href="../">参考投稿で見る</a></span></div>`:'')}
     <div class="box">
@@ -320,7 +330,7 @@ async function open(no,push){
       <h3>生成した画像 <span class="pill" id="gcount"></span> <button class="cp" id="grecheck" style="font-size:12px">画像を再確認</button></h3>
       <div class="gen" id="gen"></div>
       <div class="posts" id="xposts"></div>
-      <p class="note">ChatGPTのボットが images/01.jpg〜 に保存すると、ここに並びます。Xには4枚ずつのスレッドで投稿します。</p>
+      <p class="note">1枚ずつの画像です。タップすると大きく見られます。先にざっと見るときは、上の「全部つなげた1枚」が早いです。</p>
     </div>
     ${imgOnly?`<div class="box"><h3>この投稿案について</h3><p class="note">${cur.maker==='grok'?'Grokのボットが':(cur.maker==='claude'?'Claudeが':(cur.maker==='user'?'本人が':''))}画像だけをアップロードした投稿案です（プロンプトはありません）。${esc(cur.memo||proj.memo||'')}</p></div>`:''}
     <div class="box" ${imgOnly?'hidden':''}>
@@ -339,13 +349,15 @@ async function open(no,push){
       const t=f.text.match(/^#\s*(.+)$/m);
       return `<section class="card" id="f-${f.n}"><div class="ch"><h4>${esc(t?t[1]:f.n)}<small>${f.n}.md・${f.text.length.toLocaleString()}文字</small></h4><button class="cp" data-n="${f.n}">コピー</button></div><pre>${esc(f.text)}</pre><button class="more" data-n="${f.n}">全文を表示</button></section>`}).join('')}
   </section>`;
+  if(sheetEl)document.getElementById('sheetslot').appendChild(sheetEl); // 読み込み済みの1枚をそのまま使い回す
   const from=document.getElementById('from'), to=document.getElementById('to'), cmd=document.getElementById('cmd');
   to.value=cur.pages;
   const upd=()=>{if(+to.value<+from.value)to.value=from.value;cmd.value=command(+from.value,+to.value)};
   from.onchange=upd;to.onchange=upd;upd();
   document.getElementById('all').onclick=()=>{from.value=1;to.value=cur.pages;upd()};
   document.getElementById('copyCmd').onclick=async e=>flash(e.currentTarget,await copy(cmd.value),'指示をコピー');
-  const showGen=force=>genImages(cur,force).then(g=>{
+  const showGen=force=>genImages(my,force).then(g=>{
+    if(cur!==my)return;
     const have=g.filter(Boolean), n=have.length;
     document.getElementById('gcount').textContent=n+' / '+cur.pages; document.getElementById('gcount').classList.toggle('full',n===cur.pages);
     document.getElementById('gen').innerHTML=g.map((u,i)=>u?`<button data-gi="${i}"><img src="${u}" alt="${i+1}枚目" loading="lazy"><span>${i+1}${cur.page_labels&&cur.page_labels[i]?'｜'+esc(cur.page_labels[i]):''}</span></button>`:`<div class="none"><span>${i+1}</span>未生成</div>`).join('');
@@ -410,15 +422,17 @@ detail.addEventListener('click',async e=>{
 
 (async()=>{
   try{
-    const all = await getJSON('./index.json');
     // GitHub の全件入り index.json を直接使う場合も、前後移動・直リンクを含めて同じ範囲にする。
-    const recent = new Set(all.filter(p=>p.botsu && !p.posted).sort(recentFirst).slice(0,20));
-    plans = all.filter(p=>!p.botsu || p.posted || recent.has(p));
+    const pick=all=>{const recent=new Set(all.filter(p=>p.botsu && !p.posted).sort(recentFirst).slice(0,20));return all.filter(p=>!p.botsu || p.posted || recent.has(p))};
+    plans = pick(await getJSON('./index.json'));
     try{const s=await getJSON('../studio/styles.json');(s.styles||[]).forEach(x=>styles[x.id]=x)}catch(e){}
     renderList();
     loadHist().then(()=>{document.querySelectorAll('[data-ed]').forEach(el=>el.innerHTML=editorBadges(+el.dataset.ed));const h=document.getElementById('hist');if(h&&cur)h.innerHTML=histHTML(cur.no)});
-    const m=location.hash.match(/plan-(\d+)/);
+    const m0=location.hash, m=m0.match(/plan-(\d+)/);
     if(m) open(+m[1],false); else showList(false);
+    // サイトへの反映を待たずに、GitHub の最新の一覧（新しい投稿案・状態）を後から重ねる
+    getJSON(RAW+'index.json').then(all=>{const next=pick(all);if(JSON.stringify(next)===JSON.stringify(plans))return;
+      plans=next;if(!cur){renderList();if(m&&location.hash===m0)open(+m[1],false)}}).catch(()=>{});
   }catch(e){plansEl.innerHTML='<p class="msg">投稿案を読み込めませんでした。</p>'}
 })();
 }

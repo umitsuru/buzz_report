@@ -31,6 +31,14 @@ def build(root):
     out = root / "_site"
     out.mkdir()  # 必ず新規作成。古いファイルがあるディレクトリは使い回さない
     index = PLANS / "index.json"
+    # まとめ画像（sheet.jpg）と小さい画像（thumb.jpg）の作り忘れ・古いものを、公開のときに補う
+    try:
+        import sys
+        sys.path.insert(0, str(root / "hikaku15/tools"))
+        import make_sheets
+        make_sheets.run(root / PLANS)
+    except Exception as e:
+        print(f"まとめ画像は作れませんでした（公開は続けます）：{e}")
     plans, hidden = public_plans(json.loads((root / index).read_text(encoding="utf-8")))
     dump(out / index, plans)
     print(f"ボツ公開 {sum(bool(p.get('botsu')) for p in plans)}件、公開対象外 {len(hidden)}件")

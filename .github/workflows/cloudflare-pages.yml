@@ -29,6 +29,7 @@ jobs:
           ref: main
       - name: 公開するファイルを集める
         run: |
+          python3 -c 'import PIL' 2>/dev/null || python3 -m pip install -q --break-system-packages pillow || true
           python3 .github/scripts/build_pages.py
           du -sh _site
       - uses: actions/setup-node@v4
