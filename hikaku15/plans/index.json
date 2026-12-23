@@ -12655,7 +12655,7 @@
     "gafu_id": "オリジナル",
     "style_name": "線の細かい劇画寄りの、つやのあるカラー漫画",
     "pages": 20,
-    "status": "全20枚作成済み",
+    "status": "投稿済み",
     "memo": "保育園の先生うみつるの、満面の笑顔（上）と本音（下）。1枚目は「おうちの話、よくしてくれます♡」と、光のない目元のアップ「夫婦げんかも、全部」。1ページ1ネタで、最後の卒園式だけ1枚目と同じ構図で目の意味が逆になる。",
     "page_labels": [
       "おうちの話",
@@ -12695,6 +12695,16 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで各ページを個別に作成し、原稿の文字を配置。",
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-24T08:21:18+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmy0r9jvn0e6mp407i85uy4my",
+      "url": "https://x.com/umitsuru_fire/status/2135878444214853664",
+      "text": "保育園の先生が抱える闇",
+      "impressions": null,
+      "impressions_at": null
+    }
   }
 ]
