@@ -56,7 +56,7 @@
       "16〜20枚目：少し切ない→愛（夫は床／部屋が別々／片方がいない夜／手だけ届く布団／夜中に布団をかけ直す）"
     ]
   },
-  "bot_instruction": "1〜15枚目は完成済み。common.md と各ページの原稿に沿って16〜20枚目を順に作る。",
+  "bot_instruction": "全20枚完成済み。追加指示があるまで作り直さない。",
   "fiction_notice": "登場人物はすべて架空。露出・性的描写なし。",
   "pages": [
     {
@@ -280,7 +280,8 @@
         "子どもが落ちたら、受け止める係。"
       ],
       "file": "16.md",
-      "image": "images/16.jpg"
+      "image": "images/16.jpg",
+      "generated": true
     },
     {
       "page": 17,
@@ -293,7 +294,8 @@
         "「おやすみ」は、毎晩スタンプで来る。"
       ],
       "file": "17.md",
-      "image": "images/17.jpg"
+      "image": "images/17.jpg",
+      "generated": true
     },
     {
       "page": 18,
@@ -306,7 +308,8 @@
         "まん中で寝ていいのに、自分の側で寝る。"
       ],
       "file": "18.md",
-      "image": "images/18.jpg"
+      "image": "images/18.jpg",
+      "generated": true
     },
     {
       "page": 19,
@@ -319,7 +322,8 @@
         "なのに、手だけは届く距離に敷く。"
       ],
       "file": "19.md",
-      "image": "images/19.jpg"
+      "image": "images/19.jpg",
+      "generated": true
     },
     {
       "page": 20,
@@ -332,10 +336,11 @@
         "たぶん、向こうもやってる。"
       ],
       "file": "20.md",
-      "image": "images/20.jpg"
+      "image": "images/20.jpg",
+      "generated": true
     }
   ],
-  "status": "全20枚の原稿あり・1〜15枚目作成済み",
+  "status": "全20枚作成済み",
   "cover": "351/images/01.jpg",
   "img_ext": "jpg",
   "planned_pages": 20,
@@ -356,8 +361,13 @@
     12,
     13,
     14,
-    15
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜15枚目を新規制作。夫婦の寝方を真上から描き、番号札と見出し、下の3行を配置。"
+  "image_note": "ChatGPTで1〜20枚目を新規制作。夫婦の寝方を真上から描き、番号札と見出し、下の3行を配置。"
 }
