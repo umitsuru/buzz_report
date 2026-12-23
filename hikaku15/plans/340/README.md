@@ -7,3 +7,7 @@
 | 第1組　バランス型 | 第2組　３人とも高身長 | 第3組　３人とも小柄 |
 |:---:|:---:|:---:|
 | [![第1組](images/01.jpg)](images/01.jpg) | [![第2組](images/02.jpg)](images/02.jpg) | [![第3組](images/03.jpg)](images/03.jpg) |
+
+| 第4組　３人ともぽっちゃり | 第5組　全員色白 | 第6組　全員スポーツ女子 | 第7組　全員バリキャリ |
+|:---:|:---:|:---:|:---:|
+| [![第4組](images/04.jpg)](images/04.jpg) | [![第5組](images/05.jpg)](images/05.jpg) | [![第6組](images/06.jpg)](images/06.jpg) | [![第7組](images/07.jpg)](images/07.jpg) |
