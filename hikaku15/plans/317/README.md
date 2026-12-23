@@ -9,3 +9,7 @@
 | [先生は3人](04.md) | [1日目の講習](05.md) | [明け方の声](06.md) | [全員ダウン](07.md) | [出発](08.md) |
 |:---:|:---:|:---:|:---:|:---:|
 | [![先生は3人](images/04.jpg)](images/04.jpg) | [![1日目の講習](images/05.jpg)](images/05.jpg) | [![明け方の声](images/06.jpg)](images/06.jpg) | [![全員ダウン](images/07.jpg)](images/07.jpg) | [![出発](images/08.jpg)](images/08.jpg) |
+
+| [スコール](09.md) | [無線](10.md) | [全部、撮ってある](11.md) | [火](12.md) |
+|:---:|:---:|:---:|:---:|
+| [![スコール](images/09.jpg)](images/09.jpg) | [![無線](images/10.jpg)](images/10.jpg) | [![全部、撮ってある](images/11.jpg)](images/11.jpg) | [![火](images/12.jpg)](images/12.jpg) |
