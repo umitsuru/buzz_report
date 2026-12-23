@@ -11916,7 +11916,7 @@
     "aspect_ratio": "4:5",
     "format": "photo",
     "format_name": "縦4:5・実写のやまつるがラーメン店を紹介・20位から1位",
-    "status": "全20枚完成・1〜15枚目に店名看板を追加済み",
+    "status": "全20枚完成（店名看板を追加済み）",
     "memo": "本当にあるラーメンチェーン20店を、実写のやまつるが20位から1位まで紹介。ひと言は店の特徴＋軽いツッコミ。",
     "pages": 20,
     "style_name": "実写・友だちがスマホで撮ったさりげない一瞬（やまつる）",
@@ -11945,7 +11945,7 @@
     "cover": "348/images/01.jpg",
     "img_gen": "mix",
     "img_gen_src": "記録",
-    "img_gen_note": "Geminiの写真とClaudeの順位・説明を保ち、ChatGPTが1〜15枚目に店名の看板を追加。変更前は images/old_v1/ に保存。",
+    "img_gen_note": "Geminiの写真とClaudeの順位・説明を保ち、ChatGPTが1〜20枚目に店名の看板を追加。変更前は images/old_v1/ に保存。",
     "img_ext": "jpg"
   },
   {
