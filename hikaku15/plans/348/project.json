@@ -13,7 +13,7 @@
   "aspect_ratio": "4:5",
   "format": "photo",
   "format_name": "縦4:5・実写のやまつるがラーメン店を紹介・20位から1位",
-  "status": "全20店の原稿あり・20〜18位の3枚を作成済み（写真はGemini・文字はClaude）",
+  "status": "全20枚完成（写真はGemini・文字はClaude）",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/348/",
   "width": 1080,
   "height": 1350,
@@ -22,14 +22,31 @@
   "generated_pages": [
     1,
     2,
-    3
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "style": {
     "name": "実写・友だちがスマホで撮ったさりげない一瞬（やまつる）",
     "defined_in": "common.md"
   },
   "initial_mode": "wait_for_explicit_generate_command",
-  "bot_instruction": "1〜3枚目は完成済み。4〜20枚目を作る。",
+  "bot_instruction": "全20枚完成済み。頼まれたページだけ作り直す。",
   "fiction_notice": "やまつるは架空のAIキャラクター。店の紹介で、体験談ではない。写真はAIで生成。",
   "post_text_ideas": [
     "おすすめのラーメンチェーン店ベスト20。あなたの1位はどこ？",
