@@ -14,7 +14,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
-VERSION = b"v1"
+VERSION = b"v2"
 
 
 def digest(files):
@@ -58,18 +58,15 @@ def make_sheet(files, out, key):
     with Image.open(files[0][1]) as im:
         ratio = im.height / im.width
     ch = round(cell * min(max(ratio, 0.5), 2.4))
-    rows, gap = math.ceil(n / cols), 6
-    sheet = Image.new("RGB", (cols * cell + (cols - 1) * gap, rows * ch + (rows - 1) * gap), (24, 24, 26))
+    rows, gap, bar = math.ceil(n / cols), 6, 28  # bar：ページ番号を入れる下の細い帯
+    sheet = Image.new("RGB", (cols * cell + (cols - 1) * gap, rows * (ch + bar) + (rows - 1) * gap), (24, 24, 26))
     d = ImageDraw.Draw(sheet)
     fo = font(22)
     for k, (page, f) in enumerate(files):
         im = load(f, cell, ch)
-        x, y = (k % cols) * (cell + gap), (k // cols) * (ch + gap)
+        x, y = (k % cols) * (cell + gap), (k // cols) * (ch + bar + gap)
         sheet.paste(im, (x + (cell - im.width) // 2, y + (ch - im.height) // 2))
-        t = str(page)
-        w = int(d.textlength(t, font=fo)) + 16
-        d.rounded_rectangle((x + cell - w - 5, y + ch - 35, x + cell - 5, y + ch - 5), 8, fill=(0, 0, 0))
-        d.text((x + cell - 5 - w / 2, y + ch - 20), t, font=fo, fill=(255, 255, 255), anchor="mm")
+        d.text((x + cell / 2, y + ch + bar / 2), str(page), font=fo, fill=(255, 255, 255), anchor="mm")
     sheet.save(out, quality=80, optimize=True, progressive=True, comment=key)
 
 
