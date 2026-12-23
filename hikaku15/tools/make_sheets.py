@@ -1,4 +1,4 @@
-"""投稿案ごとに「全部つなげた1枚」（NNN/sheet.jpg）と、一覧用の小さい画像（NNN/thumb.jpg）を作る。
+"""投稿案ごとに「全部つなげた1枚」（NNN/sheet.jpg＝すぐ出る軽い版、NNN/sheet_hd.webp＝文字が読める高画質版）と、一覧用の小さい画像（NNN/thumb.jpg）を作る。
 
 使い方：
   python3 hikaku15/tools/make_sheets.py          … 変わった投稿案だけ全部作り直す
@@ -14,7 +14,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
-VERSION = b"v2"
+VERSION = b"v3"
 
 
 def digest(files):
@@ -51,22 +51,27 @@ def load(f, w, h=None):
     return im.resize((max(1, round(im.width * r)), max(1, round(im.height * r))), Image.LANCZOS)
 
 
-def make_sheet(files, out, key):
+def make_sheet(files, out, key, hd=False):
     n = len(files)
     cols = n if n <= 3 else 3 if n <= 6 else 4 if n <= 8 else 5
     cell = {1: 900, 2: 700, 3: 560, 4: 460}.get(cols, 380)
+    k2 = 760 / 380 if hd else 1  # hd：文字まで読める大きさ（1枚の横幅 約760〜1080px）
+    cell = min(1080, round(cell * k2))
     with Image.open(files[0][1]) as im:
         ratio = im.height / im.width
     ch = round(cell * min(max(ratio, 0.5), 2.4))
-    rows, gap, bar = math.ceil(n / cols), 6, 28  # bar：ページ番号を入れる下の細い帯
+    rows, gap, bar = math.ceil(n / cols), round(6 * k2), round(28 * k2)  # bar：ページ番号を入れる下の細い帯
     sheet = Image.new("RGB", (cols * cell + (cols - 1) * gap, rows * (ch + bar) + (rows - 1) * gap), (24, 24, 26))
     d = ImageDraw.Draw(sheet)
-    fo = font(22)
+    fo = font(round(22 * k2))
     for k, (page, f) in enumerate(files):
         im = load(f, cell, ch)
         x, y = (k % cols) * (cell + gap), (k // cols) * (ch + bar + gap)
         sheet.paste(im, (x + (cell - im.width) // 2, y + (ch - im.height) // 2))
         d.text((x + cell / 2, y + ch + bar / 2), str(page), font=fo, fill=(255, 255, 255), anchor="mm")
+    if hd:
+        sheet.save(out, "WEBP", quality=76, method=4)
+        return
     sheet.save(out, quality=80, optimize=True, progressive=True, comment=key)
 
 
@@ -90,7 +95,9 @@ def run(plans_dir, only=None):
             if p.get("posted") or p.get("botsu"):
                 continue
             key = digest(files)
-            if not same(sheet, key):
+            hd = d / "sheet_hd.webp"
+            if not hd.is_file() or not same(sheet, key):
+                make_sheet(files, hd, key, hd=True)
                 make_sheet(files, sheet, key)
                 made.append(str(sheet))
         except Exception as e:  # 1つ失敗しても、ほかの案は続ける

@@ -13,7 +13,7 @@
 
 本人は、できた画像を先にざっと確認したい。1枚ずつの画像は重くて待ち時間がかかるので、**全ページを1枚につなげた画像を先に見せる**。
 
-- `images/NN.jpg` を追加・差し替えしたら、commit の前に必ず `python3 hikaku15/tools/make_sheets.py 番号`（例：`make_sheets.py 343 350`）を実行し、できた `NNN/sheet.jpg`（まとめ画像）と `NNN/thumb.jpg`（一覧用の小さい画像）も一緒に push する。要 Pillow
+- `images/NN.jpg` を追加・差し替えしたら、commit の前に必ず `python3 hikaku15/tools/make_sheets.py 番号`（例：`make_sheets.py 343 350`）を実行し、できた `NNN/sheet.jpg`（まとめ画像・軽い版）、`NNN/sheet_hd.webp`（まとめ画像・文字が読める高画質版）と `NNN/thumb.jpg`（一覧用の小さい画像）も一緒に push する。要 Pillow
 - 3枚しかできていなければ、3枚だけをつなげる（スクリプトが自動でそうする）。全部できるのを待たず、3〜5枚できるごとに push してよい
 - 手で並べて作らない。番号の付け方と大きさをそろえるため、必ずこのスクリプトを使う
 - 投稿済み・ボツの案は `sheet.jpg` を作らない（スクリプトが自動で飛ばす）
