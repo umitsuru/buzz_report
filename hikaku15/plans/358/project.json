@@ -52,7 +52,7 @@
       "16〜20枚目：部長の髪がはねる、5時半に2人で走る、カレーと値札、翌朝に夕会が朝会へ、表が1回になり、娘の届に「有休を取る」"
     ]
   },
-  "bot_instruction": "1〜10枚目は完成済み。common.md と各ページの原稿に沿って11〜20枚目を順に作る。",
+  "bot_instruction": "1〜15枚目は完成済み。common.md と各ページの原稿に沿って16〜20枚目を順に作る。",
   "fiction_notice": "登場人物はすべて架空。露出・性的描写なし。",
   "pages": [
     {
@@ -210,7 +210,8 @@
         "親の介護を、誰も知らなかったそうだ。"
       ],
       "file": "11.md",
-      "image": "images/11.jpg"
+      "image": "images/11.jpg",
+      "generated": true
     },
     {
       "page": 12,
@@ -223,7 +224,8 @@
         "用途の欄がないのは、見ればわかるからだった。"
       ],
       "file": "12.md",
-      "image": "images/12.jpg"
+      "image": "images/12.jpg",
+      "generated": true
     },
     {
       "page": 13,
@@ -236,7 +238,8 @@
         "値札がついたままだった。８年ぶんの準備。"
       ],
       "file": "13.md",
-      "image": "images/13.jpg"
+      "image": "images/13.jpg",
+      "generated": true
     },
     {
       "page": 14,
@@ -250,7 +253,8 @@
         "……すまん"
       ],
       "file": "14.md",
-      "image": "images/14.jpg"
+      "image": "images/14.jpg",
+      "generated": true
     },
     {
       "page": 15,
@@ -262,7 +266,8 @@
         "娘を、会社の人に初めて見せた。"
       ],
       "file": "15.md",
-      "image": "images/15.jpg"
+      "image": "images/15.jpg",
+      "generated": true
     },
     {
       "page": 16,
@@ -335,7 +340,7 @@
       "image": "images/20.jpg"
     }
   ],
-  "status": "全20枚の原稿あり・1〜10枚目作成済み",
+  "status": "全20枚の原稿あり・1〜15枚目作成済み",
   "cover": "358/images/01.jpg",
   "img_ext": "jpg",
   "planned_pages": 20,
@@ -351,8 +356,13 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
   ],
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜10枚目を新規制作。上司を借りられる会社の話を1コマずつ描き、1枚絵と上下2コマを組み合わせた。"
+  "image_note": "ChatGPTで1〜15枚目を新規制作。上司を借りられる会社の話を1コマずつ描き、1枚絵と上下2コマを組み合わせた。"
 }
