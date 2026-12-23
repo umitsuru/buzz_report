@@ -11856,7 +11856,7 @@
     "aspect_ratio": "4:5",
     "format": "rikon_symbol",
     "format_name": "4:5・1枚に妻の怒りポイント1つ・夫婦2人の象徴的な1シーン＋3行・20枚",
-    "status": "全20枚作成済み（Gemini）",
+    "status": "投稿済み",
     "maker": "gemini",
     "generator": "gemini",
     "acc": "うみつる",
@@ -11889,7 +11889,15 @@
       "自分のことしか見えてない",
       "休日の予定を直前に言う",
       "怒りは1個じゃない"
-    ]
+    ],
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-23T17:53:24+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxzw9wv200zwnu07aupt4iaf",
+      "url": "https://x.com/umitsuru_fire/status/2135660030758178906",
+      "text": "妻の怒りのすべて"
+    }
   },
   {
     "no": 348,
