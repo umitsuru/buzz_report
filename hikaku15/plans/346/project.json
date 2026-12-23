@@ -11,7 +11,7 @@
   "aspect_ratio": "4:5",
   "format": "photo",
   "format_name": "縦4:5・実写のうみつるが家電を紹介・20位から1位",
-  "status": "実在の商品のランキングに変更・20〜18位の画像を作り直し中",
+  "status": "20〜18位の3枚を作成済み（実在の商品・写真はGemini・文字はClaude）",
   "memo": "本当に売っている家電20個を独自の順位で紹介。ひと言は体験談ではなく、商品の特徴＋軽いツッコミ。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/346/",
   "made_by": "Claude",
