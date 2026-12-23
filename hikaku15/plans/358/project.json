@@ -52,7 +52,7 @@
       "16〜20枚目：部長の髪がはねる、5時半に2人で走る、カレーと値札、翌朝に夕会が朝会へ、表が1回になり、娘の届に「有休を取る」"
     ]
   },
-  "bot_instruction": "1〜15枚目は完成済み。common.md と各ページの原稿に沿って16〜20枚目を順に作る。",
+  "bot_instruction": "全20枚完成済み。追加指示があるまで作り直さない。",
   "fiction_notice": "登場人物はすべて架空。露出・性的描写なし。",
   "pages": [
     {
@@ -281,7 +281,8 @@
         "湊、５時半だ。走るぞ"
       ],
       "file": "16.md",
-      "image": "images/16.jpg"
+      "image": "images/16.jpg",
+      "generated": true
     },
     {
       "page": 17,
@@ -293,7 +294,8 @@
         "ひなたは毎日、最後の１人で待っている。"
       ],
       "file": "17.md",
-      "image": "images/17.jpg"
+      "image": "images/17.jpg",
+      "generated": true
     },
     {
       "page": 18,
@@ -306,7 +308,8 @@
         "髪は、はねてましたけど"
       ],
       "file": "18.md",
-      "image": "images/18.jpg"
+      "image": "images/18.jpg",
+      "generated": true
     },
     {
       "page": 19,
@@ -321,7 +324,8 @@
         "部長は、理由を言わなかった。"
       ],
       "file": "19.md",
-      "image": "images/19.jpg"
+      "image": "images/19.jpg",
+      "generated": true
     },
     {
       "page": 20,
@@ -337,10 +341,11 @@
         "……有休を取る"
       ],
       "file": "20.md",
-      "image": "images/20.jpg"
+      "image": "images/20.jpg",
+      "generated": true
     }
   ],
-  "status": "全20枚の原稿あり・1〜15枚目作成済み",
+  "status": "全20枚作成済み",
   "cover": "358/images/01.jpg",
   "img_ext": "jpg",
   "planned_pages": 20,
@@ -361,8 +366,13 @@
     12,
     13,
     14,
-    15
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜15枚目を新規制作。上司を借りられる会社の話を1コマずつ描き、1枚絵と上下2コマを組み合わせた。"
+  "image_note": "ChatGPTで1〜20枚目を新規制作。上司を借りられる会社の話を1コマずつ描き、1枚絵と上下2コマを組み合わせた。"
 }
