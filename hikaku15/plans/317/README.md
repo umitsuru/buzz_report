@@ -17,3 +17,7 @@
 | [水](13.md) | [補習は取り消す](14.md) | [触らない](15.md) | [川が来てる](16.md) |
 |:---:|:---:|:---:|:---:|
 | [![水](images/13.jpg)](images/13.jpg) | [![補習は取り消す](images/14.jpg)](images/14.jpg) | [![触らない](images/15.jpg)](images/15.jpg) | [![川が来てる](images/16.jpg)](images/16.jpg) |
+
+| [赤い布の木](17.md) | [点呼](18.md) | [最後の電池](19.md) | [修了証](20.md) |
+|:---:|:---:|:---:|:---:|
+| [![赤い布の木](images/17.jpg)](images/17.jpg) | [![点呼](images/18.jpg)](images/18.jpg) | [![最後の電池](images/19.jpg)](images/19.jpg) | [![修了証](images/20.jpg)](images/20.jpg) |

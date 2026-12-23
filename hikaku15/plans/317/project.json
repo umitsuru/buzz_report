@@ -15,7 +15,7 @@
   "format_name": "縦3:4・上下2コマの漫画・20枚（下の解説なし）",
   "aspect_ratio": "3:4",
   "planned_pages": 20,
-  "status": "全20枚の原稿あり・1〜16枚目作成済み",
+  "status": "全20枚作成済み",
   "memo": "選べる修学旅行で「アマゾン・サバイバル体験」になった5人。先生3人が持参のおにぎりで全員ダウンし、ガイドは病人を運んで戻れない。学校で役に立たないと言われた特技だけで2晩を乗り切る。",
   "width": 1080,
   "height": 1440,
@@ -36,10 +36,14 @@
     13,
     14,
     15,
-    16
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "initial_mode": "wait_for_explicit_generate_command",
-  "bot_instruction": "1〜16枚目は完成済み。17〜20枚目を順に作る。",
+  "bot_instruction": "全20枚完成済み。追加指示があるまで作り直さない。",
   "fiction_notice": "登場人物と学校、修学旅行は架空です。",
   "reference_plans": [
     296,
@@ -738,7 +742,8 @@
       },
       "label": "赤い布の木",
       "file": "17.md",
-      "image": "images/17.jpg"
+      "image": "images/17.jpg",
+      "generated": true
     },
     {
       "page": 18,
@@ -775,7 +780,8 @@
       },
       "label": "点呼",
       "file": "18.md",
-      "image": "images/18.jpg"
+      "image": "images/18.jpg",
+      "generated": true
     },
     {
       "page": 19,
@@ -817,7 +823,8 @@
       },
       "label": "最後の電池",
       "file": "19.md",
-      "image": "images/19.jpg"
+      "image": "images/19.jpg",
+      "generated": true
     },
     {
       "page": 20,
@@ -859,7 +866,8 @@
       },
       "label": "修了証",
       "file": "20.md",
-      "image": "images/20.jpg"
+      "image": "images/20.jpg",
+      "generated": true
     }
   ],
   "generator": "ChatGPT",
@@ -893,5 +901,5 @@
     }
   ],
   "cover": "317/images/01.jpg",
-  "image_note": "アマゾン編の1〜16枚目を作成。1〜3枚目は変更せず、以降も上下1コマずつ描き下ろし、せりふと紬の語りを組版。旧版はimages/old_v1。"
+  "image_note": "アマゾン編の1〜20枚目を作成。1〜3枚目は変更せず、以降も上下1コマずつ描き下ろし、せりふと紬の語りを組版。旧版はimages/old_v1。"
 }
