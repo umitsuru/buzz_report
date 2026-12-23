@@ -99,8 +99,6 @@
       <button data-sort="likes">いいね順</button>
       <button data-sort="bm">ブックマーク順</button>
       <button data-filter="own">自分の投稿だけ</button>
-      <button data-filter="kiyo">きよさん</button>
-      <button data-filter="purupuru">ぷるぷるさん</button>
       <span class="count" id="count"></span>
     </div>
   </div>
@@ -126,10 +124,12 @@
   let posts = [];
   let recent = new Set();
   let sortKey = 'new';
-  let filt = '';   // '' / own / kiyo / purupuru
-  const WATCH = {kiyo: '@kiyo_money28', purupuru: '@nyp_qoo'};
-  const handleOf = p => ((p.raw.author || {}).handle || '').toLowerCase();
-  const match = p => filt === 'own' ? !!p.raw.own : (filt ? (p.raw.watch === filt || handleOf(p) === WATCH[filt]) : true);
+  let ownOnly = false;
+  const visiblePost = p => {
+    const metrics = p?.raw?.metrics;
+    const views = metrics?.views ?? metrics?.impressions;
+    return Number.isFinite(views) && views > 1_000_000;
+  };
 
   const el = (tag, cls, text) => {
     const e = document.createElement(tag);
@@ -391,8 +391,7 @@
   }
 
   function render() {
-    let arr = posts.slice();
-    if (filt) arr = arr.filter(match);
+    const arr = ownOnly ? posts.filter(p => p.raw.own) : posts.slice();
     const key = {views: 'views', likes: 'likes', bm: 'bookmarks'}[sortKey];
     arr.sort((x, y) => key
       ? (num((y.raw.metrics || {})[key]) ?? -1) - (num((x.raw.metrics || {})[key]) ?? -1)
@@ -400,12 +399,15 @@
     if (nearby) nearby.disconnect();
     list.textContent = '';
     count.textContent = `${arr.length}件`;
-    if (!arr.length) { list.appendChild(el('p', 'msg', filt ? ({own:'自分の投稿', kiyo:'きよさんの投稿', purupuru:'ぷるぷるさんの投稿'}[filt] + 'はまだありません。') : 'まだ投稿がありません。グロッキーが集めると、ここに並びます。')); return; }
+    if (!arr.length) {
+      list.appendChild(el('p', 'msg', ownOnly ? '自分の投稿はまだありません。' : 'まだ投稿がありません。グロッキーが集めると、ここに並びます。'));
+      return;
+    }
     // 初期表示は新着50件。絞り込みや追加分は10件ずつ。
     let shown = 0;
     const more = el('button', 'more-posts');
     const addMore = () => {
-      const batch = !shown && !filt && sortKey === 'new' ? FULL_PREVIEWS : 10;
+      const batch = !shown && !ownOnly && sortKey === 'new' ? FULL_PREVIEWS : 10;
       arr.slice(shown, shown + batch).forEach(p => list.insertBefore(card(p), more));
       shown = Math.min(arr.length, shown + batch);
       more.textContent = `もっと見る（残り${arr.length - shown}件）`;
@@ -421,9 +423,9 @@
     if (b.dataset.sort) {
       sortKey = b.dataset.sort;
       document.querySelectorAll('[data-sort]').forEach(x => x.classList.toggle('on', x === b));
-    } else if (b.dataset.filter) {
-      filt = filt === b.dataset.filter ? '' : b.dataset.filter;
-      document.querySelectorAll('[data-filter]').forEach(x => x.classList.toggle('on', x.dataset.filter === filt));
+    } else if (b.dataset.filter === 'own') {
+      ownOnly = !ownOnly;
+      b.classList.toggle('on', ownOnly);
     }
     render();
   });
@@ -448,7 +450,7 @@
         loaded = await Promise.all(folders.map(f => loadPost(f).catch(() => null)));
       }
       const fromBundle = loaded.length && !loaded.some(x => !x);
-      posts = loaded.filter(Boolean);
+      posts = loaded.filter(visiblePost);
       // 投稿番号：集めた順（collected_at → フォルダ名）に No.1 から。並べ替えや絞り込みでは変わらない
       // 番号は posts/numbers.json の固定番号。載っていない新しい投稿だけ、集めた順に最大番号+1から仮に振る
       let fixed = {};
@@ -465,10 +467,10 @@
       // 表示したあとで、bundle.json にまだ入っていない新しい投稿がないか確かめる（あれば足して表示し直す）
       if (fromBundle) setTimeout(async () => {
         try {
-          const have = new Set(posts.map(p => p.folder));
+          const have = new Set(loaded.map(p => p.folder));
           const extra = (await listFolders()).filter(f => !have.has(f));
           if (!extra.length) return;
-          const add = (await Promise.all(extra.map(f => loadPost(f).catch(() => null)))).filter(Boolean);
+          const add = (await Promise.all(extra.map(f => loadPost(f).catch(() => null)))).filter(visiblePost);
           if (!add.length) return;
           posts = posts.concat(add); numberAll(); render();
         } catch (e) {}
