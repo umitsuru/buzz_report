@@ -15,12 +15,16 @@
   "format_name": "縦3:4・上下2コマの漫画・20枚（下の解説なし）",
   "aspect_ratio": "3:4",
   "planned_pages": 20,
-  "status": "アマゾン版の原稿完成（20枚・2コマ）・画像未作成",
+  "status": "全20枚の原稿あり・1〜3枚目作成済み",
   "memo": "選べる修学旅行で「アマゾン・サバイバル体験」になった5人。先生3人が持参のおにぎりで全員ダウンし、ガイドは病人を運んで戻れない。学校で役に立たないと言われた特技だけで2晩を乗り切る。",
   "width": 1080,
   "height": 1440,
   "image_count": 20,
-  "generated_pages": [],
+  "generated_pages": [
+    1,
+    2,
+    3
+  ],
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "common.md を読み、01.md〜20.md を順に1枚ずつ作る。",
   "fiction_notice": "登場人物と学校、修学旅行は架空です。",
@@ -31,7 +35,7 @@
   "reference_posts": [],
   "style": {
     "gafu_id": "参考投稿No.456",
-    "name": "No.296の繊細な線と瞳、琥珀色の光と青い影のカラー漫画。右上に番号、下の白枠に紬の語り。",
+    "name": "No.296の繊細な線と瞳、琥珀色の光と青い影のカラー漫画。右上に番号、コマ内の小さな白い四角に紬の語り。下の解説帯なし。",
     "reference_image": "../296/images/01.jpg",
     "defined_in": "common.md",
     "first_image": "images/01.jpg"
@@ -78,7 +82,8 @@
       },
       "label": "京都がよかった",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -120,7 +125,8 @@
       },
       "label": "コースC",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -162,7 +168,8 @@
       },
       "label": "C班の5人",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -829,7 +836,7 @@
       "image": "images/20.jpg"
     }
   ],
-  "generator": "mix",
+  "generator": "ChatGPT",
   "title_candidates": [
     "高校の修学旅行先がまさかのアマゾン。サバイバル体験のはずが、先生が全員腹痛でたおれて本物になった。",
     "修学旅行がアマゾンでサバイバル体験。引率の先生が全員たおれて「体験」が取れた話。",
@@ -858,5 +865,7 @@
       "directory": "images/old_v1",
       "note": "キリマンジャロ版の完成画像26枚"
     }
-  ]
+  ],
+  "cover": "317/images/01.jpg",
+  "image_note": "アマゾン編の1〜3枚目を上下1コマずつ新しく描き、せりふと紬の語りを組版。旧版はimages/old_v1。"
 }
