@@ -12,8 +12,8 @@
   "aspect_ratio": "2:3",
   "format": "photo",
   "format_name": "縦2:3の写真（4人の全身）の外に文字の帯を足す・20か国",
-  "status": "4人（21・31・41・51歳）版に作り直し・1〜5枚目の画像を作成中",
-  "memo": "参考投稿No.368の形で、1枚に1か国、30歳・40歳・50歳の別々の美魔女3人を全身で並べる。服の色を年齢で固定（白・ワインレッド・黒）してひと目で年齢がわかるようにし、50歳をいちばんの見どころにする。",
+  "status": "全20枚の原稿あり・1〜5枚目作成済み",
+  "memo": "参考投稿No.368の形式をもとに、灰色の壁を背景に左から21歳・31歳・41歳・51歳の4人を全身で並べる。国旗と国名、4人の年齢は写真の外の白い帯に置く。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/343/",
   "made_by": "Claude",
   "writer": "Claude Fable 5.2",
@@ -21,7 +21,13 @@
   "height": 2100,
   "image_count": 20,
   "planned_pages": 20,
-  "generated_pages": [],
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
   "reference_posts": [
     "参考投稿No.368（国旗と国名・灰色の壁・1枚1か国の形だけ）"
   ],
@@ -898,7 +904,9 @@
       "label": "フランス",
       "title": "21歳・31歳・41歳・51歳",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true,
+      "photo_only": "images/photo/01.jpg"
     },
     {
       "page": 2,
@@ -943,7 +951,9 @@
       "label": "ブラジル",
       "title": "21歳・31歳・41歳・51歳",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true,
+      "photo_only": "images/photo/02.jpg"
     },
     {
       "page": 3,
@@ -988,7 +998,9 @@
       "label": "韓国",
       "title": "21歳・31歳・41歳・51歳",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true,
+      "photo_only": "images/photo/03.jpg"
     },
     {
       "page": 4,
@@ -1033,7 +1045,9 @@
       "label": "ナイジェリア",
       "title": "21歳・31歳・41歳・51歳",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true,
+      "photo_only": "images/photo/04.jpg"
     },
     {
       "page": 5,
@@ -1078,7 +1092,9 @@
       "label": "イタリア",
       "title": "21歳・31歳・41歳・51歳",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true,
+      "photo_only": "images/photo/05.jpg"
     },
     {
       "page": 6,
@@ -1756,8 +1772,9 @@
       "image": "images/20.jpg"
     }
   ],
-  "image_note": "1〜3枚目を作成。国別に30歳・40歳・50歳の別々の女性を全身で撮影したイメージ。国旗・年齢・ひと言を組版。",
+  "image_note": "1〜5枚目を各国4人の全身写真で新規作成。写真の上に国旗・国名、下に21歳・31歳・41歳・51歳を白い帯で追加。旧版はimages/old_v1。",
   "img_ext": "jpg",
   "generator": "ChatGPT",
-  "revised_by": "Claude Fable 5.2（2026-12-23・4人版）"
+  "revised_by": "Claude Fable 5.2（2026-12-23・4人版）",
+  "cover": "343/images/01.jpg"
 }
