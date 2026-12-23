@@ -13,7 +13,7 @@
   "image_count": 10,
   "maker": "chatgpt",
   "made_by": "ChatGPT",
-  "status": "全10枚の原稿あり・画像未作成",
+  "status": "全10枚の原稿あり・1〜5枚目作成済み",
   "similar": [
     282,
     359,
@@ -57,7 +57,7 @@
       "original_page": 29,
       "source_plan": 282,
       "source_page": 1,
-      "generated": false,
+      "generated": true,
       "camera1": "目線より少し上から。左のスーツ姿の短髪男性はフロントを見て得意げにあごを上げ、左端の女性は穏やかな横顔。右のまとめ髪の係が目を細めて微笑む。右上と右端を広く空ける。",
       "camera2": "目の高さから近くに寄り、男性は左に振り向いて口を大きく開け、汗。連れの女性は半目で横から彼を見る。係は眉を上げ動きを止める。左上に余白。"
     },
@@ -88,7 +88,7 @@
       "original_page": 31,
       "source_plan": 282,
       "source_page": 2,
-      "generated": false,
+      "generated": true,
       "camera1": "机ごしの正面。右の短いパーマの妻の目は少し下へ、手はコーヒーのそば。左の丸眼鏡の友達は期待で目を開く。両端を空ける。",
       "camera2": "カップの高さから。右の妻は無表情で鼻の下に人さし指を水平に添えて友人を見る。左では眼鏡の友達がむせる。右端を空ける。"
     },
@@ -119,7 +119,7 @@
       "original_page": 32,
       "source_plan": 282,
       "source_page": 3,
-      "generated": false,
+      "generated": true,
       "camera1": "正面やや斜めから。前髪のはねた男は下を向き指を折り、肩まで髪の彼女は彼を上目づかいで見て頬に斜線。両端を空ける。",
       "camera2": "手元がわかる低めの正面。彼は下向きで片足だけひざにのせて足の指を数える。女性は目が点になり口を四角く開ける。右端を空ける。"
     },
@@ -150,7 +150,7 @@
       "original_page": 34,
       "source_plan": 282,
       "source_page": 4,
-      "generated": false,
+      "generated": true,
       "camera1": "カウンター越し。長い髪を低く結んだ女性が頬を染めて横目で男性を見ている。左の男性は白シャツでビールを持ち耳を傾ける。右端を空ける。",
       "camera2": "横から全景。女性左、男性右。上着を着た男性は出口を向いて笑顔で駆け出して片手で座ったままの女性の手を引く。女性は口をぽかんと開け男性を見上げる。両端を空ける。"
     },
@@ -181,7 +181,7 @@
       "original_page": 35,
       "source_plan": 282,
       "source_page": 5,
-      "generated": false,
+      "generated": true,
       "camera1": "医師の肩の高さから。夫は輝く目で医師を見る。中央の妻は横目。眼鏡の医師は困った微笑みで問診。両端を空ける。",
       "camera2": "机近くから鏡頭を寄せる。妻が目を大きく開き医師に懇願、医師は目を丸くしのけぞる。夫は奥で上機嫌。右端を空ける。"
     },
@@ -325,7 +325,13 @@
       "camera2": "店の出口に向かう男をテーブル側から捉える。男性は片手を明るく上げて去り際にふり返り、女性は手の縦長の伝票に目を落とし呆然。左端を空ける。"
     }
   ],
-  "images": [],
+  "images": [
+    "images/01.jpg",
+    "images/02.jpg",
+    "images/03.jpg",
+    "images/04.jpg",
+    "images/05.jpg"
+  ],
   "img_ext": "jpg",
   "generator": "chatgpt",
   "reference_posts": [
@@ -337,5 +343,12 @@
   ],
   "backup": {},
   "planned_pages": 10,
-  "generated_pages": []
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "image_note": "No.282と同じ題名とセリフの白黒鉛筆画版。1〜5枚目の上下を別々に描き起こし、縦書きの吹き出しを配置。"
 }
