@@ -52,7 +52,7 @@
       "16〜20枚目：部長の髪がはねる、5時半に2人で走る、カレーと値札、翌朝に夕会が朝会へ、表が1回になり、娘の届に「有休を取る」"
     ]
   },
-  "bot_instruction": "1〜5枚目は完成済み。common.md と各ページの原稿に沿って6〜20枚目を順に作る。",
+  "bot_instruction": "1〜10枚目は完成済み。common.md と各ページの原稿に沿って11〜20枚目を順に作る。",
   "fiction_notice": "登場人物はすべて架空。露出・性的描写なし。",
   "pages": [
     {
@@ -142,7 +142,8 @@
         "黒川部長は８年間、誰にも借りられていない。"
       ],
       "file": "06.md",
-      "image": "images/06.jpg"
+      "image": "images/06.jpg",
+      "generated": true
     },
     {
       "page": 7,
@@ -155,7 +156,8 @@
         "出せなかった。"
       ],
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "generated": true
     },
     {
       "page": 8,
@@ -167,7 +169,8 @@
         "僕は毎日５時半に帰る。理由は言っていない。"
       ],
       "file": "08.md",
-      "image": "images/08.jpg"
+      "image": "images/08.jpg",
+      "generated": true
     },
     {
       "page": 9,
@@ -179,7 +182,8 @@
         "言えば、担当を外される"
       ],
       "file": "09.md",
-      "image": "images/09.jpg"
+      "image": "images/09.jpg",
+      "generated": true
     },
     {
       "page": 10,
@@ -191,7 +195,8 @@
         "出られない。でも、言えない。"
       ],
       "file": "10.md",
-      "image": "images/10.jpg"
+      "image": "images/10.jpg",
+      "generated": true
     },
     {
       "page": 11,
@@ -330,7 +335,7 @@
       "image": "images/20.jpg"
     }
   ],
-  "status": "全20枚の原稿あり・1〜5枚目作成済み",
+  "status": "全20枚の原稿あり・1〜10枚目作成済み",
   "cover": "358/images/01.jpg",
   "img_ext": "jpg",
   "planned_pages": 20,
@@ -341,8 +346,13 @@
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
   ],
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜5枚目を新規制作。上司を借りられる会社の話を1コマずつ描き、1枚絵と上下2コマを組み合わせた。"
+  "image_note": "ChatGPTで1〜10枚目を新規制作。上司を借りられる会社の話を1コマずつ描き、1枚絵と上下2コマを組み合わせた。"
 }
