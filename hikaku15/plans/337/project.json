@@ -114,7 +114,7 @@
       "focus": "堂々と振り返るか、化粧を直すふりをするか。",
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 5,
@@ -126,7 +126,7 @@
       "focus": "上は全員公認。下も、たぶん全員公認。",
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 6,
@@ -138,7 +138,7 @@
       "focus": "鍵を渡す人と、袖をつかむ人。",
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 7,
@@ -150,7 +150,7 @@
       "focus": "映画を観ていないのは、どちらも同じ。",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 8,
@@ -162,7 +162,7 @@
       "focus": "一泊分を持ち込む人と、彼の家を別宅にする人。",
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 9,
@@ -174,7 +174,7 @@
       "focus": "片や全部つける。片や最後の一点まで消す。",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 10,
@@ -186,7 +186,7 @@
       "focus": "止めさせる人と、続きを待つ人。",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 11,
@@ -198,7 +198,7 @@
       "focus": "張り切るのは、そっちか。",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 12,
@@ -210,7 +210,7 @@
       "focus": "朝の顔と、朝までに仕上げた顔。",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 13,
@@ -222,7 +222,7 @@
       "focus": "彼の服で帰るか、昨日の勝負服で帰るか。",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 14,
@@ -234,7 +234,7 @@
       "focus": "主張の大きさは違っても、次の女に見つけてほしい。",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 15,
@@ -246,7 +246,7 @@
       "focus": "急いで隠す物の数が、どうもおかしい。",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 16,
@@ -258,7 +258,7 @@
       "focus": "自分で選んで堂々と抱えるか、家族より先に玄関へ走るか。",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 17,
@@ -270,7 +270,7 @@
       "focus": "表紙を見せる人と、表紙だけ立派な人。",
       "file": "17.md",
       "image": "images/17.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 18,
@@ -282,7 +282,7 @@
       "focus": "誘い文句は、いらない。",
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 19,
@@ -294,7 +294,7 @@
       "focus": "言葉で断る妻と、先に場所を埋める妻。",
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 20,
@@ -306,7 +306,7 @@
       "focus": "１枚目は笑えた。最後は二人とも笑えない。",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false
+      "generated": true
     }
   ],
   "generator": "ChatGPT",
