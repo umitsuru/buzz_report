@@ -8363,7 +8363,7 @@
     "created": "2026-12-19",
     "maker": "chatgpt",
     "title": "もしも、有休の人の仕事を代わると１万円もらえる会社があったら。",
-    "acc": "うみつる",
+    "acc": "やまつる",
     "similar": [
       279
     ],
@@ -8372,7 +8372,7 @@
     "format": "story_1koma",
     "format_name": "１〜19枚目は縦長3:4、20枚目は横長3:2・１枚１場面のカラー漫画",
     "aspect_ratio": "3:4",
-    "status": "全20枚作成済み",
+    "status": "投稿済み",
     "memo": "休む人に代わって仕事をした人が一日計１万円もらえる架空の職場。全員の代わりができる先輩を休ませるために４人が動く。制度と登場人物は創作。",
     "pages": 20,
     "img_gen": "chatgpt",
@@ -8401,7 +8401,17 @@
       "最後の客",
       "同じ横顔",
       "四人そろって"
-    ]
+    ],
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-23T17:04:00+09:00",
+      "via": "postiz",
+      "postiz_id": "cmxzuko0j00dwnu07umbom663",
+      "url": "https://x.com/yamatsullu/status/2135648146080272798",
+      "text": "もしも、有休の人の仕事を代わると１万円もらえる会社があったら。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 281,
