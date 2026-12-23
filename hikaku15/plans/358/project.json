@@ -52,7 +52,7 @@
       "16〜20枚目：部長の髪がはねる、5時半に2人で走る、カレーと値札、翌朝に夕会が朝会へ、表が1回になり、娘の届に「有休を取る」"
     ]
   },
-  "bot_instruction": "common.md を読み（この段階では生成しない）、01.md〜20.md を順に読んで1ページ1枚ずつ、全20枚を生成し、images/NN.jpg に保存する。",
+  "bot_instruction": "1〜5枚目は完成済み。common.md と各ページの原稿に沿って6〜20枚目を順に作る。",
   "fiction_notice": "登場人物はすべて架空。露出・性的描写なし。",
   "pages": [
     {
@@ -65,7 +65,8 @@
         "うちの会社では、年に１回、上司を１日借りられる。"
       ],
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -80,7 +81,8 @@
         "書く欄がないのよ"
       ],
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -94,7 +96,8 @@
         "年１回なんで"
       ],
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -108,7 +111,8 @@
         "何もさせない人。"
       ],
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -125,7 +129,8 @@
         "人気の上司は、予約で埋まる。"
       ],
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -324,5 +329,20 @@
       "file": "20.md",
       "image": "images/20.jpg"
     }
-  ]
+  ],
+  "status": "全20枚の原稿あり・1〜5枚目作成済み",
+  "cover": "358/images/01.jpg",
+  "img_ext": "jpg",
+  "planned_pages": 20,
+  "width": 1080,
+  "height": 1440,
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1〜5枚目を新規制作。上司を借りられる会社の話を1コマずつ描き、1枚絵と上下2コマを組み合わせた。"
 }
