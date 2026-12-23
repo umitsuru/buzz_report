@@ -6729,7 +6729,9 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "チャッピー",
-    "cover": "240/images/01.jpg"
+    "cover": "240/images/01.jpg",
+    "botsu": true,
+    "botsu_at": "2026-12-23"
   },
   {
     "no": 241,
@@ -7304,7 +7306,9 @@
       "奥様のご質問",
       "仲居に大切なこと"
     ],
-    "reference_note": "投稿済みNo.114の視点の変化とNo.239・291のうみつるの顔立ちと表情。"
+    "reference_note": "投稿済みNo.114の視点の変化とNo.239・291のうみつるの顔立ちと表情。",
+    "botsu": true,
+    "botsu_at": "2026-12-23"
   },
   {
     "no": 257,
@@ -8544,7 +8548,9 @@
       "会いたかった！"
     ],
     "memo": "参考投稿No.454の上下比較をもとにした新作。父の転勤をきっかけに、小学５年生の葵が暮らす二つの未来。上は親友のゆいと離れて転校。下は父と離れ、ゆいと同じ学校に残る。六年生のピアノの発表会。連弾を終えた葵を、客席のいちばん後ろから駆けつけた大切な人が待っていた。",
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "botsu": true,
+    "botsu_at": "2026-12-23"
   },
   {
     "no": 284,
@@ -10781,7 +10787,9 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "投稿済みNo.261の形式。ChatGPTで20場面の人物と背景を１枚ずつ描き下ろし、見出しを組版。",
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "botsu": true,
+    "botsu_at": "2026-12-23"
   },
   {
     "no": 325,
@@ -10831,7 +10839,9 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "投稿済みNo.261の形式。ChatGPTで20場面の人物と背景を１枚ずつ描き下ろし、見出しを組版。",
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "botsu": true,
+    "botsu_at": "2026-12-23"
   },
   {
     "no": 326,
@@ -11028,7 +11038,9 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "比較の構成は参考投稿No.849、画風は参考投稿No.844。全20枚、上段と下段それぞれ別の場面として40コマをChatGPTで新しく作画。前の3枚はimages/old_v1に保存。",
-    "reference_note": "構成は参考投稿No.849、画風は参考投稿No.844。"
+    "reference_note": "構成は参考投稿No.849、画風は参考投稿No.844。",
+    "botsu": true,
+    "botsu_at": "2026-12-23"
   },
   {
     "no": 330,
@@ -11272,7 +11284,9 @@
     ],
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "投稿済みNo.291の吹き出しと黒い下帯を参考に、１〜20枚目を場面ごとにChatGPTで新規作画。会話は創作。"
+    "img_gen_note": "投稿済みNo.291の吹き出しと黒い下帯を参考に、１〜20枚目を場面ごとにChatGPTで新規作画。会話は創作。",
+    "botsu": true,
+    "botsu_at": "2026-12-23"
   },
   {
     "no": 335,
