@@ -15,7 +15,7 @@
   "format_name": "縦長3:4・1枚1場面・全20枚",
   "aspect_ratio": "3:4",
   "planned_pages": 20,
-  "status": "後半11〜20枚目の話を変更・画像は作り直し中（1〜10枚目は完成）",
+  "status": "全20枚作成済み",
   "memo": "９歳の誕生会に、招待した８人がひとりも来ない。８人の母親が送ってきた、句読点まで同じ断り文句。私には見覚えがあった。",
   "width": 1080,
   "height": 1440,
@@ -30,7 +30,17 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "common.mdと指定ページの原稿を確認し、１場面ごとに人物も背景も新規に描く。既存画像を変更する前に旧版を保存。",
@@ -224,7 +234,7 @@
       "caption": "恵さんが内緒で送ってくれた画面。\n去年も、同じものが回ってきた。",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 12,
@@ -240,7 +250,7 @@
       "caption": "１年前、花ちゃんの誕生会。\n８通のうち１通は、私が送った。",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 13,
@@ -256,7 +266,7 @@
       "caption": "９通目は、桐谷さんからだった。",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 14,
@@ -276,7 +286,7 @@
       "caption": "「縫います」と打ちかけた指を、\n娘は見ていた。",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 15,
@@ -292,7 +302,7 @@
       "caption": "１年前の翌日。あの箱は、\n娘が歩いて届けていた。",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 16,
@@ -312,7 +322,7 @@
       "caption": "私が呼んだ８人は来なかった。\n娘が呼んだ１人が、来た。",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 17,
@@ -332,7 +342,7 @@
       "caption": "許すとは、言われなかった。\nそれでも、椅子がふたつ埋まった。",
       "file": "17.md",
       "image": "images/17.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 18,
@@ -352,7 +362,7 @@
       "caption": "翌週、９通目の返事は直接した。\n請求書は来ず、娘は歩いて通った。",
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 19,
@@ -372,7 +382,7 @@
       "caption": "業者の見積もりは、私の３倍。\n今年の９着には、値段がついた。",
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 20,
@@ -388,7 +398,7 @@
       "caption": "娘の10歳の誕生会。\n今年は、椅子が足りなかった。",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false
+      "generated": true
     }
   ],
   "generator": "mix",
