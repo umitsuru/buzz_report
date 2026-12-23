@@ -36,7 +36,7 @@
     "defined_in": "common.md",
     "reference_image": "../../posts/20261214_2132399947341263119/img/01.jpg"
   },
-  "bot_instruction": "全20枚。1〜5枚目は完成済みなので作り直さない。6〜20枚目を作る。",
+  "bot_instruction": "1枚目と3枚目は写真をそのまま使い、文字の帯だけ英語に作り直す。2・4・5枚目は写真から作り直す。6〜20枚目を新しく作る。",
   "post_text_ideas": [
     "国別、モテる美脚美女。\n21歳・31歳・41歳・51歳。\n\nあなたの好みは、何か国目の何歳？",
     "20か国の21歳・31歳・41歳・51歳を並べてみた。\n\n正直、51歳がいちばん強い国がある。",
@@ -906,7 +906,8 @@
       "file": "01.md",
       "image": "images/01.jpg",
       "generated": true,
-      "photo_only": "images/photo/01.jpg"
+      "photo_only": "images/photo/01.jpg",
+      "country_en": "FRANCE"
     },
     {
       "page": 2,
@@ -953,7 +954,8 @@
       "file": "02.md",
       "image": "images/02.jpg",
       "generated": true,
-      "photo_only": "images/photo/02.jpg"
+      "photo_only": "images/photo/02.jpg",
+      "country_en": "BRAZIL"
     },
     {
       "page": 3,
@@ -1000,7 +1002,8 @@
       "file": "03.md",
       "image": "images/03.jpg",
       "generated": true,
-      "photo_only": "images/photo/03.jpg"
+      "photo_only": "images/photo/03.jpg",
+      "country_en": "SOUTH KOREA"
     },
     {
       "page": 4,
@@ -1047,7 +1050,8 @@
       "file": "04.md",
       "image": "images/04.jpg",
       "generated": true,
-      "photo_only": "images/photo/04.jpg"
+      "photo_only": "images/photo/04.jpg",
+      "country_en": "NIGERIA"
     },
     {
       "page": 5,
@@ -1094,7 +1098,8 @@
       "file": "05.md",
       "image": "images/05.jpg",
       "generated": true,
-      "photo_only": "images/photo/05.jpg"
+      "photo_only": "images/photo/05.jpg",
+      "country_en": "ITALY"
     },
     {
       "page": 6,
@@ -1139,7 +1144,8 @@
       "label": "インド",
       "title": "21歳・31歳・41歳・51歳",
       "file": "06.md",
-      "image": "images/06.jpg"
+      "image": "images/06.jpg",
+      "country_en": "INDIA"
     },
     {
       "page": 7,
@@ -1184,7 +1190,8 @@
       "label": "アメリカ",
       "title": "21歳・31歳・41歳・51歳",
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "country_en": "USA"
     },
     {
       "page": 8,
@@ -1229,7 +1236,8 @@
       "label": "タイ",
       "title": "21歳・31歳・41歳・51歳",
       "file": "08.md",
-      "image": "images/08.jpg"
+      "image": "images/08.jpg",
+      "country_en": "THAILAND"
     },
     {
       "page": 9,
@@ -1274,7 +1282,8 @@
       "label": "スウェーデン",
       "title": "21歳・31歳・41歳・51歳",
       "file": "09.md",
-      "image": "images/09.jpg"
+      "image": "images/09.jpg",
+      "country_en": "SWEDEN"
     },
     {
       "page": 10,
@@ -1319,7 +1328,8 @@
       "label": "トルコ",
       "title": "21歳・31歳・41歳・51歳",
       "file": "10.md",
-      "image": "images/10.jpg"
+      "image": "images/10.jpg",
+      "country_en": "TÜRKIYE"
     },
     {
       "page": 11,
@@ -1364,7 +1374,8 @@
       "label": "メキシコ",
       "title": "21歳・31歳・41歳・51歳",
       "file": "11.md",
-      "image": "images/11.jpg"
+      "image": "images/11.jpg",
+      "country_en": "MEXICO"
     },
     {
       "page": 12,
@@ -1409,7 +1420,8 @@
       "label": "中国",
       "title": "21歳・31歳・41歳・51歳",
       "file": "12.md",
-      "image": "images/12.jpg"
+      "image": "images/12.jpg",
+      "country_en": "CHINA"
     },
     {
       "page": 13,
@@ -1454,7 +1466,8 @@
       "label": "イギリス",
       "title": "21歳・31歳・41歳・51歳",
       "file": "13.md",
-      "image": "images/13.jpg"
+      "image": "images/13.jpg",
+      "country_en": "UK"
     },
     {
       "page": 14,
@@ -1499,7 +1512,8 @@
       "label": "ケニア",
       "title": "21歳・31歳・41歳・51歳",
       "file": "14.md",
-      "image": "images/14.jpg"
+      "image": "images/14.jpg",
+      "country_en": "KENYA"
     },
     {
       "page": 15,
@@ -1544,7 +1558,8 @@
       "label": "スペイン",
       "title": "21歳・31歳・41歳・51歳",
       "file": "15.md",
-      "image": "images/15.jpg"
+      "image": "images/15.jpg",
+      "country_en": "SPAIN"
     },
     {
       "page": 16,
@@ -1589,7 +1604,8 @@
       "label": "フィリピン",
       "title": "21歳・31歳・41歳・51歳",
       "file": "16.md",
-      "image": "images/16.jpg"
+      "image": "images/16.jpg",
+      "country_en": "PHILIPPINES"
     },
     {
       "page": 17,
@@ -1634,7 +1650,8 @@
       "label": "ポーランド",
       "title": "21歳・31歳・41歳・51歳",
       "file": "17.md",
-      "image": "images/17.jpg"
+      "image": "images/17.jpg",
+      "country_en": "POLAND"
     },
     {
       "page": 18,
@@ -1679,7 +1696,8 @@
       "label": "モロッコ",
       "title": "21歳・31歳・41歳・51歳",
       "file": "18.md",
-      "image": "images/18.jpg"
+      "image": "images/18.jpg",
+      "country_en": "MOROCCO"
     },
     {
       "page": 19,
@@ -1724,7 +1742,8 @@
       "label": "オーストラリア",
       "title": "21歳・31歳・41歳・51歳",
       "file": "19.md",
-      "image": "images/19.jpg"
+      "image": "images/19.jpg",
+      "country_en": "AUSTRALIA"
     },
     {
       "page": 20,
@@ -1769,7 +1788,8 @@
       "label": "日本",
       "title": "21歳・31歳・41歳・51歳",
       "file": "20.md",
-      "image": "images/20.jpg"
+      "image": "images/20.jpg",
+      "country_en": "JAPAN"
     }
   ],
   "image_note": "1〜5枚目を各国4人の全身写真で新規作成。写真の上に国旗・国名、下に21歳・31歳・41歳・51歳を白い帯で追加。旧版はimages/old_v1。",
