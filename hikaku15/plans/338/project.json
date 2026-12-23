@@ -3,7 +3,7 @@
   "created": "2026-12-23",
   "maker": "claude",
   "acc": "うみつる",
-  "status": "1〜3枚目は全身・恋の攻め方版を作成済み（4・5枚目は前の版）",
+  "status": "全20枚の原稿あり・1〜7枚目作成済み",
   "format": "illustration",
   "format_name": "縦2:3・人物図鑑・1枚に1人（全身）",
   "style_name": "萌え系アニメの人物図鑑（大きな瞳・パステル・付箋の注釈）",
@@ -149,95 +149,112 @@
       "page": 6,
       "label": "千利休",
       "title": "2席だけの喫茶店主",
-      "file": "06.md"
+      "file": "06.md",
+      "generated": true,
+      "image": "images/06.jpg"
     },
     {
       "page": 7,
       "label": "夏目漱石",
       "title": "猫に名前をつけない作家",
-      "file": "07.md"
+      "file": "07.md",
+      "generated": true,
+      "image": "images/07.jpg"
     },
     {
       "page": 8,
       "label": "森鷗外",
       "title": "味覚が独特な女医さん",
-      "file": "08.md"
+      "file": "08.md",
+      "generated": false
     },
     {
       "page": 9,
       "label": "卑弥呼",
       "title": "顔を出さない占い配信者",
-      "file": "09.md"
+      "file": "09.md",
+      "generated": false
     },
     {
       "page": 10,
       "label": "紫式部",
       "title": "正体を隠す経理さん",
-      "file": "10.md"
+      "file": "10.md",
+      "generated": false
     },
     {
       "page": 11,
       "label": "清少納言",
       "title": "朝に強すぎるSNS担当",
-      "file": "11.md"
+      "file": "11.md",
+      "generated": false
     },
     {
       "page": 12,
       "label": "藤原道長",
       "title": "推し作家に貢ぐ編集長",
-      "file": "12.md"
+      "file": "12.md",
+      "generated": false
     },
     {
       "page": 13,
       "label": "宮本武蔵",
       "title": "手かげんしない店員さん",
-      "file": "13.md"
+      "file": "13.md",
+      "generated": false
     },
     {
       "page": 14,
       "label": "上杉謙信",
       "title": "晩酌が生きがいの公務員",
-      "file": "14.md"
+      "file": "14.md",
+      "generated": false
     },
     {
       "page": 15,
       "label": "伊達政宗",
       "title": "お弁当が本気すぎる広報",
-      "file": "15.md"
+      "file": "15.md",
+      "generated": false
     },
     {
       "page": 16,
       "label": "葛飾北斎",
       "title": "引っ越しが趣味の絵師",
-      "file": "16.md"
+      "file": "16.md",
+      "generated": false
     },
     {
       "page": 17,
       "label": "平賀源内",
       "title": "副業が多すぎる会社員",
-      "file": "17.md"
+      "file": "17.md",
+      "generated": false
     },
     {
       "page": 18,
       "label": "松尾芭蕉",
       "title": "歩いて通う書店員",
-      "file": "18.md"
+      "file": "18.md",
+      "generated": false
     },
     {
       "page": 19,
       "label": "福沢諭吉",
       "title": "立ち直りが早い英語講師",
-      "file": "19.md"
+      "file": "19.md",
+      "generated": false
     },
     {
       "page": 20,
       "label": "伊能忠敬",
       "title": "遅咲きの社会人大学院生",
-      "file": "20.md"
+      "file": "20.md",
+      "generated": false
     }
   ],
   "generator": "ChatGPT",
-  "image_note": "1〜3枚目は織田信長・豊臣秀吉・徳川家康の恋の攻め方を下隅のカードに入れた全身版（1080×1620px）。4・5枚目は前の版（1080×1350px）。差し替え前の3枚はimages/old_v3に保存。",
+  "image_note": "1〜3枚目は恋の攻め方、4〜20枚目は各原稿の史実を隅のカードに掲載。ChatGPTで各ページを個別に作画し、注釈と文字はプログラムで配置。旧4・5枚目は images/old_v4 に保存。",
   "image_variants": [
     {
       "style": "萌え系アニメ・恋の攻め方（全身）",
@@ -425,7 +442,9 @@
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7
   ],
   "cover": "338/images/01.jpg",
   "love_rule": [
@@ -437,5 +456,6 @@
     "信長は待てない、家康は来年まで待つ。偉人20人がお姉さんになったら恋の攻め方が全員ちがった",
     "日本の偉人20人、令和のお姉さんになって口説いてきたら誰に落ちる？",
     "日本の偉人20人、令和に生まれたら全員「攻め方がちがうお姉さん」だった"
-  ]
+  ],
+  "img_gen": "chatgpt"
 }
