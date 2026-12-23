@@ -1,5 +1,6 @@
 """Cloudflare Pages 用の公開ファイルだけを新しい _site に集める。原本は変更しない。"""
 import base64
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -78,6 +79,10 @@ def build(root):
             dest = out / path
             dest.parent.mkdir(parents=True, exist_ok=True)
             copyfile(src, dest)
+    # 投稿案ページに版の印を入れる（開きっぱなしの古いページが、自分で読み直せるように）
+    page = out / PLANS / "index.html"
+    html = page.read_text(encoding="utf-8")
+    page.write_text(html.replace("__VER__", hashlib.sha256(html.encode()).hexdigest()[:12], 1), encoding="utf-8")
     print(f"公開ファイル数: {sum(p.is_file() for p in out.rglob('*'))}")
 
 

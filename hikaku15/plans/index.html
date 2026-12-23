@@ -6,6 +6,7 @@
 <meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#000">
+<meta name="site-ver" content="__VER__">
 <title>投稿案 — スライド投稿ラボ</title>
 <style>
   *{box-sizing:border-box;min-width:0}
@@ -432,7 +433,7 @@ async function open(no,push){
 document.getElementById('lbx').onclick=lbClose;
 document.getElementById('lbp').onclick=()=>{lbI=(lbI-1+lbSet.length)%lbSet.length;lbShow()};
 document.getElementById('lbn2').onclick=()=>{lbI=(lbI+1)%lbSet.length;lbShow()};
-document.getElementById('lb').addEventListener('click',e=>{if(e.target.id==='lb'&&!document.getElementById('lbi').style.transform)lbClose()});
+document.getElementById('lb').addEventListener('click',e=>{if(e.target.id==='lb'&&!document.getElementById('lbi').style.width)lbClose()});
 document.addEventListener('keydown',e=>{
   if(!document.getElementById('lb').classList.contains('open'))return;
   if(e.key==='ArrowRight'){lbI=(lbI+1)%lbSet.length;lbShow();e.preventDefault()}
@@ -443,14 +444,17 @@ document.addEventListener('keydown',e=>{
 (()=>{
   const lb=document.getElementById('lb'), im=document.getElementById('lbi');
   let sc=1,tx=0,ty=0,base=null,pts=new Map(),start=null,lastTap=0,moved=false;
-  const apply=()=>{im.style.transform=sc===1?'':`translate(${tx}px,${ty}px) scale(${sc})`};
-  const rect0=()=>{const t=im.style.transform;im.style.transform='';const r=im.getBoundingClientRect();im.style.transform=t;return r};
+  let R=null; // 等倍のときの位置と大きさ
+  // transform の拡大は iPhone でぼやけるので、絵そのものの大きさを変える
+  const apply=()=>{im.style.cssText=sc===1||!R?'':`position:fixed;max-width:none;max-height:none;left:${R.left+tx}px;top:${R.top+ty}px;width:${R.width*sc}px;height:${R.height*sc}px`};
+  const rect0=()=>{if(!R||!im.style.width)R=im.getBoundingClientRect();return R};
   const clamp=()=>{if(sc<=1){sc=1;tx=0;ty=0;return}const r=rect0(),w=r.width*sc,h=r.height*sc,W=innerWidth,H=innerHeight;
     const minX=Math.min(0,W-w)-r.left, maxX=Math.max(0,W-w)-r.left+ (w<W?0:0), minY=Math.min(0,H-h)-r.top, maxY=Math.max(0,H-h)-r.top;
     if(w<=W)tx=(W-w)/2-r.left;else tx=Math.min(-r.left,Math.max(W-w-r.left,tx));
     if(h<=H)ty=(H-h)/2-r.top;else ty=Math.min(-r.top,Math.max(H-h-r.top,ty))};
   const zoomAt=(cx,cy,ns)=>{const r=rect0();const px=(cx-r.left-tx)/sc,py=(cy-r.top-ty)/sc;sc=Math.max(1,Math.min(6,ns));tx=cx-r.left-px*sc;ty=cy-r.top-py*sc;clamp();apply()};
-  window.zReset=()=>{sc=1;tx=0;ty=0;apply()};
+  window.zReset=()=>{sc=1;tx=0;ty=0;apply();R=null};
+  addEventListener('resize',()=>zReset());
   let lastType='mouse';lb.addEventListener('pointerdown',e=>{lastType=e.pointerType},true);
   im.addEventListener('dblclick',e=>{e.preventDefault();if(lastType!=='mouse')return;sc>1?zReset():zoomAt(e.clientX,e.clientY,2.5)});
   lb.addEventListener('wheel',e=>{if(!lb.classList.contains('open'))return;e.preventDefault();zoomAt(e.clientX,e.clientY,sc*(e.deltaY<0?1.2:1/1.2))},{passive:false});
@@ -478,6 +482,17 @@ detail.addEventListener('click',async e=>{
   if(b.classList.contains('more')){const c=b.closest('.card');c.classList.toggle('open');b.textContent=c.classList.contains('open')?'折りたたむ':'全文を表示';return}
   const f=files.find(x=>x.n===b.dataset.n); flash(b,await copy(f.text),'コピー');
 });
+
+// 開きっぱなしの古いページを自動で新しくする：画面に戻ってきたときに、公開中の版と違えば読み直す
+(()=>{
+  const ver=document.querySelector('meta[name="site-ver"]').content; if(ver.startsWith('__'))return; let at=Date.now();
+  const check=async()=>{if(document.hidden||Date.now()-at<20000)return;at=Date.now();
+    try{const r=await fetch(location.pathname,{cache:'no-store'});if(!r.ok)return;const m=(await r.text()).match(/name="site-ver" content="([^"]+)"/);
+      if(!m||m[1]===ver||sessionStorage.getItem('ver')===m[1])return;
+      if(document.querySelector('#sv.open,#lb.open')){at=0;return}
+      sessionStorage.setItem('ver',m[1]);location.reload()}catch(e){}};
+  document.addEventListener('visibilitychange',check);addEventListener('pageshow',check);addEventListener('focus',check);setInterval(check,60000);
+})();
 
 (async()=>{
   try{
