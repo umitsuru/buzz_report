@@ -13,13 +13,17 @@
   "aspect_ratio": "4:5",
   "format": "photo",
   "format_name": "縦4:5・実写のやまつるがラーメン店を紹介・20位から1位",
-  "status": "原稿完成（20店）・画像は20〜18位の3枚を作成中",
+  "status": "全20店の原稿あり・20〜18位の3枚を作成済み（写真はGemini・文字はClaude）",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/348/",
   "width": 1080,
   "height": 1350,
   "image_count": 20,
   "planned_pages": 20,
-  "generated_pages": [],
+  "generated_pages": [
+    1,
+    2,
+    3
+  ],
   "style": {
     "name": "実写・友だちがスマホで撮ったさりげない一瞬（やまつる）",
     "defined_in": "common.md"
@@ -80,7 +84,8 @@
       "fact": "定番の嵐げんこつらあめんのほか、期間限定・コラボのラーメンを次々に出す",
       "fact_url": "https://www.kagetsu.co.jp/",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "card_bottom": 800
     },
     {
       "page": 3,
@@ -460,5 +465,6 @@
       "file": "20.md",
       "image": "images/20.jpg"
     }
-  ]
+  ],
+  "cover": "348/images/01.jpg"
 }
