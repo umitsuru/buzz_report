@@ -62,7 +62,7 @@
       "16〜20枚目（夜・静かに着地）：消せないカルテの写真／先生の「やらなくていいよ」／遺影の予約／夫婦が鉢合わせ／うみつる自身の内緒"
     ]
   },
-  "bot_instruction": "1〜10枚目は完成済み。common.md と各ページの原稿に沿って11〜20枚目を順に作る。",
+  "bot_instruction": "1〜15枚目は完成済み。common.md と各ページの原稿に沿って16〜20枚目を順に作る。",
   "fiction_notice": "登場人物はすべて架空。露出・性的描写なし。",
   "pages": [
     {
@@ -216,7 +216,8 @@
         "付き添いのほうが熱心なことも、よくある。"
       ],
       "file": "11.md",
-      "image": "images/11.jpg"
+      "image": "images/11.jpg",
+      "generated": true
     },
     {
       "page": 12,
@@ -229,7 +230,8 @@
         "カルテの生年月日は、鍵のかかる棚の中。"
       ],
       "file": "12.md",
-      "image": "images/12.jpg"
+      "image": "images/12.jpg",
+      "generated": true
     },
     {
       "page": 13,
@@ -242,7 +244,8 @@
         "直前で迷う人は多い。その場で決めなくていい。"
       ],
       "file": "13.md",
-      "image": "images/13.jpg"
+      "image": "images/13.jpg",
+      "generated": true
     },
     {
       "page": 14,
@@ -255,7 +258,8 @@
         "朝はご主人、夕方は奥様。同じ日だった。"
       ],
       "file": "14.md",
-      "image": "images/14.jpg"
+      "image": "images/14.jpg",
+      "generated": true
     },
     {
       "page": 15,
@@ -268,7 +272,8 @@
         "よく聞く理由は、同窓会・結婚式・元カレ。"
       ],
       "file": "15.md",
-      "image": "images/15.jpg"
+      "image": "images/15.jpg",
+      "generated": true
     },
     {
       "page": 16,
@@ -336,7 +341,7 @@
       "image": "images/20.jpg"
     }
   ],
-  "status": "全20枚の原稿あり・1〜10枚目作成済み",
+  "status": "全20枚の原稿あり・1〜15枚目作成済み",
   "cover": "353/images/01.jpg",
   "img_ext": "jpg",
   "planned_pages": 20,
@@ -352,8 +357,13 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
   ],
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜10枚目を新規制作。美容クリニックの受付をめぐる場面を1枚ずつ描き、番号札と見出し、吹き出し、黒い下帯を配置。"
+  "image_note": "ChatGPTで1〜15枚目を新規制作。美容クリニックの受付をめぐる場面を1枚ずつ描き、番号札と見出し、吹き出し、黒い下帯を配置。"
 }
