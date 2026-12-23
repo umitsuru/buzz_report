@@ -62,7 +62,7 @@
       "16〜20枚目（夜・静かに着地）：消せないカルテの写真／先生の「やらなくていいよ」／遺影の予約／夫婦が鉢合わせ／うみつる自身の内緒"
     ]
   },
-  "bot_instruction": "1〜5枚目は完成済み。common.md と各ページの原稿に沿って6〜20枚目を順に作る。",
+  "bot_instruction": "1〜10枚目は完成済み。common.md と各ページの原稿に沿って11〜20枚目を順に作る。",
   "fiction_notice": "登場人物はすべて架空。露出・性的描写なし。",
   "pages": [
     {
@@ -146,7 +146,8 @@
         "家族に知られたくなくて、現金で払う人は多い。"
       ],
       "file": "06.md",
-      "image": "images/06.jpg"
+      "image": "images/06.jpg",
+      "generated": true
     },
     {
       "page": 7,
@@ -159,7 +160,8 @@
         "受付の顔は、いちばん見られている。"
       ],
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "generated": true
     },
     {
       "page": 8,
@@ -172,7 +174,8 @@
         "こういう時は、ご本人だけ別の部屋で話を聞く。"
       ],
       "file": "08.md",
-      "image": "images/08.jpg"
+      "image": "images/08.jpg",
+      "generated": true
     },
     {
       "page": 9,
@@ -185,7 +188,8 @@
         "「内緒ね」と言う人ほど、友だちを連れてくる。"
       ],
       "file": "09.md",
-      "image": "images/09.jpg"
+      "image": "images/09.jpg",
+      "generated": true
     },
     {
       "page": 10,
@@ -198,7 +202,8 @@
         "長い休みの前は、予約がいちばん混む。"
       ],
       "file": "10.md",
-      "image": "images/10.jpg"
+      "image": "images/10.jpg",
+      "generated": true
     },
     {
       "page": 11,
@@ -331,7 +336,7 @@
       "image": "images/20.jpg"
     }
   ],
-  "status": "全20枚の原稿あり・1〜5枚目作成済み",
+  "status": "全20枚の原稿あり・1〜10枚目作成済み",
   "cover": "353/images/01.jpg",
   "img_ext": "jpg",
   "planned_pages": 20,
@@ -342,8 +347,13 @@
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
   ],
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜5枚目を新規制作。美容クリニックの受付をめぐる場面を1枚ずつ描き、番号札と見出し、吹き出し、黒い下帯を配置。"
+  "image_note": "ChatGPTで1〜10枚目を新規制作。美容クリニックの受付をめぐる場面を1枚ずつ描き、番号札と見出し、吹き出し、黒い下帯を配置。"
 }
