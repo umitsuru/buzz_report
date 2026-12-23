@@ -12,7 +12,7 @@
   "format_name": "英日見出し・上段アメリカ／下段日本の写真比較20枚",
   "aspect_ratio": "1200:1696",
   "planned_pages": 20,
-  "status": "全20枚の原稿あり・画像未作成",
+  "status": "全20枚の原稿あり・画像は1〜3枚目まで作成済み",
   "memo": "日米の大人の恋愛を、同じお題で上下に並べた写真コメディ。昨夜のキスの跡から始まり、買い物、ホテル、お泊まり、夫婦の夜を経て、最後に口紅の色が問題になる。",
   "gafu_id": "photo",
   "style_name": "参考投稿No.876の上下写真比較",
@@ -25,7 +25,11 @@
   "width": 1200,
   "height": 1696,
   "image_count": 20,
-  "generated_pages": [],
+  "generated_pages": [
+    1,
+    2,
+    3
+  ],
   "style": {
     "name": "参考投稿No.876の上下写真比較",
     "gafu_id": "photo",
@@ -57,7 +61,7 @@
       "focus": "片や見せびらかす。片や隠した場所を全部教えてしまう。",
       "file": "01.md",
       "image": "images/01.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 2,
@@ -69,7 +73,7 @@
       "focus": "一箱で済むはずが、カゴいっぱいの買い物に。",
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 3,
@@ -81,7 +85,7 @@
       "focus": "隠れる気がない二人と、隠れるほど目立つ二人。",
       "file": "03.md",
       "image": "images/03.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 4,
@@ -287,5 +291,8 @@
       "image": "images/20.jpg",
       "generated": false
     }
-  ]
+  ],
+  "generator": "ChatGPT",
+  "cover": "337/images/01.jpg",
+  "image_note": "ChatGPTで1〜3枚目の上下6場面を個別に新規生成。英日見出しと国旗を配置。"
 }
