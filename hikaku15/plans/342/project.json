@@ -12,7 +12,7 @@
   "aspect_ratio": "1:1",
   "format": "photo",
   "format_name": "正方形1:1・1枚1か国のカップル・全10枚",
-  "status": "全10枚の原稿あり・画像はまだ",
+  "status": "全10枚の原稿あり・1〜3枚目作成済み",
   "memo": "参考投稿No.368の形で、1枚に1か国のカップルと「平均〇回」を見せる。数字は、同じ聞き方で10か国を比べた2017年の会員調査の値だけを使い、回数が多い国ほど2人の立つ距離が開いていく。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/342/",
   "made_by": "Claude",
@@ -21,7 +21,11 @@
   "height": 1254,
   "image_count": 10,
   "planned_pages": 10,
-  "generated_pages": [],
+  "generated_pages": [
+    1,
+    2,
+    3
+  ],
   "reference_posts": [
     "参考投稿No.368（国旗と国名・灰色の壁・1枚1か国の形だけ）"
   ],
@@ -122,21 +126,24 @@
       "label": "デンマーク",
       "title": "平均 1.58回",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
       "label": "フィンランド",
       "title": "平均 1.68回",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
       "label": "フランス",
       "title": "平均 1.72回",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -187,5 +194,9 @@
       "file": "10.md",
       "image": "images/10.jpg"
     }
-  ]
+  ],
+  "image_note": "1〜3枚目を作成。国別にカップルの全身写真を新規生成。国旗・調査の平均値・端数に合わせたハート・出典を組版。",
+  "cover": "342/images/01.jpg",
+  "img_ext": "jpg",
+  "generator": "ChatGPT"
 }
