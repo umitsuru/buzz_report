@@ -6246,7 +6246,7 @@
     "aspect_ratio": "108:121",
     "format": "aruaru",
     "format_name": "正方形の１枚絵と黒い下帯・1080×1210・全20枚",
-    "status": "全20枚作成済み",
+    "status": "投稿済み",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
@@ -6297,7 +6297,15 @@
     ],
     "memo": "クリスマスの翌日に持ち込まれた未開封の箱、指輪の見積もり、質流れの期限。町の質屋で働くうみつるの20話。",
     "img_ext": "jpg",
-    "reference_note": "投稿済みNo.114の視点の変化とNo.239・291のうみつるの顔立ちと表情。"
+    "reference_note": "投稿済みNo.114の視点の変化とNo.239・291のうみつるの顔立ちと表情。",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-23T19:15:15+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmxzz6pjk0293nu073y8vj5hc",
+      "url": "https://x.com/umitsuru_fire/status/2135680627806457973",
+      "text": "質屋のスタッフが絶対に言えない裏話。"
+    }
   },
   {
     "no": 225,
