@@ -362,5 +362,18 @@
       "file": "20.md",
       "image": "images/20.jpg"
     }
-  ]
+  ],
+  "status": "全20枚の原稿あり・1〜5枚目作成済み",
+  "cover": "352/images/01.jpg",
+  "img_gen": "chatgpt",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで各ページを個別に作成し、原稿の文字を配置。",
+  "img_ext": "jpg"
 }
