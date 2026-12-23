@@ -12003,7 +12003,7 @@
     "gafu_id": "No.112（投稿案No.64・No.72・No.53と同じ画風）",
     "style_name": "ゆるい手描き線画のマンガ（No.64・No.72と同じ）",
     "pages": 20,
-    "status": "全20枚作成済み",
+    "status": "投稿済み",
     "memo": "妻に内緒でパイプカットした男の語り。3年後に妻が妊娠→不倫を疑う→原因は検査に行かなかった自分→妻は3年前から知っていた。No.72の男性側の裏返し。",
     "page_labels": [
       "妊娠した",
@@ -12043,7 +12043,17 @@
     "img_ext": "jpg",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで各ページを個別に作成し、原稿の文字を配置。"
+    "img_gen_note": "ChatGPTで各ページを個別に作成し、原稿の文字を配置。",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-24T06:56:51+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmy0o9k6c0cyfpc083ltb6zxf",
+      "url": "https://x.com/yamatsullu/status/2135857190451708268",
+      "text": "妻に内緒でパイプカットしたのに、妻が妊娠した",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 351,
