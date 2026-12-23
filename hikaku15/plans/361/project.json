@@ -14,9 +14,9 @@
     102,
     351
   ],
-  "aspect_ratio": "1:1",
+  "aspect_ratio": "2:3",
   "format": "story",
-  "format_name": "正方形1:1・白い見出し帯（年齢｜見出し）・１枚１場面・全20枚（スマホ画面のページ3枚）",
+  "format_name": "縦長2:3・白い見出し帯（年齢｜見出し）・１枚１場面・全20枚（スマホ画面のページ3枚）",
   "image_count": 20,
   "initial_mode": "wait_for_explicit_generate_command",
   "style": "つやのある大人向けカラー漫画（表情豊か）",
@@ -339,7 +339,7 @@
       "image": "images/20.jpg"
     }
   ],
-  "status": "全20枚作成済み",
+  "status": "全20枚作成済み（縦長版は1〜5枚目まで更新済み）",
   "cover": "361/images/01.jpg",
   "img_gen": "chatgpt",
   "generated_pages": [
