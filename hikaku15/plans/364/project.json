@@ -324,5 +324,17 @@
       "image": "images/20.jpg"
     }
   ],
-  "status": "原稿完成・画像はまだ"
+  "status": "全20枚の原稿あり・1〜5枚目作成済み",
+  "cover": "364/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで各ページを個別に作画し、原稿どおりに札・吹き出し・小物の文字・下帯を配置。"
 }
