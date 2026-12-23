@@ -57,7 +57,6 @@
   .ref{display:flex;gap:10px;align-items:center;margin-top:10px;font-size:13px;color:#aaa}
   .gen{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:8px}
   .gen button{position:relative;padding:0;border:1px solid #2c2c2c;border-radius:8px;overflow:hidden;background:#111;cursor:zoom-in;aspect-ratio:1/1}
-  .sheet{margin:0 0 12px}.sheet img{width:100%;height:auto;display:block;border-radius:10px;background:#111;cursor:zoom-in}
   .gen img{width:100%;height:100%;object-fit:cover;display:block}
   .gen span{position:absolute;left:4px;top:3px;font-size:12px;font-weight:700;background:rgba(0,0,0,.75);color:#fff;border-radius:4px;padding:0 5px}
   .gen .none{position:relative;aspect-ratio:1/1;border-radius:8px;border:1px solid #222;display:grid;place-items:center;color:#666;font-size:12px;cursor:default;background:repeating-linear-gradient(45deg,#111 0 10px,#161616 10px 20px)}
@@ -101,20 +100,6 @@
   @media (max-width:640px){.hist li{grid-template-columns:auto 1fr}.hist li>span:last-child{grid-column:1/-1}}
   .hist .k{color:#999;font-size:11px;white-space:nowrap}
   #lb{touch-action:none;overflow:hidden}
-  /* まとめ画像の拡大：本当の大きさを変える（transform で引き伸ばさない）ので、拡大しても文字がくっきり出る */
-  #sv{position:fixed;inset:0;background:#000;display:none;z-index:19;overflow:auto;touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch}
-  #sv.open{display:block}
-  #svg{display:grid;gap:6px;padding:58px 0 80px;align-items:start}
-  @media(min-width:900px){#sv.rd #svg{padding-left:max(0px,calc(50% - 420px));padding-right:max(0px,calc(50% - 420px))}}
-  #svg figure{margin:0;position:relative;background:#1a1a1c;cursor:pointer}
-  #svg img{width:100%;height:auto;display:block;user-select:none;-webkit-user-drag:none}
-  #svg figcaption{text-align:center;color:#fff;font-size:12px;line-height:20px;background:#18181a}
-  #svt,#svb{position:fixed;left:0;right:0;z-index:21;display:none;align-items:center;gap:10px;pointer-events:none}
-  #sv.open~#svt,#sv.open~#svb{display:flex}
-  #svt{top:8px;padding:0 8px;justify-content:space-between}#svb{bottom:14px;justify-content:center}
-  #svt span{font-size:14px;background:rgba(40,40,40,.88);padding:4px 12px;border-radius:999px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  #svt button,#svb button{pointer-events:auto;background:rgba(50,50,50,.92);color:#fff;border:0;border-radius:999px;min-width:46px;height:46px;font-size:20px;cursor:pointer;flex:none}
-  #svb button.w{font-size:14px;padding:0 16px}
   #lb img{transform-origin:0 0;user-select:none;-webkit-user-drag:none}
   #lbh{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);font-size:12px;color:#888;pointer-events:none;white-space:nowrap}
   @media (max-width:640px){
@@ -146,7 +131,6 @@
   <div class="plans" id="plans"><p class="msg">読み込み中…</p></div>
   <div id="detail"></div>
 </main>
-<div id="sv"><div id="svg"></div></div><div id="svt"><span id="svn"></span><button id="svx" aria-label="閉じる">×</button></div><div id="svb"><button id="svm" aria-label="縮小">－</button><button class="w" id="sva">全体</button><button id="svp" aria-label="拡大">＋</button></div>
 <div id="lb" aria-hidden="true"><span class="n" id="lbc"></span><span id="lbh">ダブルタップ・ピンチで拡大</span><button id="lbx" aria-label="閉じる">×</button><button id="lbp" aria-label="前へ">‹</button><img id="lbi" alt=""><button id="lbn2" aria-label="次へ">›</button></div>
 
 <script>
@@ -187,7 +171,7 @@ async function genImages(p,force){
 }
 let lbSet=[],lbI=0;
 // 拡大表示の上に「No.17　7枚目 / 全10枚」のように投稿案の番号とページを出す
-function lbLabel(u){const m=/(\d{3})\/images\/(\d{2})\.(?:jpg|png)/.exec(u||'');if(!m){const q=/(\d{3})\/sheet(?:_hd)?\.(?:jpg|webp)/.exec(u||'');if(q){const p=(plans||[]).find(x=>x.folder===q[1]);return `No.${+q[1]}　全部まとめて`+(p?`　${p.title}`:'')}return '画風の参考'}const no=+m[1],pg=+m[2];const p=(plans||[]).find(x=>x.folder===m[1]||+x.no===no);return `No.${no}　${pg}枚目`+(p&&p.pages?` / 全${p.pages}枚`:'')+(p&&p.page_labels&&p.page_labels[pg-1]?`　［${p.page_labels[pg-1]}］`:'')+(p&&p.title?`　${p.title}`:'')}
+function lbLabel(u){const m=/(\d{3})\/images\/(\d{2})\.(?:jpg|png)/.exec(u||'');if(!m){return '画風の参考'}const no=+m[1],pg=+m[2];const p=(plans||[]).find(x=>x.folder===m[1]||+x.no===no);return `No.${no}　${pg}枚目`+(p&&p.pages?` / 全${p.pages}枚`:'')+(p&&p.page_labels&&p.page_labels[pg-1]?`　［${p.page_labels[pg-1]}］`:'')+(p&&p.title?`　${p.title}`:'')}
 const lbShow=()=>{const im=document.getElementById('lbi');im.src=lbSet[lbI];document.getElementById('lbc').textContent=lbLabel(lbSet[lbI]);if(window.zReset)zReset()};
 function lbOpen(set,i){lbSet=set;lbI=i;lbShow();document.getElementById('lb').classList.add('open')}
 function lbClose(){document.getElementById('lb').classList.remove('open');document.getElementById('lbi').src=''}
@@ -317,16 +301,25 @@ async function open(no,push){
   if(document.body.classList.contains('v-list'))listScroll=window.scrollY;
   document.body.classList.remove('v-list');document.body.classList.add('v-detail');window.scrollTo(0,0);
   if(push!==false&&location.hash!=='#plan-'+no)history.pushState({plan:no},'','#plan-'+no);
-  // まず「全部つなげた1枚」を出し、原稿と1枚ずつの画像はあとから読む
+  // まず生成した画像を出し、原稿はあとから読む
   const my=cur;
-  const sheet=(cur.posted||cur.botsu||cur.images_stale)?'':`<div class="sheet" data-sheet><img src="${RAW}${esc(cur.folder)}/sheet.jpg" alt="全ページをつなげた画像" data-fb="./${esc(cur.folder)}/sheet.jpg" onclick="svTap(event)" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb=''}else{this.parentNode.hidden=true;this.onerror=null}"></div>`;
-  detail.innerHTML=backBar()+`<section class="detail"><div class="dh"><h2><span class="no">No.${cur.no}</span>${esc(cur.title)}</h2><span>${esc(cur.status||'')}</span></div>${sheet}<p class="msg">原稿と1枚ずつの画像を読み込み中…</p></section>`;
-  const sheetEl=detail.querySelector('[data-sheet]');
-  // 軽い版（sheet.jpg）が出たら、文字まで読める高画質版（sheet_hd.webp）を裏で読み、届いたら入れ替える
-  if(sheetEl){const im=sheetEl.querySelector('img');let begun=false;const hd=()=>{if(begun)return;begun=true;const go=list=>{if(!list.length)return;const x=new Image();
-    x.onload=()=>{im.onerror=null;im.src=x.src};
-    x.onerror=()=>go(list.slice(1));x.src=list[0]};go([RAW+my.folder+'/sheet_hd.webp','./'+my.folder+'/sheet_hd.webp'])};
-    if(im.complete&&im.naturalWidth)hd();else im.addEventListener('load',hd)}
+  const genBox=document.createElement('div');genBox.className='box';
+  genBox.innerHTML=`<h3>生成した画像 <span class="pill" id="gcount"></span> <button class="cp" id="grecheck" style="font-size:12px">画像を再確認</button></h3>
+      <div class="gen" id="gen"><p class="msg" style="grid-column:1/-1">画像を読み込み中…</p></div>
+      <div class="posts" id="xposts"></div>`;
+  detail.innerHTML=backBar()+`<section class="detail"><div class="dh"><h2><span class="no">No.${cur.no}</span>${esc(cur.title)}</h2><span>${esc(cur.status||'')}</span></div><div id="genslot"></div><p class="msg">原稿を読み込み中…</p></section>`;
+  document.getElementById('genslot').appendChild(genBox);
+  const showGen=force=>genImages(my,force).then(g=>{
+    if(cur!==my)return;
+    const have=g.filter(Boolean), n=have.length;
+    genBox.querySelector('#gcount').textContent=n+' / '+cur.pages; genBox.querySelector('#gcount').classList.toggle('full',n===cur.pages);
+    genBox.querySelector('#gen').innerHTML=g.map((u,i)=>u?`<button data-gi="${i}"><img src="${u}" alt="${i+1}枚目" loading="lazy"><span>${i+1}${cur.page_labels&&cur.page_labels[i]?'｜'+esc(cur.page_labels[i]):''}</span></button>`:`<div class="none"><span>${i+1}</span>未生成</div>`).join('');
+    const groups=[];for(let i=0;i<cur.pages;i+=4)groups.push([i+1,Math.min(i+4,cur.pages)]);
+    genBox.querySelector('#xposts').innerHTML=groups.map((g,k)=>`<span>${k===0?'<b>元の投稿</b>':'<b>セルフリプ'+k+'</b>'}：${g[0]}〜${g[1]}枚目</span>`).join('<span>→</span>');
+    genBox.querySelector('#gen').onclick=e=>{const b=e.target.closest('[data-gi]');if(!b)return;const list=g.filter(Boolean);lbOpen(list,list.indexOf(g[+b.dataset.gi]))};
+  });
+  showGen(false);
+  genBox.querySelector('#grecheck').onclick=()=>{genBox.querySelector('#gcount').textContent='確認中…';showGen(true)};
   const base='./'+cur.folder+'/';
   let proj={};try{proj=await getJSON(base+'project.json')}catch(e){}
   const imgOnly=!!(cur.images_only||cur.maker==='grok');
@@ -340,18 +333,12 @@ async function open(no,push){
     <div class="dh"><h2><span class="no">No.${cur.no}</span>${accBadge(cur)}${makerBadge(cur)}${imgGenBadge(cur)}${esc(cur.title)}</h2>${simHTML(cur)}${textSrcHTML(cur)}${postedHTML(cur)}
       <span>画風 <b>${esc(cur.gafu_id||'')}</b> ${esc(cur.style_name)}</span><span>形式<b>${esc(cur.format||'')}</b>（${esc(cur.format_name||(cur.format==='B'?'正方形1枚絵':cur.format==='C'?'1人ずつの人物図鑑1枚絵':'3:4・3コマ'))}）</span><span><b>${esc(cur.aspect_ratio)}</b>・${cur.pages}枚</span><span>${esc(cur.status||'')}</span>
       <span><a href="https://github.com/umitsuru/buzz_report/tree/main/hikaku15/plans/${esc(cur.folder)}" target="_blank" rel="noopener noreferrer">GitHubで開く</a></span></div>
-    <div id="sheetslot"></div>
+    <div id="genslot"></div>
     ${cur.reference_note?`<p class="note">${esc(cur.reference_note)}</p>`:''}
     ${st?`<div class="ref"><img src="../studio/${esc(st.cover)}" alt="画風の参考" style="cursor:zoom-in" onclick="lbOpen([this.src],0)"><span>画風の参考：${esc(st.title)}（${esc(st.author||'')}）</span></div>`:(cur.cover?`<div class="ref"><img src="${esc(cover(cur))}" alt=""><span>${cur.reference_role==='composition'?'構成の参考':'画風の参考'}：${esc(cur.style_name)}<br><a href="../">参考投稿で見る</a></span></div>`:'')}
     <div class="box">
       <h3>作成と修正の履歴 <span style="font-size:12px;font-weight:400;color:#999">作成：${makerBadge(cur)}</span></h3>
       <div id="hist">${histHTML(cur.no)}</div>
-    </div>
-    <div class="box">
-      <h3>生成した画像 <span class="pill" id="gcount"></span> <button class="cp" id="grecheck" style="font-size:12px">画像を再確認</button></h3>
-      <div class="gen" id="gen"></div>
-      <div class="posts" id="xposts"></div>
-      <p class="note">1枚ずつの画像です。タップすると大きく見られます。先にざっと見るときは、上の「全部つなげた1枚」が早いです。</p>
     </div>
     ${imgOnly?`<div class="box"><h3>この投稿案について</h3><p class="note">${cur.maker==='grok'?'Grokのボットが':(cur.maker==='claude'?'Claudeが':(cur.maker==='user'?'本人が':''))}画像だけをアップロードした投稿案です（プロンプトはありません）。${esc(cur.memo||proj.memo||'')}</p></div>`:''}
     <div class="box" ${imgOnly?'hidden':''}>
@@ -370,66 +357,16 @@ async function open(no,push){
       const t=f.text.match(/^#\s*(.+)$/m);
       return `<section class="card" id="f-${f.n}"><div class="ch"><h4>${esc(t?t[1]:f.n)}<small>${f.n}.md・${f.text.length.toLocaleString()}文字</small></h4><button class="cp" data-n="${f.n}">コピー</button></div><pre>${esc(f.text)}</pre><button class="more" data-n="${f.n}">全文を表示</button></section>`}).join('')}
   </section>`;
-  if(sheetEl)document.getElementById('sheetslot').appendChild(sheetEl); // 読み込み済みの1枚をそのまま使い回す
+  document.getElementById('genslot').appendChild(genBox); // 先に出した画像をそのまま使う
   const from=document.getElementById('from'), to=document.getElementById('to'), cmd=document.getElementById('cmd');
   to.value=cur.pages;
   const upd=()=>{if(+to.value<+from.value)to.value=from.value;cmd.value=command(+from.value,+to.value)};
   from.onchange=upd;to.onchange=upd;upd();
   document.getElementById('all').onclick=()=>{from.value=1;to.value=cur.pages;upd()};
   document.getElementById('copyCmd').onclick=async e=>flash(e.currentTarget,await copy(cmd.value),'指示をコピー');
-  const showGen=force=>genImages(my,force).then(g=>{
-    if(cur!==my)return;
-    const have=g.filter(Boolean), n=have.length;
-    document.getElementById('gcount').textContent=n+' / '+cur.pages; document.getElementById('gcount').classList.toggle('full',n===cur.pages);
-    document.getElementById('gen').innerHTML=g.map((u,i)=>u?`<button data-gi="${i}"><img src="${u}" alt="${i+1}枚目" loading="lazy"><span>${i+1}${cur.page_labels&&cur.page_labels[i]?'｜'+esc(cur.page_labels[i]):''}</span></button>`:`<div class="none"><span>${i+1}</span>未生成</div>`).join('');
-    const groups=[];for(let i=0;i<cur.pages;i+=4)groups.push([i+1,Math.min(i+4,cur.pages)]);
-    document.getElementById('xposts').innerHTML=groups.map((g,k)=>`<span>${k===0?'<b>元の投稿</b>':'<b>セルフリプ'+k+'</b>'}：${g[0]}〜${g[1]}枚目</span>`).join('<span>→</span>');
-    document.getElementById('gen').onclick=e=>{const b=e.target.closest('[data-gi]');if(!b)return;const list=g.filter(Boolean);lbOpen(list,list.indexOf(g[+b.dataset.gi]))};
-  });
-  showGen(false);
   detail.insertAdjacentHTML('beforeend',backBar());
-  document.getElementById('grecheck').onclick=()=>{document.getElementById('gcount').textContent='確認中…';showGen(true)};
 }
 
-// まとめ画像をタップすると、押したページが画面の幅いっぱいに開く（縦1列。下へ動かすと次のページ）。「全体」で並べた表示に戻る。ピンチ・＋－で大きさを変える
-(()=>{
-  const sv=document.getElementById('sv'), g=document.getElementById('svg'); let cols=5,n=0,z=1,p=null,moved=false; // moved：本人が動かし始めたら、位置を勝手に直さない
-  ['touchstart','wheel','pointerdown','keydown'].forEach(t=>sv.addEventListener(t,()=>{moved=true},{passive:true}));
-  const colsOf=n=>n<=3?n:n<=6?3:n<=8?4:5; // make_sheets.py と同じ並べ方
-  const minZ=()=>1, maxZ=()=>read?4:cols*3;
-  let read=true;const layout=r=>{read=r;sv.classList.toggle('rd',r);z=1;g.style.width='100%';g.style.maxWidth='';g.style.gridTemplateColumns=r?'minmax(0,1fr)':`repeat(${cols},minmax(0,1fr))`};
-  const all=()=>{layout(false);sv.scrollTo(0,0)};
-  // (fx,fy) は画面上の位置。そこにある絵が動かないように大きさを変える
-  const setZ=(nz,fx=innerWidth/2,fy=innerHeight/2)=>{nz=Math.max(minZ(),Math.min(maxZ(),nz));const x=(sv.scrollLeft+fx)/g.offsetWidth,y=(sv.scrollTop+fy-58)/Math.max(1,g.offsetHeight-138);z=nz;g.style.width=(z*100)+'%';
-    sv.scrollLeft=x*g.offsetWidth-fx;sv.scrollTop=y*Math.max(1,g.offsetHeight-138)+58-fy};
-  const cell=i=>g.children[i];
-  const toPage=i=>{const c=cell(i);if(!c)return;layout(true);sv.scrollLeft=0;sv.scrollTop=Math.max(0,c.offsetTop-58)};
-  window.svTap=e=>{const im=e.currentTarget||e.target,r=im.getBoundingClientRect();p=cur;
-    // できているページだけが並んでいる（gen で確認できていればそれ、まだなら全ページ）
-    const have=imgCache[p.no]?imgCache[p.no].map((u,i)=>u?i+1:0).filter(Boolean):Array.from({length:p.pages},(_,i)=>i+1);
-    n=have.length;cols=colsOf(n);const rows=Math.ceil(n/cols);
-    const ci=Math.min(cols-1,Math.floor((e.clientX-r.left)/r.width*cols)),ri=Math.min(rows-1,Math.floor((e.clientY-r.top)/r.height*rows)),hit=Math.min(n-1,ri*cols+ci);
-    const rat=String(p.aspect_ratio||'').match(/^(\d+)\s*:\s*(\d+)/);
-    g.innerHTML=have.map((pg,i)=>`<figure data-i="${i}"><img alt="${pg}枚目" ${Math.abs(i-hit)<=1?'fetchpriority="high"':''} ${rat?`style="aspect-ratio:${rat[1]}/${rat[2]}"`:''} data-q="${[RAW+p.folder+'/view/'+pad2(pg)+'.webp','./'+p.folder+'/images/'+pad2(pg)+'.'+(p.img_ext||'jpg'),RAW+p.folder+'/images/'+pad2(pg)+'.'+(p.img_ext||'jpg')].join('|')}"><figcaption>${pg}</figcaption></figure>`).join('');
-    // 押したページから近い順に読む
-    [...g.children].map((f,i)=>[Math.abs(i-hit),f.firstChild]).sort((a,b)=>a[0]-b[0]).forEach(([,m])=>{const q=m.dataset.q.split('|');m.onload=()=>{const c=cell(hit),keep=read&&!moved&&sv.classList.contains('open');m.style.aspectRatio='';if(keep)sv.scrollTop=Math.max(0,c.offsetTop-58)};m.onerror=()=>{q.length?m.src=q.shift():m.style.visibility='hidden'};m.src=q.shift()});
-    document.getElementById('svn').textContent=`No.${p.no}　${p.title}`;
-    moved=false;sv.classList.add('open');document.body.style.overflow='hidden';toPage(hit)};
-  const close=()=>{sv.classList.remove('open');document.body.style.overflow='';g.innerHTML=''};
-  document.getElementById('svx').onclick=close;
-  document.getElementById('sva').onclick=all;
-  document.getElementById('svp').onclick=()=>setZ(z*1.5);document.getElementById('svm').onclick=()=>setZ(z/1.5);
-  // 全体が見えているときはタップでそのページへ、大きいときは2回タップで全体へ
-  let last=0;g.addEventListener('click',e=>{const f=e.target.closest('figure');if(!f)return;const now=Date.now();if(!read)toPage(+f.dataset.i);else if(now-last<320)all();last=now});
-  let b=null;const d=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
-  sv.addEventListener('touchstart',e=>{if(e.touches.length===2)b={d:d(e.touches),z}},{passive:true});
-  sv.addEventListener('touchmove',e=>{if(e.touches.length===2&&b){e.preventDefault();const t=e.touches;setZ(b.z*d(t)/b.d,(t[0].clientX+t[1].clientX)/2,(t[0].clientY+t[1].clientY)/2)}},{passive:false});
-  sv.addEventListener('touchend',e=>{if(e.touches.length<2)b=null});
-  sv.addEventListener('gesturestart',e=>e.preventDefault());
-  sv.addEventListener('wheel',e=>{if(e.ctrlKey||e.metaKey){e.preventDefault();setZ(z*(e.deltaY<0?1.15:1/1.15),e.clientX,e.clientY)}},{passive:false});
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&sv.classList.contains('open'))close()});
-  addEventListener('popstate',()=>{if(sv.classList.contains('open'))close()});
-})();
 document.getElementById('lbx').onclick=lbClose;
 document.getElementById('lbp').onclick=()=>{lbI=(lbI-1+lbSet.length)%lbSet.length;lbShow()};
 document.getElementById('lbn2').onclick=()=>{lbI=(lbI+1)%lbSet.length;lbShow()};
@@ -489,7 +426,7 @@ detail.addEventListener('click',async e=>{
   const check=async()=>{if(document.hidden||Date.now()-at<20000)return;at=Date.now();
     try{const r=await fetch(location.pathname,{cache:'no-store'});if(!r.ok)return;const m=(await r.text()).match(/name="site-ver" content="([^"]+)"/);
       if(!m||m[1]===ver||sessionStorage.getItem('ver')===m[1])return;
-      if(document.querySelector('#sv.open,#lb.open')){at=0;return}
+      if(document.querySelector('#lb.open')){at=0;return}
       sessionStorage.setItem('ver',m[1]);location.reload()}catch(e){}};
   document.addEventListener('visibilitychange',check);addEventListener('pageshow',check);addEventListener('focus',check);setInterval(check,60000);
 })();

@@ -1,4 +1,4 @@
-"""投稿案ごとに「全部つなげた1枚」（NNN/sheet.jpg＝すぐ出る軽い版、NNN/sheet_hd.webp＝高画質版、NNN/view/NN.webp＝拡大して読む用の1枚ずつ）と、一覧用の小さい画像（NNN/thumb.jpg）を作る。
+"""投稿案ごとに「全部つなげた1枚」（NNN/sheet.jpg。サイトには出さない。チャットで先に見せる用）と、一覧用の小さい画像（NNN/thumb.jpg）を作る。
 
 使い方：
   python3 hikaku15/tools/make_sheets.py          … 変わった投稿案だけ全部作り直す
@@ -75,20 +75,6 @@ def make_sheet(files, out, key, hd=False):
     sheet.save(out, quality=80, optimize=True, progressive=True, comment=key)
 
 
-def make_view(files, folder):
-    """拡大して読むための1枚ずつの画像（NNN/view/NN.webp）。元の画像と同じ細かさのまま、軽くしたもの。"""
-    folder.mkdir(exist_ok=True)
-    keep = {f"{n:02d}.webp" for n, _ in files}
-    for old in folder.glob("*.webp"):
-        if old.name not in keep:
-            old.unlink()
-    for n, f in files:
-        im = Image.open(f).convert("RGB")
-        if im.width > 1400:
-            im = im.resize((1400, round(im.height * 1400 / im.width)), Image.LANCZOS)
-        im.save(folder / f"{n:02d}.webp", "WEBP", quality=82, method=4)
-
-
 def run(plans_dir, only=None):
     plans_dir, made = Path(plans_dir), []
     for p in json.loads((plans_dir / "index.json").read_text(encoding="utf-8")):
@@ -109,11 +95,7 @@ def run(plans_dir, only=None):
             if p.get("posted") or p.get("botsu"):
                 continue
             key = digest(files)
-            hd = d / "sheet_hd.webp"
-            view = d / "view"
-            if not hd.is_file() or not view.is_dir() or not same(sheet, key):
-                make_view(files, view)
-                make_sheet(files, hd, key, hd=True)
+            if not same(sheet, key):
                 make_sheet(files, sheet, key)
                 made.append(str(sheet))
         except Exception as e:  # 1つ失敗しても、ほかの案は続ける
