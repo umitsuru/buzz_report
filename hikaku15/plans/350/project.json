@@ -292,16 +292,21 @@
       "image": "images/20.jpg"
     }
   ],
-  "status": "全20枚の原稿あり・1〜3枚目作成済み",
+  "status": "全20枚の原稿あり・1〜7枚目作成済み",
   "cover": "350/images/01.jpg",
   "img_ext": "jpg",
   "generated_pages": [
     1,
     2,
-    3
+    3,
+    4,
+    5,
+    6,
+    7
   ],
   "width": 1200,
   "height": 1200,
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜3枚目を1場面ずつ描き下ろし、ナレーション・吹き出し・ページ番号を配置。"
+  "image_note": "ChatGPTで各ページを個別に作成し、原稿の文字を配置。",
+  "img_gen": "chatgpt"
 }
