@@ -339,7 +339,7 @@
       "image": "images/20.jpg"
     }
   ],
-  "status": "全20枚作成済み（縦長版は1〜15枚目まで更新済み）",
+  "status": "全20枚作成済み",
   "cover": "361/images/01.jpg",
   "img_gen": "chatgpt",
   "generated_pages": [
@@ -365,6 +365,6 @@
     20
   ],
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで各ページを個別に作成し、原稿の文字を配置。",
+  "image_note": "縦長2:3（1200×1800px）で全20枚を再制作。人物の17枚はChatGPTで個別に描き、スマホ画面3枚と文字を組み直した。",
   "img_ext": "jpg"
 }
