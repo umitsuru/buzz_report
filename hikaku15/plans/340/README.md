@@ -11,3 +11,7 @@
 | 第4組　３人ともぽっちゃり | 第5組　全員色白 | 第6組　全員スポーツ女子 | 第7組　全員バリキャリ |
 |:---:|:---:|:---:|:---:|
 | [![第4組](images/04.jpg)](images/04.jpg) | [![第5組](images/05.jpg)](images/05.jpg) | [![第6組](images/06.jpg)](images/06.jpg) | [![第7組](images/07.jpg)](images/07.jpg) |
+
+| 第8組　全員ショートヘア | 第9組　全員甘えん坊 | 第10組　全員メガネ美人 |
+|:---:|:---:|:---:|
+| [![第8組](images/08.jpg)](images/08.jpg) | [![第9組](images/09.jpg)](images/09.jpg) | [![第10組](images/10.jpg)](images/10.jpg) |

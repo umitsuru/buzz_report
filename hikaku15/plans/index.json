@@ -11544,7 +11544,7 @@
     "maker": "chatgpt",
     "acc": "やまつる",
     "similar": [],
-    "status": "全10組の原稿あり・第1〜7組の画像作成済み",
+    "status": "全10組の画像作成済み",
     "format": "compare",
     "format_name": "縦2:3の実写写真・３人セットで10組から１組を選ぶ",
     "gafu_id": "photo",
@@ -11569,7 +11569,7 @@
     "cover": "340/images/01.jpg",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "第1〜7組を作成。第1〜3組はそのまま、以降も3人の全身写真の外に上250px・下500pxの白帯を付け、名前を省いたプロフィールを掲載。旧版はimages/old_v6。"
+    "img_gen_note": "第1〜10組を作成。第1〜3組はそのまま、以降も3人の全身写真の外に上250px・下500pxの白帯を付け、名前を省いたプロフィールを掲載。旧版はimages/old_v6。"
   },
   {
     "no": 341,
