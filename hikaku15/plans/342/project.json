@@ -12,7 +12,7 @@
   "aspect_ratio": "3:4",
   "format": "photo",
   "format_name": "縦3:4の写真（カップル3組）の上に文字の帯を足す・10か国",
-  "status": "3組のカップル版に作り直し・1〜5枚目の画像を作成中",
+  "status": "全10枚の原稿あり・1〜5枚目作成済み",
   "memo": "1枚に1か国、その国のカップル3組（6人）と「平均〇回」を見せる。数字は10か国を同じ聞き方で比べた2017年の会員調査の値。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/342/",
   "made_by": "Claude",
@@ -21,7 +21,13 @@
   "height": 1940,
   "image_count": 10,
   "planned_pages": 10,
-  "generated_pages": [],
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
   "reference_posts": [
     "参考投稿No.368（国旗と国名・灰色の壁・1枚1か国の形だけ）"
   ],
@@ -149,7 +155,9 @@
       "label": "フランス",
       "title": "平均 1.72回",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true,
+      "photo_only": "images/photo/01.jpg"
     },
     {
       "page": 2,
@@ -183,7 +191,9 @@
       "label": "ポーランド",
       "title": "平均 2.93回",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true,
+      "photo_only": "images/photo/02.jpg"
     },
     {
       "page": 3,
@@ -217,7 +227,9 @@
       "label": "スウェーデン",
       "title": "平均 1.99回",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true,
+      "photo_only": "images/photo/03.jpg"
     },
     {
       "page": 4,
@@ -251,7 +263,9 @@
       "label": "アメリカ",
       "title": "平均 2.32回",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true,
+      "photo_only": "images/photo/04.jpg"
     },
     {
       "page": 5,
@@ -285,7 +299,9 @@
       "label": "フィンランド",
       "title": "平均 1.68回",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true,
+      "photo_only": "images/photo/05.jpg"
     },
     {
       "page": 6,
@@ -458,8 +474,9 @@
       "image": "images/10.jpg"
     }
   ],
-  "image_note": "1〜3枚目を作成。国別にカップルの全身写真を新規生成。国旗・調査の平均値・端数に合わせたハート・出典を組版。",
+  "image_note": "1〜5枚目を各国3組6人の全身写真で新規作成。写真の上に国旗・国名・平均回数・ハート・指定の札を白い帯で追加。旧版はimages/old_v1。",
   "img_ext": "jpg",
   "generator": "ChatGPT",
-  "revised_by": "Claude Fable 5.2（2026-12-23・3組版）"
+  "revised_by": "Claude Fable 5.2（2026-12-23・3組版）",
+  "cover": "342/images/01.jpg"
 }
