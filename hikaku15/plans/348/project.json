@@ -13,7 +13,7 @@
   "aspect_ratio": "4:5",
   "format": "photo",
   "format_name": "縦4:5・実写のやまつるがラーメン店を紹介・20位から1位",
-  "status": "全20枚完成・1〜15枚目に大きな店名札を追加済み",
+  "status": "全20枚完成（大きな店名札を追加済み）",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/348/",
   "width": 1080,
   "height": 1350,
@@ -486,6 +486,6 @@
   "cover": "348/images/01.jpg",
   "img_gen": "mix",
   "generator": "Gemini・Claude・ChatGPT",
-  "image_note": "Geminiの写真とClaudeの順位・説明を保ち、ChatGPTが1〜15枚目に大きな店名札を重ねた。元写真はそのまま。背景に看板を入れた版は images/old_v2/ に保存。",
+  "image_note": "Geminiの写真とClaudeの順位・説明を保ち、ChatGPTが1〜20枚目に大きな店名札を重ねた。元写真はそのまま。背景に看板を入れた版は images/old_v2/ に保存。",
   "img_ext": "jpg"
 }
