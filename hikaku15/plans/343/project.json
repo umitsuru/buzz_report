@@ -12,7 +12,7 @@
   "aspect_ratio": "2:3",
   "format": "photo",
   "format_name": "縦2:3の写真（4人の全身）の外に文字の帯を足す・20か国",
-  "status": "全20枚の原稿あり・1〜15枚目作成済み",
+  "status": "全20枚作成済み",
   "memo": "参考投稿No.368の形式をもとに、灰色の壁を背景に左から21歳・31歳・41歳・51歳の4人を全身で並べる。国旗と国名、4人の年齢は写真の外の白い帯に置く。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/343/",
   "made_by": "Claude",
@@ -36,7 +36,12 @@
     12,
     13,
     14,
-    15
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "reference_posts": [
     "参考投稿No.368（国旗と国名・灰色の壁・1枚1か国の形だけ）"
@@ -46,7 +51,7 @@
     "defined_in": "common.md",
     "reference_image": "../../posts/20261214_2132399947341263119/img/01.jpg"
   },
-  "bot_instruction": "1〜15枚目は完成済み。16〜20枚目を順に作る。国名と年齢は英語で表記する。",
+  "bot_instruction": "全20枚完成済み。追加指示があるまで作り直さない。",
   "post_text_ideas": [
     "国別、モテる美脚美女。\n21歳・31歳・41歳・51歳。\n\nあなたの好みは、何か国目の何歳？",
     "20か国の21歳・31歳・41歳・51歳を並べてみた。\n\n正直、51歳がいちばん強い国がある。",
@@ -1635,7 +1640,9 @@
       "title": "21歳・31歳・41歳・51歳",
       "file": "16.md",
       "image": "images/16.jpg",
-      "country_en": "PHILIPPINES"
+      "country_en": "PHILIPPINES",
+      "photo_only": "images/photo/16.jpg",
+      "generated": true
     },
     {
       "page": 17,
@@ -1681,7 +1688,9 @@
       "title": "21歳・31歳・41歳・51歳",
       "file": "17.md",
       "image": "images/17.jpg",
-      "country_en": "POLAND"
+      "country_en": "POLAND",
+      "photo_only": "images/photo/17.jpg",
+      "generated": true
     },
     {
       "page": 18,
@@ -1727,7 +1736,9 @@
       "title": "21歳・31歳・41歳・51歳",
       "file": "18.md",
       "image": "images/18.jpg",
-      "country_en": "MOROCCO"
+      "country_en": "MOROCCO",
+      "photo_only": "images/photo/18.jpg",
+      "generated": true
     },
     {
       "page": 19,
@@ -1773,7 +1784,9 @@
       "title": "21歳・31歳・41歳・51歳",
       "file": "19.md",
       "image": "images/19.jpg",
-      "country_en": "AUSTRALIA"
+      "country_en": "AUSTRALIA",
+      "photo_only": "images/photo/19.jpg",
+      "generated": true
     },
     {
       "page": 20,
@@ -1819,10 +1832,12 @@
       "title": "21歳・31歳・41歳・51歳",
       "file": "20.md",
       "image": "images/20.jpg",
-      "country_en": "JAPAN"
+      "country_en": "JAPAN",
+      "photo_only": "images/photo/20.jpg",
+      "generated": true
     }
   ],
-  "image_note": "1〜15枚目の国名と年齢を英語で表記。1・3枚目は写真をそのまま使い、上下の白帯のみ変更。ほかは4人の全身写真から新規作成。日本語版はimages/old_v2。",
+  "image_note": "1〜20枚目の国名と年齢を英語で表記。1・3枚目は写真をそのまま使い、上下の白帯のみ変更。ほかは4人の全身写真から新規作成。日本語版はimages/old_v2。",
   "img_ext": "jpg",
   "generator": "ChatGPT",
   "revised_by": "Claude Fable 5.2（2026-12-23・4人版）",
