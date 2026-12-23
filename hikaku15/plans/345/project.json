@@ -9,7 +9,7 @@
   "aspect_ratio": "2:3",
   "format": "manga2",
   "format_name": "縦長2:3・上下2コマ（見せ場は1枚まるごと）・全20枚の物語",
-  "status": "全20枚の原稿あり・1〜3枚目作成済み",
+  "status": "全20枚の原稿あり・1〜7枚目作成済み",
   "memo": "夜中に入ってきた初仕事の泥棒に男がひと目ぼれし、通報するはずがお見合いのような会話になり、結局結婚するまでを大まじめに描くラブコメ。彼女は最後まで何も盗めず、20枚目で夫の名前入りプリンを食べて「初めて盗めた」と言うのが、1枚目を裏返したオチ。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/345/",
   "made_by": "Claude",
@@ -21,7 +21,11 @@
   "generated_pages": [
     1,
     2,
-    3
+    3,
+    4,
+    5,
+    6,
+    7
   ],
   "style": {
     "gafu_id": "plan-046",
@@ -32,7 +36,7 @@
   "reference_plans": [
     327
   ],
-  "bot_instruction": "投稿案No.345の1〜20枚目（全20枚）を作る。common.mdと該当ページを読み、一度に1枚を個別生成して images/NN.jpg に保存する。",
+  "bot_instruction": "1〜7枚目は作成済み。8〜20枚目は common.md と各ページの原稿に沿って1コマずつ描く。",
   "fiction_notice": "架空の創作。登場人物は全員、架空の成人。",
   "post_text_ideas": [
     "夜中に入ってきた泥棒が、ドタイプすぎて結婚した話。",
@@ -183,7 +187,8 @@
         }
       ],
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -207,7 +212,8 @@
         }
       ],
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -232,7 +238,8 @@
         }
       ],
       "file": "06.md",
-      "image": "images/06.jpg"
+      "image": "images/06.jpg",
+      "generated": true
     },
     {
       "page": 7,
@@ -257,7 +264,8 @@
         }
       ],
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "generated": true
     },
     {
       "page": 8,
@@ -570,7 +578,7 @@
       "image": "images/20.jpg"
     }
   ],
-  "image_note": "1〜3枚目を作成。上下の場面を1コマずつ新たに描き、No.327の画風で題名・時刻・せりふを組版。",
+  "image_note": "1〜7枚目を作成。上下の場面を1コマずつ新たに描き、No.327の画風で題名・時刻・せりふを組版。4・13・19枚目は1枚絵。",
   "cover": "345/images/01.jpg",
   "img_ext": "jpg",
   "generator": "ChatGPT"
