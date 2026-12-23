@@ -13,7 +13,7 @@
   "image_count": 10,
   "maker": "chatgpt",
   "made_by": "ChatGPT",
-  "status": "全10枚の原稿あり・1〜5枚目作成済み",
+  "status": "全10枚作成済み",
   "similar": [
     282,
     359,
@@ -212,7 +212,7 @@
       "original_page": 39,
       "source_plan": 282,
       "source_page": 6,
-      "generated": false,
+      "generated": true,
       "camera1": "部屋の正面全景。ボブの女性は左の男性を睨み、眉を吊り上げる。彼はおどおどして斜め下へ。両端を空ける。",
       "camera2": "同じ位置から二人の座った顔を描き起こす。右の女性が天井をあおぎ、左の男は視線を床に落として冷や汗。右端を空ける。"
     },
@@ -240,7 +240,7 @@
       ],
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false,
+      "generated": true,
       "source_plan": 282,
       "source_page": 7,
       "camera1": "街灯の下で正面やや引き。前髪の長い男性が目を見開いて左腕の時計を確認し、マフラーの女性が気まずそうにうつむく。両端を空ける。",
@@ -266,7 +266,7 @@
           "…二番目も埋まってるの？"
         ]
       ],
-      "generated": false,
+      "generated": true,
       "source_plan": 282,
       "source_page": 8,
       "camera1": "グラスの高さ。ゆるく髪を巻いた女性が男性を見つめ、目をうるませる。スーツで七三分けの男は左向きに視線をそらす。右端を空ける。",
@@ -292,7 +292,7 @@
           "…今日から？"
         ]
       ],
-      "generated": false,
+      "generated": true,
       "source_plan": 282,
       "source_page": 9,
       "camera1": "教会の正面から二人の胸から上。花嫁は目を細めて顔を左へ、花婿は自信たっぷりに微笑み花嫁を見ている。右端を空ける。",
@@ -318,7 +318,7 @@
       ],
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false,
+      "generated": true,
       "source_plan": 282,
       "source_page": 10,
       "camera1": "テーブルの横から。ボブの女性が両手を胸元に組み流し目で男性を見る。左の男性は落ち着いた笑顔で聞く。右端を空ける。",
@@ -330,7 +330,12 @@
     "images/02.jpg",
     "images/03.jpg",
     "images/04.jpg",
-    "images/05.jpg"
+    "images/05.jpg",
+    "images/06.jpg",
+    "images/07.jpg",
+    "images/08.jpg",
+    "images/09.jpg",
+    "images/10.jpg"
   ],
   "img_ext": "jpg",
   "generator": "chatgpt",
@@ -348,7 +353,12 @@
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
   ],
-  "image_note": "No.282と同じ題名とセリフの白黒鉛筆画版。1〜5枚目の上下を別々に描き起こし、縦書きの吹き出しを配置。"
+  "image_note": "No.282と同じ題名とセリフの白黒鉛筆画版。1〜10枚目の上下を別々に描き起こし、縦書きの吹き出しを配置。"
 }
