@@ -3,7 +3,7 @@
   "created": "2026-12-23",
   "maker": "claude",
   "acc": "うみつる",
-  "status": "全20枚の原稿あり・1〜15枚目作成済み",
+  "status": "全20枚作成済み",
   "format": "illustration",
   "format_name": "縦2:3・人物図鑑・1枚に1人（全身）",
   "style_name": "萌え系アニメの人物図鑑（大きな瞳・パステル・付箋の注釈）",
@@ -230,35 +230,40 @@
       "label": "葛飾北斎",
       "title": "引っ越しが趣味の絵師",
       "file": "16.md",
-      "generated": false
+      "generated": true,
+      "image": "images/16.jpg"
     },
     {
       "page": 17,
       "label": "平賀源内",
       "title": "副業が多すぎる会社員",
       "file": "17.md",
-      "generated": false
+      "generated": true,
+      "image": "images/17.jpg"
     },
     {
       "page": 18,
       "label": "松尾芭蕉",
       "title": "歩いて通う書店員",
       "file": "18.md",
-      "generated": false
+      "generated": true,
+      "image": "images/18.jpg"
     },
     {
       "page": 19,
       "label": "福沢諭吉",
       "title": "立ち直りが早い英語講師",
       "file": "19.md",
-      "generated": false
+      "generated": true,
+      "image": "images/19.jpg"
     },
     {
       "page": 20,
       "label": "伊能忠敬",
       "title": "遅咲きの社会人大学院生",
       "file": "20.md",
-      "generated": false
+      "generated": true,
+      "image": "images/20.jpg"
     }
   ],
   "generator": "ChatGPT",
@@ -460,7 +465,12 @@
     12,
     13,
     14,
-    15
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "cover": "338/images/01.jpg",
   "love_rule": [
