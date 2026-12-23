@@ -357,7 +357,7 @@
       "image": "images/20.jpg"
     }
   ],
-  "status": "全20枚の原稿あり・1〜15枚目作成済み",
+  "status": "全20枚作成済み",
   "cover": "363/images/01.jpg",
   "img_gen": "chatgpt",
   "generated_pages": [
@@ -375,7 +375,12 @@
     12,
     13,
     14,
-    15
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "generator": "ChatGPT",
   "image_note": "ChatGPTで各ページを個別に作成し、原稿の文字を配置。",
