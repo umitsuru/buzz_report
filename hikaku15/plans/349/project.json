@@ -283,7 +283,7 @@
       "image": "images/20.jpg"
     }
   ],
-  "status": "全20枚の原稿あり・1〜10枚目作成済み",
+  "status": "全20枚の原稿あり・1〜15枚目作成済み",
   "cover": "349/images/01.jpg",
   "img_gen": "chatgpt",
   "generated_pages": [
@@ -296,7 +296,12 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
   ],
   "generator": "ChatGPT",
   "image_note": "トーク画面を1枚ずつ原稿から組み、夫のアイコンと19・20枚目の写真をChatGPTで個別に生成。",
