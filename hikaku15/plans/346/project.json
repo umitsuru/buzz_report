@@ -23,7 +23,24 @@
   "generated_pages": [
     1,
     2,
-    3
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "style": {
     "name": "実写・一人暮らしの部屋の自然なスナップ（実写版うみつる）",
@@ -675,7 +692,8 @@
       "fact": "楽天年間ランキング2026家電で2位。商品名に自動ゴミ収集ドック付と明記",
       "fact_url": "https://event.rakuten.co.jp/rankingyearly/appliance/",
       "file": "18.md",
-      "image": "images/18.jpg"
+      "image": "images/18.jpg",
+      "card_bottom": 395
     },
     {
       "page": 19,
