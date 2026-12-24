@@ -316,7 +316,7 @@
     "年賀状の宛名を、ちゃんと見ていなかった私も悪い。"
   ],
   "memo": "元日、自宅に届いた年賀状の赤ちゃんが夫そっくりで妻が夫を問いつめるが、宛名は義父（68）だった。夫が実家で実況し、最後は2年前から全部知っていた義母がいちばん強い。落ちは夫の大阪出張の領収書。",
-  "status": "原稿完成・画像はまだ",
+  "status": "全20枚の原稿あり・1〜5枚目作成済み",
   "fact_check": [
     {
       "point": "元日の朝10時台に年賀状が届いていて不自然でないか",
@@ -334,5 +334,17 @@
       "source": "計算（2026年12月24日が木曜）"
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/367/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/367/",
+  "cover": "367/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで年賀状の写真と富士山アイコンを作成し、原稿どおりにトーク画面を組版。"
 }
