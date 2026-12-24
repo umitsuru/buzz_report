@@ -308,7 +308,7 @@
     "おたがい「はじめまして」と言った。お母さんだけが、ずっとにこにこしていた。"
   ],
   "memo": "結婚のあいさつに行ったら、彼女の父が前夜キャバクラで肩を組んだおじさんだった。2人は「はじめまして」のふりで同盟を組むが、お母さんは前夜から全部知っていて、前半のにこにこのセリフが読み返すと怖い。正月に限らず、いつでも出せる。",
-  "status": "原稿完成・画像はまだ",
+  "status": "全20枚の原稿あり・1〜5枚目作成済み",
   "fact_check": [
     {
       "point": "事実確認が必要な点",
@@ -316,5 +316,17 @@
       "source": ""
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/369/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/369/",
+  "cover": "369/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで各場面を個別に作画し、原稿に合わせて文字を配置。"
 }
