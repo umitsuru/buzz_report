@@ -53,7 +53,8 @@
       "bottom": "受取人、奥さんじゃない",
       "point": "死亡保険金の受取人がだれになっているかを知っているのは、契約者と保険のお姉さんだけ。となりで笑う奥さんは知らない（ぞっとする）",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -70,7 +71,8 @@
       "bottom": "これ、全部自腹",
       "point": "職場まわりで配るアメやお菓子は、会社の経費ではなく自分のお財布から（自腹あるある）",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -87,7 +89,8 @@
       "bottom": "私の棒だけ、地面",
       "point": "朝礼で成績を貼り出される。棒グラフの自分のところだけ、のびていない（つらい笑い）",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -104,7 +107,8 @@
       "bottom": "痔の給付金、3回目",
       "point": "給付金の手続きをするから、お客さまの病気は全部知っている。胸を張る部長の、いちばん言えない病名（下品な笑い）",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -120,7 +124,8 @@
       "bottom": "第一声が『保険なら無理』",
       "point": "この仕事をはじめると、友だちからの返事が変わる。まだ何も言っていないのに断られる（さびしい笑い）",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -372,7 +377,7 @@
       "image": "images/20.jpg"
     }
   ],
-  "status": "原稿完成・画像はまだ",
+  "status": "全20枚の原稿あり・1〜5枚目作成済み",
   "fact_check": [
     {
       "page": "1・20",
@@ -447,5 +452,19 @@
       "source": "https://gendai.media/articles/-/113894"
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/373/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/373/",
+  "cover": "373/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで各ページの上下を個別に作画し、原稿どおりの札・セリフ・心の声を配置。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで各ページの上下を個別に作画し、原稿どおりの札・セリフ・心の声を配置。",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
 }
