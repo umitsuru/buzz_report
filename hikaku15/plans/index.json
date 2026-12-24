@@ -7793,7 +7793,7 @@
       "at": "2026-12-25T06:53:00+09:00",
       "via": "Postiz",
       "postiz_id": "cmy23lygr11fqpc085vg2zb8z",
-      "url": null,
+      "url": "https://x.com/umitsuru_fire/status/2136219021108208066",
       "text": "元カレの子を妊娠していると分かった女と男の物語。",
       "impressions": null,
       "impressions_at": null,
@@ -11579,7 +11579,7 @@
     "maker": "chatgpt",
     "acc": "やまつる",
     "similar": [],
-    "status": "全6組の画像作成済み",
+    "status": "投稿済み",
     "format": "compare",
     "format_name": "縦9:16（写真は縦2:3）・３人セットで6組から１組を選ぶ",
     "gafu_id": "photo",
@@ -11600,7 +11600,17 @@
     "cover": "340/images/01.jpg",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "全6組の写真をChatGPTで新規作成。各組3人のカメラ目線の集合写真（1440×2160）に、原稿から国旗と文字を上下に組版（1440×2560）。旧10組版は images/old_v8。"
+    "img_gen_note": "全6組の写真をChatGPTで新規作成。各組3人のカメラ目線の集合写真（1440×2160）に、原稿から国旗と文字を上下に組版（1440×2560）。旧10組版は images/old_v8。",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-25T07:09:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmy24600f11n0pc08la4q78oc",
+      "url": "https://x.com/yamatsullu/status/2136222786351734942",
+      "text": "一夫多妻の制度なら、どの３人組と結婚したい？",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 341,
