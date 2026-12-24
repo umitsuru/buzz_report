@@ -10,13 +10,13 @@
   "similar": [
     346
   ],
-  "aspect_ratio": "4:5",
+  "aspect_ratio": "9:16",
   "format": "photo",
-  "format_name": "縦4:5・実写のやまつるがラーメン店を紹介・20位から1位",
+  "format_name": "縦9:16・実写のやまつるがラーメン店を紹介・20位から1位（写真の下に人気メニューと麺・スープ）",
   "status": "全20枚完成（大きな店名札を追加済み）",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/348/",
   "width": 1080,
-  "height": 1350,
+  "height": 1920,
   "image_count": 20,
   "planned_pages": 20,
   "generated_pages": [
@@ -80,7 +80,25 @@
       "fact": "福島・会津発。手ごろな中華そばとギョーザが定番",
       "fact_url": "https://www.kourakuen.co.jp/",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "info": {
+        "rank_label": "おすすめ3品",
+        "menus": [
+          "中華そば",
+          "味噌野菜たんめん",
+          "餃子"
+        ],
+        "soup": "豚ガラと鶏ガラに魚介を合わせた、あっさり醤油",
+        "noodle": "コシとのどごしを大事にした麺",
+        "extra": [],
+        "basis": "公式が中華そばを看板として紹介、3品とも公式グランドメニューに掲載。投票サイトは1位中華そばだが参加86人と少ないので順位は付けない。",
+        "sources": [
+          "https://www.kourakuen.co.jp/",
+          "https://stores.kourakuen.co.jp/grandmenu",
+          "https://ranking.net/rankings/best-kourakuen-menu"
+        ],
+        "unsure": "麺の太さ・多加水・ちぢれは公式で確認できず（書いていない）。2・3品目は定番として選んだだけ。"
+      }
     },
     {
       "page": 2,
@@ -102,7 +120,26 @@
       "fact_url": "https://www.kagetsu.co.jp/",
       "file": "02.md",
       "image": "images/02.jpg",
-      "card_bottom": 800
+      "card_bottom": 800,
+      "info": {
+        "rank_label": "おすすめ3品",
+        "menus": [
+          "嵐げんこつらあめん",
+          "嵐げんこつらあめん塩",
+          "嵐げんこつらあめん味噌"
+        ],
+        "soup": "げんこつを煮込み、背脂をきかせた豚骨醤油",
+        "noodle": "細麺か中太麺かを、好みで選べる",
+        "extra": [],
+        "basis": "読者投票（323票・2023年8月）で1位げんこつ、2位塩、ラーメンでは次が味噌（全体では3位餃子、4位鉄板イタめし）。別の投票サイト（150人）でも1位は同じ。3品とも公式の定番に掲載。",
+        "sources": [
+          "https://www.kagetsu.co.jp/",
+          "https://www.kagetsu.co.jp/menu/%e3%83%a1%e3%83%8b%e3%83%a5%e3%83%bc%ef%bc%92_%e9%80%9a%e5%b8%b8%e3%83%a1%e3%83%8b%e3%83%a5%e3%83%bc/",
+          "https://macaro-ni.jp/131536",
+          "https://ranking.net/rankings/best-kagetsu-menu"
+        ],
+        "unsure": "順位は『ラーメンだけ』で並べたもの。調査が2023年と古いので、気になるなら「おすすめ3品」に下げてよい。"
+      }
     },
     {
       "page": 3,
@@ -123,7 +160,26 @@
       "fact": "東京・足立発。郊外の幹線道路沿いに多く、味噌ラーメンが看板",
       "fact_url": "https://www.kurumayaramen.co.jp/",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "info": {
+        "rank_label": "おすすめ3品",
+        "menus": [
+          "味噌ラーメン",
+          "ねぎ味噌ラーメン",
+          "味噌担々麺"
+        ],
+        "soup": "豚骨・鶏ガラ・昆布だしに北海道の米味噌",
+        "noodle": "太麺と細麺がある、小麦のちぢれ麺",
+        "extra": [],
+        "basis": "3品とも公式の味噌味メニューに掲載。投票サイト（106人）の上位3つと同じ並び。スープ・味噌・麺は公式『おいしさの秘密』。",
+        "sources": [
+          "https://www.kurumayaramen.co.jp/",
+          "https://www.kurumayaramen.co.jp/tips.htm",
+          "https://www.kurumayaramen.co.jp/menu/list_miso.htm",
+          "https://ranking.net/rankings/best-kurumayaramen-menu"
+        ],
+        "unsure": "公式トップに『人気ラーメンランキング（2026年11月集計分）』の画像があるが、文字で読めず中身は未確認。これを目で確かめれば「人気ベスト3」にできる。"
+      }
     },
     {
       "page": 4,
@@ -144,7 +200,26 @@
       "fact": "味噌の蔵元が始めた味噌らーめん専門店で、産地別の味噌から選ぶ",
       "fact_url": "https://misoya.net/",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "info": {
+        "rank_label": "おすすめ3品",
+        "menus": [
+          "北海道味噌らーめん",
+          "北海道味噌 炙りチャーシュー麺",
+          "信州味噌らーめん"
+        ],
+        "soup": "辛口でコクが深い、北海道の赤い米味噌スープ",
+        "noodle": "スープをよく拾う中太のちぢれ麺",
+        "extra": [],
+        "basis": "公式が北海道味噌を『代表する人気の味噌』と紹介。炙りチャーシュー麺は業界紙と記事で『創業からの人気メニュー』『一番人気』とあるが売上の数字はない。",
+        "sources": [
+          "https://misoya.net/",
+          "https://misoya.net/menu/",
+          "https://news.nissyoku.co.jp/?p=130580",
+          "https://yomuno.jp/posts/143038"
+        ],
+        "unsure": "2品目の正式名は『北海道味噌 味噌漬け炙り チャーシュー麺』（長いので縮めた）。中太ちぢれ麺の出典は2013年の業界紙で、いまも同じかは公式で未確認。"
+      }
     },
     {
       "page": 5,
@@ -165,7 +240,25 @@
       "fact": "石川県の国道8号線沿いで始まり、炒め野菜たっぷりの野菜らーめんが看板",
       "fact_url": "https://www.hachiban.jp/",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "info": {
+        "rank_label": "おすすめ3品",
+        "menus": [
+          "野菜らーめん 味噌",
+          "野菜らーめん 塩",
+          "餃子"
+        ],
+        "soup": "炒め野菜のうまみがとけた、味を選べるスープ",
+        "noodle": "野菜に負けない、太めのちぢれ麺",
+        "extra": [],
+        "basis": "公式トップが『野菜らーめん』と『餃子』を主力として紹介。味は味噌・塩・醤油・バター風味の4つ（Wikipedia）。",
+        "sources": [
+          "https://www.hachiban.jp/",
+          "https://ja.wikipedia.org/wiki/8番らーめん",
+          "https://zaikei.co.jp/releases/3252772/"
+        ],
+        "unsure": "公式メニューページが開けず、味ごとの正式な書き方（『野菜らーめん 味噌』等）と餃子の正式名は未確認。味の人気順の根拠は見つからず。麺はWikipedia（2025年4月時点の写し）のみ。とんこつは期間限定なので入れていない。"
+      }
     },
     {
       "page": 6,
@@ -186,7 +279,24 @@
       "fact": "同じ名前でも店ごとに味や営業時間が違うことで知られ、たれであえたネギをのせるネギラーメンが名物",
       "fact_url": "https://ja.wikipedia.org/wiki/ラーメンショップ",
       "file": "06.md",
-      "image": "images/06.jpg"
+      "image": "images/06.jpg",
+      "info": {
+        "rank_label": "おすすめ3品",
+        "menus": [
+          "ネギラーメン",
+          "ネギチャーシューメン",
+          "ネギ味噌ラーメン"
+        ],
+        "soup": "豚骨のだしが濃い醤油味。濃さは店しだい",
+        "noodle": "本部の麺を使うが、店で印象が変わる",
+        "extra": [],
+        "basis": "ネギラーメンが看板（Wikipedia）。実食記事の店にねぎラーメン・ねぎみそ・ねぎチャーシューがある。本部が出すのは麺・タレ・丼と作り方だけで、店ごとの自由度が高い。",
+        "sources": [
+          "https://ja.wikipedia.org/wiki/ラーメンショップ",
+          "https://yomuno.jp/posts/134325"
+        ],
+        "unsure": "公式サイトがなく、品名の書き方（ネギ／ねぎ）・有無・味は店ごとに違う。画像には『店により異なる』と入れるのがおすすめ。麺の太さは1店の記事で中細ストレートとあるだけなので書いていない。"
+      }
     },
     {
       "page": 7,
@@ -207,7 +317,26 @@
       "fact": "京都の屋台から始まった豚骨醤油のチェーン",
       "fact_url": "https://www.4527.com/",
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "info": {
+        "rank_label": "おすすめ3品",
+        "menus": [
+          "ラーメン",
+          "チャーシュー麺",
+          "野菜ラーメン"
+        ],
+        "soup": "屋台のころから続く、コク深い豚骨醤油",
+        "noodle": "のどごしとコシを両立した自家製麺",
+        "extra": [],
+        "basis": "3品とも公式の麺類ページに掲載。スープ・麺の言い方は公式トップの説明どおり。人気順の根拠はなし。",
+        "sources": [
+          "https://www.4527.com/",
+          "https://www.4527.com/menu/",
+          "https://www.4527.com/menu/noodles.html",
+          "https://aumo.jp/articles/731614"
+        ],
+        "unsure": "麺の太さ・形は公式に書かれておらず未確認（記事にはチャーシューメンが中太ストレートとあるだけ）。"
+      }
     },
     {
       "page": 8,
@@ -228,7 +357,24 @@
       "fact": "無料トッピング（ニンニク・ヤサイ・アブラ・カラメ）を声で伝える方式",
       "fact_url": "https://www.butayama.com/",
       "file": "08.md",
-      "image": "images/08.jpg"
+      "image": "images/08.jpg",
+      "info": {
+        "rank_label": "おすすめ3品",
+        "menus": [
+          "小ラーメン",
+          "小ぶた",
+          "小汁なし"
+        ],
+        "soup": "豚肉と骨を煮込んだ、濃い醤油味",
+        "noodle": "わしわし食べる、強力粉の極太麺",
+        "extra": [],
+        "basis": "3品とも公式メニューに掲載（ラーメン・ぶた・汁なしの各サイズ）。スープ・麺は公式の説明。公式は初めての人に小かミニをすすめている。",
+        "sources": [
+          "https://www.butayama.com/",
+          "https://www.butayama.com/menu"
+        ],
+        "unsure": "人気順の根拠はなし。『味噌山』は10月〜3月の期間限定なので入れていない。"
+      }
     },
     {
       "page": 9,
@@ -249,7 +395,29 @@
       "fact": "名古屋発。和風とんこつのラーメンを、スプーンとフォークが一体になったラーメンフォークで食べる",
       "fact_url": "https://www.sugakico.co.jp/",
       "file": "09.md",
-      "image": "images/09.jpg"
+      "image": "images/09.jpg",
+      "info": {
+        "rank_label": "おすすめ3品",
+        "menus": [
+          "ラーメン",
+          "肉入ラーメン",
+          "特製ラーメン"
+        ],
+        "soup": "昆布と魚介のだしがきいた、和風とんこつ",
+        "noodle": "",
+        "extra": [
+          "名物",
+          "スプーンとフォークが一体のラーメンフォーク"
+        ],
+        "basis": "3品とも公式メニューに掲載。読者投票（312票・2023年）と投票サイト（81人）はどちらも1位ラーメン、特製ラーメンは4位。2位以下は2つで食い違うので順位は付けない。",
+        "sources": [
+          "https://www.sugakico.co.jp/menu/",
+          "https://macaro-ni.jp/125113",
+          "https://macaro-ni.jp/125113?page=2",
+          "https://ranking.net/rankings/best-sugakiya-menu"
+        ],
+        "unsure": "麺の特徴（太さ・形）を書いた資料が見つからず、noodleは空欄。この店だけ麺の行を省くか、別に確かめてほしい。"
+      }
     },
     {
       "page": 10,
@@ -270,7 +438,25 @@
       "fact": "滋賀発。鶏がら醤油に背脂を浮かべた京都風で、麺のかたさ・背脂・ネギなどを好みで頼める",
       "fact_url": "https://www.lairaitei.co.jp/",
       "file": "10.md",
-      "image": "images/10.jpg"
+      "image": "images/10.jpg",
+      "info": {
+        "rank_label": "人気ベスト3",
+        "menus": [
+          "こってりラーメン",
+          "旨辛麺",
+          "ラーメン"
+        ],
+        "soup": "鶏ガラ醤油に背脂が浮く、京都風のスープ",
+        "noodle": "かたさを好みで選べる細めの麺",
+        "extra": [],
+        "basis": "投票サイト（参加359人・2026年12月更新）で1位こってりラーメン、2位旨辛麺、3位ラーメン。スープと細麺はWikipediaと記事。",
+        "sources": [
+          "https://ranking.net/rankings/best-rairaitei-menu",
+          "https://ja.wikipedia.org/wiki/来来亭",
+          "https://macaro-ni.jp/142462"
+        ],
+        "unsure": "公式サイトが開けず、3品がいま売られているかは公式で未確認。写真の看板（ラーメン）は投票では3位なので1番目にしていない。"
+      }
     },
     {
       "page": 11,
@@ -291,7 +477,26 @@
       "fact": "京都・北白川発の背脂醤油。卓上の青ネギを好きなだけのせられる",
       "fact_url": "https://www.kairikiya.co.jp/",
       "file": "11.md",
-      "image": "images/11.jpg"
+      "image": "images/11.jpg",
+      "info": {
+        "rank_label": "おすすめ3品",
+        "menus": [
+          "京都背脂醤油ラーメン",
+          "京都背脂醤油 九条ねぎラーメン",
+          "コク旨ラーメン"
+        ],
+        "soup": "熟成醤油のキレと背脂のコク。後味すっきり",
+        "noodle": "かたさは注文のときに選べる",
+        "extra": [],
+        "basis": "3品とも公式のラーメンメニューと注目メニューに掲載。スープは公式の説明。人気順の根拠はなし。",
+        "sources": [
+          "https://www.kairikiya.co.jp/",
+          "https://www.kairikiya.co.jp/menu/menu_ramen",
+          "https://yomuno.jp/posts/137097",
+          "https://macaro-ni.jp/180157"
+        ],
+        "unsure": "麺の太さ・形は確認できず、確かめられた『かたさを選べる』だけを書いた。記事に『人気No.1の焼きめし』とあるが根拠不明。"
+      }
     },
     {
       "page": 12,
@@ -312,7 +517,24 @@
       "fact": "熟成醤油の肉そばが看板で、鉄板で出る玉子チャーハンも定番",
       "fact_url": "https://www.syodai-marugen.jp/",
       "file": "12.md",
-      "image": "images/12.jpg"
+      "image": "images/12.jpg",
+      "info": {
+        "rank_label": "人気ベスト3",
+        "menus": [
+          "熟成醤油ラーメン 肉そば",
+          "熟成醤油ラーメン",
+          "鉄板玉子チャーハン"
+        ],
+        "soup": "熟成醤油のコクと甘み、後味はあっさり",
+        "noodle": "コシが自慢の、自社で作る多加水麺",
+        "extra": [],
+        "basis": "会員アンケート（304人・2024年12月・期間限定を除く）で1位肉そば、2位熟成醤油ラーメン、3位は鉄板玉子チャーハンなど3品が同率。投票サイト（244人）も1位肉そば。",
+        "sources": [
+          "https://news.mynavi.jp/article/20241209-3079407/",
+          "https://ranking.net/rankings/best-marugen-menu"
+        ],
+        "unsure": "公式サイトは中身が読めず、正式名といまの販売は公式で未確認。3位は同率（味玉肉そば、熟成醤油チャーシュー麺も同じ）。麺の説明は肉そばのもの。"
+      }
     },
     {
       "page": 13,
@@ -333,7 +555,25 @@
       "fact": "大阪・道頓堀発。白菜の甘みが出たしょうゆ味のスープの「おいしいラーメン」が看板",
       "fact_url": "https://kamukura.co.jp/",
       "file": "13.md",
-      "image": "images/13.jpg"
+      "image": "images/13.jpg",
+      "info": {
+        "rank_label": "おすすめ3品",
+        "menus": [
+          "おいしいラーメン",
+          "煮玉子ラーメン",
+          "小チャーシュー煮玉子ラーメン"
+        ],
+        "soup": "白菜と豚バラのうまみがとけた黄金色のスープ",
+        "noodle": "パスタのような食感の中細ストレート麺",
+        "extra": [],
+        "basis": "3品とも公式レギュラーメニューに掲載。スープは公式の『黄金スープ』と記事。人気順の根拠はなし。",
+        "sources": [
+          "https://kamukura.co.jp/menu/",
+          "https://macaro-ni.jp/179642",
+          "https://aumo.jp/articles/731615"
+        ],
+        "unsure": "麺（中細ストレート）は記事1本だけで公式では未確認。記事には小チャーシュー煮玉子が『人気ナンバーワン』とあるが根拠不明。"
+      }
     },
     {
       "page": 14,
@@ -354,7 +594,24 @@
       "fact": "福島・喜多方の坂内食堂の流れをくみ、丼一面のチャーシューと平打ちちぢれ麺が特徴",
       "fact_url": "https://ban-nai.com/",
       "file": "14.md",
-      "image": "images/14.jpg"
+      "image": "images/14.jpg",
+      "info": {
+        "rank_label": "おすすめ3品",
+        "menus": [
+          "焼豚ラーメン",
+          "喜多方ラーメン",
+          "ねぎ焼豚ラーメン"
+        ],
+        "soup": "豚骨をじっくり炊いた、透きとおるあっさり味",
+        "noodle": "手もみでちぢれた、熟成多加水の麺",
+        "extra": [],
+        "basis": "公式メニューに喜多方ラーメンが『人気No.1メニュー』と明記。ねぎ焼豚は公式で『ファンの多い一品』。2位・3位の順位の根拠はないので順位は付けない。",
+        "sources": [
+          "https://ban-nai.com/menu",
+          "https://www.gltjp.com/ja/directory/item/13902/"
+        ],
+        "unsure": "写真の看板は焼豚ラーメンだが、公式の人気No.1は喜多方ラーメンなので1番目を入れ替えた。『平打ち』の言葉は公式メニューでは未確認。"
+      }
     },
     {
       "page": 15,
@@ -375,7 +632,24 @@
       "fact": "辛さの段階が選べる辛うまラーメンの店。味噌タンメンに辛い麻婆をかけた蒙古タンメンと、さらに辛い北極ラーメンが有名",
       "fact_url": "https://www.moukotanmen-nakamoto.com/",
       "file": "15.md",
-      "image": "images/15.jpg"
+      "image": "images/15.jpg",
+      "info": {
+        "rank_label": "人気ベスト3",
+        "menus": [
+          "蒙古タンメン",
+          "五目蒙古タンメン",
+          "北極ラーメン"
+        ],
+        "soup": "味噌タンメンに辛い麻婆豆腐をのせた味",
+        "noodle": "麻婆とスープにからむ、もちもち太麺",
+        "extra": [],
+        "basis": "公式が蒙古タンメンを『当店人気No.1メニュー』と明記。読者投票（306票・2024年11月）で1位蒙古タンメン、2位五目蒙古タンメン、3位北極ラーメン。3品とも公式メニューに掲載。",
+        "sources": [
+          "https://www.moukotanmen-nakamoto.com/menu/menu_ramen/",
+          "https://macaro-ni.jp/126614"
+        ],
+        "unsure": "太麺は投票記事の口コミが出典で、公式には麺の説明がない。"
+      }
     },
     {
       "page": 16,
@@ -396,7 +670,24 @@
       "fact": "家系で、麺のかたさ・味の濃さ・油の量を選べる",
       "fact_url": "https://shop.machidashoten.com/",
       "file": "16.md",
-      "image": "images/16.jpg"
+      "image": "images/16.jpg",
+      "info": {
+        "rank_label": "おすすめ3品",
+        "menus": [
+          "ラーメン",
+          "MAXラーメン",
+          "ネギラーメン"
+        ],
+        "soup": "豚骨と鶏ガラを炊いた、まろやかな豚骨醤油",
+        "noodle": "自社工場で作る、短めのもちもち中太麺",
+        "extra": [],
+        "basis": "3品とも公式メニューに掲載。スープ・麺は実食記事。人気順の根拠はなし。",
+        "sources": [
+          "https://machidashoten.com/menu",
+          "https://yomuno.jp/posts/128082"
+        ],
+        "unsure": "スープ・麺の説明は記事1本で、公式ページには書かれていない。記事によると塩とんこつも選べる。"
+      }
     },
     {
       "page": 17,
@@ -417,7 +708,25 @@
       "fact": "幹線道路沿いに多く、深夜も開いている店が多い。豚骨を煮込んだ濃いスープと太麺",
       "fact_url": "https://www.yamaokaya.com/",
       "file": "17.md",
-      "image": "images/17.jpg"
+      "image": "images/17.jpg",
+      "info": {
+        "rank_label": "おすすめ3品",
+        "menus": [
+          "醤油ラーメン",
+          "醤油ネギラーメン",
+          "特製味噌ラーメン"
+        ],
+        "soup": "水と豚骨だけを3日煮込む、濃厚な豚骨スープ",
+        "noodle": "小麦が香る、低加水のストレート太麺",
+        "extra": [],
+        "basis": "3品とも公式レギュラーメニューに掲載。スープ・麺は公式の説明。読者投票（114票）は1位醤油ラーメン、2位醤油ネギラーメン、3位は特製ギョーザ。票が少ないので順位は付けない。",
+        "sources": [
+          "https://www.yamaokaya.com/",
+          "https://www.yamaokaya.com/menus/yamaokaya/regular/",
+          "https://macaro-ni.jp/178332"
+        ],
+        "unsure": "3品目はラーメンの定番として選んだ（投票の3位はギョーザ）。公式の人気順は見つからず。"
+      }
     },
     {
       "page": 18,
@@ -438,7 +747,24 @@
       "fact": "福岡発。席ごとに仕切りのある「味集中カウンター」と、中央にのせる赤い秘伝のたれ",
       "fact_url": "https://ichiran.com/",
       "file": "18.md",
-      "image": "images/18.jpg"
+      "image": "images/18.jpg",
+      "info": {
+        "rank_label": "おすすめ3品",
+        "menus": [
+          "天然とんこつラーメン",
+          "釜だれとんこつラーメン",
+          "替玉"
+        ],
+        "soup": "豚の骨だけでとる、臭みのないとんこつ",
+        "noodle": "小麦を独自にブレンドした生麺",
+        "extra": [],
+        "basis": "公式のラーメンページに掲載の品。ほぼ1種類の専門店なので順位はなし。スープ・麺は公式の説明。",
+        "sources": [
+          "https://ichiran.com/ramen/",
+          "https://ichiran.com/ganso/"
+        ],
+        "unsure": "釜だれとんこつラーメンは一部の店だけのはず（公式ページでは別メニューとして並ぶが、扱う店は未確認）。麺が細麺・ストレートかは公式に書かれておらず書いていない。"
+      }
     },
     {
       "page": 19,
@@ -459,7 +785,24 @@
       "fact": "博多発の豚骨。白丸元味と赤丸新味の2本柱",
       "fact_url": "https://www.ippudo.com/",
       "file": "19.md",
-      "image": "images/19.jpg"
+      "image": "images/19.jpg",
+      "info": {
+        "rank_label": "おすすめ3品",
+        "menus": [
+          "白丸元味",
+          "赤丸新味",
+          "極からか麺"
+        ],
+        "soup": "白丸はまろやか豚骨、赤丸は香味油と辛みそ",
+        "noodle": "小麦の風味を楽しめる博多の細麺",
+        "extra": [],
+        "basis": "記事（2026年7月更新）に3品とも定番として掲載。投票サイト（76人）は1位白丸、2位赤丸、ラーメンでは次が極からか麺。参加が少ないので順位は付けない。",
+        "sources": [
+          "https://aumo.jp/articles/731308",
+          "https://ranking.net/rankings/best-ippudo-menu"
+        ],
+        "unsure": "公式サイトは中身が読めず、いまのメニューは公式で未確認。細麺の説明は白丸元味についての記事の書き方。"
+      }
     },
     {
       "page": 20,
@@ -480,12 +823,31 @@
       "fact": "京都発。鶏がらと野菜を煮込んだ、とろみの強い「こってり」スープ",
       "fact_url": "https://www.tenkaippin.co.jp/",
       "file": "20.md",
-      "image": "images/20.jpg"
+      "image": "images/20.jpg",
+      "info": {
+        "rank_label": "おすすめ3品",
+        "menus": [
+          "こってり",
+          "あっさり",
+          "屋台の味（こっさり）"
+        ],
+        "soup": "鶏がらと野菜を煮込んだ、ポタージュ級の濃さ",
+        "noodle": "とろみスープがしっかりからむ麺",
+        "extra": [],
+        "basis": "こってり・あっさりが基本で、中間のこっさりは『屋台の味』の名で出す店がある（Wikipedia、記事）。投票サイト（60人）は1位こってり、2位屋台の味、3位あっさり。参加が少ないので順位は付けない。",
+        "sources": [
+          "https://ja.wikipedia.org/wiki/天下一品",
+          "https://aumo.jp/articles/154560",
+          "https://macaro-ni.jp/150224",
+          "https://ranking.net/rankings/best-tenkaippin-menu"
+        ],
+        "unsure": "公式サイトは中身が読めず未確認。『屋台の味』は出していない店もある。麺の太さは確認できず書いていない。『味がさね』は終売。"
+      }
     }
   ],
   "cover": "348/images/01.jpg",
   "img_gen": "mix",
   "generator": "Gemini・Claude・ChatGPT",
-  "image_note": "Geminiの写真とClaudeの順位・説明を保ち、ChatGPTが1〜20枚目に大きな店名札を重ねた。元写真はそのまま。背景に看板を入れた版は images/old_v2/ に保存。",
+  "image_note": "Geminiの写真とClaudeの順位・説明を保ち、ChatGPTが1〜20枚目に大きな店名札を重ねた。元写真はそのまま。背景に看板を入れた版は images/old_v2/ に保存。 2026-12-24：写真の下に情報の帯（人気ベスト3またはおすすめ3品、スープ、麺）を足して縦9:16に。前の版は images/old_v3/。",
   "img_ext": "jpg"
 }
