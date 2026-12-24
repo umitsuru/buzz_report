@@ -8,16 +8,16 @@
   "similar": [
     348
   ],
-  "aspect_ratio": "4:5",
+  "aspect_ratio": "9:16",
   "format": "photo",
-  "format_name": "縦4:5・実写のうみつるが家電を紹介・20位から1位",
-  "status": "全20枚の原稿あり・残り17枚の画像を作成中",
+  "format_name": "縦9:16・実写のうみつるが家電を紹介・20位から1位（写真の下に特徴と使った人の声）",
+  "status": "全20枚作成済み",
   "memo": "本当に売っている家電20個を独自の順位で紹介。ひと言は体験談ではなく、商品の特徴＋軽いツッコミ。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/346/",
   "made_by": "Claude",
   "writer": "Claude Fable 5.2",
   "width": 1080,
-  "height": 1350,
+  "height": 1920,
   "image_count": 20,
   "planned_pages": 20,
   "generated_pages": [
@@ -46,7 +46,7 @@
     "name": "実写・一人暮らしの部屋の自然なスナップ（実写版うみつる）",
     "defined_in": "common.md"
   },
-  "bot_instruction": "今回は1〜3枚目（20位・19位・18位）だけ。4枚目からは追加指示を待つ。",
+  "bot_instruction": "全20枚完成済み。頼まれたページだけ作り直す。",
   "fiction_notice": "うみつるは架空のAIキャラクター。商品の紹介で、体験談ではない。写真はAIで生成。",
   "post_text_ideas": [
     "今年買ってよかった家電ベスト20\n\n1位、たぶん予想とちがう。\nみんなの「今年これ買った」も教えて👇",
@@ -80,7 +80,22 @@
       "fact": "楽天年間ランキング2026家電で19位（ドウシシャマルシェ）。ひと言は商品名へのツッコミで、効果には触れない",
       "fact_url": "https://event.rakuten.co.jp/rankingyearly/appliance/",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "info": {
+        "what": "ふくらはぎに巻くマッサージ器",
+        "features": [
+          "空気の力は最大約60kPa",
+          "10分たつと自動でオフ"
+        ],
+        "voice_label": "使った人の声",
+        "voice": "片足ずつしか巻けないので、右足と左足の順番待ちが毎晩のように始まるらしい。",
+        "basis": "価格.comの本文つきレビュー15件中、片足ずつで2個ほしいという声が約4件。強さ・手軽さは好評多数",
+        "sources": [
+          "https://www.edion.com/detail.html?p_cd=00077680013",
+          "https://review.kakaku.com/review/J0000044006/"
+        ],
+        "unsure": "メーカー公式ページは開けず、仕様は販売店（エディオン）の記載。コードレスではなくACアダプター式（コード約2m）。強さ3段階はレビュー情報のみ"
+      }
     },
     {
       "page": 2,
@@ -101,7 +116,23 @@
       "fact": "家電批評ベストバイ2026のトースター部門。焼き加減とふわふわ度を調整できると紹介",
       "fact_url": "https://360life.shinyusha.co.jp/articles/-/56901",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "info": {
+        "what": "水蒸気で焼くトースター",
+        "features": [
+          "焼き加減5段階×ふわふわ3段階",
+          "水50mLで2枚を2回焼ける"
+        ],
+        "voice_label": "使った人の声",
+        "voice": "冷凍しておいた食パンが、外はカリッ中はふわっで出てきて、朝から二度見したそう。",
+        "basis": "価格.com表示15件中10件以上が焼き上がり（ふんわり・カリッ）を評価、冷凍パンも数件",
+        "sources": [
+          "https://kaden.watch.impress.co.jp/docs/column_review/kaden/2003555.html",
+          "https://review.kakaku.com/review/J0000047887/",
+          "https://www.rentio.jp/products/ax-wt1/reviews"
+        ],
+        "unsure": "シャープ公式ページ自体は開いていない（仕様は家電Watchと価格.comの記載）。惜しい点はダイヤル操作がわかりにくい（約4〜5件）"
+      }
     },
     {
       "page": 3,
@@ -119,7 +150,22 @@
       "fact": "テスコム公式の楽天店で現行3機種の1つ。コンセント式・電池不要と記載。マイベストのテスコム毛玉取りランキング（2026年10月）で2位",
       "fact_url": "https://www.rakuten.co.jp/tescom-japan/contents/kedama_lp/",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "info": {
+        "what": "コンセント式の毛玉取り",
+        "features": [
+          "51mmの大きな刃と内刃6枚",
+          "毛足の長さを5段階で調整"
+        ],
+        "voice_label": "こんな日に",
+        "voice": "電池切れの心配がないので、衣がえの日に、家族みんなのセーターを一気にやれる。",
+        "basis": "口コミではなく、公式の特徴（コンセント式で電池切れなし）と公式楽天店の紹介（衣がえ・家族分のまとめがけ向き）から書いた仮の文",
+        "sources": [
+          "https://www.elecom.co.jp/products/TEC-KD3000-W.html",
+          "https://www.rakuten.co.jp/tescom-japan/contents/kedama_lp/"
+        ],
+        "unsure": "KD3000を実際に使った人の口コミは見つけられなかった。voiceは口コミの裏づけなし（仮）。使う場合は「〜という作り」など特徴の説明として扱うか、差し替えが必要"
+      }
     },
     {
       "page": 4,
@@ -137,7 +183,23 @@
       "fact": "公式ページに立ち上がり約15秒、本体約630g（スタンド除く）、360°スチームでハンガーにかけたまま使えると記載",
       "fact_url": "https://panasonic.jp/iron/products/NI-FS70C.html",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "info": {
+        "what": "ハンガーのまま使えるスチーマー",
+        "features": [
+          "立ち上がり約15秒",
+          "本体は約630gで軽い"
+        ],
+        "voice_label": "使った人の声",
+        "voice": "アイロン台を出さなくなって、台のほうが押し入れの奥でずっと冬眠しているそう。",
+        "basis": "ハンガーのまま使えて台を出す手間がない・朝すぐ使えるという声が複数（マイベスト口コミ10件、価格.com11件）",
+        "sources": [
+          "https://panasonic.jp/iron/products/NI-FS70C.html",
+          "https://review.kakaku.com/review/K0001600564/",
+          "https://my-best.com/products/19553087"
+        ],
+        "unsure": "価格.comのレビューは前の型NI-FS70Aのもの。ワイシャツをピシッと仕上げるのは苦手という声が約4件"
+      }
     },
     {
       "page": 5,
@@ -155,7 +217,22 @@
       "fact": "商品名が「蒸気レス電気ケトル」。家電批評ベストバイ2026（調理家電編）の電気ケトル0.8〜1.2L部門で、沸騰が速く内面の目盛りで水量がわかると評価",
       "fact_url": "https://360life.shinyusha.co.jp/articles/-/56901",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "info": {
+        "what": "湯気が出にくい電気ケトル",
+        "features": [
+          "カップ1杯を約45秒で沸かす",
+          "倒れてもお湯がもれにくい"
+        ],
+        "voice_label": "使った人の声",
+        "voice": "湯気も音もひかえめで、いつの間に沸いたのか気づかないくらい静かだという声。",
+        "basis": "価格.com表示10件中、蒸気がほぼ出ず静か約6人、沸くのが速い約6人",
+        "sources": [
+          "https://shop.tsukumo.co.jp/goods/4904710436936/",
+          "https://review.kakaku.com/review/J0000039287/"
+        ],
+        "unsure": "口コミは近い型番PCM-A081のもの（PCK-A081そのもののレビューは未確認）。タイガー公式ページは未確認で、仕様は販売店（ツクモ）の記載"
+      }
     },
     {
       "page": 6,
@@ -176,7 +253,22 @@
       "fact": "Amazon売れ筋の集計で10日中5日ランクイン（総合13位）。ひと言は商品の性能ではなく冬のあるある",
       "fact_url": "/home/claude/work/rank346.py（Amazon売れ筋10日分の集計）",
       "file": "06.md",
-      "image": "images/06.jpg"
+      "image": "images/06.jpg",
+      "info": {
+        "what": "毛足が長いふわふわ電気毛布",
+        "features": [
+          "温度は10段階で調整",
+          "1〜12時間の切タイマー"
+        ],
+        "voice_label": "使った人の声",
+        "voice": "手ざわりがふわふわすぎて、あたたまる前に毛布のほうをなでてしまうらしい。",
+        "basis": "マイベスト口コミ12件・楽天レビューで、毛足の長いふわふわの手ざわりをほめる声が中心",
+        "sources": [
+          "https://item.rakuten.co.jp/hagoogi/job-31201/",
+          "https://my-best.com/products/31926433"
+        ],
+        "unsure": "project.jsonに型番がなく、Amazon売れ筋のどの商品かは特定できず。ここでは楽天公式店の現行品（商品番号job-31201／J-OB31201、長毛タイプ）を想定。ダニ退治機能は説明があいまいなので書いていない"
+      }
     },
     {
       "page": 7,
@@ -197,7 +289,22 @@
       "fact": "マキタは電動工具メーカー。Amazon売れ筋の集計で10日中3日ランクイン",
       "fact_url": "/home/claude/work/rank346.py（Amazon売れ筋10日分の集計）",
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "info": {
+        "what": "軽いコードレス掃除機",
+        "features": [
+          "バッテリー込みで約1.1kg",
+          "紙パックなしのカプセル式"
+        ],
+        "voice_label": "使った人の声",
+        "voice": "軽いのでつい手が伸びる。ただし音だけは、しっかり工事現場ゆずりという声。",
+        "basis": "価格.com表示15件中、軽い・取り回しがよい約10件、運転音が大きい約10件",
+        "sources": [
+          "https://kakaku.com/item/K0001634921/spec/",
+          "https://review.kakaku.com/review/K0001083484/"
+        ],
+        "unsure": "マキタ公式ページは未確認。CL108FDは付属バッテリーでセット型番が分かれ（SHW・STWなど）、重さ（約1.0〜1.1kg）・運転時間・充電時間が違う"
+      }
     },
     {
       "page": 8,
@@ -218,14 +325,29 @@
       "fact": "家電批評ベストバイ2026のコードレスボトルブレンダー部門。操作性と携帯性がよいと評価",
       "fact_url": "https://360life.shinyusha.co.jp/articles/-/56901",
       "file": "08.md",
-      "image": "images/08.jpg"
+      "image": "images/08.jpg",
+      "info": {
+        "what": "充電式のボトルブレンダー",
+        "features": [
+          "USB Type-Cで充電",
+          "約30秒で自動ストップ"
+        ],
+        "voice_label": "使った人の声",
+        "voice": "モーターを外せばそのまま水筒に早変わり。洗い物がボトル1本で終わるそう。",
+        "basis": "家電メディアの検証記事で、丸洗いしやすい・そのまま持ち歩けるが良い点として挙がる",
+        "sources": [
+          "https://kaden.watch.impress.co.jp/docs/news/2090186.html",
+          "https://360life.shinyusha.co.jp/articles/-/55944"
+        ],
+        "unsure": "一般の利用者の日本語口コミは未確認（根拠は家電メディアの検証のみ）。公式ページ未確認。氷は砕ききれず残ることがあるとの検証結果あり。1回の充電で使える回数は未確認"
+      }
     },
     {
       "page": 9,
       "label": "12位",
       "maker": "バルミューダ",
       "title": "Rain",
-      "model": "",
+      "model": "AHM01JP",
       "lines": [
         "壺みたいな形、",
         "実は加湿器。"
@@ -240,7 +362,24 @@
       "fact_url": "https://getnavi.jp/appliances/1086481/",
       "file": "09.md",
       "image": "images/09.jpg",
-      "card_bottom": 520
+      "card_bottom": 520,
+      "info": {
+        "what": "上から水を注ぐ加湿器",
+        "features": [
+          "タンクなし、上から注ぐだけ",
+          "水は4.0L、目安は約18畳"
+        ],
+        "voice_label": "使った人の声",
+        "voice": "重いタンクを運ばなくていい。植木に水をやる気分で、上からそそぐだけだそう。",
+        "basis": "上から注ぐ給水が楽という声：現行型の専門家レビュー2件、前の型ERN-1100のレビュー12件中約7人",
+        "sources": [
+          "https://www.balmuda.com/jp/rain/",
+          "https://www.balmuda.com/jp/rain/spec",
+          "https://review.kakaku.com/review/K0001716429/",
+          "https://review.kakaku.com/review/K0001005242/"
+        ],
+        "unsure": "現行型AHM01JPの一般レビューは1件しかなく、根拠は前の型と専門家レビューが中心。本体が大きいという指摘も複数あり（幅34cm・満水で約9kg）"
+      }
     },
     {
       "page": 10,
@@ -262,7 +401,22 @@
       "fact_url": "https://getnavi.jp/appliances/1086481/",
       "file": "10.md",
       "image": "images/10.jpg",
-      "card_right": 490
+      "card_right": 490,
+      "info": {
+        "what": "上下左右に首をふる送風機",
+        "features": [
+          "フクロウの翼をまねた羽根",
+          "風量10段階、最大30畳"
+        ],
+        "voice_label": "使った人の声",
+        "voice": "弱い風はそよ風みたいに静か。でも強めにすると、急に自己主張してくるらしい。",
+        "basis": "価格.com6件中、風量6前後で異音・ビビリ音5件、弱風は静か2件",
+        "sources": [
+          "https://kaden.watch.impress.co.jp/docs/news/2005575.html",
+          "https://review.kakaku.com/review/K0001685575/"
+        ],
+        "unsure": "レビューは6件と少ない。シャープ公式ページは未確認（仕様は家電Watchの発売記事）"
+      }
     },
     {
       "page": 11,
@@ -283,7 +437,22 @@
       "fact": "楽天年間ランキング2026家電で13位、Amazon売れ筋の集計でも10日中5日ランクイン。ひと言は揚げ物のあるある",
       "fact_url": "https://event.rakuten.co.jp/rankingyearly/appliance/",
       "file": "11.md",
-      "image": "images/11.jpg"
+      "image": "images/11.jpg",
+      "info": {
+        "what": "油で揚げずに作る調理器",
+        "features": [
+          "75〜230℃を5℃きざみ",
+          "4.7Lで3〜5人分"
+        ],
+        "voice_label": "使った人の声",
+        "voice": "きのうのコロッケがサクサクに復活。ただ大きいので、置き場所は先に測るべし。",
+        "basis": "あたため直しがおいしいという声が多い（マイベスト口コミ31件）。本体が大きく置き場所に困る声も両サイトにあり",
+        "sources": [
+          "https://my-best.com/products/687908",
+          "https://review.rakuten.co.jp/item/1/394981_10000111/1.1/"
+        ],
+        "unsure": "COSORI公式ページは未確認。マイベスト内で寸法の表記が2通りあり、大きさの数字は書いていない"
+      }
     },
     {
       "page": 12,
@@ -304,7 +473,21 @@
       "fact": "Amazon売れ筋の集計で10日すべてランクイン（総合1位）、楽天年間ランキング2026家電で11位（大風量・速乾をうたう）",
       "fact_url": "https://event.rakuten.co.jp/rankingyearly/appliance/",
       "file": "12.md",
-      "image": "images/12.jpg"
+      "image": "images/12.jpg",
+      "info": {
+        "what": "風が強くて軽いドライヤー",
+        "features": [
+          "風量は毎分2.3立方メートル",
+          "約495gで折りたためる"
+        ],
+        "voice_label": "使った人の声",
+        "voice": "乾くのが早すぎて、ドライヤー中にぼんやり考えごとをする暇がなくなったそう。",
+        "basis": "価格.comで乾きが速い・軽いという声が多数（乾燥スピード4.09）",
+        "sources": [
+          "https://review.kakaku.com/review/K0001179150/"
+        ],
+        "unsure": "SALONIA公式ページは未確認。価格.comの表示15件中5件に発火・1〜2年での故障の報告あり（満足度3.64で部門平均より低い）。載せるかは要判断。音が大きいという声も多い"
+      }
     },
     {
       "page": 13,
@@ -325,7 +508,22 @@
       "fact": "家電批評ベストバイ2026の食洗機（単身者向け）部門。洗浄率が高いと評価",
       "fact_url": "https://360life.shinyusha.co.jp/articles/-/56901",
       "file": "13.md",
-      "image": "images/13.jpg"
+      "image": "images/13.jpg",
+      "info": {
+        "what": "工事なしで置ける食洗機",
+        "features": [
+          "水は上から約3.2L注ぐ",
+          "最大75℃で上下から洗う"
+        ],
+        "voice_label": "使った人の声",
+        "voice": "水をそそいでボタンを押すだけ。機械が苦手でも迷わなかった、という声がある。",
+        "basis": "レンティオのレビュー4件中3件が操作が簡単と評価（「機械が苦手でも」は言いかえ）",
+        "sources": [
+          "https://kaden.watch.impress.co.jp/docs/news/2042327.html",
+          "https://www.rentio.jp/products/tk-minicolor/reviews"
+        ],
+        "unsure": "口コミが4件しかなく根拠が弱い（評価も3点中心）。乾燥が弱い、大皿が入りにくいという声が各1件。サンコー公式ページは未確認"
+      }
     },
     {
       "page": 14,
@@ -346,7 +544,23 @@
       "fact": "家電批評ベストバイ2026のホームベーカリー部門。0.6斤を約3時間で焼けると紹介（公式ページでは未確認のため数字は出していない）",
       "fact_url": "https://360life.shinyusha.co.jp/articles/-/56901",
       "file": "14.md",
-      "image": "images/14.jpg"
+      "image": "images/14.jpg",
+      "info": {
+        "what": "小さめに焼けるパン焼き器",
+        "features": [
+          "幅18.8cmのスリム設計",
+          "20メニュー・30種類"
+        ],
+        "voice_label": "使った人の声",
+        "voice": "動く音がとても静かで、焼き上がりのいいにおいで初めて存在を思い出すらしい。",
+        "basis": "マイベスト口コミ11件で、静か・コンパクト・手軽という声が多い",
+        "sources": [
+          "https://panasonic.jp/bakery/products/SD-CB1.html",
+          "https://my-best.com/products/3608863",
+          "https://kakakumag.com/seikatsu-kaden/?id=21191"
+        ],
+        "unsure": "約0.6斤は公式ページで確認できた（project.jsonのfactは「公式未確認」のまま）。約3時間は家電メディアの記載で公式では未確認。イーストの自動投入はなし"
+      }
     },
     {
       "page": 15,
@@ -367,7 +581,23 @@
       "fact": "家電批評ベストバイ2026のコーヒーメーカー（ドリップ式）部門で殿堂入り。味と操作性が好評",
       "fact_url": "https://360life.shinyusha.co.jp/articles/-/56901",
       "file": "15.md",
-      "image": "images/15.jpg"
+      "image": "images/15.jpg",
+      "info": {
+        "what": "手でいれた味をめざすコーヒー機",
+        "features": [
+          "0.2ml単位でお湯を注ぐ",
+          "味のモードは3種類"
+        ],
+        "voice_label": "使った人の声",
+        "voice": "湯気と音まで楽しくて、いれている間ずっと機械をながめてしまうという声も。",
+        "basis": "価格.com表示15件中、味がおいしい約8〜9件、いれる過程が楽しい数件",
+        "sources": [
+          "https://www.balmuda.com/jp/brew/",
+          "https://review.kakaku.com/review/K0001382816/",
+          "https://www.rentio.jp/products/k06a-bmd-bk/reviews"
+        ],
+        "unsure": "価格.comでは味がうすい約5件、最大3杯で少ないという声もあり、満足度は3.45と割れている"
+      }
     },
     {
       "page": 16,
@@ -388,7 +618,22 @@
       "fact": "楽天年間ランキング2026家電で3位（MTG ONLINESHOP）。ひと言はあるあるで、髪への効果には触れない",
       "fact_url": "https://event.rakuten.co.jp/rankingyearly/appliance/",
       "file": "16.md",
-      "image": "images/16.jpg"
+      "image": "images/16.jpg",
+      "info": {
+        "what": "髪をまっすぐにするアイロン",
+        "features": [
+          "温度は140〜220℃の5段階",
+          "海外でも変圧器なしで使える"
+        ],
+        "voice_label": "使った人の声",
+        "voice": "温まるのが早くて、寝ぐせを見つけてからでも家を出る時間に間に合うという声。",
+        "basis": "価格.com一般レビュー8件中、使えるまでが早い約5人",
+        "sources": [
+          "https://www.refa.net/en/item/refa_straight_iron_pro/",
+          "https://review.kakaku.com/review/J0000042354/"
+        ],
+        "unsure": "project.jsonに型番なし：RE-AT-02A（白）/03A（黒）/05A（ピンク）/20A（アイボリー）。立ち上がり時間の公式の数字は未確認。似た名前の別商品「STRAIGHT IRON PRO+」「POWER STRAIGHT IRON PRO」があり、楽天3位がどれかは未確認"
+      }
     },
     {
       "page": 17,
@@ -409,13 +654,28 @@
       "fact": "家電大賞2025-2026のこだわり調理家電部門で金賞。かき混ぜ機能を備え、炒め物から圧力調理までこなすと紹介",
       "fact_url": "https://getnavi.jp/appliances/1086481/",
       "file": "17.md",
-      "image": "images/17.jpg"
+      "image": "images/17.jpg",
+      "info": {
+        "what": "かき混ぜまでやる電気圧力鍋",
+        "features": [
+          "パドルが自動でかき混ぜる",
+          "調理モードは13種類"
+        ],
+        "voice_label": "使った人の声",
+        "voice": "材料を入れて放っておくだけでチャーハンがパラパラ。腕をふる出番がないそう。",
+        "basis": "家電Watchの実機レビューと価格.comのレビューで、炒め物が手をかけずにできる点が好評",
+        "sources": [
+          "https://kaden.watch.impress.co.jp/docs/column_review/kaden/2051459.html",
+          "https://review.kakaku.com/review/K0001698216/"
+        ],
+        "unsure": "一般の口コミは少ない（価格.com集計対象2件、レンティオ5件）。ティファール公式ページは未確認。パドルまわりの手洗いが手間、表示時間のほかに予熱がかかるという指摘あり"
+      }
     },
     {
       "page": 18,
       "label": "3位",
       "maker": "シャーク",
-      "title": "EVOPOWER",
+      "title": "EVOPOWER SYSTEM STD+",
       "model": "CS150JAE",
       "lines": [
         "ゴミ捨てまで、",
@@ -431,7 +691,22 @@
       "fact_url": "https://event.rakuten.co.jp/rankingyearly/appliance/",
       "file": "18.md",
       "image": "images/18.jpg",
-      "card_bottom": 395
+      "card_bottom": 395,
+      "info": {
+        "what": "ゴミ捨て自動のスティック掃除機",
+        "features": [
+          "ドックに戻すとゴミを自動回収",
+          "ゴミは約30日分ためられる"
+        ],
+        "voice_label": "使った人の声",
+        "voice": "ゴミ捨てを忘れて暮らせる。ただしドックが吸いこむ大きな音に、毎回びくっ。",
+        "basis": "価格.com表示15件中、ドックで手間が減る約6件、運転音・ドックの音が大きい約8件",
+        "sources": [
+          "https://review.kakaku.com/review/K0001509942/",
+          "https://www.rentio.jp/products/cs150jae/reviews"
+        ],
+        "unsure": "シャーク公式ページは未確認。CS150JAEの正式名は「EVOPOWER SYSTEM STD+」でスティック型（ハンディにもなる）。発売は2023年2月"
+      }
     },
     {
       "page": 19,
@@ -452,7 +727,22 @@
       "fact": "内なべに本物の土鍋（四日市の萬古焼）を使用。家電大賞2025-2026の炊飯器部門で金賞",
       "fact_url": "https://kaden.watch.impress.co.jp/docs/news/2015679.html ／ https://getnavi.jp/appliances/1086481/",
       "file": "19.md",
-      "image": "images/19.jpg"
+      "image": "images/19.jpg",
+      "info": {
+        "what": "本物の土鍋で炊く炊飯器",
+        "features": [
+          "内なべは四日市の萬古焼",
+          "火力は最高約300℃"
+        ],
+        "voice_label": "使った人の声",
+        "voice": "ごはんだけで一杯目が終わってしまい、おかずは二杯目からの出番になるらしい。",
+        "basis": "価格.com表示約10件中、ふっくら・甘みがあるなど炊き上がりをほめる声が約8件",
+        "sources": [
+          "https://kaden.watch.impress.co.jp/docs/news/2015679.html",
+          "https://review.kakaku.com/review/J0000047939/"
+        ],
+        "unsure": "タイガー公式ページは未確認（仕様は家電Watchの発売記事）。大きい・重い（約7.4kg）が約4件、満足度3.67は部門平均より低め"
+      }
     },
     {
       "page": 20,
@@ -473,7 +763,22 @@
       "fact": "楽天年間ランキング2026家電で6位・12位・24位と3店が入賞。「ほったらかしで料理完成」とうたう",
       "fact_url": "https://event.rakuten.co.jp/rankingyearly/appliance/",
       "file": "20.md",
-      "image": "images/20.jpg"
+      "image": "images/20.jpg",
+      "info": {
+        "what": "材料を入れるだけのスープ機",
+        "features": [
+          "調理モードは5種類",
+          "加熱しながら4枚刃で混ぜる"
+        ],
+        "voice_label": "使った人の声",
+        "voice": "野菜を入れて待つだけでポタージュ。ただ刃のまわりを洗うのは、少し根気がいる。",
+        "basis": "価格.com9件中、スープが手間なくおいしい約7人、手入れがしにくい約5人",
+        "sources": [
+          "https://kaden.watch.impress.co.jp/docs/news/1481228.html",
+          "https://review.kakaku.com/review/K0001712940/"
+        ],
+        "unsure": "レコルト公式ページは未確認（仕様は家電Watchの発売記事：容量約600ml、約970g）。発売は2023年2月で今年の新製品ではない。音が大きいという声が2件"
+      }
     }
   ],
   "cover": "346/images/01.jpg",
