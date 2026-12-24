@@ -457,9 +457,9 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで各ページの上下を個別に作画し、原稿どおりの札・セリフ・心の声を配置。",
+  "img_gen_note": "ChatGPTでNo.372・326のうみつるに合わせ、1〜5枚目の上下10コマを個別に描き直し。旧版はimages/old_v1に保存。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで各ページの上下を個別に作画し、原稿どおりの札・セリフ・心の声を配置。",
+  "image_note": "ChatGPTでNo.372・326のうみつるに合わせ、1〜5枚目の上下10コマを個別に描き直し。旧版はimages/old_v1に保存。",
   "generated_pages": [
     1,
     2,
