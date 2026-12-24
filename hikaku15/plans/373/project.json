@@ -375,7 +375,7 @@
       "image": "images/20.jpg"
     }
   ],
-  "status": "全20枚の原稿あり・1〜5枚目作成済み",
+  "status": "1〜3枚目をNo.294のうみつるで作り直し済み（4・5枚目は旧版）",
   "fact_check": [
     {
       "page": "1・20",
@@ -455,9 +455,9 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTでNo.372・326のうみつるに合わせ、1〜5枚目の上下10コマを個別に描き直し。旧版はimages/old_v1に保存。",
+  "img_gen_note": "ChatGPTでNo.294のうみつるを参照し、1〜3枚目の上下6コマを個別に再作画。4・5枚目は前の画風のまま。修正前の1〜5枚目はimages/old_v2に保存。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTでNo.372・326のうみつるに合わせ、1〜5枚目の上下10コマを個別に描き直し。旧版はimages/old_v1に保存。",
+  "image_note": "ChatGPTでNo.294のうみつるを参照し、1〜3枚目の上下6コマを個別に再作画。4・5枚目は前の画風のまま。修正前の1〜5枚目はimages/old_v2に保存。",
   "generated_pages": [
     1,
     2,
