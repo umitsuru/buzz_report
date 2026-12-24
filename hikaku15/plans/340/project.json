@@ -4,7 +4,7 @@
   "maker": "chatgpt",
   "acc": "やまつる",
   "similar": [],
-  "status": "6組に作り直し中",
+  "status": "全6組の原稿あり・第1〜3組の画像作成済み",
   "format": "compare",
   "format_name": "縦9:16（写真は縦2:3）・３人セットで6組から１組を選ぶ",
   "gafu_id": "photo",
@@ -20,7 +20,11 @@
   "width": 1440,
   "height": 2560,
   "image_count": 6,
-  "generated_pages": [],
+  "generated_pages": [
+    1,
+    2,
+    3
+  ],
   "post_text_ideas": [
     "一夫多妻の世界。結婚するなら、どの３人組？\n\n３人で１組。選べるのは6組のうち１組だけ。\n職業、年収、いいところと困ったところ。全部見て決めてください。\n\nあなたは第何組？\n\n※架空の設定です。写真はAIで生成しています。",
     "一夫多妻の世界。結婚するなら、どの３人組？\n\n・３人はセット。１人だけは選べない\n・いいところも、困ったところも、３人分ついてくる\n\n見た目で選ぶか、中身で選ぶか。第何組にしますか？\n\n※架空の設定です。写真はAIで生成しています。",
@@ -98,7 +102,7 @@
       ],
       "file": "01.md",
       "image": "images/01.jpg",
-      "generated": false,
+      "generated": true,
       "photo_only": "images/photo/01.jpg"
     },
     {
@@ -162,7 +166,7 @@
       ],
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": false,
+      "generated": true,
       "photo_only": "images/photo/02.jpg"
     },
     {
@@ -227,7 +231,7 @@
       "file": "03.md",
       "image": "images/03.jpg",
       "photo_only": "images/photo/03.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 4,
@@ -498,7 +502,7 @@
     }
   ],
   "generator": "ChatGPT",
-  "image_note": "6組版（縦9:16・カメラ目線）を制作中。旧10組版は images/old_v8。",
+  "image_note": "第1〜3組の写真をChatGPTで新規作成。各組3人のカメラ目線の集合写真（1440×2160）に、原稿から国旗と文字を上下に組版（1440×2560）。旧10組版は images/old_v8。",
   "revised_by": "Claude Fable 5.2（2026-12-23・10組版）",
   "unsure": [],
   "cover": "340/images/01.jpg"

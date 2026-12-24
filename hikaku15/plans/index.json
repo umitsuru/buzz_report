@@ -11568,7 +11568,7 @@
     "maker": "chatgpt",
     "acc": "やまつる",
     "similar": [],
-    "status": "6組に作り直し中",
+    "status": "全6組の原稿あり・第1〜3組の画像作成済み",
     "format": "compare",
     "format_name": "縦9:16（写真は縦2:3）・３人セットで6組から１組を選ぶ",
     "gafu_id": "photo",
@@ -11589,7 +11589,7 @@
     "cover": "340/images/01.jpg",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "6組版（縦9:16・カメラ目線）を制作中。旧10組版は images/old_v8。"
+    "img_gen_note": "第1〜3組の写真をChatGPTで新規作成。各組3人のカメラ目線の集合写真（1440×2160）に、原稿から国旗と文字を上下に組版（1440×2560）。旧10組版は images/old_v8。"
   },
   {
     "no": 341,
