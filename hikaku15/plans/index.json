@@ -7738,7 +7738,7 @@
     "aspect_ratio": "2:3",
     "format": "story_age",
     "format_name": "全35枚・1〜31枚目と33〜34枚目は縦長2:3の上下2コマ・32枚目は縦長2:3の一枚絵・35枚目は横長16:9の一枚絵",
-    "status": "全35枚作成済み",
+    "status": "投稿済み",
     "maker": "chatgpt",
     "acc": "うみつる",
     "similar": [
@@ -7787,7 +7787,18 @@
     ],
     "memo": "参考投稿No.446の別案。花見で美咲に恋をしたケン。2年間の片思いが実って交際10日目、美咲が元彼の子を妊娠していたと知る。二人は結婚せず、ひなと三人で暮らす。運動会でケンがひなの白い靴ひもを結んだあと、初めて「パパ」と呼ばれる。1枚目の青と黄色のマグの間に、35枚目でひなの小さな赤いカップが加わる。構成は outline_2koma.md。直前の画像14枚は images/old_v5/、対応する原稿と共通設定、構成、管理データは old_v5_md/ に保存。",
     "img_ext": "jpg",
-    "last_page_aspect_ratio": "16:9"
+    "last_page_aspect_ratio": "16:9",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-25T06:53:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmy23lygr11fqpc085vg2zb8z",
+      "url": null,
+      "text": "元カレの子を妊娠していると分かった女と男の物語。",
+      "impressions": null,
+      "impressions_at": null,
+      "note": "本文に1〜20枚目、リプ欄「続き。」に21〜35枚目"
+    }
   },
   {
     "no": 269,
