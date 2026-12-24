@@ -16,11 +16,9 @@
   "format_name": "縦長2:3・上が表の顔、下が本音の2コマ・全20枚",
   "image_count": 20,
   "initial_mode": "wait_for_explicit_generate_command",
-  "style": "線の細かい劇画寄りの、つやのあるカラー漫画（うみつるの顔はNo.363・353・239に合わせる）",
+  "style": "線の細かい劇画寄りの、つやのあるカラー漫画（うみつるの顔はNo.294に合わせる）",
   "reference_plans": [
-    363,
-    353,
-    239
+    294
   ],
   "reference_posts": [
     878
