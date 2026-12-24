@@ -272,7 +272,7 @@
     "「ペーパーレス化のお知らせ。全員に、紙で配布。」\n\n日本の会社の、皮肉すぎる風景20選"
   ],
   "memo": "会社のお題目（札）と、逆になっているじっさいの風景を、実写1枚と1行コピーだけで見せる新しい型。写真の文字を読まなくても、紙の山・同じ背中10個・まっ暗なフロアの画面の光など、写っている物だけで皮肉がわかるようにした。場所・人数・構図・時間帯を毎ページ変え、笑う相手は会社のしくみだけにしている。",
-  "status": "原稿完成・画像はまだ",
+  "status": "全20枚の原稿あり・1〜5枚目作成済み",
   "fact_check": [
     {
       "item": "数字・統計は使わない（企画の指定）",
@@ -295,5 +295,17 @@
       "url": null
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/371/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/371/",
+  "cover": "371/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで各場面を個別に実写風に生成し、黒い帯にお題目と1行コピーを配置。"
 }
