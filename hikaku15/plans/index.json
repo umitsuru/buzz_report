@@ -10733,7 +10733,7 @@
     "aspect_ratio": "108:121",
     "format": "aruaru",
     "format_name": "正方形の絵の上に白い見出し帯・ひと言・１枚１場面・全20枚",
-    "status": "全20枚作成済み",
+    "status": "投稿済み",
     "pages": 20,
     "gafu_id": "plan-046",
     "style_name": "No.261の会社員シリーズ・No.239のうみつる",
@@ -10764,7 +10764,17 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "絵は全20枚とも正方形全面に配置。上に白い見出し帯130pxを加えて1080×1210pxに統一。10・14・15・16・20枚目を新たに作画。ほかは元の正方形の原画を使い、9・17枚目は吹き出しの文字、13枚目は水槽上端の継ぎ目を修正。変更前の20枚はimages/old_v3に保存。",
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-25T08:35:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmy278syw12b6p4070creuxq6",
+      "url": null,
+      "text": "ぼっちが好きな会社員が、こっそりやってること20選。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 324,
