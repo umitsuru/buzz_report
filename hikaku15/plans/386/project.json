@@ -38,7 +38,8 @@
       "bottom": "研修で 最初に習うセリフ",
       "point": "題名の答えが1枚で分かる。人妻の「10年ぶり」の重さと、セラピストの「研修どおり」の軽さ。だましているのではなく、仕事をまじめに覚えただけ",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -57,7 +58,8 @@
       "bottom": "3日ぶりに 予約が入った",
       "point": "「3日」でそろえる。払う側の3日の迷いと、売れていない新人の3日の空白",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -76,7 +78,8 @@
       "bottom": "予約の通知音は『チャリーン』",
       "point": "夫の真横で予約する大胆さと、通知音をお金の音にしているセラピストの現金さ",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -95,7 +98,8 @@
       "bottom": "夫の悪口に うなずき200回",
       "point": "「聞いてくれた」の中身は夫の悪口。首が疲れるほどうなずくのも仕事",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -114,7 +118,8 @@
       "bottom": "会う前の日 爪を深く切る",
       "point": "前の日の準備が上下でちがう。どちらもまじめ。絵は紙袋と爪切りだけで、言葉でにおわせる",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -413,7 +418,7 @@
     "「10年ぶりにきれいと言われた」\n「研修で最初に習うセリフ」\n\n↑通った人妻(38)　↓指名されたセラピスト(29)"
   ],
   "memo": "参考No.889（貢いだ男／貢がれたアイドル）の「同じ出来事を上下で見せる」型を、女性が客になる店に置きかえた20枚。絵は駅・カフェ・スマホ・食卓・職場だけにし、4月〜翌3月の月表示で進む。前半は「うれしい」の下に「仕事の裏側」、16枚目で夫が「きれいになった」と言ってから切なくなり、人妻が自分でやめ、財布だけが残って終わる。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1〜5枚目作成済み",
   "fact_check": [
     {
       "claim": "2枚目の字幕「120分2万円」",
@@ -443,5 +448,19 @@
       ]
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/386/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/386/",
+  "cover": "386/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1〜5枚目を作成。",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
 }
