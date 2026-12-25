@@ -7,6 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / "posts"
 VIEW_LIMIT = 1_000_000
+KEEP_HANDLES = {"@pupupu_hakase"}  # 表示回数に関係なく残す投稿者（12/25 本人の指示）
 
 
 def candidates(root):
@@ -20,6 +21,9 @@ def candidates(root):
             continue
         metrics = data.get("metrics") if isinstance(data, dict) else None
         if not isinstance(metrics, dict):
+            continue
+        handle = str((data.get("author") or {}).get("handle") or "").lower()
+        if handle in KEEP_HANDLES:
             continue
         # 表示回数が不明なものは削除しない。views_updated_at は日時のため使わない。
         views = metrics.get("views", metrics.get("impressions"))
