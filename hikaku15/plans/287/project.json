@@ -26,12 +26,17 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
   ],
   "aspect_ratio": "4:5",
   "width": 1080,
   "height": 1350,
-  "status": "1〜10枚目作成済み",
+  "status": "1〜15枚目作成済み",
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "投稿案No.287（実写版）の1〜20枚目を全部作って。common.md を読み（この段階では生成しない）、明示された生成依頼に従い 01.md〜20.md を順に読んで、1枚も飛ばさず20枚すべて作る。最初の数枚だけで止めない。各ページは縦長4:5、スマホで撮ったような本物らしい日常の写真を上下に2枚、画面いっぱいに。帯・余白・見出し・吹き出しは使わない。主役の顔は写真の高さの半分以上。漫画・イラスト・CGふうにしない。妻は上下で同じ人。人物は common.md の架空の日本人の顔に固定し、年代ごとの変化も common.md どおりにする。実在の人に似せない。裸・下着姿・露出・ベッド・キスや抱き合う場面は写さない。札・年月・ページ番号・字幕を一字も変えずに入れる。字幕は1行。だれにもほくろを付けない。できあがったら、まず全ページをつなげた1枚の画像にして見せる。保存先は images/01.jpg〜images/20.jpg。",
   "style": {
@@ -385,7 +390,7 @@
       "point": "同じ音が、好きな相手なら平気で、そうでもない相手だと7年目で限界になる。夫はどちらも悪くない。上の勝ち",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 12,
@@ -415,7 +420,7 @@
       "point": "大人のネタ。上は8年目でもときめく、下はくしゃみのふりでよける。弁当の袋は上では胸に抱き、下では盾になる。上の勝ち",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 13,
@@ -445,7 +450,7 @@
       "point": "夫がいない3日間。上は位置情報を40回見て眠れない、下は天国。下の勝ちだが、「いないほうが楽」という毒がある",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 14,
@@ -475,7 +480,7 @@
       "point": "数字は2キロと8キロ。上は2キロで言えない、下は8キロでもほめられる。楽だけれど、止めてくれる人がいない",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 15,
@@ -505,7 +510,7 @@
       "point": "10年・0回を上下でそろえる。上は必ず自分が折れる、下は自分が悪くても相手が折れる。下は楽だが、うしろめたい",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 16,
@@ -677,7 +682,7 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜10枚目を作成。",
+  "img_gen_note": "ChatGPTで1〜15枚目を作成。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜10枚目を作成。"
+  "image_note": "ChatGPTで1〜15枚目を作成。"
 }

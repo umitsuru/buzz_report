@@ -10594,7 +10594,7 @@
     "aspect_ratio": "4:5",
     "format": "jouge_jinsei_photo",
     "format_name": "縦長4:5・実写（スマホで撮ったような日常の写真）の上下2写真（上＝好きな人と結婚・桃色の札／下＝好かれた人と結婚・青い札）＋右上に年月とページ番号＋字幕1行ずつを写真に直接重ねる・全20枚",
-    "status": "1〜10枚目作成済み",
+    "status": "1〜15枚目作成済み",
     "maker": "claude",
     "acc": "うみつる",
     "similar": [
@@ -10628,7 +10628,7 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで1〜10枚目を作成。",
+    "img_gen_note": "ChatGPTで1〜15枚目を作成。",
     "img_by": [
       {
         "ai": "ChatGPT",
