@@ -39,7 +39,8 @@
         "1/20"
       ],
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -53,7 +54,8 @@
         "2/20"
       ],
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -67,7 +69,8 @@
         "3/20"
       ],
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -81,7 +84,8 @@
         "4/20"
       ],
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -95,7 +99,8 @@
         "5/20"
       ],
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -321,7 +326,7 @@
     "染まったのは、どっちだったか。"
   ],
   "memo": "お嬢様の麗華が22歳で金髪の作業員ケンジと駆け落ちし、48歳までを年齢順に追う全20枚。苦労話ではなく、麗華のほうが金髪・ジャージ・ヒョウ柄に染まっていき（口調と真珠のネックレスだけはお嬢様のまま）、夫は年々おとなしくなる笑い。最後は26年ぶりの実家で、父が娘に気づかず、謝る相手は夫。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1〜5枚目作成済み",
   "fact_check": [
     {
       "item": "事実として確かめる必要のある内容（制度・数字・歴史など）はない。すべて架空の家庭の笑い話",
@@ -333,5 +338,19 @@
       "result": "22歳で家を出て48歳で帰る＝26年ぶり（企画書の「25年ぶり」を修正）。26歳の家計簿→38歳＝12年後。子どもは28・30・32・34歳で生まれ、35歳のとき長子は7歳（小学1年）、44歳のとき長女16歳。ケンジは常に2歳上",
       "url": null
     }
+  ],
+  "cover": "378/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1〜5枚目を新規に作画し、原稿どおりに文字を配置。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1〜5枚目を新規に作画し、原稿どおりに文字を配置。",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
   ]
 }
