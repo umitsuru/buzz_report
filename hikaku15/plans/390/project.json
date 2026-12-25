@@ -46,7 +46,8 @@
       "winner": "上の勝ち",
       "point": "最初の子と最後の子の、写真の量の差（1枚目）",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -67,7 +68,8 @@
       "winner": "引き分け",
       "point": "1人目は神経質、最後の子は放任。末っ子はたくましくなる",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -88,7 +90,8 @@
       "winner": "上の勝ち",
       "point": "新品と、姉の名前が消してあるおさがり",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -109,7 +112,8 @@
       "winner": "下の勝ち",
       "point": "怒られ役の長女と、泣けば勝つ末っ子",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -130,7 +134,8 @@
       "winner": "下の勝ち",
       "point": "親の気力が、5年で切れている",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -459,7 +464,7 @@
     "長女「親に仕送り、月3万」\n末っ子「親から仕送り、月3万」\n\nあなたはどっち？"
   ],
   "memo": "5歳ちがいの姉妹を、ゆるい真顔の絵（No.158の絵柄）で上下にならべる20枚。子ども時代は写真・服・門限のおだやかな差にとどめ、大人になってからの毒（元彼の「妹、かわいいね」、親への仕送りが末っ子に流れる、年2回来る末っ子のほうが父に喜ばれる、介護10年で遺産は半分）を多めにした。最後は長女「次は、末っ子に生まれたい」、末っ子「一度くらい、頼られてみたかった」。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1〜5枚目作成済み",
   "fact_check": [
     {
       "claim": "19枚目「介護10年。遺産は、きっちり半分」「きょうだいは平等でしょ？」",
@@ -472,5 +477,19 @@
       "url": ""
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/390/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/390/",
+  "cover": "390/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1〜5枚目を作成。",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
 }
