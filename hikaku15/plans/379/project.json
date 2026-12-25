@@ -60,7 +60,8 @@
       ],
       "point": "「どこ中？」という元ヤンの決まり文句が、浮気の問いつめで出る（1枚目・いちばん強い）",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -102,7 +103,8 @@
       ],
       "point": "妻の「あ？」のひと言で夫が正座する。元ヤン夫婦の力関係",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -145,7 +147,8 @@
       ],
       "point": "清楚に見える彼女の元カレが5人とも地元にいて、全員あいさつに来る",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -182,7 +185,8 @@
       ],
       "point": "元ヤンは今でも先輩がいちばんこわい。地元はせまい",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -219,7 +223,8 @@
       ],
       "point": "こわもての元ヤンが、真っ暗では眠れない",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -633,7 +638,7 @@
     "首の赤いあとを「蚊」と言ったら、彼女に「どこ中の蚊？」と聞かれた。"
   ],
   "memo": "元ヤンの彼氏・彼女・夫婦だけを集めた2コマ漫画15本（表紙なし）。1枚目は首の赤いあとを「蚊」とごまかす彼氏に、彼女が「…どこ中の蚊？」。こわもてなのに豆電球がないと眠れない、妻の「あ？」で正座する、など落差で笑わせ、最後は赤ちゃんの初めての言葉が「あ？」。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1〜5枚目作成済み",
   "fact_check": [
     {
       "claim": "事実として言い切っている記述はない（すべて創作のやりとり）",
@@ -641,5 +646,19 @@
       "sources": []
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/379/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/379/",
+  "cover": "379/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1〜5枚目を新規に作画し、原稿どおりに文字を配置。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1〜5枚目を新規に作画し、原稿どおりに文字を配置。",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
 }
