@@ -41,7 +41,8 @@
       "file": "01.md",
       "image": "images/01.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.26:1"
+      "crop_ratio_hint": "1.26:1",
+      "generated": true
     },
     {
       "page": 2,
@@ -56,7 +57,8 @@
       "file": "02.md",
       "image": "images/02.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.98:1"
+      "crop_ratio_hint": "1.98:1",
+      "generated": true
     },
     {
       "page": 3,
@@ -71,7 +73,8 @@
       "file": "03.md",
       "image": "images/03.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.98:1"
+      "crop_ratio_hint": "1.98:1",
+      "generated": true
     },
     {
       "page": 4,
@@ -86,7 +89,8 @@
       "file": "04.md",
       "image": "images/04.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.43:1"
+      "crop_ratio_hint": "1.43:1",
+      "generated": true
     },
     {
       "page": 5,
@@ -100,7 +104,8 @@
       "file": "05.md",
       "image": "images/05.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.85:1"
+      "crop_ratio_hint": "2.85:1",
+      "generated": true
     },
     {
       "page": 6,
@@ -114,7 +119,8 @@
       "file": "06.md",
       "image": "images/06.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.89:1"
+      "crop_ratio_hint": "2.89:1",
+      "generated": true
     },
     {
       "page": 7,
@@ -129,7 +135,8 @@
       "file": "07.md",
       "image": "images/07.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.20:1"
+      "crop_ratio_hint": "2.20:1",
+      "generated": true
     },
     {
       "page": 8,
@@ -144,7 +151,8 @@
       "file": "08.md",
       "image": "images/08.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.98:1"
+      "crop_ratio_hint": "1.98:1",
+      "generated": true
     },
     {
       "page": 9,
@@ -159,7 +167,8 @@
       "file": "09.md",
       "image": "images/09.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.00:1"
+      "crop_ratio_hint": "2.00:1",
+      "generated": true
     },
     {
       "page": 10,
@@ -174,7 +183,8 @@
       "file": "10.md",
       "image": "images/10.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.23:1"
+      "crop_ratio_hint": "2.23:1",
+      "generated": true
     },
     {
       "page": 11,
@@ -189,7 +199,8 @@
       "file": "11.md",
       "image": "images/11.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.82:1"
+      "crop_ratio_hint": "1.82:1",
+      "generated": true
     },
     {
       "page": 12,
@@ -203,7 +214,8 @@
       "file": "12.md",
       "image": "images/12.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.53:1"
+      "crop_ratio_hint": "2.53:1",
+      "generated": true
     },
     {
       "page": 13,
@@ -217,7 +229,8 @@
       "file": "13.md",
       "image": "images/13.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.56:1"
+      "crop_ratio_hint": "2.56:1",
+      "generated": true
     },
     {
       "page": 14,
@@ -233,7 +246,8 @@
       "file": "14.md",
       "image": "images/14.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.42:1"
+      "crop_ratio_hint": "1.42:1",
+      "generated": true
     }
   ],
   "title_candidates": [
@@ -247,7 +261,7 @@
     "1日早く帰ったのは、夫に伝えたいことがあったから。\n先に、ゴミ箱が教えてくれた。"
   ],
   "memo": "ゴミ箱の検査薬の写真から始まり、夫の4つの言い訳→「2本出てるよ」のかまかけ→「誰が？」で落とす。「今週が初めて」は、検査薬を使う時期（生理が1週間おくれてから）でくずす。最後は「そっちは1本」「私のは2本」で、妻は実家にもどり、洗面所のゴミだけを夫に残す。",
-  "status": "原稿完成・画像はまだ",
+  "status": "全14枚作成済み",
   "fact_check": [
     {
       "claim": "妊娠検査薬は、ふつう生理の予定日の約1週間後から使う（11枚目「生理が1週間おくれてから使うの」）",
@@ -281,5 +295,6 @@
       "sources": []
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/402/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/402/",
+  "cover": "images/01.jpg"
 }
