@@ -135,7 +135,8 @@
       "stamp": "3月",
       "point": "夫にはスナックのママ、妻には若い整体師。どっちも「通っているだけ」。",
       "file": "06.md",
-      "image": "images/06.jpg"
+      "image": "images/06.jpg",
+      "generated": true
     },
     {
       "page": 7,
@@ -153,7 +154,8 @@
       "stamp": "4月",
       "point": "だれのためにやせたのか。だれのために買いかえたのか。どちらも答えない。",
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "generated": true
     },
     {
       "page": 8,
@@ -171,7 +173,8 @@
       "stamp": "5月",
       "point": "夫のうそは最初からばれている。妻のお膳は2人ぶん。相手がだれかは、写っていない。",
       "file": "08.md",
-      "image": "images/08.jpg"
+      "image": "images/08.jpg",
+      "generated": true
     },
     {
       "page": 9,
@@ -189,7 +192,8 @@
       "stamp": "6月",
       "point": "一人ぐらしなのに、かぎをかける夫。だれも見ない家で、かぎをかける妻。",
       "file": "09.md",
-      "image": "images/09.jpg"
+      "image": "images/09.jpg",
+      "generated": true
     },
     {
       "page": 10,
@@ -207,7 +211,8 @@
       "stamp": "7月",
       "point": "2人とも「だけ」と言っている。「だけ」の中身は、だれも確かめていない。",
       "file": "10.md",
-      "image": "images/10.jpg"
+      "image": "images/10.jpg",
+      "generated": true
     },
     {
       "page": 11,
@@ -401,21 +406,26 @@
     "さみしいのは、どっちだ。"
   ],
   "memo": "1月の見送りから12月の帰宅まで、夫と妻がそれぞれ羽をのばす1年を月の順に並べた。どちらも少しあやしいが決定的な場面は写さず、灰色のジャケットのそで（10・16枚目）や2ぜんのおはしなど、小物で読む人にツッコませる。20枚目は1枚目の泣き顔と乾杯に返す。",
-  "status": "1〜5枚目作成済み",
+  "status": "1〜10枚目作成済み",
   "fact_check": [],
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/408/",
   "cover": "408/images/01.jpg",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+  "img_gen_note": "ChatGPTで1〜10枚目を作成。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜5枚目を作成。",
+  "image_note": "ChatGPTで1〜10枚目を作成。",
   "generated_pages": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
   ]
 }
