@@ -8503,7 +8503,7 @@
     "aspect_ratio": "3:4",
     "format": "2koma",
     "format_name": "縦長3:4・タイトル枠＋上下2コマ・1枚1本・全10枚",
-    "status": "全10枚作成済み",
+    "status": "投稿済み",
     "maker": "chatgpt",
     "acc": "やまつる",
     "similar": [
@@ -8534,7 +8534,17 @@
       "強引な人"
     ],
     "memo": "全10本。元の1〜10枚目の右上だけを改番。旧11〜20枚目はNo.359、同じ前半10本の白黒鉛筆版はNo.360。",
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-25T14:14:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmy2jd8v616drpc081lwiysof",
+      "url": "https://x.com/yamatsullu/status/2136329885350027433",
+      "text": "ちょっぴり大人な２コマ漫画。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 283,
