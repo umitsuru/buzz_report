@@ -58,11 +58,21 @@ def report():
     sh=Image.new('L',(1536,1024),0);sh.paste(a,(68,20));sh=sh.filter(ImageFilter.GaussianBlur(16)).point(lambda v:int(v*.5));wood=Image.composite(Image.new('RGB',wood.size,(20,10,5)),wood,sh)
     wood.paste(r,(56,6),a);return wood.filter(ImageFilter.GaussianBlur(.7))
 def icon(n):
+    if str(n)>='400':
+        try:i=asset(n,'icon')
+        except FileNotFoundError:return Image.new('RGB',(300,300),(120,120,120))
+        r=int(min(i.size)*.44);cx,cy=i.width//2,i.height//2;return i.crop((cx-r,cy-r,cx+r,cy+r))
     i=asset(n,'icon');b={'397':(420,420,834,834),'398':(290,150,1090,1110),'399':(270,170,990,1050)}[str(n)]
     cx,cy=(b[0]+b[2])//2,(b[1]+b[3])//2;r=max(b[2]-b[0],b[3]-b[1])//2+(30 if str(n)!='397' else 0)
     r=min(r,cx,cy,i.width-cx,i.height-cy);return i.crop((cx-r,cy-r,cx+r,cy+r))
 def get(n,k):
     n=str(n)
+    if n in('400','401','402','403'):
+        try:return get4(n,k)
+        except FileNotFoundError:return Image.new('RGB',(1536,1024),(70,80,90))
     if n=='399':return notice()
     if n=='397':return asset(397,'seat') if k==7 else navi(k)
     return report() if k==11 else asset(398,'lounge').crop((270,150,1536,994)) if k==1 else asset(398,'file')
+
+def get4(n,k):
+    return asset(n,{'400':'onsen','401':'ema3' if k==15 else 'ema1','402':'trash' if k==1 else 'box','403':'tray'}[n])

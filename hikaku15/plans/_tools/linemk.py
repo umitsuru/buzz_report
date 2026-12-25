@@ -5,7 +5,7 @@ P='/home/claude/buzz_report/hikaku15/plans/'
 S=2;W=1536*S
 def F(sz,w='Regular'):return ImageFont.truetype(f'/usr/share/fonts/opentype/noto/NotoSansCJK-{w}.ttc',int(sz*S),index=0)
 BG=(26,26,26);GR=(139,229,129);DK=(42,42,42);T=F(72);tm=F(35)
-OV={'10分つづかないと記録されないの':8,'これ、近くにいないとつながらないよね':10,'時計が運動だと思うくらい動いたんだね':12}
+OV={'あ、シャツだけアイロンよろしく':7,'いま『おい』って呼んでる人たち':8,'きのうの朝は『実家』だったよね':6,'『今年もよろしく』って言ったよね':9,'生理が1週間おくれてから使うの':6,'10分つづかないと記録されないの':8,'これ、近くにいないとつながらないよね':10,'時計が運動だと思うくらい動いたんだね':12}
 def wrap(t):
     if t in OV:return [t[:OV[t]],t[OV[t]:]]
     if T.getlength(t)<=14.05*72*S:return [t]
@@ -17,10 +17,14 @@ def wrap(t):
 def parse(n,k):
     L=[]
     for l in open(f'{P}{n}/{k:02d}.md').read().split('\n'):
-        m=re.match(r'・(妻|夫)（[^）]*）(\d\d:\d\d)：「(.*?)」(?=　→|$)',l)
+        m=re.match(r'・日付の表示.*：「(.+?)」$',l.strip())
+        if m:L.append(('日','','d',m[1]));continue
+        m=re.match(r'・(妻|夫)（[^）]*）(\d{1,2}:\d\d)：「(.*?)」(?=　→|$)',l)
         if m:L.append((m[1],m[2],'t',m[3]));continue
-        m=re.match(r'・(妻|夫)が送った(写真|スクリーンショット)（.*?）(\d\d:\d\d)：',l)
+        m=re.match(r'・(妻|夫)が送った(写真|スクリーンショット)（.*?）(\d{1,2}:\d\d)：',l)
         if m:L.append((m[1],m[3],'p',None))
+    raw=[l for l in open(f'{P}{n}/{k:02d}.md').read().split('## ')[0].split('\n') if re.match(r'・(妻|夫)（(右|左)|・(妻|夫)が送った|・日付の表示',l)]
+    if len(raw)!=len(L):print('MISS',n,k,len(raw),len(L))
     return L
 def rr(img,box,r,fill):ImageDraw.Draw(img).rounded_rectangle(box,r,fill=fill)
 def page(n,k,photo,icon):
@@ -36,6 +40,8 @@ def page(n,k,photo,icon):
         y=130*S
     prev=None
     for who,t,kind,tx in L:
+        if kind=='d':
+            f=F(37);w=f.getlength(tx)+60*S;d.rounded_rectangle((W/2-w/2,y,W/2+w/2,y+62*S),31*S,fill=(58,58,58));d.text((W/2,y+30*S),tx,font=f,fill='white',anchor='mm');y+=(62+22)*S;continue
         first=who!=prev
         if prev is not None:y+=(20 if first else 12)*S
         right=who=='妻'
@@ -49,7 +55,7 @@ def page(n,k,photo,icon):
             rr(im,(x0,y,x1,y+bh),60*S,c)
             for j,x in enumerate(ls):d.text((x0+46*S,y+(72+j*92)*S),x,font=T,fill=(10,10,10) if right else 'white',anchor='lm')
         else:
-            ph=photo(n,k);bw=int((800 if ph.width/ph.height<2.5 else 930)*S);ph=ph.resize((bw,int(bw*ph.height/ph.width)),Image.LANCZOS);bh=ph.height
+            ph=photo(n,k);bw=int({('401',1):920,('401',3):920,('401',15):1075}.get((str(n),k),800 if ph.width/ph.height<2.5 else 930)*S);ph=ph.resize((bw,int(bw*ph.height/ph.width)),Image.LANCZOS);bh=ph.height
             x1=1505*S if right else 170*S+bw;x0=x1-bw
             m=Image.new('L',(bw,bh),0);ImageDraw.Draw(m).rounded_rectangle((0,0,bw-1,bh-1),36*S,fill=255);im.paste(ph,(int(x0),y),m)
         if not right and first:
