@@ -44,7 +44,8 @@
       "stamp": "出産の日",
       "point": "夫の中では「二人で乗りこえた夜」。妻が覚えているのは、いちばん痛い時間に口をあけて寝ていた顔。題名の答えが1枚で分かる、いちばん強いページ。",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -63,7 +64,8 @@
       "stamp": "出産の日",
       "point": "夫の記憶は「感動の立ち会い」。妻の記憶は、スマホをかまえて足元へ回りこもうとした夫。出産あるあるの、いちばん俗っぽい恨み。",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -82,7 +84,8 @@
       "stamp": "産後3日目",
       "point": "夫は「付き合いで1軒」。妻が入院中だったことも、その1軒がどんな店だったかも、妻は一生忘れない。",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -101,7 +104,8 @@
       "stamp": "産後5日目",
       "point": "同じ笑顔、同じピース。日付スタンプの「産後5日目」が効く。夫の指2本は「2人目」。",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -120,7 +124,8 @@
       "stamp": "産後10日目",
       "point": "夫は助っ人を呼んだつもり。産後10日の妻が、お茶を出す側になっている。",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -419,7 +424,7 @@
     "「最近、妻が冷たい。なぜだ」\n\n答えは10年前にある。\n↑夫の記憶　↓妻の記憶"
   ],
   "memo": "同じ出来事を、夫は「ちゃんとやった」、妻は「一生忘れない」と覚えている食いちがいを、上下2枚の写真と字幕1行ずつで見せる20枚。1枚目は「出産は 二人でがんばった／陣痛中 隣で寝てた」。7・8・16枚目は夫にも言い分があるページで、最後は産後3650日目の「最近 妻が冷たい。なぜだ／10年たっても 全部おぼえてる」。参考No.893とは、縦帯・日付スタンプ・上下の色の差で見た目を変えた。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1〜5枚目作成済み",
   "fact_check": [
     {
       "claim": "9枚目：産後1か月で夫婦の夜を再開してよいか",
@@ -437,5 +442,19 @@
       "url": null
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/383/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/383/",
+  "cover": "383/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1〜5枚目を作成。",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
 }
