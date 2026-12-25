@@ -17295,7 +17295,7 @@
     "cover": "402/images/01.jpg",
     "img_gen": "mix",
     "img_gen_src": "記録",
-    "img_gen_note": "トーク画面・文字はClaudeが原稿から描画、写真とアイコンはChatGPT・Gemini。",
+    "img_gen_note": "トーク画面・文字はClaude、1・4枚目の写真とアイコンはChatGPT（写真は2026-12-25にGemini版から作り直し）。",
     "generated_pages": [
       1,
       2,
@@ -17318,12 +17318,8 @@
         "role": "LINE画面・文字"
       },
       {
-        "ai": "Gemini",
-        "role": "写真"
-      },
-      {
         "ai": "ChatGPT",
-        "role": "アイコン"
+        "role": "写真・アイコン"
       }
     ]
   },
