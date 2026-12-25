@@ -59,7 +59,8 @@
       "stamp": "1月",
       "point": "夫は初日から眠れない。妻は夫の枕を床にけり落として、20年ぶりにベッドをひとりじめ。",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -77,7 +78,8 @@
       "stamp": "2月",
       "point": "夫の「毎晩」は本当。妻は鳴っているのを見て、出ないと決めている。",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -95,7 +97,8 @@
       "stamp": "2月",
       "point": "夫は道具から入って、料理に目ざめたつもり。妻は台所に立ったまま納豆1パックで終わり。作らなくていい夜がいちばんのごちそう。",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -113,7 +116,8 @@
       "stamp": "3月",
       "point": "単身赴任の手当を小遣いにしたつもりの夫。給料の明細は、ずっと前から妻の担当。",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -397,17 +401,21 @@
     "さみしいのは、どっちだ。"
   ],
   "memo": "1月の見送りから12月の帰宅まで、夫と妻がそれぞれ羽をのばす1年を月の順に並べた。どちらも少しあやしいが決定的な場面は写さず、灰色のジャケットのそで（10・16枚目）や2ぜんのおはしなど、小物で読む人にツッコませる。20枚目は1枚目の泣き顔と乾杯に返す。",
-  "status": "1枚目作成済み（全20枚）",
+  "status": "1〜5枚目作成済み",
   "fact_check": [],
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/408/",
   "cover": "408/images/01.jpg",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "img_gen_note": "ChatGPTで1〜5枚目を作成。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1枚目を作成。",
+  "image_note": "ChatGPTで1〜5枚目を作成。",
   "generated_pages": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5
   ]
 }
