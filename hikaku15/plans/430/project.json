@@ -338,7 +338,20 @@
     "あなたの会社の忘年会は、どっちの記憶ですか。"
   ],
   "memo": "手本No.383の上下型を正方形にした。下の字幕は金額・分数・人数などの数字を中心にし、20枚目は1枚目と同じ字幕・同じ顔に返して「新年会の出欠表」で落とす。2・7・8・12枚目は部長の私生活がにおうネタ（露骨な描写なし）。金額は参加費5000円（部長6000円）、タクシー7200円、クリーニング1800円でそろえた。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1〜5枚目作成済み（全20枚）",
   "fact_check": [],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/430/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/430/",
+  "cover": "430/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_gen_src": "記録（チャット）",
+  "img_ext": "jpg",
+  "img_gen_note": "ChatGPTで1〜5枚目を作成",
+  "generator": "ChatGPT",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
 }

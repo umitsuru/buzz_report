@@ -271,7 +271,20 @@
     "100人目は来なかった。101人目はずっとそこにいた。"
   ],
   "memo": "29歳から4年で100人と会い62万円使った女が、毎回の待ち合わせに使った喫茶店のマスターと34歳で結婚する。男たちもサキ自身も同じくらいおかしく描き、最後は夫婦そろって相手に見せていない記録を持っている。人数は20＋30＋25＋20＋5＝100、お金は40万＋9万6千＋12万4千＝62万で合わせた。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1〜5枚目作成済み（全20枚）",
   "fact_check": [],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/429/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/429/",
+  "cover": "429/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_gen_src": "記録（チャット）",
+  "img_ext": "jpg",
+  "img_gen_note": "ChatGPTで1〜5枚目を作成",
+  "generator": "ChatGPT",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
 }

@@ -301,5 +301,17 @@
   "status": "ボツ",
   "fact_check": [],
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/431/",
-  "cover": "431/images/01.jpg"
+  "cover": "431/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_gen_src": "記録（チャット）",
+  "img_ext": "jpg",
+  "img_gen_note": "ChatGPTで1〜5枚目を作成",
+  "generator": "ChatGPT",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
 }

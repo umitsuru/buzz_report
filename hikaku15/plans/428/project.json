@@ -353,7 +353,7 @@
     "クリスマスに男性が買うのは全員Fカップ。1月、全部Bに交換です。"
   ],
   "memo": "下着を着けた人物・マネキンは1枚も出さず、箱の商品・会議・データ・セリフだけで見せる。数字（Fカップ・9割・月30万円・50回・役員9人など）は架空の会社の中の話として書いた作り話。20枚目は『外した瞬間がいちばん気持ちいい』でしめる。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1〜5枚目作成済み（全20枚）",
   "fact_check": [
     {
       "claim": "サイズを勘ちがいしている女性が多い（5枚目）",
@@ -371,5 +371,18 @@
       "url": ""
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/428/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/428/",
+  "cover": "428/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_gen_src": "記録（チャット）",
+  "img_ext": "jpg",
+  "img_gen_note": "ChatGPTで1〜5枚目を作成",
+  "generator": "ChatGPT",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
 }
