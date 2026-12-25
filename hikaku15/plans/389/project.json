@@ -354,7 +354,8 @@
       "winner": "どっちも負け",
       "point": "いつまでも役目が回ってくる地元と、名前をなくした東京",
       "file": "16.md",
-      "image": "images/16.jpg"
+      "image": "images/16.jpg",
+      "generated": true
     },
     {
       "page": 17,
@@ -374,7 +375,8 @@
       "winner": "引き分け",
       "point": "出ていかれる地元と、たよられる東京。18歳の自分が帰ってきたような2人",
       "file": "17.md",
-      "image": "images/17.jpg"
+      "image": "images/17.jpg",
+      "generated": true
     },
     {
       "page": 18,
@@ -394,7 +396,8 @@
       "winner": "どっちも負け",
       "point": "近すぎて休めない地元と、遠すぎてお金と時間が消える東京",
       "file": "18.md",
-      "image": "images/18.jpg"
+      "image": "images/18.jpg",
+      "generated": true
     },
     {
       "page": 19,
@@ -414,7 +417,8 @@
       "winner": "どっちも負け",
       "point": "全員を知っている地元の重さと、誰にも知られていない東京の軽さ",
       "file": "19.md",
-      "image": "images/19.jpg"
+      "image": "images/19.jpg",
+      "generated": true
     },
     {
       "page": 20,
@@ -434,7 +438,8 @@
       "winner": "引き分け（読む人が決める）",
       "point": "30年たって、おたがいの投稿を見ている。どっちが幸せかは言わない",
       "file": "20.md",
-      "image": "images/20.jpg"
+      "image": "images/20.jpg",
+      "generated": true
     }
   ],
   "title_candidates": [
@@ -448,7 +453,7 @@
     "地元：元彼が3人とも半径5キロにいる。\n東京：熱で3日寝込んでも誰も気づかない。\n\nどっちがいい？"
   ],
   "memo": "同い年の2人を18歳から48歳まで上下にならべる20枚。地元は人との距離が近すぎ（元彼が半径5キロ、母の情報網、子どもの担任が元彼）、東京は遠すぎる（番号で呼ばれるバイト、熱で3日寝込んでも誰も気づかない）。家と人のあたたかさは地元の勝ち、お金と自由は東京の勝ちにして、半分ずつ入れかえた。最後は「東京に行けば、よかったのかな」と「地元に残れば、よかったのかな」。",
-  "status": "1〜15枚目作成済み",
+  "status": "全20枚作成済み",
   "fact_check": [
     {
       "claim": "手取り・家賃・年収・ローン・新幹線代の数字",
@@ -462,9 +467,9 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜15枚目を作成。",
+  "img_gen_note": "ChatGPTで全20枚を作成。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜15枚目を作成。",
+  "image_note": "ChatGPTで全20枚を作成。",
   "generated_pages": [
     1,
     2,
@@ -480,6 +485,11 @@
     12,
     13,
     14,
-    15
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ]
 }
