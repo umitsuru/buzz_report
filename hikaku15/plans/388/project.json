@@ -169,7 +169,8 @@
       "winner": "どっちも負け",
       "point": "稼いでも残らない夜職（貯金30万）と、稼げないのに残る昼職（貯金120万）。貯金が逆転している",
       "file": "06.md",
-      "image": "images/06.jpg"
+      "image": "images/06.jpg",
+      "generated": true
     },
     {
       "page": 7,
@@ -193,7 +194,8 @@
       "winner": "下の勝ち",
       "point": "自分で全部やる夜職と、会社が全部やってくれる昼職。ミカの貯金が0になる",
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "generated": true
     },
     {
       "page": 8,
@@ -217,7 +219,8 @@
       "winner": "上の勝ち",
       "point": "祝うお金に困らない夜職と、祝うたびに食費がけずられる昼職",
       "file": "08.md",
-      "image": "images/08.jpg"
+      "image": "images/08.jpg",
+      "generated": true
     },
     {
       "page": 9,
@@ -241,7 +244,8 @@
       "winner": "引き分け",
       "point": "同じ28歳が、夜では年長、昼では下っぱ。ミカの月収が60万に落ちる",
       "file": "09.md",
-      "image": "images/09.jpg"
+      "image": "images/09.jpg",
+      "generated": true
     },
     {
       "page": 10,
@@ -265,7 +269,8 @@
       "winner": "どっちも迷う",
       "point": "同じ構図のプロポーズ。お金はあるが39歳上、年は近いが年収380万",
       "file": "10.md",
-      "image": "images/10.jpg"
+      "image": "images/10.jpg",
+      "generated": true
     },
     {
       "page": 11,
@@ -519,7 +524,7 @@
     "20歳：月収80万と手取り16万。\n40歳：貯金ゼロと貯金800万。\n\nどっちの人生がいい？"
   ],
   "memo": "同い年の2人を20歳から40歳まで上下にならべ、年齢・月収（手取り）・貯金の数字を毎ページ出す20枚。1枚目は「初月で、親の月収を超えた」と「初任給の半分が、家賃で消えた」。夜職は22歳で月収150万なのに貯金が残らず、38歳で自分の店を持つ。昼職は10年で手取りが6万しか増えず、40歳で奨学金を完済してローンが28年残る。最後は同窓会で、2人とも同じ「あっちを選べば、よかったのかな」。",
-  "status": "1〜5枚目作成済み",
+  "status": "1〜10枚目作成済み",
   "fact_check": [
     {
       "claim": "月収・手取り・貯金・家賃・奨学金・ローンの数字",
@@ -538,14 +543,19 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+  "img_gen_note": "ChatGPTで1〜10枚目を作成。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜5枚目を作成。",
+  "image_note": "ChatGPTで1〜10枚目を作成。",
   "generated_pages": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
   ]
 }
