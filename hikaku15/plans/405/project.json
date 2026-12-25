@@ -220,7 +220,8 @@
       "bottom": "既婚者に 口説かれた",
       "point": "指輪のあとは、かくせていない。式場でいちばん元気なのは、新郎の既婚の友人。",
       "file": "11.md",
-      "image": "images/11.jpg"
+      "image": "images/11.jpg",
+      "generated": true
     },
     {
       "page": 12,
@@ -237,7 +238,8 @@
       "bottom": "独身 私ひとりだった",
       "point": "司会に「独身の方、前へ」と呼ばれて出たら1人。投げる意味がない公開処刑。",
       "file": "12.md",
-      "image": "images/12.jpg"
+      "image": "images/12.jpg",
+      "generated": true
     },
     {
       "page": 13,
@@ -254,7 +256,8 @@
       "bottom": "手紙12分 トイレ限界",
       "point": "手紙のあいだは席を立てない。乾杯から飲みつづけた体に、12分は長い。",
       "file": "13.md",
-      "image": "images/13.jpg"
+      "image": "images/13.jpg",
+      "generated": true
     },
     {
       "page": 14,
@@ -271,7 +274,8 @@
       "bottom": "二人の顔写真の 大皿",
       "point": "使えない、捨てられない、売れない。一生、食器だなの奥にいる二人。",
       "file": "14.md",
-      "image": "images/14.jpg"
+      "image": "images/14.jpg",
+      "generated": true
     },
     {
       "page": 15,
@@ -288,7 +292,8 @@
       "bottom": "会費 さらに8,000円",
       "point": "断れる空気ではない。ご祝儀のあとの、2回目の集金。",
       "file": "15.md",
-      "image": "images/15.jpg"
+      "image": "images/15.jpg",
+      "generated": true
     },
     {
       "page": 16,
@@ -387,16 +392,16 @@
     "ご祝儀3万円。あの日の記憶は、呼んだ側と呼ばれた側でだいぶ違う。"
   ],
   "memo": "上下型（手本No.383の形を正方形・帯なしにしたもの）。友人役はふつうの女性で、真顔のまま金額と回数を数える。17枚目の合計は 30,000＋8,800＋8,000＋5,200＝52,000円で計算が合う。20枚目は1枚目と同じ構図で、新郎だけ入れかわる。",
-  "status": "1〜10枚目作成済み",
+  "status": "1〜15枚目作成済み",
   "fact_check": "Web検索なし。金額（ご祝儀3万円、美容院8,800円、二次会8,000円、電車往復5,200円）は架空の設定で、統計として示していない。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/405/",
   "cover": "405/images/01.jpg",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜10枚目を作成。",
+  "img_gen_note": "ChatGPTで1〜15枚目を作成。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜10枚目を作成。",
+  "image_note": "ChatGPTで1〜15枚目を作成。",
   "generated_pages": [
     1,
     2,
@@ -407,6 +412,11 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
   ]
 }
