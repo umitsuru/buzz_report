@@ -39,7 +39,8 @@
       "top": "誰にも 会いませんように",
       "bottom": "こっちも 会いませんように",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -57,7 +58,8 @@
       "top": "どの部屋に しよっか",
       "bottom": "早く決めて 動けない",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -75,7 +77,8 @@
       "top": "3階まで 手をつなぐ",
       "bottom": "3階まで 階段ダッシュ",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -93,7 +96,8 @@
       "top": "やばい 心臓バクバク",
       "bottom": "こっちも 階段でバクバク",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -111,7 +115,8 @@
       "top": "カギ 閉めたよ",
       "bottom": "閉まった 今だ行け",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -429,7 +434,7 @@
     "誰にも会わなかった2時間の、壁1枚向こう。"
   ],
   "memo": "依頼主の指摘で全20枚を書き直した。右上は本当の時刻（21:00〜23:00、上下同じ）にし、上の二人の行動が原因で下が動く／壁1枚となりで同時に起きている形にそろえた。清掃は2人1組・1部屋15分で、2時間に5部屋（304→306→203→302→201）、23:00に6部屋目の305へ入る計算。1枚目「誰にも 会いませんように」を20枚目「誰にも 会わなかったね／会わないよう 5部屋走った」で返す。",
-  "status": "原稿書き直し・1〜5枚目を作成中",
+  "status": "1〜5枚目作成済み",
   "fact_check": [
     {
       "item": "清掃は2人1組、1部屋の時間",
@@ -458,6 +463,18 @@
     }
   ],
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/414/",
-  "generated_pages": [],
-  "image_note": "いまある1〜5枚目の画像は書き直す前の原稿のもの。新しい原稿では20枚とも作り直しが必要。"
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "image_note": "ChatGPTで1〜5枚目を作成。",
+  "cover": "414/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+  "generator": "ChatGPT"
 }
