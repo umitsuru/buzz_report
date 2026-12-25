@@ -272,7 +272,8 @@
       ],
       "point": "同じ年に入って、同じ仕事。780万と410万で、差は370万。知らなければ、ずっと仲よしだった。",
       "file": "11.md",
-      "image": "images/11.jpg"
+      "image": "images/11.jpg",
+      "generated": true
     },
     {
       "page": 12,
@@ -293,7 +294,8 @@
       ],
       "point": "店員さんは悪くない。仕事だから。信じたおじさんのほうが、札でとどめを刺される。",
       "file": "12.md",
-      "image": "images/12.jpg"
+      "image": "images/12.jpg",
+      "generated": true
     },
     {
       "page": 13,
@@ -314,7 +316,8 @@
       ],
       "point": "男がいちばんつきたい、小さなうそ。「なにもしてない」が、いちばんしている。",
       "file": "13.md",
-      "image": "images/13.jpg"
+      "image": "images/13.jpg",
+      "generated": true
     },
     {
       "page": 14,
@@ -337,7 +340,8 @@
       ],
       "point": "会社でいちばん仲が悪い2人。札の文字は、一字ちがわず同じ。",
       "file": "14.md",
-      "image": "images/14.jpg"
+      "image": "images/14.jpg",
+      "generated": true
     },
     {
       "page": 15,
@@ -358,7 +362,8 @@
       ],
       "point": "健康診断の前だけ、みんな少なめに言う。週21本は、1日3本。",
       "file": "15.md",
-      "image": "images/15.jpg"
+      "image": "images/15.jpg",
+      "generated": true
     },
     {
       "page": 16,
@@ -481,7 +486,7 @@
     "検索履歴も、年収も、経験人数も、全員に見える世界。\n\nいちばんモテるのは、履歴が猫だけの男。"
   ],
   "memo": "個人情報がぜんぶ見えるようになった世界を、同じ場面の「漏れる前／漏れた後」の上下2写真で見せる単発ネタ20枚。下の写真だけに情報札が浮かび、見えやうそが札でバレる。1枚目は部長の朝礼（札「昨夜の検索：部下 人妻 残業」）、最後は履歴が猫だけの男がいちばんモテる。社会の変化や1人の物語にはせず、場面ごとの落差に徹した。",
-  "status": "1〜10枚目作成済み",
+  "status": "1〜15枚目作成済み",
   "fact_check": [
     {
       "claim": "事実として言い切っている内容があるか",
@@ -500,9 +505,9 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜10枚目を作成。",
+  "img_gen_note": "ChatGPTで1〜15枚目を作成。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜10枚目を作成。",
+  "image_note": "ChatGPTで1〜15枚目を作成。",
   "generated_pages": [
     1,
     2,
@@ -513,6 +518,11 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
   ]
 }
