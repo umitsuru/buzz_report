@@ -325,7 +325,8 @@
       "stamp": "10月",
       "point": "今度は夫が疑う番。妻は電話に気づいていない。タンバリンのそでは、7月の車と同じ色。",
       "file": "16.md",
-      "image": "images/16.jpg"
+      "image": "images/16.jpg",
+      "generated": true
     },
     {
       "page": 17,
@@ -343,7 +344,8 @@
       "stamp": "11月",
       "point": "食費、ビール、電気、ガソリン。夫が1人いないだけで、毎月きっちり5万円残る。",
       "file": "17.md",
-      "image": "images/17.jpg"
+      "image": "images/17.jpg",
+      "generated": true
     },
     {
       "page": 18,
@@ -361,7 +363,8 @@
       "stamp": "11月",
       "point": "夫も本当は少し残念。妻は、買ったばかりの回数券がまだ残っている。",
       "file": "18.md",
-      "image": "images/18.jpg"
+      "image": "images/18.jpg",
+      "generated": true
     },
     {
       "page": 19,
@@ -379,7 +382,8 @@
       "stamp": "12月",
       "point": "夫は1年ぶんの証拠を、ごみ袋につめて消した。妻は1年間押入れにしまっていた夫の物を、あわてて元の場所に戻した。",
       "file": "19.md",
-      "image": "images/19.jpg"
+      "image": "images/19.jpg",
+      "generated": true
     },
     {
       "page": 20,
@@ -397,7 +401,8 @@
       "stamp": "12月",
       "point": "1枚目に返す。泣いて出ていった夫が、泣いて帰ってきた。妻が待っているのは、次の辞令。",
       "file": "20.md",
-      "image": "images/20.jpg"
+      "image": "images/20.jpg",
+      "generated": true
     }
   ],
   "title_candidates": [
@@ -411,16 +416,16 @@
     "さみしいのは、どっちだ。"
   ],
   "memo": "1月の見送りから12月の帰宅まで、夫と妻がそれぞれ羽をのばす1年を月の順に並べた。どちらも少しあやしいが決定的な場面は写さず、灰色のジャケットのそで（10・16枚目）や2ぜんのおはしなど、小物で読む人にツッコませる。20枚目は1枚目の泣き顔と乾杯に返す。",
-  "status": "1〜15枚目作成済み",
+  "status": "全20枚作成済み",
   "fact_check": [],
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/408/",
   "cover": "408/images/01.jpg",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜15枚目を作成。",
+  "img_gen_note": "ChatGPTで全20枚を作成。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜15枚目を作成。",
+  "image_note": "ChatGPTで全20枚を作成。",
   "generated_pages": [
     1,
     2,
@@ -436,6 +441,11 @@
     12,
     13,
     14,
-    15
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ]
 }
