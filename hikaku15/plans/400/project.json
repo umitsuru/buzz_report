@@ -44,7 +44,8 @@
       "file": "01.md",
       "image": "images/01.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.32:1"
+      "crop_ratio_hint": "1.32:1",
+      "generated": true
     },
     {
       "page": 2,
@@ -60,7 +61,8 @@
       "file": "02.md",
       "image": "images/02.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.50:1"
+      "crop_ratio_hint": "1.50:1",
+      "generated": true
     },
     {
       "page": 3,
@@ -76,7 +78,8 @@
       "file": "03.md",
       "image": "images/03.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.98:1"
+      "crop_ratio_hint": "1.98:1",
+      "generated": true
     },
     {
       "page": 4,
@@ -91,7 +94,8 @@
       "file": "04.md",
       "image": "images/04.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.98:1"
+      "crop_ratio_hint": "1.98:1",
+      "generated": true
     },
     {
       "page": 5,
@@ -107,7 +111,8 @@
       "file": "05.md",
       "image": "images/05.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.62:1"
+      "crop_ratio_hint": "1.62:1",
+      "generated": true
     },
     {
       "page": 6,
@@ -124,7 +129,8 @@
       "file": "06.md",
       "image": "images/06.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.65:1"
+      "crop_ratio_hint": "1.65:1",
+      "generated": true
     },
     {
       "page": 7,
@@ -139,7 +145,8 @@
       "file": "07.md",
       "image": "images/07.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.20:1"
+      "crop_ratio_hint": "2.20:1",
+      "generated": true
     },
     {
       "page": 8,
@@ -155,7 +162,8 @@
       "file": "08.md",
       "image": "images/08.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.41:1"
+      "crop_ratio_hint": "1.41:1",
+      "generated": true
     },
     {
       "page": 9,
@@ -172,7 +180,8 @@
       "file": "09.md",
       "image": "images/09.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.51:1"
+      "crop_ratio_hint": "1.51:1",
+      "generated": true
     },
     {
       "page": 10,
@@ -187,7 +196,8 @@
       "file": "10.md",
       "image": "images/10.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.81:1"
+      "crop_ratio_hint": "1.81:1",
+      "generated": true
     },
     {
       "page": 11,
@@ -202,7 +212,8 @@
       "file": "11.md",
       "image": "images/11.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.79:1"
+      "crop_ratio_hint": "1.79:1",
+      "generated": true
     },
     {
       "page": 12,
@@ -217,7 +228,8 @@
       "file": "12.md",
       "image": "images/12.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.98:1"
+      "crop_ratio_hint": "1.98:1",
+      "generated": true
     },
     {
       "page": 13,
@@ -232,7 +244,8 @@
       "file": "13.md",
       "image": "images/13.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.00:1"
+      "crop_ratio_hint": "2.00:1",
+      "generated": true
     },
     {
       "page": 14,
@@ -246,7 +259,8 @@
       "file": "14.md",
       "image": "images/14.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.93:1"
+      "crop_ratio_hint": "2.93:1",
+      "generated": true
     },
     {
       "page": 15,
@@ -261,7 +275,8 @@
       "file": "15.md",
       "image": "images/15.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.43:1"
+      "crop_ratio_hint": "1.43:1",
+      "generated": true
     },
     {
       "page": 16,
@@ -276,7 +291,8 @@
       "file": "16.md",
       "image": "images/16.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.98:1"
+      "crop_ratio_hint": "1.98:1",
+      "generated": true
     },
     {
       "page": 17,
@@ -291,7 +307,8 @@
       "file": "17.md",
       "image": "images/17.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.98:1"
+      "crop_ratio_hint": "1.98:1",
+      "generated": true
     },
     {
       "page": 18,
@@ -305,7 +322,8 @@
       "file": "18.md",
       "image": "images/18.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.49:1"
+      "crop_ratio_hint": "2.49:1",
+      "generated": true
     }
   ],
   "title_candidates": [
@@ -319,7 +337,7 @@
     "夫「ずるくない？」\n妻「ずるいのは、8年こたつにいた人」"
   ],
   "memo": "「帰省は嫁の務め」と言う夫を息子と先に行かせ、12/30→12/31→1/1と日ごとにしぼむ様子を、里芋30個・朝5時の市場・黒豆の番・紅白は音だけ・「おい、ビール」・台所で立っておせち、で見せる。妻は「やってた」と言わず、酢やヒーターの置き場所を教えることで8年を見せる（No.852の言い回しと重ねないため）。最後は温泉の写真→「この宿とったの、お義母さん」→「ずるいのは、8年こたつにいた人」。",
-  "status": "原稿完成・画像はまだ",
+  "status": "全18枚作成済み",
   "fact_check": [
     {
       "claim": "里芋の皮をむくと手がかゆくなる。酢で洗うと楽になる（5枚目）",
@@ -356,5 +374,6 @@
       "sources": []
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/400/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/400/",
+  "cover": "images/01.jpg"
 }
