@@ -11317,7 +11317,7 @@
     "aspect_ratio": "9:16",
     "format": "3koma",
     "format_name": "縦長9:16・タイトル枠＋上中下3コマ・1枚1本・全13枚",
-    "status": "8〜12枚目を作成中（全13枚）",
+    "status": "全20枚作成済み",
     "maker": "chatgpt",
     "acc": "やまつる",
     "similar": [
@@ -11348,7 +11348,7 @@
     "cover": "299/images/01.jpg",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "No.272を参照し、全15本を別々の登場人物で新規作画。",
+    "img_gen_note": "ChatGPTで全13枚を作成。",
     "img_by": [
       {
         "ai": "ChatGPT",
