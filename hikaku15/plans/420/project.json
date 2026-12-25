@@ -39,7 +39,8 @@
       "bottom": "12年前の 最近だった",
       "point": "ウソではなく「本人の中では最近」。写真の古さとジャケットの古さで一目で分かる。1枚目でいちばん強い。",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -376,7 +377,17 @@
     "28歳です（8年目）"
   ],
   "memo": "20人の単発ネタ。下の字幕は数字と事実だけにして、容姿ではなく盛り方・ウソ・見栄を笑う。最後の20枚目は1枚目の男が同じウソの女と出会い、笑って終わる。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1枚目作成済み（全20枚）",
   "fact_check": [],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/420/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/420/",
+  "cover": "420/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1枚目を作成。",
+  "generated_pages": [
+    1
+  ]
 }

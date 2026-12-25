@@ -41,7 +41,8 @@
       "bottom": "天使は、16時間も働かない",
       "point": "「白衣の天使」と言われたときの本音。長い夜勤（この病院の夜勤は16時間という設定）を、ひと言で",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -378,7 +379,7 @@
     "看護師の友だちに見せたら、「食事中の便の話、ほんとにする」って言われた。"
   ],
   "memo": "看護師・うみつるの、笑顔のひと言（上）と本音（下）。1枚目は「白衣の天使ですね」に「そんなことないですよ♡」と、光のない目元の大アップ「天使は、16時間も働かない」。口説く患者・医者の私生活・休憩室・合コン・彼氏・夜勤明けの単発ネタで、患者さんの病気や死は笑わず、20枚目だけ1枚目と同じ構図で瞳に光がもどり「…これと夜勤手当で、辞められない」。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1枚目作成済み（全20枚）",
   "fact_check": [
     {
       "page": "1",
@@ -393,5 +394,15 @@
       "source": ""
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/417/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/417/",
+  "cover": "417/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1枚目を作成。",
+  "generated_pages": [
+    1
+  ]
 }
