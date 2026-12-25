@@ -38,7 +38,8 @@
       "top": "誰にも 見られてない",
       "bottom": "カメラで 全部見てる",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -55,7 +56,8 @@
       "top": "どの部屋でも いいよ",
       "bottom": "その部屋 今日4組目",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -72,7 +74,8 @@
       "top": "エレベーター 無言",
       "bottom": "こっちは 階段で3階",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -89,7 +92,8 @@
       "top": "わあ 新築みたい",
       "bottom": "15分前 別の客がいた",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -106,7 +110,8 @@
       "top": "ベッド ふかふか",
       "bottom": "シーツ 今日28枚目",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -375,7 +380,7 @@
     "「わあ、新築みたい」の裏側。"
   ],
   "memo": "入室0分〜120分を時刻スタンプで進め、上は気まずい二人（服を着た場面だけ）、下は同じ時刻の清掃スタッフの事実と数字。1枚目「誰にも見られてない／カメラで全部見てる」を20枚目で返す。時給1150円・2人1組で1部屋15分なので、1部屋あたり1人287円（1150÷4）で計算を合わせた。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1〜5枚目作成済み",
   "fact_check": [
     {
       "item": "時給・休憩料金・シーツの枚数・アメニティの原価・防犯カメラ・フードの調理",
@@ -383,5 +388,19 @@
       "url": ""
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/414/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/414/",
+  "cover": "414/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1〜5枚目を作成。",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
 }
