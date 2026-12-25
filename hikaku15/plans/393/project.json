@@ -384,7 +384,8 @@
       ],
       "point": "口で言うことと、夜中に調べることがちがう。特定の政党や人物ではなく、どこにでもいそうな架空の候補者。",
       "file": "16.md",
-      "image": "images/16.jpg"
+      "image": "images/16.jpg",
+      "generated": true
     },
     {
       "page": 17,
@@ -405,7 +406,8 @@
       ],
       "point": "だれもが言ったことのあるうそ。回数まで数えられている。",
       "file": "17.md",
-      "image": "images/17.jpg"
+      "image": "images/17.jpg",
+      "generated": true
     },
     {
       "page": 18,
@@ -428,7 +430,8 @@
       ],
       "point": "うそは言っていない。社長は社長。ただ、会社にいるのは社長だけ。",
       "file": "18.md",
-      "image": "images/18.jpg"
+      "image": "images/18.jpg",
+      "generated": true
     },
     {
       "page": 19,
@@ -449,7 +452,8 @@
       ],
       "point": "接待ゴルフの「ナイスショット」と、裏の1,204件。課長は、いまそれを1件目から読める。",
       "file": "19.md",
-      "image": "images/19.jpg"
+      "image": "images/19.jpg",
+      "generated": true
     },
     {
       "page": 20,
@@ -472,7 +476,8 @@
       ],
       "point": "最後の1枚。全部が見える世界で最強なのは、顔でも金でもなく、見られて困るものがない男。",
       "file": "20.md",
-      "image": "images/20.jpg"
+      "image": "images/20.jpg",
+      "generated": true
     }
   ],
   "title_candidates": [
@@ -486,7 +491,7 @@
     "検索履歴も、年収も、経験人数も、全員に見える世界。\n\nいちばんモテるのは、履歴が猫だけの男。"
   ],
   "memo": "個人情報がぜんぶ見えるようになった世界を、同じ場面の「漏れる前／漏れた後」の上下2写真で見せる単発ネタ20枚。下の写真だけに情報札が浮かび、見えやうそが札でバレる。1枚目は部長の朝礼（札「昨夜の検索：部下 人妻 残業」）、最後は履歴が猫だけの男がいちばんモテる。社会の変化や1人の物語にはせず、場面ごとの落差に徹した。",
-  "status": "1〜15枚目作成済み",
+  "status": "全20枚作成済み",
   "fact_check": [
     {
       "claim": "事実として言い切っている内容があるか",
@@ -505,9 +510,9 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜15枚目を作成。",
+  "img_gen_note": "ChatGPTで全20枚を作成。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜15枚目を作成。",
+  "image_note": "ChatGPTで全20枚を作成。",
   "generated_pages": [
     1,
     2,
@@ -523,6 +528,11 @@
     12,
     13,
     14,
-    15
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ]
 }
