@@ -12,3 +12,4 @@
 - send_chappy.js：チャッピーにメッセージを送るJS
 
 - linemk.py / linephoto.py：LINE形式のトーク画面を原稿（NN.md）から描く。写真とアイコンは plans/NNN/assets/ のものをはめこむ。使い方：python3 linemk.py 397
+- `tate.py N [開始-終了]`：チャットで見せる用のまとめ画像（2列の縦長。長いときは2枚以上に分ける）。2026/12/25からこの形で見せる
