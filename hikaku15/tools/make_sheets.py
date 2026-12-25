@@ -75,8 +75,19 @@ def make_sheet(files, out, key, hd=False):
     sheet.save(out, quality=80, optimize=True, progressive=True, comment=key)
 
 
+def write_counts(plans_dir):
+    """投稿案ごとの、いまある画像の枚数（imgcount.json）。サイトの「画像が未完成」タブで使う。公開のたびに数え直すので、コミットしない"""
+    c = {}
+    for p in json.loads((plans_dir / "index.json").read_text(encoding="utf-8")):
+        d, ext = plans_dir / p["folder"] / "images", p.get("img_ext") or "jpg"
+        c[str(p["no"])] = 0 if p.get("images_stale") else sum(
+            (d / f"{i:02d}.{ext}").is_file() for i in range(1, int(p.get("pages") or 0) + 1))
+    (plans_dir / "imgcount.json").write_text(json.dumps(c, separators=(",", ":")), encoding="utf-8")
+
+
 def run(plans_dir, only=None):
     plans_dir, made = Path(plans_dir), []
+    write_counts(plans_dir)
     for p in json.loads((plans_dir / "index.json").read_text(encoding="utf-8")):
         if only and p["no"] not in only:
             continue

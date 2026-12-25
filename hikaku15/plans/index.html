@@ -82,6 +82,7 @@
   .ptabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
   .ptabs button{font:inherit;font-size:14px;font-weight:700;padding:8px 16px;border-radius:999px;border:1px solid #444;background:#1b1b1b;color:#ccc;cursor:pointer}
   .ptabs button[data-a]{flex:1;font-size:13px;padding:9px 4px;white-space:nowrap;max-width:200px}
+  @media(max-width:600px){.ptabs button[data-a]{flex:1 0 30%;max-width:none}}
   .ptabs button.on{background:#eee;color:#111;border-color:#eee}
   .posted{display:inline-flex;flex-wrap:wrap;gap:4px 8px;align-items:center;font-size:12px;color:#ddd;background:#1f2a1f;border:1px solid #2f5a2f;border-radius:8px;padding:3px 8px;margin-top:4px}
   .posted b{color:#7fe08a}.posted .imp{color:#ffd76a;font-weight:700}
@@ -250,15 +251,18 @@ function postedHTML(p){const q=p.posted;if(!q)return '';
 let MILL=/[?&]m=1\b/.test(location.search);
 // 「100万以上」の並び：投稿日の新しい順（ふつう）／表示回数の多い順（&s=imp）。2026/12/19
 let MSORT=/[?&]s=imp\b/.test(location.search)?'imp':'date';
-// 投稿案タブの絞り込み：すべて／うみつる向け／やまつる向け（?a=umi・?a=yama）。acc が「どちらでも」は両方に出す。2026/12/25
+// 投稿案タブの絞り込み：すべて／うみつる向け／やまつる向け／画像が未完成（?a=umi・?a=yama・?a=nashi）。acc が「どちらでも」は両方に出す。2026/12/25
+// 「画像が未完成」＝全ページの画像がそろっていない案。枚数は imgcount.json（公開のたびに make_sheets.py が数える）
+let CNT=null;
+const unfin=p=>CNT&&p.no in CNT?CNT[p.no]<p.pages:/はまだ|作成中|作り直し中/.test(p.status||'')||/^[1〜~0-9]+枚目作成済み/.test(p.status||'');
 const AF={umi:'うみつる',yama:'やまつる'};
-let ACCF=(location.search.match(/[?&]a=(umi|yama)\b/)||[])[1]||'';
-const forAcc=(p,k)=>!k||p.acc===AF[k]||p.acc==='どちらでも';
+let ACCF=(location.search.match(/[?&]a=(umi|yama|nashi)\b/)||[])[1]||'';
+const forAcc=(p,k)=>!k||(k==='nashi'?unfin(p):p.acc===AF[k]||p.acc==='どちらでも');
 function renderList(){
   const done=plans.filter(p=>p.posted).length;
   const nd=document.getElementById('nav-done'),nt=document.getElementById('nav-todo');
   // 一覧では画像を調べない（開いたことのある投稿案だけ、おぼえている枚数を出す）
-  setTimeout(()=>plans.forEach(p=>{const g=imgSaved(p),el=document.querySelector(`[data-gc="${p.no}"]`);if(el){if(!g){el.textContent='';return}const n=g.filter(Boolean).length;el.textContent='画像 '+n+'/'+p.pages;el.classList.toggle('full',n===p.pages)}}));
+  setTimeout(()=>plans.forEach(p=>{const g=imgSaved(p),el=document.querySelector(`[data-gc="${p.no}"]`);if(el){if(!g){el.textContent=CNT&&p.no in CNT?'画像 '+CNT[p.no]+'/'+p.pages:'';el.classList.toggle('full',!!CNT&&CNT[p.no]===p.pages);return}const n=g.filter(Boolean).length;el.textContent='画像 '+n+'/'+p.pages;el.classList.toggle('full',n===p.pages)}}));
   let shown = tab==='botsu'
     ? plans.filter(p=>p.botsu && !p.posted).sort(recentFirst)
     : plans.filter(p=>tab==='done'?!!p.posted:!p.posted && !p.botsu)
@@ -275,7 +279,7 @@ function renderList(){
     if(MILL){shown=shown.filter(p=>imp(p)>=1e6);if(MSORT==='imp')shown.sort((a,b)=>imp(b)-imp(a))}
   } else if(tab==='todo'){
     pt.hidden=false;
-    pt.innerHTML=[['','すべて'],['umi','うみつる'],['yama','やまつる']].map(([k,t])=>`<button data-a="${k}" class="${ACCF===k?'on':''}">${t}（${shown.filter(p=>forAcc(p,k)).length}）</button>`).join('');
+    pt.innerHTML=[['','すべて'],['umi','うみつる'],['yama','やまつる'],['nashi','画像が未完成']].map(([k,t])=>`<button data-a="${k}" class="${ACCF===k?'on':''}">${t}（${shown.filter(p=>forAcc(p,k)).length}）</button>`).join('');
     pt.onclick=e=>{const b=e.target.closest('[data-a]');if(!b)return;ACCF=b.dataset.a;history.replaceState(null,'',ACCF?'./?a='+ACCF:'./');renderList()};
     shown=shown.filter(p=>forAcc(p,ACCF));
   } else pt.hidden=true;
@@ -285,7 +289,7 @@ function renderList(){
       <span><b><span class="no">No.${p.no}</span>${accBadge(p)}${makerBadge(p)}${imgGenBadge(p)}${esc(p.title)}</b>${simHTML(p)}${textSrcHTML(p)} <span data-ed="${p.no}">${editorBadges(p.no)}</span>
       <small>${isOther(p)?`画像のみ・${p.pages}枚・${esc(p.created)}`:`形式${esc(p.format||'')}・${esc(p.gafu_id||p.style_name)}・${p.pages}枚・${esc(p.aspect_ratio)}・${esc(p.created)}`}</small>
       ${p.posted?postedHTML(p):`<small>${esc(p.status||'')} <span class="pill" data-gc="${p.no}"></span></small>`}</span>
-    </button>`).join('') || `<p class="msg">${tab==='botsu'?'ボツにした投稿案はありません。':tab==='done'?''+(MILL?'表示回数100万以上の投稿はまだありません。':'投稿済みの投稿案はまだありません。')+'':'未投稿の投稿案はありません。'}</p>`;
+    </button>`).join('') || `<p class="msg">${tab==='botsu'?'ボツにした投稿案はありません。':tab==='done'?''+(MILL?'表示回数100万以上の投稿はまだありません。':'投稿済みの投稿案はまだありません。')+'':'この絞り込みに当てはまる投稿案はありません。'}</p>`;
 }
 
 function command(from, to){
@@ -450,6 +454,7 @@ detail.addEventListener('click',async e=>{
     // GitHub の全件入り index.json を直接使う場合も、前後移動・直リンクを含めて同じ範囲にする。
     const pick=all=>{const recent=new Set(all.filter(p=>p.botsu && !p.posted).sort(recentFirst).slice(0,20));return all.filter(p=>!p.botsu || p.posted || recent.has(p))};
     plans = pick(await getJSON('./index.json'));
+    try{CNT=await getJSON('./imgcount.json')}catch(e){}
     try{const s=await getJSON('../studio/styles.json');(s.styles||[]).forEach(x=>styles[x.id]=x)}catch(e){}
     renderList();
     loadHist().then(()=>{document.querySelectorAll('[data-ed]').forEach(el=>el.innerHTML=editorBadges(+el.dataset.ed));const h=document.getElementById('hist');if(h&&cur)h.innerHTML=histHTML(cur.no)});
