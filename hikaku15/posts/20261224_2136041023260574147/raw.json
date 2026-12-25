@@ -1,0 +1,36 @@
+{
+  "id": "2136041023260574147",
+  "url": "https://x.com/HalfShakahari/status/2136041023260574147",
+  "own": false,
+  "collected_at": "2026-12-25T15:00:00+09:00",
+  "author": {
+    "name": "🥗",
+    "handle": "@HalfShakahari",
+    "followers": 15284
+  },
+  "posted_at": "2026-12-24T19:07:20+09:00",
+  "metrics": {
+    "views": 1181115,
+    "likes": 6971,
+    "reposts": 614,
+    "quotes": 84,
+    "replies": 73,
+    "bookmarks": 4475
+  },
+  "text": "Family is primarily influenced children's development",
+  "thread": [
+    {
+      "id": "2136041023260574147",
+      "text": "Family is primarily influenced children's development",
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg"
+      ]
+    }
+  ],
+  "image_count": 3,
+  "top_replies": [],
+  "top_quotes": [],
+  "note": "画像3枚はすべて元投稿1件に添付されている（API の attachments に3件、すべて写真・JPEG。01.jpg と 03.jpg は 853×1280、02.jpg は 854×1280 の縦長）。各画像は、父親のタイプ＋母親のタイプ＝子どものタイプ、という英語のイラストを縦に並べたもの（例：01.jpg の先頭は「wise dad + loving mom = never cheating child」）。3枚で計18組ある。投稿者本人のセルフリプは検索で見つからなかった（from:HalfShakahari で絞った会話検索の結果は元投稿のみで、次ページは result_count 0）。本文は display_text_range（0〜53）の範囲で、末尾の画像リンク https://t.co/zdkhVuhNC0 は除いた。lang は en で、本文も画像内の文字も英語。画像は3枚で8枚未満。引用している投稿はない。今回は投稿本体だけを保存し、返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-25 15:00頃 JST 時点。動画なし。"
+}
