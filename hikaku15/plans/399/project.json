@@ -40,7 +40,8 @@
       "file": "01.md",
       "image": "images/01.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.33:1"
+      "crop_ratio_hint": "1.33:1",
+      "generated": true
     },
     {
       "page": 2,
@@ -55,7 +56,8 @@
       "file": "02.md",
       "image": "images/02.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.00:1"
+      "crop_ratio_hint": "2.00:1",
+      "generated": true
     },
     {
       "page": 3,
@@ -70,7 +72,8 @@
       "file": "03.md",
       "image": "images/03.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.20:1"
+      "crop_ratio_hint": "2.20:1",
+      "generated": true
     },
     {
       "page": 4,
@@ -85,7 +88,8 @@
       "file": "04.md",
       "image": "images/04.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.98:1"
+      "crop_ratio_hint": "1.98:1",
+      "generated": true
     },
     {
       "page": 5,
@@ -100,7 +104,8 @@
       "file": "05.md",
       "image": "images/05.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.23:1"
+      "crop_ratio_hint": "2.23:1",
+      "generated": true
     },
     {
       "page": 6,
@@ -115,7 +120,8 @@
       "file": "06.md",
       "image": "images/06.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.00:1"
+      "crop_ratio_hint": "2.00:1",
+      "generated": true
     },
     {
       "page": 7,
@@ -130,7 +136,8 @@
       "file": "07.md",
       "image": "images/07.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.82:1"
+      "crop_ratio_hint": "1.82:1",
+      "generated": true
     },
     {
       "page": 8,
@@ -145,7 +152,8 @@
       "file": "08.md",
       "image": "images/08.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.81:1"
+      "crop_ratio_hint": "1.81:1",
+      "generated": true
     },
     {
       "page": 9,
@@ -160,7 +168,8 @@
       "file": "09.md",
       "image": "images/09.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.00:1"
+      "crop_ratio_hint": "2.00:1",
+      "generated": true
     },
     {
       "page": 10,
@@ -175,7 +184,8 @@
       "file": "10.md",
       "image": "images/10.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.82:1"
+      "crop_ratio_hint": "1.82:1",
+      "generated": true
     },
     {
       "page": 11,
@@ -190,7 +200,8 @@
       "file": "11.md",
       "image": "images/11.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.20:1"
+      "crop_ratio_hint": "2.20:1",
+      "generated": true
     },
     {
       "page": 12,
@@ -205,7 +216,8 @@
       "file": "12.md",
       "image": "images/12.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.18:1"
+      "crop_ratio_hint": "2.18:1",
+      "generated": true
     },
     {
       "page": 13,
@@ -219,7 +231,8 @@
       "file": "13.md",
       "image": "images/13.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.89:1"
+      "crop_ratio_hint": "2.89:1",
+      "generated": true
     },
     {
       "page": 14,
@@ -233,7 +246,8 @@
       "file": "14.md",
       "image": "images/14.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.89:1"
+      "crop_ratio_hint": "2.89:1",
+      "generated": true
     },
     {
       "page": 15,
@@ -248,7 +262,8 @@
       "file": "15.md",
       "image": "images/15.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.98:1"
+      "crop_ratio_hint": "1.98:1",
+      "generated": true
     }
   ],
   "title_candidates": [
@@ -262,7 +277,7 @@
     "「監視かよ」\n「勝手に届くの。共有にしたの、あなただよ」"
   ],
   "memo": "夫が自分で共有にした腕時計の通知（運動14分）だけで追いつめる、数字のLINE。歩数22歩、毎週木曜に11→12→14分、10分つづかないと記録されない、と下世話さを数字だけで出す。最後は「みかん1個ぶんの運動で家族なくすんだね」→ダイエット勝負の「今夜で78キロ減るから」。",
-  "status": "原稿完成・画像はまだ",
+  "status": "全15枚作成済み",
   "fact_check": [
     {
       "claim": "運動を記録する腕時計は、友達や家族と記録を共有でき、相手が運動を終えると通知が届く（1・2・9枚目）",
@@ -305,5 +320,6 @@
       "sources": []
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/399/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/399/",
+  "cover": "images/01.jpg"
 }

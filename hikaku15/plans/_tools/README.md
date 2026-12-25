@@ -10,3 +10,5 @@
 - manga3lib.py：3コマ縦長（No.51系）の page() と save()
 - make089.py（上下比較）、make090.py（LINEグループ）、make092.py（実写・頭の上の数字）、make084_085.py（3コマ）：形式ごとの見本
 - send_chappy.js：チャッピーにメッセージを送るJS
+
+- linemk.py / linephoto.py：LINE形式のトーク画面を原稿（NN.md）から描く。写真とアイコンは plans/NNN/assets/ のものをはめこむ。使い方：python3 linemk.py 397

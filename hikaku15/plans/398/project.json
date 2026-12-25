@@ -38,7 +38,8 @@
       "file": "01.md",
       "image": "images/01.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.26:1"
+      "crop_ratio_hint": "1.26:1",
+      "generated": true
     },
     {
       "page": 2,
@@ -53,7 +54,8 @@
       "file": "02.md",
       "image": "images/02.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.20:1"
+      "crop_ratio_hint": "2.20:1",
+      "generated": true
     },
     {
       "page": 3,
@@ -68,7 +70,8 @@
       "file": "03.md",
       "image": "images/03.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.23:1"
+      "crop_ratio_hint": "2.23:1",
+      "generated": true
     },
     {
       "page": 4,
@@ -83,7 +86,8 @@
       "file": "04.md",
       "image": "images/04.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.23:1"
+      "crop_ratio_hint": "2.23:1",
+      "generated": true
     },
     {
       "page": 5,
@@ -98,7 +102,8 @@
       "file": "05.md",
       "image": "images/05.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.18:1"
+      "crop_ratio_hint": "2.18:1",
+      "generated": true
     },
     {
       "page": 6,
@@ -113,7 +118,8 @@
       "file": "06.md",
       "image": "images/06.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.20:1"
+      "crop_ratio_hint": "2.20:1",
+      "generated": true
     },
     {
       "page": 7,
@@ -128,7 +134,8 @@
       "file": "07.md",
       "image": "images/07.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.42:1"
+      "crop_ratio_hint": "1.42:1",
+      "generated": true
     },
     {
       "page": 8,
@@ -143,7 +150,8 @@
       "file": "08.md",
       "image": "images/08.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.00:1"
+      "crop_ratio_hint": "2.00:1",
+      "generated": true
     },
     {
       "page": 9,
@@ -158,7 +166,8 @@
       "file": "09.md",
       "image": "images/09.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.98:1"
+      "crop_ratio_hint": "1.98:1",
+      "generated": true
     },
     {
       "page": 10,
@@ -173,7 +182,8 @@
       "file": "10.md",
       "image": "images/10.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.20:1"
+      "crop_ratio_hint": "2.20:1",
+      "generated": true
     },
     {
       "page": 11,
@@ -187,7 +197,8 @@
       "file": "11.md",
       "image": "images/11.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.44:1"
+      "crop_ratio_hint": "1.44:1",
+      "generated": true
     },
     {
       "page": 12,
@@ -202,7 +213,8 @@
       "file": "12.md",
       "image": "images/12.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.82:1"
+      "crop_ratio_hint": "1.82:1",
+      "generated": true
     },
     {
       "page": 13,
@@ -216,7 +228,8 @@
       "file": "13.md",
       "image": "images/13.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.89:1"
+      "crop_ratio_hint": "2.89:1",
+      "generated": true
     },
     {
       "page": 14,
@@ -231,7 +244,8 @@
       "file": "14.md",
       "image": "images/14.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.23:1"
+      "crop_ratio_hint": "2.23:1",
+      "generated": true
     },
     {
       "page": 15,
@@ -246,7 +260,8 @@
       "file": "15.md",
       "image": "images/15.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.00:1"
+      "crop_ratio_hint": "2.00:1",
+      "generated": true
     },
     {
       "page": 16,
@@ -260,7 +275,8 @@
       "file": "16.md",
       "image": "images/16.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.56:1"
+      "crop_ratio_hint": "2.56:1",
+      "generated": true
     }
   ],
   "title_candidates": [
@@ -274,7 +290,7 @@
     "夫が送ってきた“証拠写真”。\nテーブルの上の厚いファイルに、夫は気づいていなかった。"
   ],
   "memo": "夫が妻を責めるところから始まり、相手の名字「早川さん」（＝夫の不倫相手の夫）で立場が逆になる。夫が撮った写真そのものが、夫がそのホテルにいた証拠になる二段目つき。最後は夫が自分で言った「慰謝料払えよ」「離婚だ」が返ってくる。",
-  "status": "原稿完成・画像はまだ",
+  "status": "全16枚作成済み",
   "fact_check": [
     {
       "claim": "夫にも不倫相手にも配偶者がいる場合、それぞれの配偶者が、相手側に慰謝料を求められる（14・15枚目「あなたには早川さんから」「まゆさんには私から」）",
@@ -303,5 +319,6 @@
       "sources": []
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/398/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/398/",
+  "cover": "images/01.jpg"
 }
