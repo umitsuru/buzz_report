@@ -40,7 +40,8 @@
       "bottom": "背中の名前、私じゃないけど",
       "point": "「一途」の中身は、背中に彫った前の彼女の名前。題名の「闇」が1枚で分かる（ぞっとして笑う）",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -56,7 +57,8 @@
       "bottom": "彼氏、私の2コ下",
       "point": "義母の新しい彼氏が、嫁（26）より年下の24歳。計算すると笑うしかない（意外性）",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -72,7 +74,8 @@
       "bottom": "ゆうべ「ぎゅってして」って言った人",
       "point": "外ではえらそうな旦那が、家では甘えん坊。嫁だけが知っている落差（笑い・ちょっと大人）",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -88,7 +91,8 @@
       "bottom": "地元の83人、もう全員知ってる",
       "point": "旦那に言った5分後には、地元のグループ全員に広まっている。秘密のない世界（わかる・ぞっとする）",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -104,7 +108,8 @@
       "bottom": "48万。うちの家賃8か月分",
       "point": "家賃6万の家で、車の部品に48万。数字にすると笑えない（俗っぽいお金の話）",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -358,7 +363,7 @@
     "ヤンキーの嫁の本音。\n「背中の名前、私じゃないけど」"
   ],
   "memo": "ヤンキーの嫁・彩花（26）の、人前の満面の笑顔（上）と本音（下）を並べる20枚。1枚目は「すごく一途な人なんです♡」と、光のない目元のアップ「背中の名前、私じゃないけど」。19枚目がいちばん闇が深く、最後の20枚目だけ同じ目元の構図に光がもどり「これだから、別れられない」。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1〜5枚目作成済み",
   "fact_check": [
     {
       "item": "事実として断定している情報",
@@ -366,5 +371,19 @@
       "url": null
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/376/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/376/",
+  "cover": "376/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1〜5枚目を新規に作画し、原稿どおりに文字を配置。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1〜5枚目を新規に作画し、原稿どおりに文字を配置。",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
 }
