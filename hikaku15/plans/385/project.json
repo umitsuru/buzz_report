@@ -45,7 +45,8 @@
       "reversed": false,
       "point": "夫が覚えているのは「やさしさ」。妻が覚えているのは「時刻」。同じ絵なのに、時計の針1本で意味が逆になる。題名の答えが1枚で分かる。",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -63,7 +64,8 @@
       "reversed": false,
       "point": "夫の言う「ムード」の正体は、布団の中の足。言葉すらない。",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -81,7 +83,8 @@
       "reversed": false,
       "point": "体は洗った。歯は、夕飯のギョーザのまま。準備の場所がちがう。",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -99,7 +102,8 @@
       "reversed": false,
       "point": "夫の「たっぷり」を、時計の針がばらす。上下でちがうのは、長い針の位置と妻の目だけ。",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -117,7 +121,8 @@
       "reversed": false,
       "point": "優しさの記憶は、夫が寝るまでの30秒ぶん。そのあと布団まで持っていかれた。",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -405,7 +410,7 @@
     "夫「5年、断られてる」\n妻「5年、理由は聞かれてない」\n\n↑夫の記憶　↓妻の記憶"
   ],
   "memo": "結婚12年・レス5年の夫婦が、同じ寝室の同じ夜をまったくちがう形で覚えている、という20枚。1枚目は「やさしく 誘った／夜中1時に 起こされた」。1〜15枚目は夫の思いこみ、16〜19枚目は上下と色を入れかえて妻の思いこみを見せ、最後は背中合わせの1コマ「5年 さわってない／5年 話してない」。No.66（回数の数えちがい・カウンセラー）とNo.361（10年ぶりの夜・肩もみ・寝落ち）のネタは使っていない。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1〜5枚目作成済み",
   "fact_check": [
     {
       "claim": "事実として断定している情報",
@@ -413,5 +418,19 @@
       "url": null
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/385/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/385/",
+  "cover": "385/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1〜5枚目を作成。",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
 }
