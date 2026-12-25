@@ -30,7 +30,7 @@
       "summary": "ミラノの集合住宅。ひざ下丈のテラコッタ色のリブニットのワンピース、はだしに革の室内サンダル。大きな深鍋でパスタをゆで、右手の木べらでとなりのフライパンのトマトソースを混ぜている。左手は腰",
       "title": "イタリア",
       "image": "images/01.jpg",
-      "generated": false,
+      "generated": true,
       "country_en": "Italy",
       "caption_en": "Coffee is made on the stove"
     },
@@ -42,7 +42,7 @@
       "summary": "ソウルのマンション。アイボリーの細身のリブニットと、明るいグレージュのハイウエストの、ぴったりしたニットパンツ、白いスリッパ。土鍋のチゲを左手のおたまで混ぜ、右手で引き出し式の冷蔵庫を少し開けている",
       "title": "韓国",
       "image": "images/02.jpg",
-      "generated": false,
+      "generated": true,
       "country_en": "South Korea",
       "caption_en": "Two fridges. One is just for kimchi"
     },
@@ -54,7 +54,7 @@
       "summary": "ベルリンの賃貸アパート。紺の細身の長そでTシャツと、ライトグレーのスリムなジーンズ、厚手のくつ下。まな板の上で黒パンを長いパン切りナイフで切っている。左手でパンを押さえる",
       "title": "ドイツ",
       "image": "images/03.jpg",
-      "generated": false,
+      "generated": true,
       "country_en": "Germany",
       "caption_en": "When we move, the kitchen moves too"
     },
@@ -66,7 +66,7 @@
       "summary": "ロンドン郊外のテラスハウス。深緑の細身のタートルネックと、明るいモカ色のぴったりしたリブのニットスカート（ひざ下丈）、もこもこの室内ばき。右手で電気ケトルの湯をマグに注いでいる。左手は調理台に置く。オーブンの中にローストの皿",
       "title": "イギリス",
       "image": "images/04.jpg",
-      "generated": false,
+      "generated": true,
       "country_en": "United Kingdom",
       "caption_en": "The washing machine lives in the kitchen"
     },
@@ -78,7 +78,7 @@
       "summary": "パリの古いアパルトマン。黒の細身の長そでニットと、ベージュのひざ丈のタイトスカート、はだしにバレエシューズ。右手で鋳物の鍋の煮こみを木のスプーンで混ぜ、左手に赤ワインが少し入ったグラス",
       "title": "フランス",
       "image": "images/05.jpg",
-      "generated": false,
+      "generated": true,
       "country_en": "France",
       "caption_en": "A glass of wine while cooking"
     },
@@ -260,7 +260,7 @@
     "最後は日本。\nうちの台所がいちばん忙しい。"
   ],
   "memo": "1枚目はイタリア（絵として分かりやすく強い）、最後を日本にして「うちだ」で終わらせる。ひと言は、その国の台所の『へえ』を1つだけ。服の色・髪・時間帯・撮る向きは20枚でばらしてある。届いたら国旗のがら、ひと言の中身が写っているか、服が禁止に当たらないかを先に見る。 12/25 本人の指示：縦長2:3に。国名は英語、ひと言は日本語の下に英語も。黒や暗い色のボトムをやめ、ヒップラインが分かる明るい色の体にそう服と、ななめ後ろの構図に。前の版は images/old_v1 と old_v1_md。",
-  "status": "2:3・英語併記に変更、1〜5枚目を作り直し中",
+  "status": "1〜5枚目作成済み",
   "fact_check": [
     {
       "item": "インド：丸い缶にスパイスが7つ",
@@ -320,5 +320,17 @@
   ],
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/432/",
   "image_note": "ChatGPTで1〜5枚目を作成。",
-  "generated_pages": []
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "cover": "432/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+  "generator": "ChatGPT"
 }
