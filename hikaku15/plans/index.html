@@ -251,8 +251,8 @@ function postedHTML(p){const q=p.posted;if(!q)return '';
 let MILL=/[?&]m=1\b/.test(location.search);
 // 「100万以上」の並び：投稿日の新しい順（ふつう）／表示回数の多い順（&s=imp）。2026/12/19
 let MSORT=/[?&]s=imp\b/.test(location.search)?'imp':'date';
-// 投稿案タブの絞り込み：すべて／うみつる向け／やまつる向け／画像が未完成（?a=umi・?a=yama・?a=nashi）。acc が「どちらでも」は両方に出す。2026/12/25
-// 「画像が未完成」＝全ページの画像がそろっていない案。枚数は imgcount.json（公開のたびに make_sheets.py が数える）
+// 投稿案タブの絞り込み：すべて／うみつる向け／やまつる向け／画像未作成（?a=umi・?a=yama・?a=nashi）。acc が「どちらでも」は両方に出す。2026/12/25
+// 「画像未作成」＝全ページの画像がそろっていない案。枚数は imgcount.json（公開のたびに make_sheets.py が数える）
 let CNT=null;
 const unfin=p=>CNT&&p.no in CNT?CNT[p.no]<p.pages:/はまだ|作成中|作り直し中/.test(p.status||'')||/^[1〜~0-9]+枚目作成済み/.test(p.status||'');
 const AF={umi:'うみつる',yama:'やまつる'};
@@ -279,7 +279,7 @@ function renderList(){
     if(MILL){shown=shown.filter(p=>imp(p)>=1e6);if(MSORT==='imp')shown.sort((a,b)=>imp(b)-imp(a))}
   } else if(tab==='todo'){
     pt.hidden=false;
-    pt.innerHTML=[['','すべて'],['umi','うみつる'],['yama','やまつる'],['nashi','画像が未完成']].map(([k,t])=>`<button data-a="${k}" class="${ACCF===k?'on':''}">${t}（${shown.filter(p=>forAcc(p,k)).length}）</button>`).join('');
+    pt.innerHTML=[['','すべて'],['umi','うみつる'],['yama','やまつる'],['nashi','画像未作成']].map(([k,t])=>`<button data-a="${k}" class="${ACCF===k?'on':''}">${t}（${shown.filter(p=>forAcc(p,k)).length}）</button>`).join('');
     pt.onclick=e=>{const b=e.target.closest('[data-a]');if(!b)return;ACCF=b.dataset.a;history.replaceState(null,'',ACCF?'./?a='+ACCF:'./');renderList()};
     shown=shown.filter(p=>forAcc(p,ACCF));
   } else pt.hidden=true;
