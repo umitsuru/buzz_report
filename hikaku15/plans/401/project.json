@@ -44,7 +44,8 @@
       "file": "01.md",
       "image": "images/01.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.18:1"
+      "crop_ratio_hint": "1.18:1",
+      "generated": true
     },
     {
       "page": 2,
@@ -59,7 +60,8 @@
       "file": "02.md",
       "image": "images/02.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.81:1"
+      "crop_ratio_hint": "1.81:1",
+      "generated": true
     },
     {
       "page": 3,
@@ -74,7 +76,8 @@
       "file": "03.md",
       "image": "images/03.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.24:1"
+      "crop_ratio_hint": "1.24:1",
+      "generated": true
     },
     {
       "page": 4,
@@ -90,7 +93,8 @@
       "file": "04.md",
       "image": "images/04.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.80:1"
+      "crop_ratio_hint": "1.80:1",
+      "generated": true
     },
     {
       "page": 5,
@@ -105,7 +109,8 @@
       "file": "05.md",
       "image": "images/05.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.79:1"
+      "crop_ratio_hint": "1.79:1",
+      "generated": true
     },
     {
       "page": 6,
@@ -120,7 +125,8 @@
       "file": "06.md",
       "image": "images/06.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.18:1"
+      "crop_ratio_hint": "2.18:1",
+      "generated": true
     },
     {
       "page": 7,
@@ -135,7 +141,8 @@
       "file": "07.md",
       "image": "images/07.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.66:1"
+      "crop_ratio_hint": "1.66:1",
+      "generated": true
     },
     {
       "page": 8,
@@ -150,7 +157,8 @@
       "file": "08.md",
       "image": "images/08.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.81:1"
+      "crop_ratio_hint": "1.81:1",
+      "generated": true
     },
     {
       "page": 9,
@@ -165,7 +173,8 @@
       "file": "09.md",
       "image": "images/09.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.81:1"
+      "crop_ratio_hint": "1.81:1",
+      "generated": true
     },
     {
       "page": 10,
@@ -180,7 +189,8 @@
       "file": "10.md",
       "image": "images/10.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.79:1"
+      "crop_ratio_hint": "1.79:1",
+      "generated": true
     },
     {
       "page": 11,
@@ -195,7 +205,8 @@
       "file": "11.md",
       "image": "images/11.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.98:1"
+      "crop_ratio_hint": "1.98:1",
+      "generated": true
     },
     {
       "page": 12,
@@ -209,7 +220,8 @@
       "file": "12.md",
       "image": "images/12.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.56:1"
+      "crop_ratio_hint": "2.56:1",
+      "generated": true
     },
     {
       "page": 13,
@@ -224,7 +236,8 @@
       "file": "13.md",
       "image": "images/13.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.18:1"
+      "crop_ratio_hint": "2.18:1",
+      "generated": true
     },
     {
       "page": 14,
@@ -239,7 +252,8 @@
       "file": "14.md",
       "image": "images/14.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.81:1"
+      "crop_ratio_hint": "1.81:1",
+      "generated": true
     },
     {
       "page": 15,
@@ -253,7 +267,8 @@
       "file": "15.md",
       "image": "images/15.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.31:1"
+      "crop_ratio_hint": "1.31:1",
+      "generated": true
     }
   ],
   "title_candidates": [
@@ -267,7 +282,7 @@
     "妻「『けじめ』って、どっちにつけるの」\n（7分後）\n夫「…いま考えてる」"
   ],
   "memo": "友だちの付き添いで行った縁結びの神社で、夫と不倫相手の絵馬（下の名前だけ）を見つけ、字・名前を丸で囲むくせ・日付・義母のLINEで追いつめる。山は「『けじめ』って、どっちにつけるの」→「…いま考えてる」。妻は2枚にふれず、右どなりに自分の1枚を掛け、3枚ならんだ写真で終わる（夫の絵馬が2人にはさまれる）。正月向けなので1/1〜1/3に出す。",
-  "status": "原稿完成・画像はまだ",
+  "status": "全15枚作成済み",
   "fact_check": [
     {
       "claim": "絵馬には願いごとのほか、誓いや新年の抱負を書いてよい。書いたら絵馬掛けに掛ける",
@@ -306,5 +321,6 @@
       "sources": []
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/401/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/401/",
+  "cover": "images/01.jpg"
 }
