@@ -34,7 +34,8 @@
         "わかりやすい男…"
       ],
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -46,7 +47,8 @@
         "20年、気にしてきたんだ"
       ],
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -59,7 +61,8 @@
         "…そう。気をつけて"
       ],
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -72,7 +75,8 @@
         "い、今はだめ！"
       ],
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -84,7 +88,8 @@
         "長いあいだ、お世話さま"
       ],
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -298,7 +303,7 @@
     "内緒で豊胸したら、夫が毎日定時で帰ってくるようになった。"
   ],
   "memo": "独身時代の貯金で内緒の豊胸をした妻の語り。夫が定時で帰り、じっと見て、家事を全部やるので「やっぱり男って」と思うが、夜はふれてこない→ベランダの電話→短時間勤務の申請書→「家族が病気になったら読む本」。夫は、ハグをよける妻・薬の袋・捨てた下着と服・病院への支払いを見て、妻が重い病気を隠していると思いこんでいた。白状すると夫は「…どこが？」。最後は1枚目と同じ玄関で「どこが変わったか、確認を」。No.350・381とは人物・筋・オチが別。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1〜5枚目作成済み",
   "fact_check": [
     {
       "claim": "手術のあとも検診が続く（19枚目 私「検診は、この先もあるけど」）",
@@ -327,5 +332,19 @@
       ]
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/382/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/382/",
+  "cover": "382/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1〜5枚目を作成。",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
 }
