@@ -47,7 +47,8 @@
       "winner": "どっちも変",
       "point": "こわもての元ヤンが10回も「痛くねえか」と聞き、真面目くんは点数を聞く。うみつるは冷めている（1枚目・いちばん強い）",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -67,7 +68,8 @@
       "winner": "元ヤンの勝ち",
       "point": "目をそらしてぶっきらぼうに誘う元ヤンと、メモを見ながら同意を確認する真面目くん",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -88,7 +90,8 @@
       "winner": "どっちも負け",
       "point": "なれすぎている元ヤンと、決められない真面目くん",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -109,7 +112,8 @@
       "winner": "どっちも負け",
       "point": "3分で出てくる元ヤンと、40分出てこない真面目くん",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -131,7 +135,8 @@
       "winner": "元ヤンの勝ち（おしい）",
       "point": "軽々かかえるがドアにぶつける元ヤンと、腰をやる真面目くん",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -460,7 +465,7 @@
     "元ヤンと3年付き合って、真面目くんと結婚した女の記録。"
   ],
   "memo": "同じ女性うみつるが、上は元ヤンの元カレ、下は真面目な今の夫と過ごす夜を、同じお題で上下にならべる20枚。1枚目は「痛くねえか…？」「10回目。早くして」と「今、何点くらいですか」。元ヤンの勝ち・真面目くんの勝ち・どっちも変をまぜ、最後は「真面目くんと結婚した。たまに、あの重低音を思い出す」で終わる。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1〜5枚目作成済み",
   "fact_check": [
     {
       "claim": "9枚目：コンドームを2枚重ねると、こすれ合って破れやすくなるので、1枚で使う",
@@ -471,5 +476,19 @@
       ]
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/377/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/377/",
+  "cover": "377/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1〜5枚目を新規に作画し、原稿どおりに文字を配置。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1〜5枚目を新規に作画し、原稿どおりに文字を配置。",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
 }
