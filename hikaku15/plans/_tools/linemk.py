@@ -6,6 +6,7 @@ S=2;W=1536*S
 def F(sz,w='Regular'):return ImageFont.truetype(f'/usr/share/fonts/opentype/noto/NotoSansCJK-{w}.ttc',int(sz*S),index=0)
 BG=(26,26,26);GR=(139,229,129);DK=(42,42,42);T=F(72);tm=F(35)
 OV={'あ、シャツだけアイロンよろしく':7,'いま『おい』って呼んでる人たち':8,'きのうの朝は『実家』だったよね':6,'『今年もよろしく』って言ったよね':9,'生理が1週間おくれてから使うの':6,'10分つづかないと記録されないの':8,'これ、近くにいないとつながらないよね':10,'時計が運動だと思うくらい動いたんだね':12}
+NAME={'411':'みさき','424':'妻','425':'お義母さん'}
 def wrap(t):
     if t in OV:return [t[:OV[t]],t[OV[t]:]]
     if T.getlength(t)<=14.05*72*S:return [t]
@@ -19,11 +20,12 @@ def parse(n,k):
     for l in open(f'{P}{n}/{k:02d}.md').read().split('\n'):
         m=re.match(r'・日付の表示.*：「(.+?)」$',l.strip())
         if m:L.append(('日','','d',m[1]));continue
-        m=re.match(r'・(妻|夫)（[^）]*）(\d{1,2}:\d\d)：「(.*?)」(?=　→|$)',l)
-        if m:L.append((m[1],m[2],'t',m[3]));continue
-        m=re.match(r'・(妻|夫)が送った(写真|スクリーンショット)（.*?）(\d{1,2}:\d\d)：',l)
-        if m:L.append((m[1],m[3],'p',None))
-    raw=[l for l in open(f'{P}{n}/{k:02d}.md').read().split('## ')[0].split('\n') if re.match(r'・(妻|夫)（(右|左)|・(妻|夫)が送った|・日付の表示',l)]
+        side='R' if '（右' in l[:40] else 'L'
+        m=re.match(r'・(妻|夫|みさき|義母|お義母さん)（[^）]*）(\d{1,2}:\d\d)：「(.*?)」(?=　→|$)',l)
+        if m:L.append((side,m[2],'t',m[3]));continue
+        m=re.match(r'・(妻|夫|みさき|義母|お義母さん)が送った(写真|スクリーンショット)（.*?）(\d{1,2}:\d\d)：',l)
+        if m:L.append((side,m[3],'p',None))
+    raw=[l for l in open(f'{P}{n}/{k:02d}.md').read().split('## ')[0].split('\n') if re.match(r'・(妻|夫|みさき|義母|お義母さん)（(右|左)|・(妻|夫|みさき|義母|お義母さん)が送った|・日付の表示',l)]
     if len(raw)!=len(L):print('MISS',n,k,len(raw),len(L))
     return L
 def rr(img,box,r,fill):ImageDraw.Draw(img).rounded_rectangle(box,r,fill=fill)
@@ -31,7 +33,7 @@ def page(n,k,photo,icon):
     L=parse(n,k);im=Image.new('RGB',(W,4000*S),BG);d=ImageDraw.Draw(im);y=30*S
     if k==1:
         d.line([(76*S,34*S),(42*S,66*S),(76*S,98*S)],fill='white',width=7*S,joint='curve')
-        d.text((138*S,66*S),'夫',font=F(66,'Bold'),fill='white',anchor='lm')
+        d.text((138*S,66*S),NAME.get(str(n),'夫'),font=F(66,'Bold'),fill='white',anchor='lm')
         cx,cy,r=1190*S,62*S,26*S;d.ellipse((cx-r,cy-r,cx+r,cy+r),outline='white',width=5*S);d.line((cx+19*S,cy+19*S,cx+39*S,cy+39*S),fill='white',width=6*S)
         ph=Image.new('L',(80*S,80*S),0);q=ImageDraw.Draw(ph)
         q.arc((8*S,-56*S,136*S,72*S),95,175,fill=255,width=17*S);q.ellipse((6*S,4*S,30*S,30*S),fill=255);q.ellipse((50*S,50*S,76*S,74*S),fill=255)
@@ -44,7 +46,7 @@ def page(n,k,photo,icon):
             f=F(37);w=f.getlength(tx)+60*S;d.rounded_rectangle((W/2-w/2,y,W/2+w/2,y+62*S),31*S,fill=(58,58,58));d.text((W/2,y+30*S),tx,font=f,fill='white',anchor='mm');y+=(62+22)*S;continue
         first=who!=prev
         if prev is not None:y+=(20 if first else 12)*S
-        right=who=='妻'
+        right=who=='R'
         if kind=='t':
             ls=wrap(tx);bw=max(T.getlength(x) for x in ls)+92*S;bh=(145+(len(ls)-1)*92)*S
             x1=(1505*S if right else 170*S+bw);x0=x1-bw

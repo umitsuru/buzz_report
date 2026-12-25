@@ -39,7 +39,8 @@
       "file": "01.md",
       "image": "images/01.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.79:1"
+      "crop_ratio_hint": "1.79:1",
+      "generated": true
     },
     {
       "page": 2,
@@ -54,7 +55,8 @@
       "file": "02.md",
       "image": "images/02.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.17:1"
+      "crop_ratio_hint": "2.17:1",
+      "generated": true
     },
     {
       "page": 3,
@@ -69,7 +71,8 @@
       "file": "03.md",
       "image": "images/03.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.45:1"
+      "crop_ratio_hint": "1.45:1",
+      "generated": true
     },
     {
       "page": 4,
@@ -84,7 +87,8 @@
       "file": "04.md",
       "image": "images/04.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.17:1"
+      "crop_ratio_hint": "2.17:1",
+      "generated": true
     },
     {
       "page": 5,
@@ -99,7 +103,8 @@
       "file": "05.md",
       "image": "images/05.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.17:1"
+      "crop_ratio_hint": "2.17:1",
+      "generated": true
     },
     {
       "page": 6,
@@ -113,7 +118,8 @@
       "file": "06.md",
       "image": "images/06.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.90:1"
+      "crop_ratio_hint": "2.90:1",
+      "generated": true
     },
     {
       "page": 7,
@@ -128,7 +134,8 @@
       "file": "07.md",
       "image": "images/07.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.17:1"
+      "crop_ratio_hint": "2.17:1",
+      "generated": true
     },
     {
       "page": 8,
@@ -143,7 +150,8 @@
       "file": "08.md",
       "image": "images/08.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.17:1"
+      "crop_ratio_hint": "2.17:1",
+      "generated": true
     },
     {
       "page": 9,
@@ -157,7 +165,8 @@
       "file": "09.md",
       "image": "images/09.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.90:1"
+      "crop_ratio_hint": "2.90:1",
+      "generated": true
     },
     {
       "page": 10,
@@ -172,7 +181,8 @@
       "file": "10.md",
       "image": "images/10.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.45:1"
+      "crop_ratio_hint": "1.45:1",
+      "generated": true
     },
     {
       "page": 11,
@@ -186,7 +196,8 @@
       "file": "11.md",
       "image": "images/11.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.90:1"
+      "crop_ratio_hint": "2.90:1",
+      "generated": true
     },
     {
       "page": 12,
@@ -200,7 +211,8 @@
       "file": "12.md",
       "image": "images/12.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.90:1"
+      "crop_ratio_hint": "2.90:1",
+      "generated": true
     },
     {
       "page": 13,
@@ -214,7 +226,8 @@
       "file": "13.md",
       "image": "images/13.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.90:1"
+      "crop_ratio_hint": "2.90:1",
+      "generated": true
     },
     {
       "page": 14,
@@ -229,7 +242,8 @@
       "file": "14.md",
       "image": "images/14.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.17:1"
+      "crop_ratio_hint": "2.17:1",
+      "generated": true
     },
     {
       "page": 15,
@@ -243,7 +257,8 @@
       "file": "15.md",
       "image": "images/15.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.90:1"
+      "crop_ratio_hint": "2.90:1",
+      "generated": true
     },
     {
       "page": 16,
@@ -258,7 +273,8 @@
       "file": "16.md",
       "image": "images/16.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.17:1"
+      "crop_ratio_hint": "2.17:1",
+      "generated": true
     }
   ],
   "title_candidates": [
@@ -272,7 +288,7 @@
     "「別れてください」\n「わかりました。差し上げます」\n最後に、義母にも連絡先を引き継いだ。"
   ],
   "memo": "浮気相手からの「別れてください」に、妻が怒らず「差し上げます」と答え、夫の世話を①〜⑧の引き継ぎ書として送る。いびき・水虫・パンツ・義母・小遣い・借金で相手が引いていき、最後は義母の毎朝7時の電話まで引き継ぐ。写真は引き継ぎ書の表紙と借金の明細の2枚だけ。",
-  "status": "原稿完成・画像はまだ",
+  "status": "全16枚作成済み",
   "fact_check": [
     {
       "claim": "事実にもとづく説明はない（全部が創作の会話。法律・制度・金額の相場にはふれていない）",
@@ -280,5 +296,6 @@
       "sources": []
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/411/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/411/",
+  "cover": "images/01.jpg"
 }
