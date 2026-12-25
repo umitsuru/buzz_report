@@ -42,7 +42,8 @@
       "protagonist": "31歳の男。短い黒髪、グレーのパーカーに黒いダウン。（20枚目と同じ男）",
       "setting": "深夜の23時40分。架空のコンビニのレジ。",
       "items": "マンガ雑誌、小さな銀色の箱（表に「0.01」とだけ書いてある。ほかの文字やロゴはなし）、ペットボトルのお茶。銀色の箱は雑誌とお茶のあいだにはさんで置いてある",
-      "visual_hook": "雑誌とお茶ではさんでかくしたつもりの小箱。店員は全部ピッとする。"
+      "visual_hook": "雑誌とお茶ではさんでかくしたつもりの小箱。店員は全部ピッとする。",
+      "generated": true
     },
     {
       "page": 2,
@@ -379,7 +380,17 @@
     "買った物の組み合わせで、人生はだいたいバレる。"
   ],
   "memo": "買った物の組み合わせで客の事情がバレる単発20本。店員は全ページ同じ1人で、表情だけ変える。1枚目の「はさむ男」が20枚目にもう1箱買いに来て、本音が初めて敬語になる。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1枚目作成済み（全20枚）",
   "fact_check": [],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/423/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/423/",
+  "cover": "423/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1枚目を作成。",
+  "generated_pages": [
+    1
+  ]
 }

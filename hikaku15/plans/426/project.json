@@ -42,7 +42,8 @@
       "bottom": "絶対に 起こさないで",
       "point": "同じ夫婦、同じ寝室。1年目は「寝かせない」、10年目は「起こすな」。題名の答えが1枚で分かる、いちばん強いページ。",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -379,7 +380,17 @@
     "1年目「今夜は寝かせないよ」\n10年目「絶対に起こさないで」"
   ],
   "memo": "上下型（手本No.383の形を正方形・帯なしにしたもの）。同じ夫婦・同じ寝室で、物（キャンドル→耳せんと胃薬、引き出しの中身）と距離と言葉が10年でどう変わるかを単発20本で見せる。夜のことは「月に20回／年に2回（盆と正月）」「0.01ミリ」など言葉と数字だけで、絵にはしない。20枚目は1枚目と同じ構図で、「寝かせない」と言う側が妻に入れかわる（理由は家計）。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1枚目作成済み（全20枚）",
   "fact_check": "Web検索なし。回数（月に20回、年に2回）や年数（鍵は3年前に壊れた）は架空の夫婦の設定で、統計として示していない。",
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/426/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/426/",
+  "cover": "426/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1枚目を作成。",
+  "generated_pages": [
+    1
+  ]
 }

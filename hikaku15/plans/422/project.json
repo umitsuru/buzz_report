@@ -37,7 +37,8 @@
       "bottom": "先月のツケ、380万な",
       "point": "「会いに来た」と言う客ほどツケがたまっている。銀座の売掛金は、まず担当とママがかぶる。1枚目でいちばん強く",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -355,7 +356,7 @@
     "「ママに会いに来たよ」\n\nママ（先月のツケ、380万な）"
   ],
   "memo": "52歳の銀座のママの、客に言う笑顔のひと言（上）と本音（下）。1枚目は「まあ、うれしい♡」と光のない目元の大アップ「先月のツケ、380万な」。本音はお金・人・体の数字に寄せ、20枚目だけ1枚目と同じ構図で、ツケを全額払いに来た客に目の光がもどる。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1枚目作成済み（全20枚）",
   "fact_check": [
     {
       "page": "全体",
@@ -364,5 +365,15 @@
       "source": "なし"
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/422/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/422/",
+  "cover": "422/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1枚目を作成。",
+  "generated_pages": [
+    1
+  ]
 }

@@ -34,7 +34,8 @@
       "bottom": "浮気の免許 見せてください",
       "point": "この世界の決まりが1枚で分かる。交通の取締りと同じ調子で、浮気の免許を求められる。夫は無免許。",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -333,7 +334,17 @@
     "ゴールド免許の大半は、ペーパーです。"
   ],
   "memo": "運転免許のしくみ（学科・仮免・路上・点数・免停・更新・ゴールド・限定）を、そのまま浮気に置きかえた20枚。1〜8枚目は夫の教習、9〜16枚目は部長・同期・課長・両親の小ネタ、17〜20枚目は試験官の妻で落とす。最後は妻のゴールド免許で、無免許でつかまる1枚目に返す。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1枚目作成済み（全20枚）",
   "fact_check": [],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/427/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/427/",
+  "cover": "427/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1枚目を作成。",
+  "generated_pages": [
+    1
+  ]
 }
