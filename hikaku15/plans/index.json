@@ -19064,8 +19064,19 @@
       "同じ3秒後｜彼も屁をこく"
     ],
     "style_name": "No.261のうみつる・つやのあるフルカラー青年漫画",
-    "status": "1〜5枚目を作成中",
-    "gafu_id": "No.261"
+    "status": "1〜5枚目作成済み",
+    "gafu_id": "No.261",
+    "cover": "433/images/01.jpg",
+    "img_gen": "chatgpt",
+    "img_ext": "jpg",
+    "img_gen_src": "記録",
+    "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 434,
