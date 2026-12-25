@@ -40,7 +40,8 @@
       "age": 20,
       "point": "同じ夜なのに、彼女のひと言が正反対。題名の意味が1枚で分かる、いちばん短くて強いページ。",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -377,7 +378,7 @@
     "「え、もう？」\n「え、まだ？」\n\nどっちの人生が幸せか。"
   ],
   "memo": "夜が早い男と遅い男の20歳〜70歳を、正方形の上下2写真と字幕1行ずつでくらべる20枚。1枚目は「え、もう？」／「え、まだ？」。若いころは早い男が笑われるが、となりの部屋からの苦情（32歳）と40歳の妻の返事から立場が入れかわり、最後は「え、もう40年？」／「え、まだ婚活？」で1枚目に返る。夜の場面そのものは描かず、相手の顔・時計・薬・友だち・医者で見せる。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1枚目作成済み（全20枚）",
   "fact_check": [
     {
       "claim": "事実確認が必要な数字・医学の説明は入れていない",
@@ -385,5 +386,15 @@
       "url": ""
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/409/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/409/",
+  "cover": "409/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1枚目を作成。",
+  "generated_pages": [
+    1
+  ]
 }

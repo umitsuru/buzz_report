@@ -40,7 +40,8 @@
       "bottom": "3万円 払った日",
       "point": "同じ1日が、新婦には「祝福された日」、友人には「3万円払った日」。題名の答えが1枚で分かる、いちばん強いページ。",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -377,7 +378,17 @@
     "ご祝儀3万円。あの日の記憶は、呼んだ側と呼ばれた側でだいぶ違う。"
   ],
   "memo": "上下型（手本No.383の形を正方形・帯なしにしたもの）。友人役はうみつるで、真顔のまま金額と回数を数える。17枚目の合計は 30,000＋8,800＋8,000＋5,200＝52,000円で計算が合う。20枚目は1枚目と同じ構図で、新郎だけ入れかわる。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1枚目作成済み（全20枚）",
   "fact_check": "Web検索なし。金額（ご祝儀3万円、美容院8,800円、二次会8,000円、電車往復5,200円）は架空の設定で、統計として示していない。",
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/405/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/405/",
+  "cover": "405/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1枚目を作成。",
+  "generated_pages": [
+    1
+  ]
 }

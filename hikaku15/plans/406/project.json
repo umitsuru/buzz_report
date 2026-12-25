@@ -40,7 +40,8 @@
       "stamp": "21:00",
       "point": "客は「目が合った」と思っている。嬢が見ていたのは顔ではなく手首。時計で客の太さを測る、最初の3秒。",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -415,7 +416,7 @@
     "「目が合った。脈ありだ」\n\n見てたのは、腕時計。\n↑客の記憶　↓嬢の記憶"
   ],
   "memo": "44歳の客が「脈あり」と覚えている夜を、嬢は腕時計・バック・ノルマ・送信人数で覚えている。21:00の入店から1:00まで時刻で進む単発ネタ20枚で、1枚目「目が合った 脈ありだ／見てたのは 腕時計」を、20枚目「あの目は 本気だった／顔は忘れた 時計は覚えてる」で回収する。客も嬢も悪人にせず、嬢の表情を毎ページ変えるのが絵のポイント。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1枚目作成済み（全20枚）",
   "fact_check": [
     {
       "claim": "ドリンクバック300円、同伴ノルマ月8回、会計4万2千円と取り分6千円、月80万円の客、送信23人など",
@@ -423,5 +424,15 @@
       "url": null
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/406/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/406/",
+  "cover": "406/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1枚目を作成。",
+  "generated_pages": [
+    1
+  ]
 }

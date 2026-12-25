@@ -40,7 +40,8 @@
       "stamp": "1月",
       "point": "題名の答えが1枚で分かる。夫は本気で泣いている。妻はホームから5分で、朝からビール。",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -396,7 +397,17 @@
     "さみしいのは、どっちだ。"
   ],
   "memo": "1月の見送りから12月の帰宅まで、夫と妻がそれぞれ羽をのばす1年を月の順に並べた。どちらも少しあやしいが決定的な場面は写さず、灰色のジャケットのそで（10・16枚目）や2ぜんのおはしなど、小物で読む人にツッコませる。20枚目は1枚目の泣き顔と乾杯に返す。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1枚目作成済み（全20枚）",
   "fact_check": [],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/408/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/408/",
+  "cover": "408/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1枚目を作成。",
+  "generated_pages": [
+    1
+  ]
 }
