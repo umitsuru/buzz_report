@@ -130,7 +130,8 @@
       "bottom": "朝9時集合 無給",
       "point": "「信頼」という名の、ただ働き。10年ぶりに会う友人が、なぜか受付を任されている。",
       "file": "06.md",
-      "image": "images/06.jpg"
+      "image": "images/06.jpg",
+      "generated": true
     },
     {
       "page": 7,
@@ -147,7 +148,8 @@
       "bottom": "泣いてたのは 新郎の元カノ",
       "point": "上から見えた「みんなの涙」の正体。いちばん泣いていたのは、なぜか呼ばれている新郎の元カノ。",
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "generated": true
     },
     {
       "page": 8,
@@ -164,7 +166,8 @@
       "bottom": "私の写真は 0枚",
       "point": "15分見ても、「親友」は1枚も出てこない。",
       "file": "08.md",
-      "image": "images/08.jpg"
+      "image": "images/08.jpg",
+      "generated": true
     },
     {
       "page": 9,
@@ -181,7 +184,8 @@
       "bottom": "肉は2切れ 帰りに牛丼",
       "point": "こだわりの料理は、皿が大きくて肉は2切れ。3万円払って、帰りに駅前で牛丼を食べた。",
       "file": "09.md",
-      "image": "images/09.jpg"
+      "image": "images/09.jpg",
+      "generated": true
     },
     {
       "page": 10,
@@ -198,7 +202,8 @@
       "bottom": "原稿は ネットの例文",
       "point": "10年会っていないので、思い出がない。例文の名前だけ書きかえた。",
       "file": "10.md",
-      "image": "images/10.jpg"
+      "image": "images/10.jpg",
+      "generated": true
     },
     {
       "page": 11,
@@ -382,21 +387,26 @@
     "ご祝儀3万円。あの日の記憶は、呼んだ側と呼ばれた側でだいぶ違う。"
   ],
   "memo": "上下型（手本No.383の形を正方形・帯なしにしたもの）。友人役はふつうの女性で、真顔のまま金額と回数を数える。17枚目の合計は 30,000＋8,800＋8,000＋5,200＝52,000円で計算が合う。20枚目は1枚目と同じ構図で、新郎だけ入れかわる。",
-  "status": "1〜5枚目作成済み",
+  "status": "1〜10枚目作成済み",
   "fact_check": "Web検索なし。金額（ご祝儀3万円、美容院8,800円、二次会8,000円、電車往復5,200円）は架空の設定で、統計として示していない。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/405/",
   "cover": "405/images/01.jpg",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+  "img_gen_note": "ChatGPTで1〜10枚目を作成。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜5枚目を作成。",
+  "image_note": "ChatGPTで1〜10枚目を作成。",
   "generated_pages": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
   ]
 }
