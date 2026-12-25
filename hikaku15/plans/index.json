@@ -28,7 +28,13 @@
     "acc": "やまつる",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 2,
@@ -57,7 +63,13 @@
     "acc": "そらつる",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 3,
@@ -86,7 +98,13 @@
     "acc": "やまつる",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 4,
@@ -115,7 +133,13 @@
     "acc": "うみつる",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 5,
@@ -144,7 +168,13 @@
     "acc": "うみつる",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 6,
@@ -173,7 +203,13 @@
     "acc": "うみつる",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 7,
@@ -202,7 +238,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 8,
@@ -232,7 +274,13 @@
     "acc": "やまつる",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 9,
@@ -269,7 +317,13 @@
     ],
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 10,
@@ -302,7 +356,13 @@
     "acc": "やまつる",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 11,
@@ -332,7 +392,13 @@
     "acc": "そらつる",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 12,
@@ -366,7 +432,13 @@
     ],
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 13,
@@ -403,7 +475,13 @@
     ],
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 14,
@@ -432,7 +510,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 15,
@@ -461,7 +545,13 @@
     "acc": "うみつる",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 16,
@@ -490,7 +580,13 @@
     "acc": "うみつる",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 17,
@@ -523,7 +619,13 @@
     ],
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 18,
@@ -559,7 +661,13 @@
     ],
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 19,
@@ -588,7 +696,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 20,
@@ -620,7 +734,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 21,
@@ -652,7 +772,13 @@
     "acc": "やまつる",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 22,
@@ -681,7 +807,13 @@
     "acc": "うみつる",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 23,
@@ -709,7 +841,13 @@
     "acc": "うみつる",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 24,
@@ -737,7 +875,13 @@
     "acc": "うみつる",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 25,
@@ -768,7 +912,13 @@
     "acc": "やまつる",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 26,
@@ -797,7 +947,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 27,
@@ -821,7 +977,13 @@
     "botsu_at": "2026-12-06",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 28,
@@ -842,7 +1004,13 @@
     "botsu_at": "2026-11-29",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 29,
@@ -871,7 +1039,13 @@
     "acc": "そらつる",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 30,
@@ -900,7 +1074,13 @@
     "acc": "うみつる",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 31,
@@ -929,7 +1109,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 32,
@@ -958,7 +1144,13 @@
     "acc": "うみつる",
     "img_gen": "claude",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：Claudeが描画"
+    "img_gen_note": "project.json：Claudeが描画",
+    "img_by": [
+      {
+        "ai": "Claude",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 33,
@@ -987,7 +1179,13 @@
     "acc": "うみつる",
     "img_gen": "claude",
     "img_gen_src": "記録",
-    "img_gen_note": "一覧の状態：Claudeが描画"
+    "img_gen_note": "一覧の状態：Claudeが描画",
+    "img_by": [
+      {
+        "ai": "Claude",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 34,
@@ -1017,7 +1215,13 @@
     },
     "img_gen": "claude",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：Claudeが描画"
+    "img_gen_note": "project.json：Claudeが描画",
+    "img_by": [
+      {
+        "ai": "Claude",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 35,
@@ -1047,7 +1251,13 @@
     "acc": "やまつる",
     "img_gen": "claude",
     "img_gen_src": "記録",
-    "img_gen_note": "一覧の状態：Claudeが描画"
+    "img_gen_note": "一覧の状態：Claudeが描画",
+    "img_by": [
+      {
+        "ai": "Claude",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 36,
@@ -1073,7 +1283,13 @@
     "botsu_at": "2026-12-02",
     "img_gen": "claude",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：Claudeが描画"
+    "img_gen_note": "project.json：Claudeが描画",
+    "img_by": [
+      {
+        "ai": "Claude",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 37,
@@ -1116,7 +1332,13 @@
       "text": "娘の保育園からお迎えの連絡\n→夫「俺の方が稼いでる」",
       "impressions": 103855,
       "impressions_at": "2026-12-12T08:54:52+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 38,
@@ -1145,7 +1367,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 39,
@@ -1167,7 +1395,13 @@
     "botsu_at": "2026-11-29",
     "img_gen": "claude",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：Claudeが描画"
+    "img_gen_note": "project.json：Claudeが描画",
+    "img_by": [
+      {
+        "ai": "Claude",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 40,
@@ -1197,7 +1431,13 @@
       "text": "水を飲んだだけなのに…",
       "impressions": 39103,
       "impressions_at": "2026-12-13T08:50:11+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "Claude",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 41,
@@ -1229,7 +1469,13 @@
     ],
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 42,
@@ -1253,7 +1499,13 @@
     "botsu_at": "2026-11-29",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 43,
@@ -1277,7 +1529,13 @@
     "botsu_at": "2026-11-29",
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため"
+    "img_gen_note": "11/26以前は画像をボットのチャッピー（当時の呼び名ドッチー）で作っていたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 44,
@@ -1336,7 +1594,17 @@
     },
     "img_gen": "mix",
     "img_gen_src": "記録",
-    "img_gen_note": "写真は普通のChatGPT、文字はチャッピー"
+    "img_gen_note": "写真は普通のChatGPT、文字はチャッピー",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真"
+      },
+      {
+        "ai": "チャッピー",
+        "role": "文字"
+      }
+    ]
   },
   {
     "no": 46,
@@ -1395,7 +1663,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 48,
@@ -1424,7 +1698,17 @@
     "acc": "やまつる",
     "img_gen": "mix",
     "img_gen_src": "記録",
-    "img_gen_note": "写真は普通のChatGPT、文字はチャッピー"
+    "img_gen_note": "写真は普通のChatGPT、文字はチャッピー",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真"
+      },
+      {
+        "ai": "チャッピー",
+        "role": "文字"
+      }
+    ]
   },
   {
     "no": 49,
@@ -1453,7 +1737,13 @@
     },
     "img_gen": "claude",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：Claudeが描画"
+    "img_gen_note": "project.json：Claudeが描画",
+    "img_by": [
+      {
+        "ai": "Claude",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 50,
@@ -1485,7 +1775,13 @@
     ],
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 51,
@@ -1539,9 +1835,19 @@
       "impressions_at": "2026-11-30T20:50:00+09:00"
     },
     "acc": "やまつる",
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：普通のChatGPT（Chatモード）で12枚を同じ会話で生成し、チャッピーがそ"
+    "img_gen_note": "project.json：普通のChatGPT（Chatモード）で12枚を同じ会話で生成し、チャッピーがそ",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真"
+      },
+      {
+        "ai": "チャッピー",
+        "role": "文字"
+      }
+    ]
   },
   {
     "no": 53,
@@ -1569,7 +1875,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 54,
@@ -1597,7 +1909,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 55,
@@ -1617,7 +1935,13 @@
     "botsu_at": "2026-12-06",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 56,
@@ -1641,7 +1965,13 @@
     "img_gen": "chappy",
     "img_gen_src": "記録（チャット）",
     "img_gen_note": "スライド投稿ルームでチャッピーに20枚を依頼",
-    "botsu": true
+    "botsu": true,
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 57,
@@ -1664,7 +1994,13 @@
       167
     ],
     "botsu": true,
-    "botsu_at": "2026-12-12"
+    "botsu_at": "2026-12-12",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 58,
@@ -1696,7 +2032,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 59,
@@ -1720,7 +2062,13 @@
     "botsu_at": "2026-12-06",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 60,
@@ -1748,7 +2096,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 61,
@@ -1768,7 +2122,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "一覧の状態：チャッピー",
     "botsu": true,
-    "botsu_at": "2026-12-12"
+    "botsu_at": "2026-12-12",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 62,
@@ -1800,7 +2160,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "一覧の状態：チャッピー"
+    "img_gen_note": "一覧の状態：チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 63,
@@ -1832,7 +2198,13 @@
       "url": "https://x.com/yamatsullu/status/2130504182754836836",
       "impressions": 68745,
       "impressions_at": "2026-12-11T08:54:58+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 64,
@@ -1867,7 +2239,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 65,
@@ -1899,7 +2277,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 66,
@@ -1931,7 +2315,13 @@
       "text": "違う夜を覚えていた夫婦の末路",
       "impressions": 73259,
       "impressions_at": "2026-12-11T20:50:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 67,
@@ -1954,7 +2344,15 @@
       "impressions_at": "2026-12-01T08:53:00+09:00"
     },
     "tab": "other",
-    "acc": "そらつる"
+    "acc": "そらつる",
+    "img_by": [
+      {
+        "ai": "Grok",
+        "role": ""
+      }
+    ],
+    "img_gen": "grok",
+    "img_gen_src": "記録"
   },
   {
     "no": 68,
@@ -1969,7 +2367,15 @@
     "acc": "そらつる",
     "botsu": true,
     "botsu_at": "2026-12-15",
-    "botsu_note": "「その他」タブ廃止にともないボツへ（本人の指示）"
+    "botsu_note": "「その他」タブ廃止にともないボツへ（本人の指示）",
+    "img_by": [
+      {
+        "ai": "Grok",
+        "role": ""
+      }
+    ],
+    "img_gen": "grok",
+    "img_gen_src": "記録"
   },
   {
     "no": 69,
@@ -1984,7 +2390,15 @@
     "acc": "そらつる",
     "botsu": true,
     "botsu_at": "2026-12-15",
-    "botsu_note": "「その他」タブ廃止にともないボツへ（本人の指示）"
+    "botsu_note": "「その他」タブ廃止にともないボツへ（本人の指示）",
+    "img_by": [
+      {
+        "ai": "Grok",
+        "role": ""
+      }
+    ],
+    "img_gen": "grok",
+    "img_gen_src": "記録"
   },
   {
     "no": 70,
@@ -2008,9 +2422,19 @@
       "impressions": 18958,
       "impressions_at": "2026-12-04T08:50:00+09:00"
     },
-    "img_gen": "chappy",
+    "img_gen": "mix",
     "img_gen_src": "記録（チャット）",
-    "img_gen_note": "人物写真25枚はチャッピー作、Claudeが1枚にまとめた"
+    "img_gen_note": "人物写真25枚はチャッピー作、Claudeが1枚にまとめた",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "1枚にまとめる"
+      }
+    ]
   },
   {
     "no": 71,
@@ -2025,7 +2449,15 @@
     "acc": "そらつる",
     "botsu": true,
     "botsu_at": "2026-12-15",
-    "botsu_note": "「その他」タブ廃止にともないボツへ（本人の指示）"
+    "botsu_note": "「その他」タブ廃止にともないボツへ（本人の指示）",
+    "img_by": [
+      {
+        "ai": "Grok",
+        "role": ""
+      }
+    ],
+    "img_gen": "grok",
+    "img_gen_src": "記録"
   },
   {
     "no": 72,
@@ -2060,7 +2492,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 73,
@@ -2087,7 +2525,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 74,
@@ -2107,7 +2551,13 @@
     "botsu_at": "2026-12-03",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 75,
@@ -2127,7 +2577,13 @@
     "botsu_at": "2026-12-03",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 76,
@@ -2156,7 +2612,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 77,
@@ -2284,7 +2746,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/28以降は「指示がなければチャッピー」の決まりのため"
+    "img_gen_note": "11/28以降は「指示がなければチャッピー」の決まりのため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 83,
@@ -2315,7 +2783,13 @@
     ],
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 84,
@@ -2335,7 +2809,13 @@
     "botsu_at": "2026-12-03",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 85,
@@ -2355,7 +2835,13 @@
     "botsu_at": "2026-12-03",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 86,
@@ -2374,7 +2860,13 @@
     "botsu_at": "2026-12-01",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 87,
@@ -2393,7 +2885,13 @@
     "botsu_at": "2026-12-01",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 88,
@@ -2421,7 +2919,13 @@
     },
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：普通のChatGPT（画像生成）"
+    "img_gen_note": "project.json：普通のChatGPT（画像生成）",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 89,
@@ -2449,7 +2953,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 90,
@@ -2468,7 +2978,13 @@
     "botsu_at": "2026-12-02",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 91,
@@ -2495,7 +3011,13 @@
       "text": "結婚してよかった瞬間あるある",
       "impressions": 100316,
       "impressions_at": "2026-12-15T08:55:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 92,
@@ -2518,7 +3040,13 @@
     "botsu_at": "2026-12-06",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 93,
@@ -2547,7 +3075,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/28以降は「指示がなければチャッピー」の決まりのため"
+    "img_gen_note": "11/28以降は「指示がなければチャッピー」の決まりのため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 94,
@@ -2578,7 +3112,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "推定",
-    "img_gen_note": "11/28以降は「指示がなければチャッピー」の決まりのため"
+    "img_gen_note": "11/28以降は「指示がなければチャッピー」の決まりのため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 95,
@@ -2609,7 +3149,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 96,
@@ -2630,7 +3176,13 @@
     "botsu_at": "2026-12-03",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 97,
@@ -2662,7 +3214,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 98,
@@ -2686,7 +3244,13 @@
     "botsu_at": "2026-12-03",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 99,
@@ -2709,7 +3273,15 @@
       "text": "国別でラブホテルを並べてみた。",
       "impressions": 14434,
       "impressions_at": "2026-12-05T09:00:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "Grok",
+        "role": ""
+      }
+    ],
+    "img_gen": "grok",
+    "img_gen_src": "記録"
   },
   {
     "no": 100,
@@ -2733,7 +3305,13 @@
     "botsu_at": "2026-12-05",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 101,
@@ -2765,7 +3343,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 102,
@@ -2797,7 +3381,13 @@
       "text": "不倫夫のレストランの予約を変更した話",
       "impressions": 75612,
       "impressions_at": "2026-12-12T08:54:52+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 103,
@@ -2825,7 +3415,13 @@
       "url": "https://x.com/umitsuru_fire/status/2130423686234595507",
       "impressions": 3352581,
       "impressions_at": "2026-12-10T20:54:08+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 104,
@@ -2859,7 +3455,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 105,
@@ -2882,7 +3484,13 @@
     "botsu_at": "2026-12-05",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 106,
@@ -2911,7 +3519,13 @@
       "text": "別れて1年の元カレが、まだ私のサブスクをタダ見してた話。",
       "impressions": 30069,
       "impressions_at": "2026-12-15T08:55:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 107,
@@ -2943,7 +3557,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 108,
@@ -2974,7 +3594,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 109,
@@ -2997,7 +3623,13 @@
     "botsu_at": "2026-12-05",
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 110,
@@ -3025,7 +3657,13 @@
       "text": "クラスで1番かわいい女と、2番目にかわいい女の末路",
       "impressions": 10662930,
       "impressions_at": "2026-12-16T08:52:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 111,
@@ -3056,7 +3694,13 @@
       "text": "職場でダブル不倫しちゃった男女の末路",
       "impressions": 70945,
       "impressions_at": "2026-12-13T08:50:11+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 112,
@@ -3084,7 +3728,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録（チャット）",
-    "img_gen_note": "スライド投稿ルームでチャッピーに17枚を依頼"
+    "img_gen_note": "スライド投稿ルームでチャッピーに17枚を依頼",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 113,
@@ -3116,7 +3766,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 114,
@@ -3172,7 +3828,13 @@
       "text": "結婚式場のプランナーをしていたときの裏話。",
       "impressions": 2941424,
       "impressions_at": "2026-12-23T08:55:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 115,
@@ -3204,7 +3866,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：generator＝チャッピー"
+    "img_gen_note": "project.json：generator＝チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 116,
@@ -3228,7 +3896,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "一覧の状態：チャッピー",
     "botsu": true,
-    "botsu_at": "2026-12-17"
+    "botsu_at": "2026-12-17",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 117,
@@ -3260,7 +3934,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "一覧の状態：チャッピー"
+    "img_gen_note": "一覧の状態：チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 118,
@@ -3293,7 +3973,13 @@
       "text": "「土曜くらい、ゆっくりさせてよ」と旦那に言われた",
       "impressions": 44620,
       "impressions_at": "2026-12-21T08:53:54+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 119,
@@ -3326,7 +4012,13 @@
       "url": "https://x.com/yamatsullu/status/2131526841357807641",
       "impressions": 61082,
       "impressions_at": "2026-12-13T08:50:11+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 120,
@@ -3352,7 +4044,13 @@
     "img_gen_note": "project.json：generator＝チャッピー",
     "standby_at": "2026-12-15",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 121,
@@ -3377,7 +4075,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "一覧の状態：チャッピー",
     "botsu": true,
-    "botsu_at": "2026-12-17"
+    "botsu_at": "2026-12-17",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 122,
@@ -3410,7 +4114,13 @@
       "text": "あだ名は「売れ残り狙いのおじ」。いつも1セットで帰る客の話",
       "impressions": 63499,
       "impressions_at": "2026-12-15T08:55:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 123,
@@ -3439,7 +4149,13 @@
       "text": "入社3ヶ月の新人が「辞めたいです」。\n→シゴデキ部長の対応",
       "impressions": 2784004,
       "impressions_at": "2026-12-13T08:50:11+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 124,
@@ -3460,7 +4176,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "一覧の状態：チャッピー",
     "botsu": true,
-    "botsu_at": "2026-12-17"
+    "botsu_at": "2026-12-17",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 125,
@@ -3482,7 +4204,13 @@
     "img_gen_note": "一覧の状態：チャッピー",
     "standby_at": "2026-12-15",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 126,
@@ -3514,7 +4242,13 @@
       "impressions": 134324,
       "impressions_at": "2026-12-12T08:54:52+09:00",
       "note": "7:01に1枚目だけで投稿した分は削除済み。全20枚で出し直し"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 127,
@@ -3538,7 +4272,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "一覧の状態：チャッピー",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 128,
@@ -3556,7 +4296,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "project.json：普通のChatGPTで作る。チャッピーは保存だけ。",
     "botsu": true,
-    "botsu_at": "2026-12-12"
+    "botsu_at": "2026-12-12",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 129,
@@ -3580,7 +4326,13 @@
     "img_gen": "chappy",
     "img_gen_src": "記録（チャット）",
     "img_gen_note": "スライド投稿ルームでチャッピーに20枚を依頼",
-    "botsu": true
+    "botsu": true,
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 130,
@@ -3613,7 +4365,13 @@
       "text": "人のモノしか愛せない女の末路【バッドエンド版】",
       "impressions": 114310,
       "impressions_at": "2026-12-12T08:54:52+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 131,
@@ -3646,7 +4404,13 @@
       "url": "https://x.com/umitsuru_fire/status/2130504764609708147",
       "impressions": 190293,
       "impressions_at": "2026-12-11T08:54:58+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 132,
@@ -3673,7 +4437,13 @@
     "acc": "うみつる",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "project.json：普通のChatGPTで作る。チャッピーは保存だけ。"
+    "img_gen_note": "project.json：普通のChatGPTで作る。チャッピーは保存だけ。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 133,
@@ -3700,7 +4470,13 @@
     "acc": "うみつる",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "一覧の状態：全20枚作成済み（普通のChatGPT・縦長4:5版・チェック済み）"
+    "img_gen_note": "一覧の状態：全20枚作成済み（普通のChatGPT・縦長4:5版・チェック済み）",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 134,
@@ -3724,7 +4500,15 @@
       "text": "この主婦の復讐方法がヤバい…",
       "impressions": 49222,
       "impressions_at": "2026-12-08T08:53:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "Claude",
+        "role": ""
+      }
+    ],
+    "img_gen": "claude",
+    "img_gen_src": "記録"
   },
   {
     "no": 135,
@@ -3748,7 +4532,13 @@
     "img_gen": "chappy",
     "img_gen_src": "記録（チャット）",
     "img_gen_note": "まとめてチャッピーに依頼（作り直した枚の作り手は未確認）",
-    "botsu": true
+    "botsu": true,
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 136,
@@ -3772,7 +4562,13 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "一覧の状態：チャッピー",
-    "botsu": true
+    "botsu": true,
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 137,
@@ -3796,7 +4592,13 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "一覧の状態：全20枚作成済み（ゲス版・普通のChatGPT・チェック済み）",
-    "botsu": true
+    "botsu": true,
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 138,
@@ -3829,7 +4631,13 @@
       "text": "高校を中退して16歳で母になった女の末路",
       "impressions": 1507808,
       "impressions_at": "2026-12-20T08:55:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 139,
@@ -3853,7 +4661,13 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "一覧の状態：全20枚作成済み（下積みから退団までに作り直し・ChatGPT版・チェック済み）",
-    "botsu": true
+    "botsu": true,
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 140,
@@ -3877,7 +4691,13 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "一覧の状態：チャッピー",
-    "botsu": true
+    "botsu": true,
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 141,
@@ -3910,7 +4730,13 @@
     },
     "img_gen": "chappy",
     "img_gen_src": "記録",
-    "img_gen_note": "一覧の状態：チャッピー"
+    "img_gen_note": "一覧の状態：チャッピー",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 142,
@@ -3934,7 +4760,13 @@
     "img_gen": "chappy",
     "img_gen_src": "記録",
     "img_gen_note": "一覧の状態：チャッピー",
-    "botsu": true
+    "botsu": true,
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 143,
@@ -3955,11 +4787,21 @@
       126,
       129
     ],
-    "img_gen": "part",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "一覧の状態：1〜3枚目をChatGPTで作り直し、ほかはチャッピー",
     "botsu": true,
-    "botsu_at": "2026-12-12"
+    "botsu_at": "2026-12-12",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "1〜3枚目"
+      },
+      {
+        "ai": "チャッピー",
+        "role": "ほかのページ"
+      }
+    ]
   },
   {
     "no": 144,
@@ -3992,7 +4834,13 @@
       "url": "https://x.com/yamatsullu/status/2130427793376780692",
       "impressions": 1960059,
       "impressions_at": "2026-12-10T20:54:08+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 145,
@@ -4023,7 +4871,13 @@
       "text": "日本とアメリカの夫婦の違い",
       "impressions": 41458,
       "impressions_at": "2026-12-11T20:50:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 146,
@@ -4055,7 +4909,13 @@
       "text": "ゴルフ場のキャディが、絶対に言えない裏話",
       "impressions": 6505402,
       "impressions_at": "2026-12-11T20:50:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 147,
@@ -4084,7 +4944,15 @@
       "text": "私の指定席に知らない男が座っていた話。",
       "impressions": 69373,
       "impressions_at": "2026-12-11T20:50:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ],
+    "img_gen": "chappy",
+    "img_gen_src": "記録"
   },
   {
     "no": 148,
@@ -4100,7 +4968,7 @@
     "status": "全20枚作成済み（1枚目＝19組の一覧、スーパー系カップルは削除・元の版は images/old_v1）",
     "maker": "claude",
     "similar": [],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "写真は普通のChatGPT、文字はClaudeがプログラムで重ねる",
     "posted": {
@@ -4112,7 +4980,17 @@
       "text": "カップルに対する偏見",
       "impressions": 23298,
       "impressions_at": "2026-12-12T08:54:52+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "文字"
+      }
+    ]
   },
   {
     "no": 149,
@@ -4136,7 +5014,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで作成",
     "botsu": true,
-    "botsu_at": "2026-12-12"
+    "botsu_at": "2026-12-12",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 150,
@@ -4158,7 +5042,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで作成（12/10 カラーイラスト版）",
     "botsu": true,
-    "botsu_at": "2026-12-12"
+    "botsu_at": "2026-12-12",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 151,
@@ -4180,7 +5070,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで作成",
     "botsu": true,
-    "botsu_at": "2026-12-12"
+    "botsu_at": "2026-12-12",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 152,
@@ -4202,7 +5098,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで作成",
     "botsu": true,
-    "botsu_at": "2026-12-12"
+    "botsu_at": "2026-12-12",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 153,
@@ -4234,7 +5136,13 @@
       "text": "福祉で荒稼ぎした男の末路",
       "impressions": 107575,
       "impressions_at": "2026-12-16T08:52:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 154,
@@ -4265,7 +5173,13 @@
       "impressions": 1019667,
       "impressions_at": "2026-12-14T08:57:24+09:00"
     },
-    "acc": "うみつる"
+    "acc": "うみつる",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 155,
@@ -4286,7 +5200,7 @@
       131,
       107
     ],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "普通のChatGPTで作成、下のテロップはClaude",
     "posted": {
@@ -4298,7 +5212,17 @@
       "text": "ナースが絶対に言えない裏話。",
       "impressions": 4270427,
       "impressions_at": "2026-12-13T08:50:11+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真・絵"
+      },
+      {
+        "ai": "Claude",
+        "role": "下の字幕"
+      }
+    ]
   },
   {
     "gafu_id": "No.72",
@@ -4330,7 +5254,13 @@
       "text": "ちょっぴり大人な２コマ漫画",
       "impressions": 2255463,
       "impressions_at": "2026-12-14T08:57:24+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 157,
@@ -4349,7 +5279,7 @@
     "similar": [
       148
     ],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "写真は普通のChatGPT、文字はClaudeがプログラムで重ねる",
     "posted": {
@@ -4361,7 +5291,17 @@
       "text": "好きなアーティストに対する偏見",
       "impressions": 1232944,
       "impressions_at": "2026-12-14T08:57:24+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "文字"
+      }
+    ]
   },
   {
     "no": 158,
@@ -4392,7 +5332,13 @@
       "text": "１分でわかる、夏目漱石の『こころ』",
       "impressions": 8395551,
       "impressions_at": "2026-12-14T08:57:24+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 159,
@@ -4414,11 +5360,21 @@
       131,
       107
     ],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "普通のChatGPTで作成、下のテロップはClaude",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真・絵"
+      },
+      {
+        "ai": "Claude",
+        "role": "下の字幕"
+      }
+    ]
   },
   {
     "no": 160,
@@ -4440,7 +5396,7 @@
       131,
       107
     ],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "普通のChatGPTで作成、下のテロップはClaude",
     "posted": {
@@ -4452,7 +5408,17 @@
       "text": "葬儀場のスタッフが絶対に言えない裏話",
       "impressions": 724411,
       "impressions_at": "2026-12-14T08:57:24+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真・絵"
+      },
+      {
+        "ai": "Claude",
+        "role": "下の字幕"
+      }
+    ]
   },
   {
     "no": 161,
@@ -4470,12 +5436,22 @@
     "similar": [
       157
     ],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "写真は普通のChatGPT、文字はClaudeがプログラムで重ねる",
     "cover": "161/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-12"
+    "botsu_at": "2026-12-12",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "文字"
+      }
+    ]
   },
   {
     "no": 162,
@@ -4494,7 +5470,7 @@
       157,
       161
     ],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "写真は普通のChatGPT、文字はClaudeがプログラムで重ねる",
     "cover": "162/images/01.jpg",
@@ -4508,7 +5484,17 @@
       "impressions": 68240,
       "impressions_at": "2026-12-14T08:57:24+09:00"
     },
-    "acc": "やまつる"
+    "acc": "やまつる",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "文字"
+      }
+    ]
   },
   {
     "no": 163,
@@ -4529,12 +5515,22 @@
       162,
       157
     ],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "写真は普通のChatGPT（Mitsuruが作成し images/raw に保存）、文字はClaudeがプログラムで重ねる（plans/_tools/compose163.py）",
     "cover": "163/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "文字"
+      }
+    ]
   },
   {
     "no": 164,
@@ -4570,7 +5566,13 @@
       "text": "女性のファッションに対する本音\n↑自分の認識\n↓他人の認識",
       "impressions": 3025816,
       "impressions_at": "2026-12-17T08:59:10+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 165,
@@ -4594,12 +5596,22 @@
       131,
       107
     ],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "絵は普通のChatGPT、下の帯の文字はClaudeがプログラムで追加",
     "cover": "165/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-20T22:37:25+09:00"
+    "botsu_at": "2026-12-20T22:37:25+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "絵"
+      },
+      {
+        "ai": "Claude",
+        "role": "下の帯の文字"
+      }
+    ]
   },
   {
     "no": 166,
@@ -4635,7 +5647,17 @@
       "text": "メガネのブランドに対する本音",
       "impressions": 140578,
       "impressions_at": "2026-12-15T08:55:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "文字"
+      }
+    ]
   },
   {
     "no": 167,
@@ -4659,7 +5681,13 @@
     "img_gen_note": "チャッピーが20枚を作成",
     "cover": "167/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 168,
@@ -4682,7 +5710,13 @@
     "cover": "168/images/01.jpg",
     "standby_at": "2026-12-15",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 169,
@@ -4712,7 +5746,13 @@
       "text": "職業別・女の脳内の偏見",
       "impressions": 68168,
       "impressions_at": "2026-12-14T08:57:24+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 170,
@@ -4737,7 +5777,13 @@
     "img_gen_note": "チャッピーが人物を描き、文字はプログラムで組んだ（デザインはネタを作ったAIの案）",
     "cover": "170/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 171,
@@ -4762,7 +5808,13 @@
     "img_gen_note": "チャッピーが人物を描き、文字はプログラムで組んだ（デザインはネタを作ったAIの案）",
     "cover": "171/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 172,
@@ -4787,7 +5839,13 @@
     "img_gen_note": "チャッピーが人物を描き、文字はプログラムで組んだ（デザインはネタを作ったAIの案）",
     "cover": "172/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 173,
@@ -4812,7 +5870,7 @@
       174,
       175
     ],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "絵は普通のChatGPT、下の帯の文字はClaudeがプログラムで追加",
     "cover": "173/images/01.jpg",
@@ -4825,7 +5883,17 @@
       "text": "百貨店の外商が、絶対に言えない裏話",
       "impressions": 148475,
       "impressions_at": "2026-12-15T08:55:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "絵"
+      },
+      {
+        "ai": "Claude",
+        "role": "下の帯の文字"
+      }
+    ]
   },
   {
     "no": 174,
@@ -4850,7 +5918,7 @@
       173,
       175
     ],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "絵は普通のChatGPT、下の帯の文字はClaudeがプログラムで追加",
     "cover": "174/images/01.jpg",
@@ -4863,7 +5931,17 @@
       "text": "家事代行スタッフが、絶対に言えない裏話",
       "impressions": 139810,
       "impressions_at": "2026-12-16T08:52:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "絵"
+      },
+      {
+        "ai": "Claude",
+        "role": "下の帯の文字"
+      }
+    ]
   },
   {
     "no": 175,
@@ -4888,7 +5966,7 @@
       173,
       174
     ],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "絵は普通のChatGPT、下の帯の文字はClaudeがプログラムで追加",
     "cover": "175/images/01.jpg",
@@ -4901,7 +5979,17 @@
       "text": "興信所の調査員が絶対に言えない裏話。",
       "impressions": 50365,
       "impressions_at": "2026-12-20T08:55:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "絵"
+      },
+      {
+        "ai": "Claude",
+        "role": "下の帯の文字"
+      }
+    ]
   },
   {
     "gafu_id": "No.201",
@@ -4927,7 +6015,13 @@
     "cover": "176/images/01.jpg",
     "botsu": true,
     "botsu_at": "2026-12-13",
-    "botsu_note": "選んだ5組を No.179 にまとめたため"
+    "botsu_note": "選んだ5組を No.179 にまとめたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "gafu_id": "No.201",
@@ -4953,7 +6047,13 @@
     "cover": "177/images/01.jpg",
     "botsu": true,
     "botsu_at": "2026-12-13",
-    "botsu_note": "選んだ5組を No.179 にまとめたため"
+    "botsu_note": "選んだ5組を No.179 にまとめたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "gafu_id": "No.201",
@@ -4979,7 +6079,13 @@
     "cover": "178/images/01.jpg",
     "botsu": true,
     "botsu_at": "2026-12-13",
-    "botsu_note": "選んだ5組を No.179 にまとめたため"
+    "botsu_note": "選んだ5組を No.179 にまとめたため",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "gafu_id": "文章指定",
@@ -5002,7 +6108,7 @@
       177,
       178
     ],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "普通のChatGPTで作成（フルカラー版、文章の指定だけ）。1〜19枚目の一部はページ番号だけClaudeが書き直し",
     "cover": "179/images/01.jpg",
@@ -5015,7 +6121,17 @@
       "text": "ギャップがありすぎるカップル。",
       "impressions": 82394,
       "impressions_at": "2026-12-16T08:52:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "絵と文字"
+      },
+      {
+        "ai": "Claude",
+        "role": "一部のページ番号"
+      }
+    ]
   },
   {
     "no": 180,
@@ -5032,12 +6148,22 @@
     "maker": "chatgpt",
     "acc": "やまつる",
     "similar": [],
-    "img_gen": "chappy",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "写真はチャッピー、文字と配置はClaudeがプログラムで重ねた",
     "cover": "180/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "文字・配置"
+      }
+    ]
   },
   {
     "no": 181,
@@ -5056,7 +6182,7 @@
     "similar": [
       182
     ],
-    "img_gen": "chappy",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "写真はチャッピー、文字と配置はClaudeがプログラムで重ねた",
     "cover": "181/images/01.jpg",
@@ -5069,7 +6195,17 @@
       "text": "マチアプのプロフを見たときの本音。",
       "impressions": 57115,
       "impressions_at": "2026-12-19T08:56:24+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "文字・配置"
+      }
+    ]
   },
   {
     "no": 182,
@@ -5088,12 +6224,22 @@
     "similar": [
       181
     ],
-    "img_gen": "chappy",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "写真はチャッピー、文字と配置はClaudeがプログラムで重ねた",
     "cover": "182/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-19T21:32:42+09:00"
+    "botsu_at": "2026-12-19T21:32:42+09:00",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "文字・配置"
+      }
+    ]
   },
   {
     "no": 183,
@@ -5110,7 +6256,7 @@
     "maker": "claude",
     "acc": "うみつる",
     "similar": [],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "写真は普通のChatGPT、下の帯の国旗と国名はClaudeがプログラムで追加",
     "cover": "183/images/01.jpg",
@@ -5123,7 +6269,17 @@
       "text": "婚約者の両親に挨拶するときのファッション比較。",
       "impressions": 20439,
       "impressions_at": "2026-12-19T08:56:24+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "国旗・国名などの文字"
+      }
+    ]
   },
   {
     "gafu_id": "S-14",
@@ -5155,7 +6311,13 @@
       "text": "1分で分かる、縄文時代から現代までの日本史。",
       "impressions": 36129,
       "impressions_at": "2026-12-16T08:52:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "gafu_id": "S-14",
@@ -5179,7 +6341,13 @@
     "img_gen_note": "チャッピーで作成",
     "cover": "185/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-18"
+    "botsu_at": "2026-12-18",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "gafu_id": "S-14",
@@ -5212,7 +6380,13 @@
       "text": "1分で分かる、ドストエフスキー『罪と罰』",
       "impressions": 450358,
       "impressions_at": "2026-12-17T08:59:10+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "gafu_id": "No.350",
@@ -5232,12 +6406,22 @@
       46,
       135
     ],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "普通のChatGPTで作成、見出しの帯と収入カードはClaude",
     "cover": "187/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-18"
+    "botsu_at": "2026-12-18",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "絵"
+      },
+      {
+        "ai": "Claude",
+        "role": "見出しの帯・収入カード"
+      }
+    ]
   },
   {
     "gafu_id": "No.350",
@@ -5262,7 +6446,13 @@
     "img_gen_note": "チャッピーで作成",
     "cover": "188/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 189,
@@ -5286,7 +6476,7 @@
       131,
       107
     ],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "普通のChatGPTで作成、下のテロップはClaude",
     "cover": "189/images/01.jpg",
@@ -5299,7 +6489,17 @@
       "text": "パチンコ店のスタッフが絶対に言えない裏話",
       "impressions": 5478731,
       "impressions_at": "2026-12-17T08:59:10+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真・絵"
+      },
+      {
+        "ai": "Claude",
+        "role": "下の字幕"
+      }
+    ]
   },
   {
     "no": 190,
@@ -5318,12 +6518,22 @@
     "similar": [
       357
     ],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "普通のChatGPTで写真、文字はClaude",
     "cover": "190/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-19T21:32:42+09:00"
+    "botsu_at": "2026-12-19T21:32:42+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "文字"
+      }
+    ]
   },
   {
     "no": 191,
@@ -5340,7 +6550,7 @@
     "maker": "claude",
     "acc": "うみつる",
     "similar": [],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "アストラ（ChatGPT GPT-6.3）",
     "cover": "191/images/01.jpg",
@@ -5353,7 +6563,17 @@
       "text": "同い年の女性、４カ国でこんなに違う\n21歳 → 80歳",
       "impressions": 75083,
       "impressions_at": "2026-12-18T08:58:15+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "国旗・国名などの文字"
+      }
+    ]
   },
   {
     "no": 192,
@@ -5373,7 +6593,7 @@
       357,
       190
     ],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "普通のChatGPTで写真、文字はClaude",
     "cover": "192/images/01.jpg",
@@ -5386,7 +6606,17 @@
       "text": "〇〇顔に対する偏見",
       "impressions": 2157093,
       "impressions_at": "2026-12-15T08:55:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "文字"
+      }
+    ]
   },
   {
     "no": 193,
@@ -5410,7 +6640,19 @@
       195
     ],
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "文字"
+      }
+    ],
+    "img_gen": "mix",
+    "img_gen_src": "記録"
   },
   {
     "no": 194,
@@ -5438,7 +6680,13 @@
     "img_gen_note": "チャッピー（1〜3枚目の試作はアストラ）",
     "cover": "194/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-18"
+    "botsu_at": "2026-12-18",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 195,
@@ -5462,9 +6710,16 @@
       194
     ],
     "cover": "195/images/01.jpg",
-    "img_gen": "mix",
+    "img_gen": "chappy",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ],
+    "img_gen_src": "記録"
   },
   {
     "no": 196,
@@ -5489,7 +6744,13 @@
     "img_gen_note": "チャッピーが写真と文字を作成",
     "cover": "196/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 197,
@@ -5514,7 +6775,13 @@
     "img_gen_note": "チャッピーが写真と文字を作成",
     "cover": "197/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 198,
@@ -5539,7 +6806,13 @@
     "img_gen_note": "チャッピーが写真と文字を作成",
     "cover": "198/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 199,
@@ -5563,7 +6836,19 @@
       195
     ],
     "botsu": true,
-    "botsu_at": "2026-12-14"
+    "botsu_at": "2026-12-14",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "文字"
+      }
+    ],
+    "img_gen": "mix",
+    "img_gen_src": "記録"
   },
   {
     "gafu_id": "No.251",
@@ -5582,7 +6867,7 @@
     "similar": [
       46
     ],
-    "img_gen": "part",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "2026-12-19 ChatGPTで1・3・4・7・10・12・14・18枚目の語りを白地に黒の明朝体に変更。19枚目はレイのセリフを上のコマに移し、20枚目は二人が朝食を食べる場面に修正。変更前の10枚は images/old_v6 に保存。 2026-12-19 17枚目はシゲル宅の玄関を和風に描き直し、靴を一足に修正。旧画像は images/old_v7/17.jpg に保存。 2026-12-19 17枚目の下段をシゲルの後ろ姿に変更し、玄関を上がる足の向きを修正。直前の画像は images/old_v8/17.jpg に保存。 2026-12-20 ChatGPTで1枚目「シゲさん、道わかる？」の読点を修正。5枚目は乗り込む瞬間、19枚目は上段のレイにセリフを集め、下段は無言の白黒回想に変更。20枚目の右下は小さな「FIN」。直前の4枚は images/old_v10、原稿は old_v10_md に保存。 19枚目は上に二人の会話を一つずつ。下は色を残した淡いセピアの回想に、現在のレイの語りを二つの角枠で重ねる。前の版は images/old_v11 と old_v11_md に保管。",
     "cover": "200/images/01.jpg",
@@ -5596,7 +6881,17 @@
       "text": "70歳でデリヘルドライバーになったら、嬢の本音が絵文字で分かる能力が発現した話。",
       "impressions": 1431905,
       "impressions_at": "2026-12-22T08:53:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": "もとの絵"
+      },
+      {
+        "ai": "ChatGPT",
+        "role": "一部のページの描き直し"
+      }
+    ]
   },
   {
     "gafu_id": "No.350",
@@ -5621,7 +6916,13 @@
     "img_gen_note": "チャッピーが作成",
     "cover": "201/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-17"
+    "botsu_at": "2026-12-17",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "gafu_id": "No.350",
@@ -5646,7 +6947,13 @@
     "img_gen_note": "チャッピーが作成",
     "cover": "202/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-17"
+    "botsu_at": "2026-12-17",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "gafu_id": "No.350",
@@ -5671,7 +6978,13 @@
     "img_gen_note": "チャッピーが作成",
     "cover": "203/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-17"
+    "botsu_at": "2026-12-17",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "gafu_id": "No.350",
@@ -5695,7 +7008,13 @@
     "img_gen_note": "チャッピーが作成",
     "cover": "204/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-17"
+    "botsu_at": "2026-12-17",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "gafu_id": "No.350",
@@ -5719,7 +7038,13 @@
     "img_gen_note": "チャッピーが作成",
     "cover": "205/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-17"
+    "botsu_at": "2026-12-17",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "gafu_id": "No.350",
@@ -5743,7 +7068,13 @@
     "img_gen_note": "チャッピーが作成",
     "cover": "206/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 207,
@@ -5771,7 +7102,13 @@
     "img_gen_note": "チャッピーが作成",
     "cover": "207/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 208,
@@ -5807,7 +7144,13 @@
       "text": "離婚の原因のすべて。",
       "impressions": 1234734,
       "impressions_at": "2026-12-18T08:58:15+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 209,
@@ -5835,7 +7178,13 @@
     "img_gen_note": "チャッピーが作成",
     "cover": "209/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 210,
@@ -5862,7 +7211,13 @@
     "img_gen_note": "チャッピーが作成",
     "cover": "210/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-17"
+    "botsu_at": "2026-12-17",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 211,
@@ -5888,7 +7243,13 @@
     "img_gen_note": "チャッピーが作成",
     "cover": "211/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 212,
@@ -5913,7 +7274,13 @@
     "img_gen_note": "チャッピーが作成",
     "cover": "212/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 213,
@@ -5935,9 +7302,9 @@
       194,
       195
     ],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_gen_src": "記録",
-    "img_gen_note": "チャッピーが作成",
+    "img_gen_note": "写真は普通のChatGPT、文字はClaude（project.jsonの記録）",
     "cover": "213/images/01.jpg",
     "posted": {
       "account": "やまつる",
@@ -5948,7 +7315,17 @@
       "text": "キス顔に対する偏見",
       "impressions": 36858,
       "impressions_at": "2026-12-17T08:59:10+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "文字"
+      }
+    ]
   },
   {
     "no": 214,
@@ -5968,7 +7345,14 @@
     "img_gen": "chappy",
     "cover": "214/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-17"
+    "botsu_at": "2026-12-17",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ],
+    "img_gen_src": "記録"
   },
   {
     "no": 215,
@@ -5990,7 +7374,14 @@
     "img_gen": "chappy",
     "cover": "215/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ],
+    "img_gen_src": "記録"
   },
   {
     "no": 216,
@@ -6013,7 +7404,7 @@
       194,
       195
     ],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "cover": "216/images/01.jpg",
     "posted": {
       "account": "やまつる",
@@ -6024,7 +7415,18 @@
       "text": "元〇〇部についての偏見",
       "impressions": 153553,
       "impressions_at": "2026-12-18T08:58:15+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "文字"
+      }
+    ],
+    "img_gen_src": "記録"
   },
   {
     "no": 217,
@@ -6044,7 +7446,7 @@
       191,
       216
     ],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "cover": "217/images/01.jpg",
     "posted": {
       "account": "うみつる",
@@ -6055,7 +7457,18 @@
       "text": "国別、いちばんよく見る夫婦の体型",
       "impressions": null,
       "impressions_at": null
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "国旗・国名などの文字"
+      }
+    ],
+    "img_gen_src": "記録"
   },
   {
     "no": 218,
@@ -6074,7 +7487,7 @@
     "similar": [
       192
     ],
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "cover": "218/images/01.jpg",
     "posted": {
       "account": "やまつる",
@@ -6085,7 +7498,18 @@
       "text": "4人家族の顔に対する偏見",
       "impressions": 39694,
       "impressions_at": "2026-12-17T08:59:10+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "文字"
+      }
+    ],
+    "img_gen_src": "記録"
   },
   {
     "no": 219,
@@ -6109,7 +7533,14 @@
     "img_gen": "chappy",
     "cover": "219/images/01.jpg",
     "botsu": true,
-    "botsu_note": "2026/12/15 ネタを厳選してNo.231にまとめたためボツ"
+    "botsu_note": "2026/12/15 ネタを厳選してNo.231にまとめたためボツ",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ],
+    "img_gen_src": "記録"
   },
   {
     "no": 220,
@@ -6134,7 +7565,14 @@
     "img_gen": "chappy",
     "cover": "220/images/01.jpg",
     "botsu": true,
-    "botsu_note": "2026/12/15 ネタを厳選してNo.231にまとめたためボツ"
+    "botsu_note": "2026/12/15 ネタを厳選してNo.231にまとめたためボツ",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ],
+    "img_gen_src": "記録"
   },
   {
     "no": 221,
@@ -6159,7 +7597,14 @@
     "img_gen": "chappy",
     "cover": "221/images/01.jpg",
     "botsu": true,
-    "botsu_note": "2026/12/15 ネタを厳選してNo.231にまとめたためボツ"
+    "botsu_note": "2026/12/15 ネタを厳選してNo.231にまとめたためボツ",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ],
+    "img_gen_src": "記録"
   },
   {
     "gafu_id": "No.378",
@@ -6186,7 +7631,14 @@
     "img_gen": "chatgpt",
     "cover": "222/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ],
+    "img_gen_src": "記録"
   },
   {
     "no": 223,
@@ -6222,7 +7674,7 @@
       224,
       225
     ],
-    "img_gen": "chappy",
+    "img_gen": "mix",
     "cover": "223/images/01.jpg",
     "posted": {
       "account": "うみつる",
@@ -6233,7 +7685,18 @@
       "text": "宝くじ売り場のスタッフが、絶対に言えない裏話。",
       "impressions": 3852396,
       "impressions_at": "2026-12-18T08:58:15+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": "絵"
+      },
+      {
+        "ai": "Claude",
+        "role": "下の字幕"
+      }
+    ],
+    "img_gen_src": "記録"
   },
   {
     "no": 224,
@@ -6307,7 +7770,13 @@
       "text": "質屋のスタッフが絶対に言えない裏話。",
       "impressions": 400193,
       "impressions_at": "2026-12-25T08:58:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 225,
@@ -6343,7 +7812,7 @@
       223,
       224
     ],
-    "img_gen": "chappy",
+    "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "原画チャッピー、下のテロップはClaude（telop_ura.py） 16・20枚目の原画とテロップをChatGPTで更新。 16枚目を共用廊下の場面に更新。 ChatGPTで16枚目のドアを修正し、20枚目を「閉店後」に改稿。 16枚目の玄関扉の横幅を調整。 16枚目は手前の玄関1枚だけ残す構図に修正。",
     "cover": "225/images/01.jpg",
@@ -6357,7 +7826,21 @@
       "text": "賃貸の不動産屋のスタッフが、絶対に言えない裏話。",
       "impressions": null,
       "impressions_at": null
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": "絵"
+      },
+      {
+        "ai": "Claude",
+        "role": "下の字幕"
+      },
+      {
+        "ai": "ChatGPT",
+        "role": "16・20枚目"
+      }
+    ]
   },
   {
     "no": 226,
@@ -6382,7 +7865,13 @@
     "img_gen_note": "チャッピー",
     "cover": "226/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-19T21:32:42+09:00"
+    "botsu_at": "2026-12-19T21:32:42+09:00",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 227,
@@ -6407,7 +7896,13 @@
     "img_gen_note": "チャッピー",
     "cover": "227/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 228,
@@ -6434,7 +7929,13 @@
     "img_gen_note": "チャッピー",
     "cover": "228/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 229,
@@ -6461,7 +7962,13 @@
     "img_gen_note": "チャッピー",
     "cover": "229/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 230,
@@ -6487,7 +7994,13 @@
     "img_gen_note": "Astraのチャットで生成、文字は別組み",
     "cover": "230/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 231,
@@ -6523,7 +8036,14 @@
       "quote_of": "https://x.com/yamatsullu/status/2131896541568963027",
       "impressions": 3009785,
       "impressions_at": "2026-12-18T08:58:15+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ],
+    "img_gen_src": "記録"
   },
   {
     "no": 232,
@@ -6552,7 +8072,13 @@
       "text": "『いつでも戻ってくる』と雑に扱った彼女が消えた37日間",
       "impressions": 29071,
       "impressions_at": "2026-12-20T08:55:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 233,
@@ -6570,7 +8096,15 @@
     "acc": "うみつる",
     "similar": [],
     "botsu": true,
-    "botsu_at": "2026-12-19T21:32:42+09:00"
+    "botsu_at": "2026-12-19T21:32:42+09:00",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ],
+    "img_gen": "chappy",
+    "img_gen_src": "記録"
   },
   {
     "no": 234,
@@ -6588,7 +8122,8 @@
     "acc": "やまつる",
     "similar": [],
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_gen": "unknown"
   },
   {
     "no": 235,
@@ -6606,7 +8141,8 @@
     "acc": "うみつる",
     "similar": [],
     "botsu": true,
-    "botsu_at": "2026-12-16"
+    "botsu_at": "2026-12-16",
+    "img_gen": "unknown"
   },
   {
     "no": 236,
@@ -6636,7 +8172,13 @@
       "text": "笑い方に対する偏見。",
       "impressions": 25477,
       "impressions_at": "2026-12-18T08:58:15+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 237,
@@ -6661,7 +8203,13 @@
     "img_gen_note": "チャッピー",
     "cover": "237/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-19T21:32:42+09:00"
+    "botsu_at": "2026-12-19T21:32:42+09:00",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "gafu_id": "S-14",
@@ -6694,7 +8242,13 @@
       "text": "1分で分かる、カフカの『変身』",
       "impressions": 1566549,
       "impressions_at": "2026-12-19T08:56:24+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 239,
@@ -6729,7 +8283,13 @@
       "text": "居酒屋の店員が絶対に言えない裏話。",
       "impressions": 1279130,
       "impressions_at": "2026-12-22T08:53:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 240,
@@ -6751,7 +8311,13 @@
     "img_gen_note": "チャッピー",
     "cover": "240/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-23"
+    "botsu_at": "2026-12-23",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 241,
@@ -6781,7 +8347,13 @@
       "text": "クールな女上司が、後輩くんの前でだけ甘すぎる件",
       "impressions": 198822,
       "impressions_at": "2026-12-19T08:56:24+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 242,
@@ -6812,7 +8384,13 @@
       "reply_url": "https://x.com/yamatsullu/status/2133693609597620426",
       "impressions": 35838,
       "impressions_at": "2026-12-19T08:56:24+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 243,
@@ -6834,7 +8412,13 @@
     "img_gen_note": "チャッピー",
     "cover": "243/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-19T17:01:58+09:00"
+    "botsu_at": "2026-12-19T17:01:58+09:00",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 244,
@@ -6856,7 +8440,13 @@
     "img_gen_note": "チャッピー",
     "cover": "244/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-17"
+    "botsu_at": "2026-12-17",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 245,
@@ -6886,7 +8476,13 @@
       "text": "「人に迷惑をかけるな」と母に言われ続けた娘の末路。",
       "impressions": 130552,
       "impressions_at": "2026-12-20T08:55:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 246,
@@ -6907,7 +8503,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "アストラ（普通のChatGPT）",
     "botsu": true,
-    "botsu_at": "2026-12-18"
+    "botsu_at": "2026-12-18",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 247,
@@ -6939,7 +8541,13 @@
       "text": "20年前とクリスマスの様子が激変した。",
       "impressions": 45178,
       "impressions_at": "2026-12-21T08:53:54+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "gafu_id": "S-14",
@@ -6972,7 +8580,13 @@
       "text": "１分で分かる、ジョージ・オーウェルの『１９８４年』",
       "impressions": 15996,
       "impressions_at": "2026-12-21T08:53:54+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 249,
@@ -7020,7 +8634,8 @@
       20
     ],
     "botsu": true,
-    "botsu_at": "2026-12-18"
+    "botsu_at": "2026-12-18",
+    "img_gen": "unknown"
   },
   {
     "no": 250,
@@ -7068,7 +8683,8 @@
       20
     ],
     "botsu": true,
-    "botsu_at": "2026-12-18"
+    "botsu_at": "2026-12-18",
+    "img_gen": "unknown"
   },
   {
     "no": 251,
@@ -7094,7 +8710,13 @@
       "text": "他人の死因が見えるようになった女の物語。",
       "impressions": 1458226,
       "impressions_at": "2026-12-20T08:55:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 252,
@@ -7144,7 +8766,8 @@
       20
     ],
     "botsu": true,
-    "botsu_at": "2026-12-18"
+    "botsu_at": "2026-12-18",
+    "img_gen": "unknown"
   },
   {
     "no": 253,
@@ -7162,7 +8785,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "2026-12-19 1枚目から妻の怒りポイントを見せ、靴下で6→7、麦茶で7→9、朝食で9/10、上着で10点となる構成に変更。16枚目は妻の発言を外し、心の声だけを残した。旧1〜3・16枚目はimages/old_v2に保存。",
     "botsu": true,
-    "botsu_at": "2026-12-21T20:09:55+09:00"
+    "botsu_at": "2026-12-21T20:09:55+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 254,
@@ -7218,7 +8847,13 @@
       "quote_of": "https://x.com/yamatsullu/status/2133333759332339781",
       "impressions": 1918380,
       "impressions_at": "2026-12-21T08:53:54+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 255,
@@ -7275,7 +8910,13 @@
       "text": "実家の弁当屋で20年間タダ働きした女の末路",
       "impressions": 236294,
       "impressions_at": "2026-12-24T08:51:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 256,
@@ -7328,7 +8969,13 @@
     ],
     "reference_note": "投稿済みNo.114の視点の変化とNo.239・291のうみつるの顔立ちと表情。",
     "botsu": true,
-    "botsu_at": "2026-12-23"
+    "botsu_at": "2026-12-23",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 257,
@@ -7366,7 +9013,13 @@
       "text": "カジノのディーラーをしてたときの裏話。",
       "impressions": 1523607,
       "impressions_at": "2026-12-21T08:53:54+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 258,
@@ -7395,7 +9048,13 @@
     "img_gen_note": "アストラ（普通のChatGPT）で全20枚を作成",
     "cover": "258/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-19T17:02:59+09:00"
+    "botsu_at": "2026-12-19T17:02:59+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 259,
@@ -7424,7 +9083,13 @@
     "img_gen_note": "ChatGPTで全20枚を生成。",
     "img_ext": "jpg",
     "botsu": true,
-    "botsu_at": "2026-12-19T17:02:59+09:00"
+    "botsu_at": "2026-12-19T17:02:59+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 260,
@@ -7453,7 +9118,13 @@
     "img_gen_note": "ChatGPTで全20枚を生成。",
     "img_ext": "jpg",
     "botsu": true,
-    "botsu_at": "2026-12-19T17:02:59+09:00"
+    "botsu_at": "2026-12-19T17:02:59+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 261,
@@ -7510,7 +9181,13 @@
       "text": "会社員が在宅勤務中にこっそりやってること20選。",
       "impressions": 2751188,
       "impressions_at": "2026-12-23T08:55:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 262,
@@ -7536,7 +9213,13 @@
     "img_gen_note": "ChatGPTで全20枚を生成。",
     "img_ext": "jpg",
     "botsu": true,
-    "botsu_at": "2026-12-19T17:02:59+09:00"
+    "botsu_at": "2026-12-19T17:02:59+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 263,
@@ -7563,7 +9246,13 @@
     "img_gen_note": "ChatGPTで全20枚を生成。",
     "img_ext": "jpg",
     "botsu": true,
-    "botsu_at": "2026-12-19T17:02:59+09:00"
+    "botsu_at": "2026-12-19T17:02:59+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 264,
@@ -7600,7 +9289,13 @@
       "text": "たった30年で新入社員の様子が変わりすぎ…",
       "impressions": 51463,
       "impressions_at": "2026-12-21T08:53:54+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 265,
@@ -7630,7 +9325,13 @@
     "img_gen_note": "アストラ（普通のChatGPT）で全20枚を作成",
     "cover": "265/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-19T21:35:48+09:00"
+    "botsu_at": "2026-12-19T21:35:48+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 266,
@@ -7687,7 +9388,13 @@
       "text": "↑男がモテると思っていること\n↓現実",
       "impressions": 193748,
       "impressions_at": "2026-12-21T08:53:54+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 267,
@@ -7735,7 +9442,13 @@
     ],
     "memo": "No.265の別案。20年前と現在で立場が逆転した二人を対角線に追う。最後は推しのライブで帰りが遅くなった母と、玄関で待っていた娘。初版の全20枚は images/old_v1/ に保存。 ／ 12/19 17時：セピア版に変更（20年前=オレンジ枠、現在=水色枠、負け組の写真だけ淡いセピア。Claudeが手元で加工、絵は描き直していない。前の版は images/old_v2） ／ 12/19 17時50分：セピアをやめて「ガーン」演出に変更（負け組の写真だけ、色を少し残して青い影＋上からの縦線。見本C。セピア版は images/old_v3、見本4つは images/try_gaan） ／ 12/20 8時20分：負け組の写真の青み・影をやめ、元の色のまま上から青い縦線だけ入れた。前の版（青い影つき）は images/old_v4 ／ 12/20 8時25分：負け組は写真の上部だけに青いかげ（下に向かって消える）と短い青い縦線。下の方は元の色のまま。前の版（縦線だけ）は images/old_v5",
     "botsu": true,
-    "botsu_at": "2026-12-20T22:37:25+09:00"
+    "botsu_at": "2026-12-20T22:37:25+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 268,
@@ -7808,7 +9521,13 @@
       "impressions": 77889,
       "impressions_at": "2026-12-25T08:58:00+09:00",
       "note": "本文に1〜20枚目、リプ欄「続き。」に21〜35枚目"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 269,
@@ -7856,7 +9575,13 @@
     "memo": "参考投稿No.401の20か国を掲載順に収録。国ごとの3人は架空のモデルで、年代による装いや表情の違いを描くファッション企画。各国の男性の好みを調査したものではない。アメリカ編の初版は images/old_v1/01.jpg に保存。",
     "img_ext": "jpg",
     "botsu": true,
-    "botsu_at": "2026-12-19T21:35:48+09:00"
+    "botsu_at": "2026-12-19T21:35:48+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 270,
@@ -7879,7 +9604,7 @@
       94,
       20
     ],
-    "img_gen": "mix",
+    "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "14枚目を「浮気調査」に差し替え。ChatGPTで上下を１コマずつ新規に作画し、題名と番号を組版。旧版はimages/old_v5とold_v5_md。",
     "cover": "270/images/01.jpg",
@@ -7913,7 +9638,13 @@
       "text": "ちょっぴり大人な2コマ漫画（第5回）",
       "impressions": 339053,
       "impressions_at": "2026-12-24T08:51:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 271,
@@ -7948,7 +9679,13 @@
       "text": "ちょっぴり怖い２コマ漫画",
       "impressions": 101440,
       "impressions_at": "2026-12-23T08:55:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 272,
@@ -8007,7 +9744,13 @@
       "text": "ちょっぴり大人な３コマ漫画。",
       "impressions": 6132445,
       "impressions_at": "2026-12-22T08:53:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 273,
@@ -8061,7 +9804,13 @@
       "text": "東海道新幹線の駅に対する偏見。",
       "impressions": 109796,
       "impressions_at": "2026-12-21T08:53:54+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 274,
@@ -8118,7 +9867,13 @@
       "text": "事業に失敗した男と５年付き合った女の恋の結末。",
       "impressions": 22133,
       "impressions_at": "2026-12-23T08:55:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 275,
@@ -8175,7 +9930,13 @@
       "text": "20年で、日本のお葬式はここまで変わった。",
       "impressions": 1455565,
       "impressions_at": "2026-12-21T08:53:54+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 276,
@@ -8220,7 +9981,13 @@
       "重複は例外"
     ],
     "botsu": true,
-    "botsu_at": "2026-12-21T20:09:55+09:00"
+    "botsu_at": "2026-12-21T20:09:55+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 277,
@@ -8274,7 +10041,13 @@
       "text": "あなたのドパガキレベルはいくつ？",
       "impressions": 42867,
       "impressions_at": "2026-12-22T08:53:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 278,
@@ -8330,7 +10103,13 @@
       "text": "美術の先生が、私の絵に自分の娘の名前を書いた話。",
       "impressions": 33350,
       "impressions_at": "2026-12-21T08:53:54+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 279,
@@ -8386,7 +10165,13 @@
       "text": "修学旅行のバスガイドが、うちの母だった。",
       "impressions": 652833,
       "impressions_at": "2026-12-22T08:53:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 280,
@@ -8442,7 +10227,13 @@
       "text": "もしも、有休の人の仕事を代わると１万円もらえる会社があったら。",
       "impressions": 157054,
       "impressions_at": "2026-12-25T08:58:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 281,
@@ -8490,7 +10281,13 @@
       "19年後　議事録、ふたたび"
     ],
     "botsu": true,
-    "botsu_at": "2026-12-21T20:09:55+09:00"
+    "botsu_at": "2026-12-21T20:09:55+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 282,
@@ -8544,7 +10341,13 @@
       "text": "ちょっぴり大人な２コマ漫画。",
       "impressions": null,
       "impressions_at": null
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 283,
@@ -8593,7 +10396,13 @@
     "memo": "参考投稿No.454の上下比較をもとにした新作。父の転勤をきっかけに、小学５年生の葵が暮らす二つの未来。上は親友のゆいと離れて転校。下は父と離れ、ゆいと同じ学校に残る。六年生のピアノの発表会。連弾を終えた葵を、客席のいちばん後ろから駆けつけた大切な人が待っていた。",
     "img_ext": "jpg",
     "botsu": true,
-    "botsu_at": "2026-12-23"
+    "botsu_at": "2026-12-23",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 284,
@@ -8650,7 +10459,13 @@
       "text": "１分で分かる、『三億円事件』",
       "impressions": 567747,
       "impressions_at": "2026-12-22T08:53:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 285,
@@ -8707,7 +10522,13 @@
       "text": "１分で分かる、『和歌山毒物カレー事件』",
       "impressions": 166354,
       "impressions_at": "2026-12-23T08:55:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 286,
@@ -8724,7 +10545,7 @@
     "maker": "chatgpt",
     "acc": "どちらでも",
     "similar": [],
-    "img_gen": "mix",
+    "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで全20枚の写真を生成し、国旗・見出し・台詞を組版。全20枚完成。",
     "cover": "286/images/01.jpg",
@@ -8754,7 +10575,13 @@
     "img_ext": "jpg",
     "planned_pages": 20,
     "botsu": true,
-    "botsu_at": "2026-12-21T20:09:55+09:00"
+    "botsu_at": "2026-12-21T20:09:55+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 287,
@@ -8800,7 +10627,13 @@
       "⑳どっちが好き？"
     ],
     "memo": "千尋が蓮と結婚したら。航と結婚したら。婚姻届を出した日から十年後の春まで、同じ女性の二つの人生を上下で追う。 上下の札から矢印を外し、5枚目を「突然の雨」に変更。12枚目に心の声を追加。14枚目の上段で千尋は手を下ろし涙をこらえる。前の版は images/old_v1 と old_v1_md。",
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 288,
@@ -8851,7 +10684,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "2026-12-20 1枚目を維持し、2〜20枚目をChatGPTで制作。全20枚を英日見出しと国旗付きの上下比較に統一。 全20枚の見出しで英語と日本語の間を20〜21pxに調整。写真と国旗は維持。旧画像は images/old_v1。",
     "botsu": true,
-    "botsu_at": "2026-12-22T21:02:34+09:00"
+    "botsu_at": "2026-12-22T21:02:34+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 289,
@@ -8901,7 +10740,13 @@
     "cover": "289/images/01.jpg",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "No.114を参考に、場面ごとに視点、距離、人物の配置と手元の見せ方を変更。全20場面をChatGPTで個別に描き直し。旧画像はimages/old_v1、旧原稿はold_v1_md。 全20枚の下帯を短い１行に変更。絵、見出し、吹き出しはそのまま。旧版はimages/old_v2、old_v2_md。"
+    "img_gen_note": "No.114を参考に、場面ごとに視点、距離、人物の配置と手元の見せ方を変更。全20場面をChatGPTで個別に描き直し。旧画像はimages/old_v1、旧原稿はold_v1_md。 全20枚の下帯を短い１行に変更。絵、見出し、吹き出しはそのまま。旧版はimages/old_v2、old_v2_md。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 290,
@@ -8961,7 +10806,13 @@
       "text": "アメリカの寿司屋で働いていたときの裏話。",
       "impressions": 367210,
       "impressions_at": "2026-12-24T08:51:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 291,
@@ -9020,7 +10871,13 @@
       "text": "NASAで働いていたときの裏話。",
       "impressions": 1076004,
       "impressions_at": "2026-12-22T08:53:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 292,
@@ -9077,7 +10934,13 @@
       "text": "世界20カ国の花嫁衣装。\nどの花嫁に永遠の愛を誓いたい？",
       "impressions": 31421,
       "impressions_at": "2026-12-23T08:55:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 293,
@@ -9127,7 +10990,13 @@
       "text": "ちょっぴり大人な４コマ漫画。",
       "impressions": 197369,
       "impressions_at": "2026-12-24T08:51:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 294,
@@ -9187,7 +11056,13 @@
       "text": "コンドーム工場で働いていたときの裏話。",
       "impressions": 576954,
       "impressions_at": "2026-12-24T08:51:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 295,
@@ -9228,7 +11103,13 @@
       "もう一杯"
     ],
     "cover": "295/images/01.jpg",
-    "planned_pages": 10
+    "planned_pages": 10,
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 296,
@@ -9249,7 +11130,7 @@
       278,
       279
     ],
-    "img_gen": "mix",
+    "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "14〜18枚目の５場面をChatGPTで１枚ずつ背景から新規に作画。黒髪ロングの女性で統一し、元の台詞と語りを組版。旧版はimages/old_v6とold_v6_mdに保存。 15・16・18枚目の座席と通路に乗客を増やした。旧版は images/old_v7 と old_v7_md に保存。",
     "memo": "参考投稿No.456の形式を使った全29枚の創作。父の無実が判明したあと、美緒は拡散したことを父に告白する。6〜8枚目と26〜29枚目で、迎える側と迎えられる側が入れ替わる。14〜18枚目は、被害に遭った女性を清楚な黒髪ロングに統一し、各場面を背景からすべて描き直した。変更前の５枚と原稿は images/old_v6 と old_v6_md に保存。 15・16・18枚目は、夕方の車内の座席と通路に通勤客を描き加えた。直前の３枚と原稿は images/old_v7 と old_v7_md に保存。 本文は1〜15枚目、リプ欄は16〜29枚目。15枚目の絵の右下に「続きはリプ欄へ」を追加。",
@@ -9296,7 +11177,13 @@
       "text": "痴漢で捕まった父の動画を、拡散した娘の話。",
       "impressions": 98529,
       "impressions_at": "2026-12-25T08:58:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 297,
@@ -9343,7 +11230,13 @@
     ],
     "cover": "297/images/01.jpg",
     "botsu": true,
-    "botsu_at": "2026-12-21T20:09:55+09:00"
+    "botsu_at": "2026-12-21T20:09:55+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 298,
@@ -9401,7 +11294,13 @@
       "text": "男女別のスクールカースト順位。\n↑アメリカ\n→日本\n↓中国",
       "impressions": 2296490,
       "impressions_at": "2026-12-23T08:55:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 299,
@@ -9448,7 +11347,13 @@
     "cover": "299/images/01.jpg",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "No.272を参照し、全15本を別々の登場人物で新規作画。"
+    "img_gen_note": "No.272を参照し、全15本を別々の登場人物で新規作画。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 300,
@@ -9496,11 +11401,17 @@
     "reference_note": "参考投稿No.759の３時代比較。各年代の架空の人物で再構成。",
     "img_ext": "jpg",
     "cover": "300/images/01.jpg",
-    "img_gen": "mix",
+    "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで３時代の写真を１枚ずつ生成し、年代札と白い黒縁字幕を原稿どおりに組版。全20枚完成。",
     "botsu": true,
-    "botsu_at": "2026-12-21T20:09:55+09:00"
+    "botsu_at": "2026-12-21T20:09:55+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 301,
@@ -9548,11 +11459,17 @@
     "reference_note": "参考投稿No.759の３段比較。15年ごとに６歳の娘が21歳の母に。",
     "img_ext": "jpg",
     "cover": "301/images/01.jpg",
-    "img_gen": "mix",
+    "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "同じ登場人物でも、場面ごとに顔の向き、視線、表情を描き起こす。ChatGPTで全20枚の上中下３段をそれぞれ独立して生成し、計60コマに年代札と字幕を組版。",
     "botsu": true,
-    "botsu_at": "2026-12-21T20:09:55+09:00"
+    "botsu_at": "2026-12-21T20:09:55+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 302,
@@ -9600,11 +11517,17 @@
     "reference_note": "参考投稿No.759の３時代比較。各年代の架空の人物で再構成。",
     "img_ext": "jpg",
     "cover": "302/images/01.jpg",
-    "img_gen": "mix",
+    "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで３時代の写真を１枚ずつ生成し、年代札と白い黒縁字幕を原稿どおりに組版。全20枚完成。",
     "botsu": true,
-    "botsu_at": "2026-12-21T20:09:55+09:00"
+    "botsu_at": "2026-12-21T20:09:55+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 303,
@@ -9652,7 +11575,7 @@
     "reference_note": "参考投稿No.759の３時代比較。各年代の架空の人物で再構成。",
     "img_ext": "jpg",
     "cover": "303/images/01.jpg",
-    "img_gen": "mix",
+    "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで３時代の写真を１枚ずつ生成し、年代札と白い黒縁字幕を原稿どおりに組版。全20枚完成。",
     "posted": {
@@ -9664,7 +11587,13 @@
       "text": "たった30年で「クレーマー」変わりすぎ。",
       "impressions": 70132,
       "impressions_at": "2026-12-22T08:53:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 304,
@@ -9707,7 +11636,7 @@
     "reference_note": "参考投稿No.759の３段比較。架空の犯罪グループ３組を描く。",
     "img_ext": "jpg",
     "cover": "304/images/01.jpg",
-    "img_gen": "mix",
+    "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "写真はChatGPTで生成。３段共通の見出しと字幕を保ち、旧５・11・12・13枚目を除いた全16枚。旧版はimages/old_v1とold_v1_mdに保存。",
     "posted": {
@@ -9719,7 +11648,13 @@
       "text": "犯罪グループの著しい変化。\n↑30年前\n→15年前\n↓現在",
       "impressions": 1822321,
       "impressions_at": "2026-12-23T08:55:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 305,
@@ -9766,11 +11701,17 @@
     ],
     "reference_note": "投稿済みNo.275を参照。日付入りの20年前の記録写真と現在のスマホ写真を比較。",
     "cover": "305/images/01.jpg",
-    "img_gen": "mix",
+    "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "１枚目の上下を個別に生成し、年代札と日付、字幕を組版。２〜20枚目は原稿のみ。",
     "botsu": true,
-    "botsu_at": "2026-12-22T21:02:34+09:00"
+    "botsu_at": "2026-12-22T21:02:34+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 306,
@@ -9818,9 +11759,15 @@
     ],
     "reference_note": "全20枚ともNo.158の鉛筆画を参考にした１・３・４・５枚目に合わせる。試合記録と証言はsources.mdを参照。",
     "cover": "306/images/01.jpg",
-    "img_gen": "mix",
+    "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "旧７枚目のブルペンを外し、20球目のファウルを新18枚目に追加。９・10・18枚目を新規作画。11枚目は衣笠の励まし、17枚目はタッチアウトと二、三塁の状況に変更。７〜18枚目の旧画像・原稿はimages/old_v4とold_v4_mdに保存。 18枚目はファウルの打点を大きく描き直し、旧画像を images/old_v5/18.jpg に保存。"
+    "img_gen_note": "旧７枚目のブルペンを外し、20球目のファウルを新18枚目に追加。９・10・18枚目を新規作画。11枚目は衣笠の励まし、17枚目はタッチアウトと二、三塁の状況に変更。７〜18枚目の旧画像・原稿はimages/old_v4とold_v4_mdに保存。 18枚目はファウルの打点を大きく描き直し、旧画像を images/old_v5/18.jpg に保存。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 307,
@@ -9863,9 +11810,15 @@
     "memo": "No.270の旧13〜20枚目を１〜８枚目に移し、９〜12枚目に「虫よけ」「お得意様」「再婚のすすめ」「相合い傘」を追加。",
     "img_ext": "jpg",
     "cover": "307/images/01.jpg",
-    "img_gen": "mix",
+    "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "No.270の旧13〜20枚目の番号を組み直して移動。新作４本はChatGPTで上下別々に生成し、見出しと通し番号を組版。"
+    "img_gen_note": "No.270の旧13〜20枚目の番号を組み直して移動。新作４本はChatGPTで上下別々に生成し、見出しと通し番号を組版。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 308,
@@ -9916,7 +11869,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "全40コマを個別に作画。説明帯と番号札を外し、２ページ目に「1ヶ月前」、最終コマに「Fin.」。旧版は images/old_v1 と old_v1_md に保存。",
     "botsu": true,
-    "botsu_at": "2026-12-25"
+    "botsu_at": "2026-12-25",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 309,
@@ -9983,9 +11942,15 @@
     ],
     "reference_note": "No.296の画風と、右上の番号札、下の白い帯に入れた一人称の語りを参考にした。",
     "cover": "309/images/01.jpg",
-    "img_gen": "mix",
+    "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "全40枚。６〜14枚目の回想と15枚目の現在を区別し、誠の両側の女性、時計、電話、貼り紙、披露宴の台詞を修正。修正前の20枚と原稿は images/old_v2 と old_v2_md に保存。"
+    "img_gen_note": "全40枚。６〜14枚目の回想と15枚目の現在を区別し、誠の両側の女性、時計、電話、貼り紙、披露宴の台詞を修正。修正前の20枚と原稿は images/old_v2 と old_v2_md に保存。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 310,
@@ -10038,7 +12003,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "１〜３枚目を維持。４〜20枚目を韓・趙編に合わせて新規に作画。元の画像はimages/old_v2、原稿はold_v2_mdに保存。",
     "botsu": true,
-    "botsu_at": "2026-12-22T21:02:34+09:00"
+    "botsu_at": "2026-12-22T21:02:34+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 311,
@@ -10091,7 +12062,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "No.158の画風と構成を参考に、全20場面をChatGPTで１枚ずつ新規に作画。見出し・台詞・書き込みを原稿と照合。",
     "botsu": true,
-    "botsu_at": "2026-12-22T21:02:34+09:00"
+    "botsu_at": "2026-12-22T21:02:34+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 312,
@@ -10138,11 +12115,17 @@
     ],
     "reference_note": "No.296の画風、縦長の１場面と白帯の一人称の語りを参考にした。",
     "cover": "312/images/01.jpg",
-    "img_gen": "mix",
+    "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "1〜10枚目を維持。改稿に合わせて11〜20枚目をChatGPTで個別に描き直し、メッセージ・セリフ・番号札・白帯を組版。旧版20枚はimages/old_v1に保存。",
     "botsu": true,
-    "botsu_at": "2026-12-25"
+    "botsu_at": "2026-12-25",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 313,
@@ -10190,9 +12173,15 @@
     ],
     "reference_note": "No.279の構図と絵柄を参考に、体育祭を題材にした新作。",
     "cover": "313/images/01.jpg",
-    "img_gen": "mix",
+    "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "１枚目を維持し、２〜20枚目は場面ごとにChatGPTで新規作画。全20枚が正方形。番号・せりふ・地の文を組版。 18枚目を白黒の回想にして、放送委員の朝倉さんが毎朝８時に校内放送で挨拶することを語りに追加。 3枚目の直の右腕を描き直し、絵筆を握る手まで自然につなげた。 ４・18枚目の回想は白黒。追いかける女子を外し、４枚目の放送室の窓に朝倉さんを描いた。20枚目は２人の全身を入れた正方形。"
+    "img_gen_note": "１枚目を維持し、２〜20枚目は場面ごとにChatGPTで新規作画。全20枚が正方形。番号・せりふ・地の文を組版。 18枚目を白黒の回想にして、放送委員の朝倉さんが毎朝８時に校内放送で挨拶することを語りに追加。 3枚目の直の右腕を描き直し、絵筆を握る手まで自然につなげた。 ４・18枚目の回想は白黒。追いかける女子を外し、４枚目の放送室の窓に朝倉さんを描いた。20枚目は２人の全身を入れた正方形。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 314,
@@ -10265,7 +12254,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで20枚作成。表紙の旧版は images/old_v1 に保存。",
     "botsu": true,
-    "botsu_at": "2026-12-22T21:02:34+09:00"
+    "botsu_at": "2026-12-22T21:02:34+09:00",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 315,
@@ -10338,7 +12333,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで20枚作成。表紙の旧版は images/old_v1 に保存。",
     "botsu": true,
-    "botsu_at": "2026-12-22T21:31:58+09:00"
+    "botsu_at": "2026-12-22T21:31:58+09:00",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 316,
@@ -10411,7 +12412,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "チャッピーで20枚作成。表紙の旧版は images/old_v1 に保存。",
     "botsu": true,
-    "botsu_at": "2026-12-22T21:02:34+09:00"
+    "botsu_at": "2026-12-22T21:02:34+09:00",
+    "img_by": [
+      {
+        "ai": "チャッピー",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 317,
@@ -10469,7 +12476,13 @@
       "text": "高校の修学旅行先がまさかのアマゾン。サバイバル体験のはずが、先生が全員腹痛でたおれて本物になった。",
       "impressions": null,
       "impressions_at": null
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 318,
@@ -10516,11 +12529,17 @@
     "status": "全20枚作成済み",
     "memo": "３つの架空の高校で「好きになった瞬間」を集めた創作ランキング。女子10位、男子10位の順に進み、１位で冒頭のフェイスペイント、ネクタイ、傘のやりとりに戻る。実際の国別調査ではありません。",
     "cover": "318/images/01.jpg",
-    "img_gen": "mix",
+    "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "18枚目は３か国のネタと写真・字幕を刷新。19枚目は米国の女子を主役に上段の写真のみ再生成。旧画像はimages/old_v1、旧原稿はold_v1_mdに保存。",
     "botsu": true,
-    "botsu_at": "2026-12-22T21:31:58+09:00"
+    "botsu_at": "2026-12-22T21:31:58+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 319,
@@ -10567,11 +12586,17 @@
     "status": "全20枚作成済み",
     "memo": "10位は、上司のミスを止めた新人と、自分のミスをすぐに言えた新人。１位で同じ現場に戻り、報告を聞いた上司のひと言を見せる。３か国の架空の職場を舞台にした創作ランキングで、実際の国別調査ではありません。",
     "cover": "319/images/01.jpg",
-    "img_gen": "mix",
+    "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "１枚目を残し、２〜20枚目の３か国の写真風画像57点をChatGPTで１段ずつ新規生成。国名・順位・字幕を別途組版。",
     "botsu": true,
-    "botsu_at": "2026-12-22T21:31:58+09:00"
+    "botsu_at": "2026-12-22T21:31:58+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 320,
@@ -10630,7 +12655,13 @@
     "img_gen_note": "投稿済みNo.114の形式。ChatGPTで20場面の人物と背景を１枚ずつ描き下ろし、見出しと下帯を組版。",
     "img_ext": "jpg",
     "botsu": true,
-    "botsu_at": "2026-12-22T21:12:38+09:00"
+    "botsu_at": "2026-12-22T21:12:38+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 321,
@@ -10689,7 +12720,13 @@
     "img_gen_note": "投稿済みNo.114の形式。ChatGPTで20場面の人物と背景を１枚ずつ描き下ろし、見出しと下帯を組版。",
     "img_ext": "jpg",
     "botsu": true,
-    "botsu_at": "2026-12-22T21:12:38+09:00"
+    "botsu_at": "2026-12-22T21:12:38+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 322,
@@ -10748,7 +12785,13 @@
     "img_gen_note": "No.114の画風で20場面を個別に作画。１枚目は見出しと番号を外し、絵を正方形いっぱいに配置。下端に黒帯を重ね、セリフと解説は維持。旧画像はimages/old_v2、旧原稿はold_v2_mdに保存。",
     "img_ext": "jpg",
     "botsu": true,
-    "botsu_at": "2026-12-22T21:12:38+09:00"
+    "botsu_at": "2026-12-22T21:12:38+09:00",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 323,
@@ -10808,7 +12851,13 @@
       "text": "ぼっちが好きな会社員が、こっそりやってること20選。",
       "impressions": 3031,
       "impressions_at": "2026-12-25T08:58:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 324,
@@ -10860,7 +12909,13 @@
     "img_gen_note": "投稿済みNo.261の形式。ChatGPTで20場面の人物と背景を１枚ずつ描き下ろし、見出しを組版。",
     "img_ext": "jpg",
     "botsu": true,
-    "botsu_at": "2026-12-23"
+    "botsu_at": "2026-12-23",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 325,
@@ -10912,7 +12967,13 @@
     "img_gen_note": "投稿済みNo.261の形式。ChatGPTで20場面の人物と背景を１枚ずつ描き下ろし、見出しを組版。",
     "img_ext": "jpg",
     "botsu": true,
-    "botsu_at": "2026-12-23"
+    "botsu_at": "2026-12-23",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 326,
@@ -10969,7 +13030,13 @@
       "url": "https://x.com/umitsuru_fire/status/2135578215787724922",
       "impressions": 1525396,
       "impressions_at": "2026-12-25T08:58:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 327,
@@ -11026,7 +13093,13 @@
       "text": "一人暮らしの女が、家で絶対に見せられないこと20選",
       "impressions": 1246331,
       "impressions_at": "2026-12-25T08:58:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 328,
@@ -11075,7 +13148,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで1〜20枚目を新規制作。息子と娘の場面を各段ごとに描き下ろし、上下に配置。",
     "botsu": true,
-    "botsu_at": "2026-12-24"
+    "botsu_at": "2026-12-24",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 329,
@@ -11125,7 +13204,13 @@
     "img_gen_note": "比較の構成は参考投稿No.849、画風は参考投稿No.844。全20枚、上段と下段それぞれ別の場面として40コマをChatGPTで新しく作画。前の3枚はimages/old_v1に保存。",
     "reference_note": "構成は参考投稿No.849、画風は参考投稿No.844。",
     "botsu": true,
-    "botsu_at": "2026-12-23"
+    "botsu_at": "2026-12-23",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 330,
@@ -11172,7 +13257,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで1〜20枚目を新規制作。投稿済みNo.89の画風で、日本とアメリカの場面を別々に新しく描き、縦3対4の上下比較にした。",
     "botsu": true,
-    "botsu_at": "2026-12-25"
+    "botsu_at": "2026-12-25",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 331,
@@ -11227,7 +13318,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで新版の各ページを個別に作画し、原稿どおりの吹き出し、札、下帯を配置。"
+    "img_gen_note": "ChatGPTで新版の各ページを個別に作画し、原稿どおりの吹き出し、札、下帯を配置。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 332,
@@ -11277,7 +13374,13 @@
     "cover": "332/images/01.jpg",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで1〜20枚目を新規制作。原稿どおりの見出し・下帯を組版。"
+    "img_gen_note": "ChatGPTで1〜20枚目を新規制作。原稿どおりの見出し・下帯を組版。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 333,
@@ -11324,7 +13427,13 @@
     "img_gen_note": "ChatGPTで全20枚の上下を個別に作画。投稿済みNo.51の劇画調。18枚目下段は2枚目下段、20枚目は1枚目の構図を参照。各ページ上に原稿の見出しを追加し、1200×1800pxに統一。",
     "cover": "333/images/01.jpg",
     "img_gen": "chatgpt",
-    "img_gen_src": "記録"
+    "img_gen_src": "記録",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 334,
@@ -11374,7 +13483,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "投稿済みNo.291の吹き出しと黒い下帯を参考に、１〜20枚目を場面ごとにChatGPTで新規作画。会話は創作。",
     "botsu": true,
-    "botsu_at": "2026-12-23"
+    "botsu_at": "2026-12-23",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 335,
@@ -11421,7 +13536,13 @@
     "img_gen_note": "ChatGPTで1〜20枚目を新規制作。海鶴の表情や構図を変え、朝の場面を一枚ずつ作画。",
     "cover": "335/images/01.jpg",
     "img_gen": "chatgpt",
-    "img_gen_src": "記録"
+    "img_gen_src": "記録",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 336,
@@ -11470,7 +13591,13 @@
     "img_gen_note": "ChatGPTで1〜20枚目を新規制作。海鶴の場面を一枚ずつ描き、見出し・下帯を組版。",
     "cover": "336/images/01.jpg",
     "img_gen": "chatgpt",
-    "img_gen_src": "記録"
+    "img_gen_src": "記録",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 337,
@@ -11522,7 +13649,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで各ページを個別に作成し、原稿の文字を配置。",
     "botsu": true,
-    "botsu_at": "2026-12-24"
+    "botsu_at": "2026-12-24",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 338,
@@ -11566,7 +13699,13 @@
     "cover": "338/images/01.jpg",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "既存の絵を維持し、解説の付箋とプロフィールを追加。引き出し線の位置を調整。"
+    "img_gen_note": "既存の絵を維持し、解説の付箋とプロフィールを追加。引き出し線の位置を調整。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 339,
@@ -11615,7 +13754,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで各ページを個別に作成し、原稿の文字を配置。",
     "botsu": true,
-    "botsu_at": "2026-12-24"
+    "botsu_at": "2026-12-24",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 340,
@@ -11656,7 +13801,13 @@
       "text": "一夫多妻の制度なら、どの３人組と結婚したい？",
       "impressions": 34194,
       "impressions_at": "2026-12-25T08:58:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 341,
@@ -11704,7 +13855,13 @@
     "cover": "341/images/01.jpg",
     "img_ext": "jpg",
     "img_gen": "chatgpt",
-    "img_gen_src": "記録"
+    "img_gen_src": "記録",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 342,
@@ -11740,7 +13897,13 @@
     "cover": "342/images/01.jpg",
     "img_ext": "jpg",
     "img_gen": "chatgpt",
-    "img_gen_src": "記録"
+    "img_gen_src": "記録",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 343,
@@ -11796,7 +13959,13 @@
       "text": "世界の美脚美女たち。\n…私はポーランドに行ってきます！",
       "impressions": 74878,
       "impressions_at": "2026-12-25T08:58:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 344,
@@ -11841,6 +14010,12 @@
       "寝たふりと布団の距離",
       "翌朝のコンビニコーヒー",
       "結局、笑って終わる夜"
+    ],
+    "img_by": [
+      {
+        "ai": "Gemini",
+        "role": ""
+      }
     ]
   },
   {
@@ -11885,7 +14060,13 @@
     "cover": "345/images/01.jpg",
     "img_ext": "jpg",
     "img_gen": "chatgpt",
-    "img_gen_src": "記録"
+    "img_gen_src": "記録",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 346,
@@ -11952,6 +14133,16 @@
       18,
       19,
       20
+    ],
+    "img_by": [
+      {
+        "ai": "Gemini",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "順位・文字"
+      }
     ]
   },
   {
@@ -12008,7 +14199,13 @@
       "text": "妻の怒りのすべて",
       "impressions": 122209,
       "impressions_at": "2026-12-25T08:58:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "Gemini",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 348,
@@ -12053,7 +14250,21 @@
     "img_gen": "mix",
     "img_gen_src": "記録",
     "img_gen_note": "Geminiの写真とClaudeの順位・説明を保ち、ChatGPTが1〜20枚目に大きな店名札を重ねた。元写真はそのまま。背景に看板を入れた版は images/old_v2/ に保存。",
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "img_by": [
+      {
+        "ai": "Gemini",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "順位・説明"
+      },
+      {
+        "ai": "ChatGPT",
+        "role": "店名の札"
+      }
+    ]
   },
   {
     "no": 349,
@@ -12101,7 +14312,13 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "トーク画面を1枚ずつ原稿から組み、夫のアイコンと19・20枚目の写真をChatGPTで個別に生成。",
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 350,
@@ -12160,7 +14377,13 @@
       "text": "妻に内緒でパイプカットしたのに、妻が妊娠した",
       "impressions": 7805969,
       "impressions_at": "2026-12-25T08:58:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 351,
@@ -12212,7 +14435,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで1〜20枚目を新規制作。夫婦の寝方を真上から描き、番号札と見出し、下の3行を配置。",
     "botsu": true,
-    "botsu_at": "2026-12-24"
+    "botsu_at": "2026-12-24",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 352,
@@ -12263,7 +14492,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで各ページを個別に作成し、原稿の文字を配置。",
     "img_ext": "jpg",
-    "similar_note": "似ているNo.365をやまつるで投稿済み（2026-12-25）。出すならやまつるで"
+    "similar_note": "似ているNo.365をやまつるで投稿済み（2026-12-25）。出すならやまつるで",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 353,
@@ -12318,7 +14553,13 @@
     "img_ext": "jpg",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "1・12・14・19・20枚目を新しい原稿で描き直し。ほかは銀の名札が見える9枚に「うみつる」の文字だけを追加。旧20枚は images/old_v1/ に保存。"
+    "img_gen_note": "1・12・14・19・20枚目を新しい原稿で描き直し。ほかは銀の名札が見える9枚に「うみつる」の文字だけを追加。旧20枚は images/old_v1/ に保存。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 354,
@@ -12366,7 +14607,13 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで各ページを個別に作成し、原稿の文字を配置。",
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 355,
@@ -12416,7 +14663,13 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで各ページを個別に作成し、原稿の文字を配置。",
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 356,
@@ -12557,7 +14810,13 @@
     "img_ext": "jpg",
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで1〜20枚目を新規制作。上司を借りられる会社の話を1コマずつ描き、1枚絵と上下2コマを組み合わせた。"
+    "img_gen_note": "ChatGPTで1〜20枚目を新規制作。上司を借りられる会社の話を1コマずつ描き、1枚絵と上下2コマを組み合わせた。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 359,
@@ -12601,7 +14860,13 @@
       "帰り道"
     ],
     "memo": "No.282の旧11〜20枚目。絵とセリフを保ち、右上を1/10〜10/10に改番。",
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 360,
@@ -12647,7 +14912,13 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "botsu": true,
-    "botsu_at": "2026-12-24"
+    "botsu_at": "2026-12-24",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 361,
@@ -12697,7 +14968,13 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_gen_note": "縦長2:3（1200×1800px）で全20枚を再制作。人物の17枚はChatGPTで個別に描き、スマホ画面3枚と文字を組み直した。回想の11・14・16枚目だけ、元の線と文字を保って白黒に近い色調に調整。",
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 362,
@@ -12748,7 +15025,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで各ページを個別に作成し、原稿の文字を配置。",
     "img_ext": "jpg",
-    "similar_note": "似ているNo.365をやまつるで投稿済み（2026-12-25）。出すならやまつるで"
+    "similar_note": "似ているNo.365をやまつるで投稿済み（2026-12-25）。出すならやまつるで",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 363,
@@ -12807,7 +15090,13 @@
       "text": "保育園の先生が抱える闇",
       "impressions": 1266002,
       "impressions_at": "2026-12-25T08:58:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 364,
@@ -12865,7 +15154,13 @@
       "text": "本当にサンタクロースが来ちゃう家で育った女の末路",
       "impressions": 438036,
       "impressions_at": "2026-12-25T08:58:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 365,
@@ -12922,7 +15217,13 @@
       "text": "帰省。\n↑夫の実家での妻\n↓妻の実家での夫",
       "impressions": 1556,
       "impressions_at": "2026-12-25T08:58:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 366,
@@ -12977,7 +15278,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで全ページを1枚ずつ個別に作画し、原稿どおりに見出し・セリフ・心の声を配置。"
+    "img_gen_note": "ChatGPTで全ページを1枚ずつ個別に作画し、原稿どおりに見出し・セリフ・心の声を配置。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 367,
@@ -13027,7 +15334,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで年賀状とおせちの写真、富士山と椿のアイコンを作成し、原稿どおりにトーク画面を組版。"
+    "img_gen_note": "ChatGPTで年賀状とおせちの写真、富士山と椿のアイコンを作成し、原稿どおりにトーク画面を組版。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 368,
@@ -13068,7 +15381,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで各コマを個別に作画し、見出し・セリフ・下帯を配置。"
+    "img_gen_note": "ChatGPTで各コマを個別に作画し、見出し・セリフ・下帯を配置。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 369,
@@ -13117,7 +15436,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで各場面を個別に作画し、原稿に合わせて文字を配置。"
+    "img_gen_note": "ChatGPTで各場面を個別に作画し、原稿に合わせて文字を配置。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 370,
@@ -13167,7 +15492,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで各場面を個別に実写風に生成し、頭上の貯金額と見出し・セリフ・心の声を配置。",
     "botsu": true,
-    "botsu_at": "2026-12-24"
+    "botsu_at": "2026-12-24",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 371,
@@ -13216,7 +15547,13 @@
     "img_gen_src": "記録",
     "img_gen_note": "ChatGPTで各場面を個別に実写風に生成し、黒い帯にお題目と1行コピーを配置。",
     "botsu": true,
-    "botsu_at": "2026-12-24"
+    "botsu_at": "2026-12-24",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 372,
@@ -13275,7 +15612,13 @@
       "text": "サンタのトナカイが絶対に言えない裏話。",
       "impressions": 63961,
       "impressions_at": "2026-12-25T08:58:00+09:00"
-    }
+    },
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 373,
@@ -13321,7 +15664,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTでNo.294のうみつるを参照し、1〜3枚目の上下6コマを個別に再作画。4・5枚目は前の画風のまま。修正前の1〜5枚目はimages/old_v2に保存。"
+    "img_gen_note": "ChatGPTでNo.294のうみつるを参照し、1〜3枚目の上下6コマを個別に再作画。4・5枚目は前の画風のまま。修正前の1〜5枚目はimages/old_v2に保存。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 374,
@@ -13368,7 +15717,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで上下の各コマを別々に作画。No.294を人物・画風の見本に、原稿の札・せりふ・心の声を組版。"
+    "img_gen_note": "ChatGPTで上下の各コマを別々に作画。No.294を人物・画風の見本に、原稿の札・せりふ・心の声を組版。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 375,
@@ -13414,7 +15769,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで上下の写真を1コマずつ新規に作成。下段はケースの中から見た子犬目線。原稿の見出しと白い文字欄を組版。"
+    "img_gen_note": "ChatGPTで上下の写真を1コマずつ新規に作成。下段はケースの中から見た子犬目線。原稿の見出しと白い文字欄を組版。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 376,
@@ -13463,7 +15824,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで全20枚を作画し、原稿どおりに文字を配置。3・5枚目は新しい原稿に合わせて旦那の姿を描き直した。"
+    "img_gen_note": "ChatGPTで全20枚を作画し、原稿どおりに文字を配置。3・5枚目は新しい原稿に合わせて旦那の姿を描き直した。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 377,
@@ -13510,7 +15877,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで1〜5枚目を新規に作画し、原稿どおりに文字を配置。"
+    "img_gen_note": "ChatGPTで1〜5枚目を新規に作画し、原稿どおりに文字を配置。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 379,
@@ -13551,10 +15924,24 @@
     "format": "2koma",
     "format_name": "縦長3:4・タイトル枠＋縦2コマ・1枚1本・全15本（表紙なし）",
     "cover": "379/images/01.jpg",
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "1〜5枚目はChatGPT、6〜12枚目はGemini。ナレーションの文字と枠の位置はClaudeが見本にそろえた。"
+    "img_gen_note": "1〜5枚目はChatGPT、6〜12枚目はGemini。ナレーションの文字と枠の位置はClaudeが見本にそろえた。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "1〜5枚目"
+      },
+      {
+        "ai": "Gemini",
+        "role": "6枚目から"
+      },
+      {
+        "ai": "Claude",
+        "role": "枠の位置合わせ"
+      }
+    ]
   },
   {
     "no": 378,
@@ -13603,7 +15990,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで1〜5枚目を新規に作画し、原稿どおりに文字を配置。"
+    "img_gen_note": "ChatGPTで1〜5枚目を新規に作画し、原稿どおりに文字を配置。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 380,
@@ -13653,7 +16046,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで全20枚を作画し、原稿どおりに文字を配置。時期に合わせて背景色と札を切り替え。"
+    "img_gen_note": "ChatGPTで全20枚を作画し、原稿どおりに文字を配置。時期に合わせて背景色と札を切り替え。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 381,
@@ -13697,10 +16096,24 @@
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・20枚",
     "cover": "381/images/01.jpg",
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "1〜5枚目はChatGPT、6〜11枚目はGemini。ナレーションの文字と枠の位置はClaudeが見本にそろえた。"
+    "img_gen_note": "1〜5枚目はChatGPT、6〜11枚目はGemini。ナレーションの文字と枠の位置はClaudeが見本にそろえた。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "1〜5枚目"
+      },
+      {
+        "ai": "Gemini",
+        "role": "6枚目から"
+      },
+      {
+        "ai": "Claude",
+        "role": "上の語りの文字"
+      }
+    ]
   },
   {
     "no": 382,
@@ -13745,10 +16158,24 @@
     "format": "essay_manga",
     "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・20枚",
     "cover": "382/images/01.jpg",
-    "img_gen": "chatgpt",
+    "img_gen": "mix",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "1〜5枚目はChatGPT、6〜13枚目はGemini。ナレーションの文字と枠の位置はClaudeが見本にそろえた。"
+    "img_gen_note": "1〜5枚目はChatGPT、6〜13枚目はGemini。ナレーションの文字と枠の位置はClaudeが見本にそろえた。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": "1〜5枚目"
+      },
+      {
+        "ai": "Gemini",
+        "role": "6枚目から"
+      },
+      {
+        "ai": "Claude",
+        "role": "上の語りの文字"
+      }
+    ]
   },
   {
     "no": 383,
@@ -13800,7 +16227,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで全20枚を作成。"
+    "img_gen_note": "ChatGPTで全20枚を作成。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 385,
@@ -13853,7 +16286,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで1〜5枚目を作成。"
+    "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 384,
@@ -13901,7 +16340,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで1〜5枚目を作成。"
+    "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 391,
@@ -13985,10 +16430,20 @@
     "format": "compare_photo",
     "format_name": "上下2枚の実写（上＝日本／下＝フランス）・字幕は写真に直接・20枚",
     "cover": "392/images/01.jpg",
-    "img_gen": "grok",
+    "img_gen": "mix",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "写真はGrok（日本とフランスを別々に作成）、文字とつなぎ合わせはClaude。"
+    "img_gen_note": "写真はGrok（日本とフランスを別々に作成）、文字とつなぎ合わせはClaude。",
+    "img_by": [
+      {
+        "ai": "Grok",
+        "role": "写真"
+      },
+      {
+        "ai": "Claude",
+        "role": "文字・つなぎ合わせ"
+      }
+    ]
   },
   {
     "no": 386,
@@ -14035,7 +16490,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで1〜5枚目を作成。"
+    "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 387,
@@ -14210,7 +16671,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで1〜5枚目を作成。"
+    "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 393,
@@ -14254,7 +16721,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで1〜5枚目を作成。"
+    "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 394,
@@ -14300,7 +16773,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで1〜5枚目を作成。"
+    "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 395,
@@ -14347,7 +16826,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで1〜5枚目を作成。"
+    "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 396,
@@ -14393,7 +16878,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで全20枚をスマホ写真風に作成。文字なしの上下の写真をassetsに保存。"
+    "img_gen_note": "ChatGPTで全20枚をスマホ写真風に作成。文字なしの上下の写真をassetsに保存。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 397,
@@ -14456,6 +16947,20 @@
       16,
       17,
       18
+    ],
+    "img_by": [
+      {
+        "ai": "Claude",
+        "role": "LINE画面・文字"
+      },
+      {
+        "ai": "Gemini",
+        "role": "写真"
+      },
+      {
+        "ai": "ChatGPT",
+        "role": "アイコン"
+      }
     ]
   },
   {
@@ -14513,6 +17018,20 @@
       14,
       15,
       16
+    ],
+    "img_by": [
+      {
+        "ai": "Claude",
+        "role": "LINE画面・文字"
+      },
+      {
+        "ai": "Gemini",
+        "role": "写真"
+      },
+      {
+        "ai": "ChatGPT",
+        "role": "アイコン"
+      }
     ]
   },
   {
@@ -14570,6 +17089,16 @@
       13,
       14,
       15
+    ],
+    "img_by": [
+      {
+        "ai": "Claude",
+        "role": "LINE画面・文字"
+      },
+      {
+        "ai": "ChatGPT",
+        "role": "アイコン"
+      }
     ]
   },
   {
@@ -14633,6 +17162,20 @@
       16,
       17,
       18
+    ],
+    "img_by": [
+      {
+        "ai": "Claude",
+        "role": "LINE画面・文字"
+      },
+      {
+        "ai": "Gemini",
+        "role": "写真"
+      },
+      {
+        "ai": "ChatGPT",
+        "role": "アイコン"
+      }
     ]
   },
   {
@@ -14690,6 +17233,20 @@
       13,
       14,
       15
+    ],
+    "img_by": [
+      {
+        "ai": "Claude",
+        "role": "LINE画面・文字"
+      },
+      {
+        "ai": "Gemini",
+        "role": "写真"
+      },
+      {
+        "ai": "ChatGPT",
+        "role": "アイコン"
+      }
     ]
   },
   {
@@ -14743,6 +17300,20 @@
       12,
       13,
       14
+    ],
+    "img_by": [
+      {
+        "ai": "Claude",
+        "role": "LINE画面・文字"
+      },
+      {
+        "ai": "Gemini",
+        "role": "写真"
+      },
+      {
+        "ai": "ChatGPT",
+        "role": "アイコン"
+      }
     ]
   },
   {
@@ -14798,6 +17369,20 @@
       13,
       14,
       15
+    ],
+    "img_by": [
+      {
+        "ai": "Claude",
+        "role": "LINE画面・文字"
+      },
+      {
+        "ai": "Gemini",
+        "role": "写真"
+      },
+      {
+        "ai": "ChatGPT",
+        "role": "アイコン"
+      }
     ]
   },
   {
@@ -14844,7 +17429,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで全20枚を作成。上はガラス越しに子犬を見る横顔。1〜5枚目の下の写真はそのまま。文字なしの写真はassetsに保存。"
+    "img_gen_note": "ChatGPTで全20枚を作成。上はガラス越しに子犬を見る横顔。1〜5枚目の下の写真はそのまま。文字なしの写真はassetsに保存。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 405,
@@ -15158,6 +17749,16 @@
       14,
       15,
       16
+    ],
+    "img_by": [
+      {
+        "ai": "Claude",
+        "role": "LINE画面・文字"
+      },
+      {
+        "ai": "Gemini",
+        "role": "写真"
+      }
     ]
   },
   {
@@ -15287,7 +17888,13 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで1〜5枚目を作成。"
+    "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 415,
@@ -15732,6 +18339,16 @@
       14,
       15,
       16
+    ],
+    "img_by": [
+      {
+        "ai": "Claude",
+        "role": "LINE画面・文字"
+      },
+      {
+        "ai": "Gemini",
+        "role": "写真"
+      }
     ]
   },
   {
@@ -15793,6 +18410,16 @@
       14,
       15,
       16
+    ],
+    "img_by": [
+      {
+        "ai": "Claude",
+        "role": "LINE画面・文字"
+      },
+      {
+        "ai": "Gemini",
+        "role": "写真"
+      }
     ]
   },
   {
@@ -16096,6 +18723,12 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで1〜5枚目を作成。"
+    "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   }
 ]
