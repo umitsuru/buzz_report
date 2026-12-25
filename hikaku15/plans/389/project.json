@@ -144,7 +144,8 @@
       "winner": "どっちも負け",
       "point": "相手が最初から決まっている地元と、相手が多すぎる東京",
       "file": "06.md",
-      "image": "images/06.jpg"
+      "image": "images/06.jpg",
+      "generated": true
     },
     {
       "page": 7,
@@ -164,7 +165,8 @@
       "winner": "上の勝ち",
       "point": "土地がタダの地元と、月7万の家賃を10年（7万×12か月×10年＝840万）払った東京",
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "generated": true
     },
     {
       "page": 8,
@@ -184,7 +186,8 @@
       "winner": "どっちも負け",
       "point": "入ってきすぎる地元と、誰も入ってこない東京",
       "file": "08.md",
-      "image": "images/08.jpg"
+      "image": "images/08.jpg",
+      "generated": true
     },
     {
       "page": 9,
@@ -204,7 +207,8 @@
       "winner": "どっちも負け",
       "point": "人間関係が15年変わらない地元と、人間関係が減っていく東京",
       "file": "09.md",
-      "image": "images/09.jpg"
+      "image": "images/09.jpg",
+      "generated": true
     },
     {
       "page": 10,
@@ -224,7 +228,8 @@
       "winner": "上の勝ち",
       "point": "おせっかいがありがたい地元と、自由のかわりに1人の東京",
       "file": "10.md",
-      "image": "images/10.jpg"
+      "image": "images/10.jpg",
+      "generated": true
     },
     {
       "page": 11,
@@ -438,7 +443,7 @@
     "地元：元彼が3人とも半径5キロにいる。\n東京：熱で3日寝込んでも誰も気づかない。\n\nどっちがいい？"
   ],
   "memo": "同い年の2人を18歳から48歳まで上下にならべる20枚。地元は人との距離が近すぎ（元彼が半径5キロ、母の情報網、子どもの担任が元彼）、東京は遠すぎる（番号で呼ばれるバイト、熱で3日寝込んでも誰も気づかない）。家と人のあたたかさは地元の勝ち、お金と自由は東京の勝ちにして、半分ずつ入れかえた。最後は「東京に行けば、よかったのかな」と「地元に残れば、よかったのかな」。",
-  "status": "1〜5枚目作成済み",
+  "status": "1〜10枚目作成済み",
   "fact_check": [
     {
       "claim": "手取り・家賃・年収・ローン・新幹線代の数字",
@@ -452,14 +457,19 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+  "img_gen_note": "ChatGPTで1〜10枚目を作成。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜5枚目を作成。",
+  "image_note": "ChatGPTで1〜10枚目を作成。",
   "generated_pages": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
   ]
 }
