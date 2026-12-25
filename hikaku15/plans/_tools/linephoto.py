@@ -65,8 +65,11 @@ def icon(n):
     i=asset(n,'icon');b={'397':(420,420,834,834),'398':(290,150,1090,1110),'399':(270,170,990,1050)}[str(n)]
     cx,cy=(b[0]+b[2])//2,(b[1]+b[3])//2;r=max(b[2]-b[0],b[3]-b[1])//2+(30 if str(n)!='397' else 0)
     r=min(r,cx,cy,i.width-cx,i.height-cy);return i.crop((cx-r,cy-r,cx+r,cy+r))
+G397={1:(225,170,1005,690),5:(170,115,1100,735),11:(200,175,1070,755),14:(200,175,1070,755),7:(0,0,1217,811)}
 def get(n,k):
     n=str(n)
+    f=f'{P}{n}/assets/g{k:02d}.jpg'
+    if os.path.exists(f):return Image.open(f).convert('RGB')
     if n in('400','401','402','403'):
         try:return get4(n,k)
         except FileNotFoundError:return Image.new('RGB',(1536,1024),(70,80,90))

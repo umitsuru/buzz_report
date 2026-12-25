@@ -55,7 +55,7 @@ def page(n,k,photo,icon):
             rr(im,(x0,y,x1,y+bh),60*S,c)
             for j,x in enumerate(ls):d.text((x0+46*S,y+(72+j*92)*S),x,font=T,fill=(10,10,10) if right else 'white',anchor='lm')
         else:
-            ph=photo(n,k);bw=int({('401',1):920,('401',3):920,('401',15):1075}.get((str(n),k),800 if ph.width/ph.height<2.5 else 930)*S);ph=ph.resize((bw,int(bw*ph.height/ph.width)),Image.LANCZOS);bh=ph.height
+            ph=photo(n,k);bw=int({('397',1):1000,('397',5):960,('397',11):1000,('397',14):960,('397',7):900,('401',1):920,('401',3):920,('401',15):1075}.get((str(n),k),800 if ph.width/ph.height<2.5 else 930)*S);ph=ph.resize((bw,int(bw*ph.height/ph.width)),Image.LANCZOS);bh=ph.height
             x1=1505*S if right else 170*S+bw;x0=x1-bw
             m=Image.new('L',(bw,bh),0);ImageDraw.Draw(m).rounded_rectangle((0,0,bw-1,bh-1),36*S,fill=255);im.paste(ph,(int(x0),y),m)
         if not right and first:
