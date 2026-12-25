@@ -40,7 +40,8 @@
       "file": "01.md",
       "image": "images/01.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.56:1"
+      "crop_ratio_hint": "1.56:1",
+      "generated": true
     },
     {
       "page": 2,
@@ -55,7 +56,8 @@
       "file": "02.md",
       "image": "images/02.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.16:1"
+      "crop_ratio_hint": "2.16:1",
+      "generated": true
     },
     {
       "page": 3,
@@ -71,7 +73,8 @@
       "file": "03.md",
       "image": "images/03.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.77:1"
+      "crop_ratio_hint": "1.77:1",
+      "generated": true
     },
     {
       "page": 4,
@@ -86,7 +89,8 @@
       "file": "04.md",
       "image": "images/04.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.14:1"
+      "crop_ratio_hint": "2.14:1",
+      "generated": true
     },
     {
       "page": 5,
@@ -102,7 +106,8 @@
       "file": "05.md",
       "image": "images/05.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.75:1"
+      "crop_ratio_hint": "1.75:1",
+      "generated": true
     },
     {
       "page": 6,
@@ -117,7 +122,8 @@
       "file": "06.md",
       "image": "images/06.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.14:1"
+      "crop_ratio_hint": "2.14:1",
+      "generated": true
     },
     {
       "page": 7,
@@ -132,7 +138,8 @@
       "file": "07.md",
       "image": "images/07.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.14:1"
+      "crop_ratio_hint": "2.14:1",
+      "generated": true
     },
     {
       "page": 8,
@@ -147,7 +154,8 @@
       "file": "08.md",
       "image": "images/08.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.14:1"
+      "crop_ratio_hint": "2.14:1",
+      "generated": true
     },
     {
       "page": 9,
@@ -162,7 +170,8 @@
       "file": "09.md",
       "image": "images/09.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.39:1"
+      "crop_ratio_hint": "1.39:1",
+      "generated": true
     },
     {
       "page": 10,
@@ -178,7 +187,8 @@
       "file": "10.md",
       "image": "images/10.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.75:1"
+      "crop_ratio_hint": "1.75:1",
+      "generated": true
     },
     {
       "page": 11,
@@ -194,7 +204,8 @@
       "file": "11.md",
       "image": "images/11.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.77:1"
+      "crop_ratio_hint": "1.77:1",
+      "generated": true
     },
     {
       "page": 12,
@@ -209,7 +220,8 @@
       "file": "12.md",
       "image": "images/12.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.12:1"
+      "crop_ratio_hint": "2.12:1",
+      "generated": true
     },
     {
       "page": 13,
@@ -224,7 +236,8 @@
       "file": "13.md",
       "image": "images/13.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.14:1"
+      "crop_ratio_hint": "2.14:1",
+      "generated": true
     },
     {
       "page": 14,
@@ -239,7 +252,8 @@
       "file": "14.md",
       "image": "images/14.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.14:1"
+      "crop_ratio_hint": "2.14:1",
+      "generated": true
     },
     {
       "page": 15,
@@ -254,7 +268,8 @@
       "file": "15.md",
       "image": "images/15.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.14:1"
+      "crop_ratio_hint": "2.14:1",
+      "generated": true
     },
     {
       "page": 16,
@@ -269,7 +284,8 @@
       "file": "16.md",
       "image": "images/16.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.16:1"
+      "crop_ratio_hint": "2.16:1",
+      "generated": true
     }
   ],
   "title_candidates": [
@@ -283,7 +299,8 @@
     "義母「読みました」\n義母「靴下の件ですが」\n義母「私は直してません」"
   ],
   "memo": "妻の誤爆に義母が「読みました」と返し、怒るかわりに息子の過去（裏返しの靴下、結婚式の前日までのモーニングコール、デートに三段のお重、就職してから集めたベッドの下の「参考書（社会人編）」30冊）をばらして味方になる。オチは、夫が毎晩義母に嫁の愚痴を正確に送っていたことと、味方の義母が1か月泊まりに来ること。最後は妻がその愚痴をまた義母に誤爆し、「読みました」「では2か月にします」で落とす。",
-  "status": "原稿完成・画像はまだ",
+  "status": "全16枚作成済み",
   "fact_check": [],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/425/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/425/",
+  "cover": "images/01.jpg"
 }

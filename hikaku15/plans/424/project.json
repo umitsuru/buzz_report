@@ -40,7 +40,8 @@
       "file": "01.md",
       "image": "images/01.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.67:1"
+      "crop_ratio_hint": "1.67:1",
+      "generated": true
     },
     {
       "page": 2,
@@ -55,7 +56,8 @@
       "file": "02.md",
       "image": "images/02.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.18:1"
+      "crop_ratio_hint": "2.18:1",
+      "generated": true
     },
     {
       "page": 3,
@@ -70,7 +72,8 @@
       "file": "03.md",
       "image": "images/03.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.18:1"
+      "crop_ratio_hint": "2.18:1",
+      "generated": true
     },
     {
       "page": 4,
@@ -85,7 +88,8 @@
       "file": "04.md",
       "image": "images/04.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.18:1"
+      "crop_ratio_hint": "2.18:1",
+      "generated": true
     },
     {
       "page": 5,
@@ -100,7 +104,8 @@
       "file": "05.md",
       "image": "images/05.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.18:1"
+      "crop_ratio_hint": "2.18:1",
+      "generated": true
     },
     {
       "page": 6,
@@ -115,7 +120,8 @@
       "file": "06.md",
       "image": "images/06.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.18:1"
+      "crop_ratio_hint": "2.18:1",
+      "generated": true
     },
     {
       "page": 7,
@@ -129,7 +135,8 @@
       "file": "07.md",
       "image": "images/07.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.66:1"
+      "crop_ratio_hint": "1.66:1",
+      "generated": true
     },
     {
       "page": 8,
@@ -144,7 +151,8 @@
       "file": "08.md",
       "image": "images/08.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.18:1"
+      "crop_ratio_hint": "2.18:1",
+      "generated": true
     },
     {
       "page": 9,
@@ -159,7 +167,8 @@
       "file": "09.md",
       "image": "images/09.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.18:1"
+      "crop_ratio_hint": "2.18:1",
+      "generated": true
     },
     {
       "page": 10,
@@ -174,7 +183,8 @@
       "file": "10.md",
       "image": "images/10.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.18:1"
+      "crop_ratio_hint": "2.18:1",
+      "generated": true
     },
     {
       "page": 11,
@@ -189,7 +199,8 @@
       "file": "11.md",
       "image": "images/11.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.96:1"
+      "crop_ratio_hint": "1.96:1",
+      "generated": true
     },
     {
       "page": 12,
@@ -203,7 +214,8 @@
       "file": "12.md",
       "image": "images/12.jpg",
       "gen_ratio": "1:1",
-      "crop_ratio_hint": "1.66:1"
+      "crop_ratio_hint": "1.66:1",
+      "generated": true
     },
     {
       "page": 13,
@@ -218,7 +230,8 @@
       "file": "13.md",
       "image": "images/13.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.96:1"
+      "crop_ratio_hint": "1.96:1",
+      "generated": true
     },
     {
       "page": 14,
@@ -233,7 +246,8 @@
       "file": "14.md",
       "image": "images/14.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.18:1"
+      "crop_ratio_hint": "2.18:1",
+      "generated": true
     },
     {
       "page": 15,
@@ -248,7 +262,8 @@
       "file": "15.md",
       "image": "images/15.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "1.96:1"
+      "crop_ratio_hint": "1.96:1",
+      "generated": true
     },
     {
       "page": 16,
@@ -263,7 +278,8 @@
       "file": "16.md",
       "image": "images/16.jpg",
       "gen_ratio": "3:2",
-      "crop_ratio_hint": "2.18:1"
+      "crop_ratio_hint": "2.18:1",
+      "generated": true
     }
   ],
   "title_candidates": [
@@ -277,7 +293,7 @@
     "妻「ハンコ押しちゃった」\n夫「俺が悪かったなら直す」\n……そういう話じゃなかった。"
   ],
   "memo": "元カレのいる同窓会から、妻の「◯時の報告」が1時間ごとに届き、2人きり→年収を聞かれた→ハンコ、と怪しくなる。写真で「生命保険の申込書」と分かり、元カレは保険の営業だったとひっくり返る。「浮気のほうが安かったよ」と、最後の「私で12件目だって」（同窓会が営業の場だった）で落とす。",
-  "status": "原稿完成・画像はまだ",
+  "status": "全16枚作成済み",
   "fact_check": [
     {
       "claim": "死亡保険金3,000万円で保険料が月2万8000円、妻が申込書にハンコを押し、夫本人の手続きは後日（月曜の面談）",
@@ -285,5 +301,6 @@
       "sources": []
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/424/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/424/",
+  "cover": "images/01.jpg"
 }
