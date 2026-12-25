@@ -419,7 +419,8 @@
       "winner": "上の勝ち",
       "point": "同じ「愚痴を聞く」が、片方は仕事で片方は無料",
       "file": "16.md",
-      "image": "images/16.jpg"
+      "image": "images/16.jpg",
+      "generated": true
     },
     {
       "page": 17,
@@ -443,7 +444,8 @@
       "winner": "下の勝ち",
       "point": "体のことは会社が見てくれる昼職。ミカは貯金550万まで来ている",
       "file": "17.md",
-      "image": "images/17.jpg"
+      "image": "images/17.jpg",
+      "generated": true
     },
     {
       "page": 18,
@@ -467,7 +469,8 @@
       "winner": "上の勝ち",
       "point": "38歳で自分の城を持つ夜職と、昇進をあきらめる昼職。ただしミカの貯金は0にもどる",
       "file": "18.md",
-      "image": "images/18.jpg"
+      "image": "images/18.jpg",
+      "generated": true
     },
     {
       "page": 19,
@@ -491,7 +494,8 @@
       "winner": "引き分け",
       "point": "20年後の通帳。同じ構図で、持っているものがちがう",
       "file": "19.md",
-      "image": "images/19.jpg"
+      "image": "images/19.jpg",
+      "generated": true
     },
     {
       "page": 20,
@@ -515,7 +519,8 @@
       "winner": "引き分け（読む人が決める）",
       "point": "同じ文を上下に置く結末。どっちが幸せかは言わない",
       "file": "20.md",
-      "image": "images/20.jpg"
+      "image": "images/20.jpg",
+      "generated": true
     }
   ],
   "title_candidates": [
@@ -529,7 +534,7 @@
     "20歳：月収80万と手取り16万。\n40歳：貯金ゼロと貯金800万。\n\nどっちの人生がいい？"
   ],
   "memo": "同い年の2人を20歳から40歳まで上下にならべ、年齢・月収（手取り）・貯金の数字を毎ページ出す20枚。1枚目は「初月で、親の月収を超えた」と「初任給の半分が、家賃で消えた」。夜職は22歳で月収150万なのに貯金が残らず、38歳で自分の店を持つ。昼職は10年で手取りが6万しか増えず、40歳で奨学金を完済してローンが28年残る。最後は同窓会で、2人とも同じ「あっちを選べば、よかったのかな」。",
-  "status": "1〜15枚目作成済み",
+  "status": "全20枚作成済み",
   "fact_check": [
     {
       "claim": "月収・手取り・貯金・家賃・奨学金・ローンの数字",
@@ -548,9 +553,9 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜15枚目を作成。",
+  "img_gen_note": "ChatGPTで全20枚を作成。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜15枚目を作成。",
+  "image_note": "ChatGPTで全20枚を作成。",
   "generated_pages": [
     1,
     2,
@@ -566,6 +571,11 @@
     12,
     13,
     14,
-    15
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ]
 }
