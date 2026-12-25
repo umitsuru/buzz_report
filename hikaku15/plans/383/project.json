@@ -344,7 +344,8 @@
       "stamp": "産後80日目",
       "point": "夫にも言い分があるページ。うまくできたのに、取り上げられた。妻は自分でも、心がせまいと分かっている。",
       "file": "16.md",
-      "image": "images/16.jpg"
+      "image": "images/16.jpg",
+      "generated": true
     },
     {
       "page": 17,
@@ -363,7 +364,8 @@
       "stamp": "産後90日目",
       "point": "夫の中では大病。妻は、産んだ直後から一度も休んでいない。",
       "file": "17.md",
-      "image": "images/17.jpg"
+      "image": "images/17.jpg",
+      "generated": true
     },
     {
       "page": 18,
@@ -382,7 +384,8 @@
       "stamp": "産後100日目",
       "point": "写真の中だけの父親。撮ったら、すぐ返す。その写真で、ほめられるのは夫。",
       "file": "18.md",
-      "image": "images/18.jpg"
+      "image": "images/18.jpg",
+      "generated": true
     },
     {
       "page": 19,
@@ -401,7 +404,8 @@
       "stamp": "産後120日目",
       "point": "言えと言うから言った。返ってきたのは中身への答えではなく、「言い方」。",
       "file": "19.md",
-      "image": "images/19.jpg"
+      "image": "images/19.jpg",
+      "generated": true
     },
     {
       "page": 20,
@@ -420,7 +424,8 @@
       "stamp": "産後3650日目",
       "point": "最後の1枚。スタンプは「産後3650日目」。夫は理由が分からない。妻は、ここまでの19枚を全部覚えている。",
       "file": "20.md",
-      "image": "images/20.jpg"
+      "image": "images/20.jpg",
+      "generated": true
     }
   ],
   "title_candidates": [
@@ -434,7 +439,7 @@
     "「最近、妻が冷たい。なぜだ」\n\n答えは10年前にある。\n↑夫の記憶　↓妻の記憶"
   ],
   "memo": "同じ出来事を、夫は「ちゃんとやった」、妻は「一生忘れない」と覚えている食いちがいを、上下2枚の写真と字幕1行ずつで見せる20枚。1枚目は「出産は 二人でがんばった／陣痛中 隣で寝てた」。7・8・16枚目は夫にも言い分があるページで、最後は産後3650日目の「最近 妻が冷たい。なぜだ／10年たっても 全部おぼえてる」。参考No.893とは、縦帯・日付スタンプ・上下の色の差で見た目を変えた。",
-  "status": "1〜15枚目作成済み",
+  "status": "全20枚作成済み",
   "fact_check": [
     {
       "claim": "9枚目：産後1か月で夫婦の夜を再開してよいか",
@@ -457,9 +462,9 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜15枚目を作成。",
+  "img_gen_note": "ChatGPTで全20枚を作成。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜15枚目を作成。",
+  "image_note": "ChatGPTで全20枚を作成。",
   "generated_pages": [
     1,
     2,
@@ -475,6 +480,11 @@
     12,
     13,
     14,
-    15
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ]
 }
