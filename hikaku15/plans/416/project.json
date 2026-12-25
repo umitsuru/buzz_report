@@ -35,7 +35,8 @@
         "字幕：夫がそう言った夜／妻は電卓を出した"
       ],
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -315,7 +316,17 @@
     "月末": "83,000＋30,000−70,000＝43,000円",
     "不足": "43,000−こづかい30,000＝13,000円＝風呂そうじ200×65回"
   },
-  "status": "原稿完成・画像はまだ",
+  "status": "1枚目作成済み（全20枚）",
   "fact_check": "事実の確認が必要な内容はなし（すべて架空の家庭の金額）。Web検索はしていない。",
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/416/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/416/",
+  "cover": "416/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1枚目を作成。",
+  "generated_pages": [
+    1
+  ]
 }

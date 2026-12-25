@@ -29,7 +29,8 @@
         "1/20"
       ],
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -293,12 +294,22 @@
     "初めて女性に見せたのは、ねんきん定期便でした。"
   ],
   "memo": "38歳の経理の男が、初めて夜のお店に電話する1日。題名は「お店に行った」だが、1枚目の字幕「店に行く勇気はなくて、家に呼んだ。」で、店には行けず自宅に呼んだ話だと最初に分かるようにした。敬語の予約、上司の名前、掃除3時間、スーツで正座、最後は2人で年金の話をして延長する。翌月は領収書の束を持ってきた彼女の確定申告を、料金を払ったうえで手伝うところで、1枚目の玄関に返す。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1枚目作成済み（全20枚）",
   "fact_check": [
     {
       "item": "年金の金額・制度の中身には触れていない（「ねんきん定期便」「iDeCo」は名前だけ）。料金2万4千円・延長8千円は架空の設定。Web検索はしていない",
       "url": ""
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/415/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/415/",
+  "cover": "415/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1枚目を作成。",
+  "generated_pages": [
+    1
+  ]
 }

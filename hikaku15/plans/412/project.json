@@ -40,7 +40,8 @@
       ],
       "point": "相談所の「成婚前のお泊まり禁止」ルール。ばれている・しかも金がかかる",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -353,7 +354,7 @@
     "お見合いのお断りの本当の理由は、仲人だけが知っています。"
   ],
   "memo": "結婚相談所の仲人のうみつるが、会員の前では言えない裏側（年収・身長・年齢の数字、お断りの本当の理由、両方から届くデート報告、既婚者の入会、元夫婦の再会）を、真顔の心の声で暴露する1ページ1ネタの20連発。1枚目は「清い交際です」と言う2人がホテル街で見られていて、しかも成婚料がかかるという話。20枚目は「残り8割の月会費で食べてます」という金の話でしめる。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1枚目作成済み（全20枚）",
   "fact_check": [
     {
       "item": "成婚前のお泊まり・婚前交渉は禁止で、ばれると成婚あつかい（1枚目・14枚目）",
@@ -386,5 +387,15 @@
       "url": ""
     }
   ],
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/412/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/412/",
+  "cover": "412/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1枚目を作成。",
+  "generated_pages": [
+    1
+  ]
 }

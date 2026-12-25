@@ -41,7 +41,8 @@
       ],
       "point": "この世界の決まりと、主人公の悩みが1枚で分かるページ。夫は4か月前、妻は3日前。合わない。",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -484,7 +485,17 @@
     "頭の上に『最後にした日』が出る世界。\nいちばん見たくなかったのは、実家の両親の「昨夜」。"
   ],
   "memo": "手本No.393（情報札の上下写真）の形で、札を「最後にした日」1種類にしぼった。36歳の夫（4か月前）と妻（3日前）の日付が合わない話を1枚目・16〜20枚目の軸にして、あいだの2〜15枚目は単発ネタ。オチは19枚目「夫婦は もう1年 していない」→「あなたの4か月前も 私じゃない」で、二人とも相手は別の人という両成敗。20枚目は1枚目の朝に戻り「今夜 残業」「私も 女子会」。夫の札は7・17枚目だけ出さない（頭の上が画面の外）。12枚目は妻が紺色のコートで出る。",
-  "status": "原稿完成・画像はまだ",
+  "status": "1枚目作成済み（全20枚）",
   "fact_check": "事実確認が必要な内容なし（すべて架空の設定）。Web検索は使っていない。",
-  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/410/"
+  "base_url": "https://buzz-report.pages.dev/hikaku15/plans/410/",
+  "cover": "410/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "generator": "ChatGPT",
+  "image_note": "ChatGPTで1枚目を作成。",
+  "generated_pages": [
+    1
+  ]
 }
