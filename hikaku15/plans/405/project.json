@@ -40,7 +40,8 @@
       "bottom": "3万円 払った日",
       "point": "同じ1日が、新婦には「祝福された日」、友人には「3万円払った日」。題名の答えが1枚で分かる、いちばん強いページ。",
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -57,7 +58,8 @@
       "bottom": "会うの 10年ぶり",
       "point": "「親友」と呼ばれた本人は、10年会っていない。人数合わせの招待あるある。",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -74,7 +76,8 @@
       "bottom": "6人全員 初対面",
       "point": "新婦の頭の中ではひとまとめの「仲良し」。席についた6人は、だれも知り合いではない。",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -91,7 +94,8 @@
       "bottom": "美容院 8,800円",
       "point": "新婦のしたくは式の料金の中。友人のしたくは自腹で8,800円。",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -108,7 +112,8 @@
       "bottom": "この服 今年3回目",
       "point": "新婦には一生に一度の1着。友人は今年3回目の出席で、同じ紺のワンピースの出番も3回目。",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -377,15 +382,21 @@
     "ご祝儀3万円。あの日の記憶は、呼んだ側と呼ばれた側でだいぶ違う。"
   ],
   "memo": "上下型（手本No.383の形を正方形・帯なしにしたもの）。友人役はふつうの女性で、真顔のまま金額と回数を数える。17枚目の合計は 30,000＋8,800＋8,000＋5,200＝52,000円で計算が合う。20枚目は1枚目と同じ構図で、新郎だけ入れかわる。",
-  "status": "友人を普通の女性に変更・全20枚を作成中",
+  "status": "1〜5枚目作成済み",
   "fact_check": "Web検索なし。金額（ご祝儀3万円、美容院8,800円、二次会8,000円、電車往復5,200円）は架空の設定で、統計として示していない。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/405/",
   "cover": "405/images/01.jpg",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "img_gen_note": "ChatGPTで1〜5枚目を作成。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1枚目を作成。",
-  "generated_pages": []
+  "image_note": "ChatGPTで1〜5枚目を作成。",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
 }
