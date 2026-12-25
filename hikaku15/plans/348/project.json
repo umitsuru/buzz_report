@@ -64,46 +64,6 @@
     {
       "page": 1,
       "label": "20位",
-      "title": "幸楽苑",
-      "shop": "幸楽苑",
-      "signature": "プレミアム醤油",
-      "lines": [
-        "迷ったらここ、という",
-        "安心感がずっと強い。"
-      ],
-      "scene": "明るいボックス席を通路側のななめ上から。プレミアム醤油の丼とギョーザの皿が手前。両手を合わせて「いただきます」をしている。顔の向き：下向き。目線の先：丼（目はふせ気味）。",
-      "outfit": "白いカットソーにベージュのカーディガン",
-      "expression": "目をふせたおだやかな顔",
-      "ramen_look": "ふちに赤い細かな模様が一周する白い丼。澄んだこげ茶のしょうゆスープ。丼からはみ出す長いチャーシュー（約20cm）3枚、メンマ、白い刻みねぎ。平たいちぢれ麺。",
-      "shop_look": "明るく清潔なファミリー向け、ベージュのボックス席とカウンター、タッチパネル（画面は写さない）",
-      "look_confirmed": true,
-      "fact": "福島・会津発。手ごろな中華そばとギョーザが定番",
-      "fact_url": "https://www.kourakuen.co.jp/",
-      "file": "01.md",
-      "image": "images/01.jpg",
-      "info": {
-        "rank_label": "おすすめ3品",
-        "menus": [
-          "プレミアム醤油",
-          "味噌野菜たんめん",
-          "餃子"
-        ],
-        "soup": "豚ガラと鶏ガラに魚介を合わせた、あっさり醤油",
-        "noodle": "コシとのどごしを大事にした麺",
-        "extra": [],
-        "basis": "写真に合わせて1品目をプレミアム醤油に変更（2026-12-25）。公式グランドメニューに単品760円で掲載。約20cmのバラチャーシュー3枚（ヨムーノの実食記事）。",
-        "sources": [
-          "https://www.kourakuen.co.jp/",
-          "https://stores.kourakuen.co.jp/grandmenu",
-          "https://ranking.net/rankings/best-kourakuen-menu",
-          "https://yomuno.jp/posts/131305"
-        ],
-        "unsure": "麺の太さ・多加水・ちぢれは公式で確認できず（書いていない）。2・3品目は定番として選んだだけ。"
-      }
-    },
-    {
-      "page": 2,
-      "label": "19位",
       "title": "らあめん花月嵐",
       "shop": "らあめん花月嵐",
       "signature": "嵐げんこつらあめん",
@@ -119,8 +79,8 @@
       "look_confirmed": true,
       "fact": "定番の嵐げんこつらあめんのほか、期間限定・コラボのラーメンを次々に出す",
       "fact_url": "https://www.kagetsu.co.jp/",
-      "file": "02.md",
-      "image": "images/02.jpg",
+      "file": "01.md",
+      "image": "images/01.jpg",
       "card_bottom": 800,
       "info": {
         "rank_label": "おすすめ3品",
@@ -143,8 +103,8 @@
       }
     },
     {
-      "page": 3,
-      "label": "18位",
+      "page": 2,
+      "label": "19位",
       "title": "くるまやラーメン",
       "shop": "くるまやラーメン",
       "signature": "味噌ラーメン",
@@ -160,8 +120,8 @@
       "look_confirmed": true,
       "fact": "東京・足立発。郊外の幹線道路沿いに多く、味噌ラーメンが看板",
       "fact_url": "https://www.kurumayaramen.co.jp/",
-      "file": "03.md",
-      "image": "images/03.jpg",
+      "file": "02.md",
+      "image": "images/02.jpg",
       "info": {
         "rank_label": "おすすめ3品",
         "menus": [
@@ -183,8 +143,8 @@
       }
     },
     {
-      "page": 4,
-      "label": "17位",
+      "page": 3,
+      "label": "18位",
       "title": "田所商店",
       "shop": "麺場 田所商店",
       "signature": "北海道味噌らーめん（ほかに信州・九州などの味噌）",
@@ -200,8 +160,8 @@
       "look_confirmed": true,
       "fact": "味噌の蔵元が始めた味噌らーめん専門店で、産地別の味噌から選ぶ",
       "fact_url": "https://misoya.net/",
-      "file": "04.md",
-      "image": "images/04.jpg",
+      "file": "03.md",
+      "image": "images/03.jpg",
       "info": {
         "rank_label": "おすすめ3品",
         "menus": [
@@ -223,8 +183,8 @@
       }
     },
     {
-      "page": 5,
-      "label": "16位",
+      "page": 4,
+      "label": "17位",
       "title": "8番らーめん",
       "shop": "8番らーめん",
       "signature": "野菜らーめん（味噌・塩・醤油など）",
@@ -240,8 +200,8 @@
       "look_confirmed": true,
       "fact": "石川県の国道8号線沿いで始まり、炒め野菜たっぷりの野菜らーめんが看板",
       "fact_url": "https://www.hachiban.jp/",
-      "file": "05.md",
-      "image": "images/05.jpg",
+      "file": "04.md",
+      "image": "images/04.jpg",
       "info": {
         "rank_label": "おすすめ3品",
         "menus": [
@@ -262,8 +222,8 @@
       }
     },
     {
-      "page": 6,
-      "label": "15位",
+      "page": 5,
+      "label": "16位",
       "title": "ラーメンショップ",
       "shop": "ラーメンショップ",
       "signature": "ネギラーメン",
@@ -279,8 +239,8 @@
       "look_confirmed": true,
       "fact": "同じ名前でも店ごとに味や営業時間が違うことで知られ、たれであえたネギをのせるネギラーメンが名物",
       "fact_url": "https://ja.wikipedia.org/wiki/ラーメンショップ",
-      "file": "06.md",
-      "image": "images/06.jpg",
+      "file": "05.md",
+      "image": "images/05.jpg",
       "info": {
         "rank_label": "おすすめ3品",
         "menus": [
@@ -300,8 +260,8 @@
       }
     },
     {
-      "page": 7,
-      "label": "14位",
+      "page": 6,
+      "label": "15位",
       "title": "ラーメン横綱",
       "shop": "ラーメン横綱",
       "signature": "ラーメン（豚骨醤油）",
@@ -317,8 +277,8 @@
       "look_confirmed": true,
       "fact": "京都の屋台から始まった豚骨醤油のチェーン",
       "fact_url": "https://www.4527.com/",
-      "file": "07.md",
-      "image": "images/07.jpg",
+      "file": "06.md",
+      "image": "images/06.jpg",
       "info": {
         "rank_label": "おすすめ3品",
         "menus": [
@@ -340,8 +300,8 @@
       }
     },
     {
-      "page": 8,
-      "label": "13位",
+      "page": 7,
+      "label": "14位",
       "title": "ラーメン豚山",
       "shop": "ラーメン豚山",
       "signature": "ラーメン（二郎系。山盛り野菜と厚切り豚）",
@@ -357,8 +317,8 @@
       "look_confirmed": true,
       "fact": "無料トッピング（ニンニク・ヤサイ・アブラ・カラメ）を声で伝える方式",
       "fact_url": "https://www.butayama.com/",
-      "file": "08.md",
-      "image": "images/08.jpg",
+      "file": "07.md",
+      "image": "images/07.jpg",
       "info": {
         "rank_label": "おすすめ3品",
         "menus": [
@@ -378,8 +338,8 @@
       }
     },
     {
-      "page": 9,
-      "label": "12位",
+      "page": 8,
+      "label": "13位",
       "title": "スガキヤ",
       "shop": "スガキヤ",
       "signature": "ラーメン（和風とんこつ）",
@@ -395,8 +355,8 @@
       "look_confirmed": true,
       "fact": "名古屋発。和風とんこつのラーメンを、スプーンとフォークが一体になったラーメンフォークで食べる",
       "fact_url": "https://www.sugakico.co.jp/",
-      "file": "09.md",
-      "image": "images/09.jpg",
+      "file": "08.md",
+      "image": "images/08.jpg",
       "info": {
         "rank_label": "おすすめ3品",
         "menus": [
@@ -421,8 +381,8 @@
       }
     },
     {
-      "page": 10,
-      "label": "11位",
+      "page": 9,
+      "label": "12位",
       "title": "来来亭",
       "shop": "来来亭",
       "signature": "ラーメン（京都風醤油・背脂）",
@@ -438,8 +398,8 @@
       "look_confirmed": true,
       "fact": "滋賀発。鶏がら醤油に背脂を浮かべた京都風で、麺のかたさ・背脂・ネギなどを好みで頼める",
       "fact_url": "https://www.lairaitei.co.jp/",
-      "file": "10.md",
-      "image": "images/10.jpg",
+      "file": "09.md",
+      "image": "images/09.jpg",
       "info": {
         "rank_label": "人気ベスト3",
         "menus": [
@@ -460,8 +420,8 @@
       }
     },
     {
-      "page": 11,
-      "label": "10位",
+      "page": 10,
+      "label": "11位",
       "title": "ラーメン魁力屋",
       "shop": "京都北白川 ラーメン魁力屋",
       "signature": "特製醤油ラーメン（京都背脂醤油）",
@@ -477,8 +437,8 @@
       "look_confirmed": true,
       "fact": "京都・北白川発の背脂醤油。卓上の青ネギを好きなだけのせられる",
       "fact_url": "https://www.kairikiya.co.jp/",
-      "file": "11.md",
-      "image": "images/11.jpg",
+      "file": "10.md",
+      "image": "images/10.jpg",
       "info": {
         "rank_label": "おすすめ3品",
         "menus": [
@@ -500,8 +460,8 @@
       }
     },
     {
-      "page": 12,
-      "label": "9位",
+      "page": 11,
+      "label": "10位",
       "title": "丸源ラーメン",
       "shop": "丸源ラーメン",
       "signature": "熟成醤油ラーメン 肉そば",
@@ -517,8 +477,8 @@
       "look_confirmed": true,
       "fact": "熟成醤油の肉そばが看板で、鉄板で出る玉子チャーハンも定番",
       "fact_url": "https://www.syodai-marugen.jp/",
-      "file": "12.md",
-      "image": "images/12.jpg",
+      "file": "11.md",
+      "image": "images/11.jpg",
       "info": {
         "rank_label": "人気ベスト3",
         "menus": [
@@ -538,8 +498,8 @@
       }
     },
     {
-      "page": 13,
-      "label": "8位",
+      "page": 12,
+      "label": "9位",
       "title": "どうとんぼり神座",
       "shop": "どうとんぼり神座",
       "signature": "おいしいラーメン",
@@ -555,8 +515,8 @@
       "look_confirmed": true,
       "fact": "大阪・道頓堀発。白菜の甘みが出たしょうゆ味のスープの「おいしいラーメン」が看板",
       "fact_url": "https://kamukura.co.jp/",
-      "file": "13.md",
-      "image": "images/13.jpg",
+      "file": "12.md",
+      "image": "images/12.jpg",
       "info": {
         "rank_label": "おすすめ3品",
         "menus": [
@@ -577,8 +537,8 @@
       }
     },
     {
-      "page": 14,
-      "label": "7位",
+      "page": 13,
+      "label": "8位",
       "title": "喜多方ラーメン坂内",
       "shop": "喜多方ラーメン坂内",
       "signature": "焼豚ラーメン",
@@ -594,8 +554,8 @@
       "look_confirmed": true,
       "fact": "福島・喜多方の坂内食堂の流れをくみ、丼一面のチャーシューと平打ちちぢれ麺が特徴",
       "fact_url": "https://ban-nai.com/",
-      "file": "14.md",
-      "image": "images/14.jpg",
+      "file": "13.md",
+      "image": "images/13.jpg",
       "info": {
         "rank_label": "おすすめ3品",
         "menus": [
@@ -615,8 +575,8 @@
       }
     },
     {
-      "page": 15,
-      "label": "6位",
+      "page": 14,
+      "label": "7位",
       "title": "蒙古タンメン中本",
       "shop": "蒙古タンメン中本",
       "signature": "蒙古タンメン",
@@ -632,8 +592,8 @@
       "look_confirmed": true,
       "fact": "辛さの段階が選べる辛うまラーメンの店。味噌タンメンに辛い麻婆をかけた蒙古タンメンと、さらに辛い北極ラーメンが有名",
       "fact_url": "https://www.moukotanmen-nakamoto.com/",
-      "file": "15.md",
-      "image": "images/15.jpg",
+      "file": "14.md",
+      "image": "images/14.jpg",
       "info": {
         "rank_label": "人気ベスト3",
         "menus": [
@@ -653,8 +613,8 @@
       }
     },
     {
-      "page": 16,
-      "label": "5位",
+      "page": 15,
+      "label": "6位",
       "title": "町田商店",
       "shop": "横浜家系ラーメン 町田商店",
       "signature": "醤油豚骨のラーメン（家系）",
@@ -670,8 +630,8 @@
       "look_confirmed": true,
       "fact": "家系で、麺のかたさ・味の濃さ・油の量を選べる",
       "fact_url": "https://shop.machidashoten.com/",
-      "file": "16.md",
-      "image": "images/16.jpg",
+      "file": "15.md",
+      "image": "images/15.jpg",
       "info": {
         "rank_label": "おすすめ3品",
         "menus": [
@@ -691,8 +651,8 @@
       }
     },
     {
-      "page": 17,
-      "label": "4位",
+      "page": 16,
+      "label": "5位",
       "title": "ラーメン山岡家",
       "shop": "ラーメン山岡家",
       "signature": "醤油ラーメン（豚骨醤油）",
@@ -708,8 +668,8 @@
       "look_confirmed": true,
       "fact": "幹線道路沿いに多く、深夜も開いている店が多い。豚骨を煮込んだ濃いスープと太麺",
       "fact_url": "https://www.yamaokaya.com/",
-      "file": "17.md",
-      "image": "images/17.jpg",
+      "file": "16.md",
+      "image": "images/16.jpg",
       "info": {
         "rank_label": "おすすめ3品",
         "menus": [
@@ -728,6 +688,40 @@
         ],
         "unsure": "3品目はラーメンの定番として選んだ（投票の3位はギョーザ）。公式の人気順は見つからず。"
       }
+    },
+    {
+      "page": 17,
+      "label": "4位",
+      "title": "味仙",
+      "shop": "中国台湾料理 味仙",
+      "signature": "台湾ラーメン",
+      "lines": [
+        "すすると、むせる。",
+        "それでも箸が止まらない。"
+      ],
+      "scene": "明るい台湾料理店のテーブル席を向かいのななめ横から。麺をすすった直後に辛さでむせて、左手のこぶしを口もとに当てて笑っている。右手に箸。顔の向き：ななめ右下。目線の先：丼。奥に青菜炒めと手羽先。",
+      "outfit": "無地の浅い紫のニット",
+      "expression": "むせながら笑う",
+      "ramen_look": "無地の白い丼。だいだい色の辛いスープに赤い油。中央に唐辛子と炒めた豚ひき肉の山、まわりに4センチくらいのニラ。細いストレート麺",
+      "shop_look": "白いテーブル、深緑の座面の木の椅子、クリーム色の壁に赤い縁",
+      "look_confirmed": true,
+      "rank_label": "おすすめ3品",
+      "menus": [
+        "台湾ラーメン",
+        "青菜炒め",
+        "手羽先"
+      ],
+      "soup": "鶏ガラスープに、唐辛子とにんにくがきいたひき肉",
+      "noodle": "辛いスープがからむ、細めのストレート麺",
+      "sources": [
+        "https://www.nagoya-info.jp/gourmet/detail/36/",
+        "https://kakakumag.com/food/?id=10047"
+      ],
+      "file": "17.md",
+      "image": "images/17.jpg",
+      "fact": "",
+      "fact_url": "",
+      "info": ""
     },
     {
       "page": 18,
@@ -849,6 +843,7 @@
   "cover": "348/images/01.jpg",
   "img_gen": "mix",
   "generator": "Gemini・Claude・ChatGPT",
-  "image_note": "Geminiの写真とClaudeの順位・説明を保ち、ChatGPTが1〜20枚目に大きな店名札を重ねた。元写真はそのまま。背景に看板を入れた版は images/old_v2/ に保存。 2026-12-24：写真の下に情報の帯（人気ベスト3またはおすすめ3品、スープ、麺）を足して縦9:16に。前の版は images/old_v3/。",
-  "img_ext": "jpg"
+  "image_note": "Geminiの写真とClaudeの順位・説明を保ち、ChatGPTが1〜20枚目に大きな店名札を重ねた。元写真はそのまま。背景に看板を入れた版は images/old_v2/ に保存。 2026-12-24：写真の下に情報の帯（人気ベスト3またはおすすめ3品、スープ、麺）を足して縦9:16に。前の版は images/old_v3/。 2026-12-25：4位に味仙を追加（写真はGemini、文字はClaude）。元の20位の幸楽苑を外し、元の4〜19位を1つずつ下げた。前の版は images/old_v5/ と old_v2_md/。",
+  "img_ext": "jpg",
+  "dropped_shop": "幸楽苑（元20位。2026-12-25に外した）"
 }
