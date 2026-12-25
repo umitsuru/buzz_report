@@ -202,7 +202,8 @@
         "11/20"
       ],
       "file": "11.md",
-      "image": "images/11.jpg"
+      "image": "images/11.jpg",
+      "generated": true
     },
     {
       "page": 12,
@@ -218,7 +219,8 @@
         "12/20"
       ],
       "file": "12.md",
-      "image": "images/12.jpg"
+      "image": "images/12.jpg",
+      "generated": true
     },
     {
       "page": 13,
@@ -234,7 +236,8 @@
         "13/20"
       ],
       "file": "13.md",
-      "image": "images/13.jpg"
+      "image": "images/13.jpg",
+      "generated": true
     },
     {
       "page": 14,
@@ -249,7 +252,8 @@
         "14/20"
       ],
       "file": "14.md",
-      "image": "images/14.jpg"
+      "image": "images/14.jpg",
+      "generated": true
     },
     {
       "page": 15,
@@ -264,7 +268,8 @@
         "15/20"
       ],
       "file": "15.md",
-      "image": "images/15.jpg"
+      "image": "images/15.jpg",
+      "generated": true
     },
     {
       "page": 16,
@@ -356,7 +361,7 @@
     "バレてないと思っているのは、本人だけ。"
   ],
   "memo": "清楚な経理の白石さん（29歳）が、1ページに1つずつ元ヤンのボロを出し、すぐ清楚にもどってごまかす20選。①〜⑧は同僚のころ、⑨の「好きなら好きって言えや」から付き合い、夜・やきもち・すっぴん・実家と大人のネタを増やした。最後は結婚式の写真で「その白石さんが、今の嫁です」。",
-  "status": "1〜10枚目作成済み",
+  "status": "1〜15枚目作成済み",
   "fact_check": [
     {
       "item": "4枚目：ライターで瓶ビールの王冠を開けられるか",
@@ -373,9 +378,9 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜10枚目を作画し、原稿どおりに文字を配置。時期に合わせて背景色と札を切り替え。",
+  "img_gen_note": "ChatGPTで1〜15枚目を作画し、原稿どおりに文字を配置。時期に合わせて背景色と札を切り替え。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜10枚目を作画し、原稿どおりに文字を配置。時期に合わせて背景色と札を切り替え。",
+  "image_note": "ChatGPTで1〜15枚目を作画し、原稿どおりに文字を配置。時期に合わせて背景色と札を切り替え。",
   "generated_pages": [
     1,
     2,
@@ -386,6 +391,11 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
   ]
 }
