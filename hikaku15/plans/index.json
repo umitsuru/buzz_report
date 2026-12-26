@@ -11317,7 +11317,7 @@
     "aspect_ratio": "9:16",
     "format": "3koma",
     "format_name": "縦長9:16・タイトル枠＋上中下3コマ・1枚1本・全12枚",
-    "status": "全12枚作成済み",
+    "status": "投稿済み",
     "maker": "chatgpt",
     "acc": "やまつる",
     "similar": [
@@ -11353,7 +11353,17 @@
         "ai": "ChatGPT",
         "role": ""
       }
-    ]
+    ],
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-26T12:50:25+09:00",
+      "via": "chrome",
+      "url": "https://x.com/yamatsullu/status/2136670946610307535",
+      "text": "ちょっぴり大人な３コマ漫画（第２回）",
+      "quote_url": "https://x.com/yamatsullu/status/2134500558220276127",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 300,
