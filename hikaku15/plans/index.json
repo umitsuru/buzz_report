@@ -13368,7 +13368,17 @@
       "1人のこされた",
       "シーツの替え",
       "職業病"
-    ]
+    ],
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ],
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_ext": "jpg",
+    "cover": "332/images/01.jpg"
   },
   {
     "no": 333,
@@ -19368,7 +19378,17 @@
     ],
     "style_name": "実写・スマホで撮ったような日常の写真（顔のアップと大きな表情。帯・余白・吹き出しなし、字幕を写真に直接重ねる。ぷぷぷ博士さん方式を左右2枚に置きかえた形）",
     "status": "全20枚作成済み",
-    "gafu_id": "photo"
+    "gafu_id": "photo",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ],
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_ext": "jpg",
+    "cover": "437/images/01.jpg"
   },
   {
     "no": 438,
@@ -19414,6 +19434,16 @@
     ],
     "style_name": "線のこまかい劇画タッチのフルカラー青年漫画。顔と表情を大きく。主人公のヤンキーは権田（32歳、黒髪の短いリーゼント、白地に金ラインのジャージ。現場では白いヘルメットと紺の作業服）。語り手は商社の会社員・真鍋。うみつるは出ない",
     "status": "1〜5枚目作成済み",
-    "gafu_id": "photo"
+    "gafu_id": "photo",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ],
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_ext": "jpg",
+    "cover": "438/images/01.jpg"
   }
 ]
