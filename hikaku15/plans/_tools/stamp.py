@@ -66,11 +66,21 @@ def make(kind):
         for q in((400,858),(600,858)):ell(x,*q,72,42);fs(x,FUR)
         limb(x,[(610,690),(840,620),(880,360),(560,285)],78);limb(x,[(390,690),(160,620),(120,360),(440,285)],78)
         body(x,500,720);head(x,500,520,'happy','open',0,.98);col=(230,70,90)
+    elif kind=='ファイト！':
+        for q in((400,858),(600,858)):ell(x,*q,72,42);fs(x,FUR)
+        body(x,500,720);limb(x,[(380,680),(330,730),(350,790),(420,770)],78);limb(x,[(630,680),(760,670),(800,560),(770,420)],82)
+        head(x,480,520,'dot','open',-.05)
+        # はちまき
+        x.save();x.translate(480,520);x.rotate(-.05);x.move_to(-172,-112);x.curve_to(-90,-150,90,-150,172,-112);x.line_to(192,-72);x.curve_to(90,-108,-90,-108,-192,-72);x.close_path();fs(x,(.93,.25,.25),13);x.restore()
+        ell(x,772,400,66,62);fs(x,FUR)
+        for a in(-1,0,1):line(x,[(772+a*46,372),(772+a*46,384),(772+a*46,392),(772+a*46,404)] if a else [(772,368),(772,382),(772,392),(772,404)],11)
+        for p,q in(((880,330),(925,295)),((900,400),(955,395)),((845,280),(865,232))):line(x,[p,p,q,q],14)
+        col=(235,60,50)
     im=Image.frombuffer('RGBA',(Z,Z),bytes(s.get_data()),'raw','BGRA',0,1).copy()
     t=kind if txt is None else txt
     if t:
         f=ImageFont.truetype('/home/claude/work/fnt/'+FONT,int(min(150,900/len(t)*1.02)));d=ImageDraw.Draw(im)
-        y={'さんせい！':118,'おつかれさま！':262,'ごめんなさい':330}.get(kind,150)
+        y={'さんせい！':118,'おつかれさま！':262,'ファイト！':150,'ごめんなさい':330}.get(kind,150)
         w=f.getlength(t);X=(Z-w)/2
         for i,ch in enumerate(t):
             yy=y+(10 if i%2 else -8);d.text((X,yy),ch,font=f,fill=col+(255,),anchor='lm',stroke_width=9,stroke_fill=(255,255,255,255));d.text((X,yy),ch,font=f,fill=col+(255,),anchor='lm',stroke_width=2,stroke_fill=col+(255,));X+=f.getlength(ch)
@@ -80,6 +90,6 @@ import os
 FONT=next((f for f in os.listdir('/home/claude/work/fnt') if 'rounded' in f.lower() and ('800' in f or '700' in f or 'bold' in f.lower())),'m-plus-rounded-1c-500.ttf')
 if __name__=='__main__':
     print(FONT);S=Image.new('RGB',(1500,560),(26,26,26))
-    for i,k in enumerate(('いってらっしゃい','おつかれさま！','汗','ごめんなさい','さんせい！')):
+    for i,k in enumerate(('いってらっしゃい','おつかれさま！','汗','ごめんなさい','ファイト！')):
         m=make(k);m.thumbnail((290,500));S.paste(m,(i*300+5,20),m)
     S.save('/home/claude/work/z.jpg')
