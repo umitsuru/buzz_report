@@ -19309,12 +19309,12 @@
       "名前"
     ],
     "style_name": "ゆるい手描き線画のマンガ（No.64・No.72・No.350と同じ）",
-    "status": "全19枚（2〜11枚目まで描き直し済み）",
+    "status": "全19枚（2〜16枚目まで描き直し済み）",
     "gafu_id": "No.112（No.64・72・350・369と同じ画風）",
     "img_gen": "mix",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで2〜11枚目を描き直し。旧版はimages/old_v4/に保存。",
+    "img_gen_note": "ChatGPTで2〜16枚目を描き直し。旧版はimages/old_v4/に保存。",
     "img_by": [
       {
         "ai": "ChatGPT",
