@@ -148,7 +148,8 @@
       "bottom": "離婚届は 5年前に記入ずみ",
       "point": "整理が上手なのは、いつでも出せるようにしてあるから。",
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "generated": true
     },
     {
       "page": 8,
@@ -165,7 +166,8 @@
       "bottom": "皿の場所を 4回聞かれた",
       "point": "35年住んだ家の、皿の場所を知らない。手伝いが、仕事を1つふやす。",
       "file": "08.md",
-      "image": "images/08.jpg"
+      "image": "images/08.jpg",
+      "generated": true
     },
     {
       "page": 9,
@@ -182,7 +184,8 @@
       "bottom": "習いごと 週4で入れた",
       "point": "夫が家にいる日は、妻が家にいない日。",
       "file": "09.md",
-      "image": "images/09.jpg"
+      "image": "images/09.jpg",
+      "generated": true
     },
     {
       "page": 10,
@@ -199,7 +202,8 @@
       "bottom": "前回は 10分が90分に",
       "point": "前に一度ついて来た時は、全部のたなを見て、納豆を見くらべて、10分の買い物が90分。明日からは毎回それ。",
       "file": "10.md",
-      "image": "images/10.jpg"
+      "image": "images/10.jpg",
+      "generated": true
     },
     {
       "page": 11,
@@ -216,7 +220,8 @@
       "bottom": "夫のスマホ 友だちは4人",
       "point": "拍手は仕事のうち。4人のうちわけは、妻・娘・息子・床屋。",
       "file": "11.md",
-      "image": "images/11.jpg"
+      "image": "images/11.jpg",
+      "generated": true
     },
     {
       "page": 12,
@@ -383,7 +388,7 @@
     "夫「これからは二人で旅行だな」 妻「昼ごはんが年365回ふえる」"
   ],
   "memo": "夫60歳・妻58歳・結婚35年・勤続38年で数字をそろえた（弁当は年230個くらい×35年＝約8,000個）。下の字幕はなるべく数字にし、離婚届・年金分割・部屋の内見・妻の口座870万円と準備が進んでいることを単発で見せる。20枚目は1枚目の食卓に返し、「年365回」の1回目で限界、で落とす。 1〜19枚目はすべて定年の日の朝〜夜の場面にそろえ（5・10枚目は「明日の〜」と夜に言う形）、次の日は20枚目だけで字幕に「次の日の昼」と入れた。",
-  "status": "1〜6枚目作成済み",
+  "status": "1〜11枚目作成済み",
   "fact_check": [
     {
       "item": "4枚目「半分の1,000万 計算ずみ」、16枚目「年金分割の相談」",
@@ -396,15 +401,20 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜6枚目作成済み。",
+  "img_gen_note": "ChatGPTで1〜11枚目作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜6枚目作成済み。",
+  "image_note": "ChatGPTで1〜11枚目作成済み。",
   "generated_pages": [
     1,
     2,
     3,
     4,
     5,
-    6
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
   ]
 }
