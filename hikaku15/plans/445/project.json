@@ -47,7 +47,7 @@
     "あの2人に、子どもが生まれました。\n\n↑ヤンキーの子育て　↓真面目くんの子育て\nあなたの家は、どっち？"
   ],
   "memo": "大反響だったNo.377「↑ヤンキーのセッｸｽ　↓真面目くんのセッｸｽ」の続き。同じヤンキー・真面目くん・彼女（今回は妻）に子どもが生まれ、妊娠がわかった日（28歳）から小学校の入学式（35歳）まで、時間の順に20枚でくらべる。形・札・字幕の入れ方は377と同じ。377の名ゼリフ・型の言いかえを7枚に入れた（1枚目「デキたぞオラァ！」／「授からせて いただきました」、2枚目おむつ「見栄でLサイズ／定規で測って」、7枚目「寝るぞオラァ…（小声）」／「寝かせて いただきます」、8枚目抱っこひも「2秒／15分 格闘」、10枚目「メガネが光る」、13枚目「代案を3つ」、15枚目『今夜ヤんぞ』）。最後の20枚目は、入学式で2人がまったく同じ泣き顔になり、ちがうのは言葉づかいだけ、というオチ。子どもは上下で別の家の子（ヤンキーの子はツンと立つ黒髪とジャージ、真面目くんの子は七三とカーディガン）。軽い下ネタは子どもが写らない1・10・15枚目だけ。",
-  "status": "1〜5枚目を作成中",
+  "status": "1〜5枚目作成済み",
   "fact_check": [
     {
       "claim": "字幕に、医学・育児の数字は入れていない（「時速20キロ」「15分」「1グラム単位」「3枚」「3台」は笑いのための数字で、育児の基準ではない）",
@@ -66,7 +66,13 @@
     }
   ],
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/445/",
-  "generated_pages": [],
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
   "pages": [
     {
       "page": 1,
@@ -87,7 +93,7 @@
       "child_in_photo": false,
       "file": "01.md",
       "image": "images/01.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 2,
@@ -108,7 +114,7 @@
       "child_in_photo": false,
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 3,
@@ -129,7 +135,7 @@
       "child_in_photo": false,
       "file": "03.md",
       "image": "images/03.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 4,
@@ -150,7 +156,7 @@
       "child_in_photo": true,
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 5,
@@ -171,7 +177,7 @@
       "child_in_photo": true,
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 6,
