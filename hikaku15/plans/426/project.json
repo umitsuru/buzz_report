@@ -60,7 +60,8 @@
       "bottom": "年に 2回（盆と正月）",
       "point": "何の回数かは言わない。数字だけで分かる。「盆と正月」という行事あつかいが俗っぽい。",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -77,7 +78,8 @@
       "bottom": "目が合ったら 「何？」",
       "point": "同じ「目が合う」が、10年たつと用件を聞かれる。",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -94,7 +96,8 @@
       "bottom": "高校のジャージ 現役",
       "point": "20年前のジャージが、いちばん寝やすい。妻は少しも恥ずかしくない。",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -111,7 +114,8 @@
       "bottom": "枕元に 耳せんと胃薬",
       "point": "同じ台に置く物が、ムードから対策に変わる。",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -128,7 +132,8 @@
       "bottom": "鍵は 3年前に壊れた",
       "point": "鍵が壊れた理由は、取っ手の黄色い帽子で分かる。直す必要も、もうない。",
       "file": "06.md",
-      "image": "images/06.jpg"
+      "image": "images/06.jpg",
+      "generated": true
     },
     {
       "page": 7,
@@ -380,17 +385,22 @@
     "1年目「今夜は寝かせないよ」\n10年目「絶対に起こさないで」"
   ],
   "memo": "上下型（手本No.383の形を正方形・帯なしにしたもの）。同じ夫婦・同じ寝室で、物（キャンドル→耳せんと胃薬、引き出しの中身）と距離と言葉が10年でどう変わるかを単発20本で見せる。夜のことは「月に20回／年に2回（盆と正月）」「0.01ミリ」など言葉と数字だけで、絵にはしない。20枚目は1枚目と同じ構図で、「寝かせない」と言う側が妻に入れかわる（理由は家計）。",
-  "status": "1枚目作成済み（全20枚）",
+  "status": "1〜6枚目作成済み",
   "fact_check": "Web検索なし。回数（月に20回、年に2回）や年数（鍵は3年前に壊れた）は架空の夫婦の設定で、統計として示していない。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/426/",
   "cover": "426/images/01.jpg",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "img_gen_note": "ChatGPTで1〜6枚目作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1枚目を作成。",
+  "image_note": "ChatGPTで1〜6枚目作成済み。",
   "generated_pages": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
   ]
 }
