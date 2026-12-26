@@ -29,7 +29,6 @@
   main{padding:16px 0 60px}
   .msg{color:#999;text-align:center;padding:60px 10px}
   .post{background:#0d0d0d;border:1px solid #232323;border-radius:14px;padding:14px;margin:0 0 18px}
-  .post.own{border-color:#6b5a1e}
   .ph{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
   .theme{font-size:17px;font-weight:700;margin:0;flex:1 1 100%}
   .no{display:inline-block;font-family:"Arial Black","Helvetica Neue",Arial,sans-serif;font-size:19px;font-weight:900;line-height:1.25;letter-spacing:.02em;background:#ffd400;color:#111;border-radius:7px;padding:1px 9px;margin-right:8px;vertical-align:middle;font-variant-numeric:tabular-nums;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
@@ -96,11 +95,9 @@
     <div class="bar" id="bar">
       <button data-sort="new" class="on">新着順</button>
       <button data-sort="views">表示回数順</button>
-      <button data-sort="likes">いいね順</button>
-      <button data-sort="bm">ブックマーク順</button>
-      <button data-filter="own">自分の投稿だけ</button>
       <span class="count" id="count"></span>
     </div>
+    <div class="bar" id="groups" aria-label="絞り込み"></div>
   </div>
 </header>
 <main class="wrap" id="list"><p class="msg">読み込み中…</p></main>
@@ -124,8 +121,26 @@
   let posts = [];
   let recent = new Set();
   let sortKey = 'new';
-  let ownOnly = false;
+  // 絞り込み：投稿者4人と、題材「ヤンキー系」。新しく集まった投稿も自動で入る
+  const by = h => p => (p.raw.author?.handle || '').toLowerCase() === h;
+  const YANKEE = /ヤンキー|元ヤン|やんちゃだった|暴走族|特攻服|ヤン車/;
+  const YANKEE_IDS = new Set([]);   // 本文に言葉がない投稿は、ここに投稿IDを足す
+  const postText = p => [p.raw.text, ...(p.raw.thread || []).map(t => t.text)].join('\n');
+  const GROUPS = [
+    ['all', 'すべて', () => true],
+    ['kiyo', 'きよ', by('@kiyo_money28')],
+    ['pun', 'ぷん', by('@i_have_a_pun')],
+    ['pupupu', 'ぷぷぷ博士', by('@pupupu_hakase')],
+    ['nyp', 'ぷるぷる', by('@nyp_qoo')],
+    ['yankee', 'ヤンキー系', p => YANKEE.test(postText(p)) || YANKEE_IDS.has(String(p.raw.id))],
+  ];
+  const OWN = new Set(['@umitsuru_fire', '@yamatsullu', '@soratsullu']);   // 自分の投稿は載せない
+  const groupBar = document.getElementById('groups');
+  let group = GROUPS.some(g => g[0] === location.hash.slice(1)) ? location.hash.slice(1) : 'all';
   const visiblePost = p => {
+    const handle = (p?.raw?.author?.handle || '').toLowerCase();
+    if (!p || p.raw?.own || OWN.has(handle)) return false;
+    if (handle === '@pupupu_hakase') return true;   // ぷぷぷ博士さんは表示回数に関係なく載せる
     const metrics = p?.raw?.metrics;
     const views = metrics?.views ?? metrics?.impressions;
     return Number.isFinite(views) && views > 1_000_000;
@@ -329,7 +344,7 @@
 
   function card(p) {
     const raw = p.raw, m = raw.metrics || {}, a = raw.author || {};
-    const box = el('article', 'post' + (raw.own ? ' own' : ''));
+    const box = el('article', 'post');
     const ph = el('div', 'ph');
     const firstLine = (raw.text || '').split('\n').find(s => s.trim()) || '（本文なし）';
     const h = el('h2', 'theme');
@@ -338,7 +353,6 @@
     ph.appendChild(h);
     ph.appendChild(el('span', 'who', `${a.name || ''} ${a.handle || ''}${a.followers != null ? '・フォロワー' + fmt(a.followers) : ''}`));
     ph.appendChild(el('span', 'who', '投稿 ' + fmtDate(raw.posted_at)));
-    if (raw.own) ph.appendChild(el('span', 'tag', '自分'));
     if (!p.analysis) ph.appendChild(el('span', 'tag new', '未分析'));
     box.appendChild(ph);
 
@@ -391,8 +405,16 @@
   }
 
   function render() {
-    const arr = ownOnly ? posts.filter(p => p.raw.own) : posts.slice();
-    const key = {views: 'views', likes: 'likes', bm: 'bookmarks'}[sortKey];
+    const arr = posts.filter(GROUPS.find(g => g[0] === group)[2]);
+    const key = {views: 'views'}[sortKey];
+    groupBar.textContent = '';
+    GROUPS.forEach(([id, label, test]) => {
+      const b = el('button', id === group ? 'on' : '', label);
+      b.appendChild(el('small', null, ' ' + posts.filter(test).length));
+      b.dataset.group = id;
+      b.setAttribute('aria-pressed', id === group);
+      groupBar.appendChild(b);
+    });
     arr.sort((x, y) => key
       ? (num((y.raw.metrics || {})[key]) ?? -1) - (num((x.raw.metrics || {})[key]) ?? -1)
       : y.no - x.no);
@@ -400,14 +422,14 @@
     list.textContent = '';
     count.textContent = `${arr.length}件`;
     if (!arr.length) {
-      list.appendChild(el('p', 'msg', ownOnly ? '自分の投稿はまだありません。' : 'まだ投稿がありません。グロッキーが集めると、ここに並びます。'));
+      list.appendChild(el('p', 'msg', group !== 'all' ? 'この絞り込みに当てはまる投稿は、まだありません。' : 'まだ投稿がありません。グロッキーが集めると、ここに並びます。'));
       return;
     }
     // 初期表示は新着50件。絞り込みや追加分は10件ずつ。
     let shown = 0;
     const more = el('button', 'more-posts');
     const addMore = () => {
-      const batch = !shown && !ownOnly && sortKey === 'new' ? FULL_PREVIEWS : 10;
+      const batch = !shown && group === 'all' && sortKey === 'new' ? FULL_PREVIEWS : 10;
       arr.slice(shown, shown + batch).forEach(p => list.insertBefore(card(p), more));
       shown = Math.min(arr.length, shown + batch);
       more.textContent = `もっと見る（残り${arr.length - shown}件）`;
@@ -423,11 +445,15 @@
     if (b.dataset.sort) {
       sortKey = b.dataset.sort;
       document.querySelectorAll('[data-sort]').forEach(x => x.classList.toggle('on', x === b));
-    } else if (b.dataset.filter === 'own') {
-      ownOnly = !ownOnly;
-      b.classList.toggle('on', ownOnly);
     }
     render();
+  });
+  groupBar.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    group = b.dataset.group;
+    history.replaceState(null, '', group === 'all' ? location.pathname : '#' + group);
+    render();
+    window.scrollTo(0, 0);
   });
 
   (async () => {
