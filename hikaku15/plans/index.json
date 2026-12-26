@@ -19319,7 +19319,7 @@
       "名前"
     ],
     "style_name": "ゆるい手描き線画のマンガ（No.64・No.72・No.350と同じ）",
-    "status": "全19枚作成済み",
+    "status": "投稿済み",
     "gafu_id": "No.112（No.64・72・350・369と同じ画風）",
     "img_gen": "chatgpt",
     "img_ext": "jpg",
@@ -19352,7 +19352,17 @@
       18,
       19
     ],
-    "cover": "436/images/01.jpg"
+    "cover": "436/images/01.jpg",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-26T18:36:36+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmy4857g21u6hp4075belmp48",
+      "url": "https://x.com/yamatsullu/status/2136758067077247347",
+      "text": "3年間セックスレスの妻が、妊娠した",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 437,
