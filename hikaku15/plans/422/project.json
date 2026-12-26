@@ -16,7 +16,7 @@
   "width": 1080,
   "height": 1620,
   "format": "2koma",
-  "format_name": "縦長2:3・上が建前、下が本音の2コマ・全20枚",
+  "format_name": "縦長2:3・実写の上下2写真（上＝建前／下＝本音）＋左上の札＋写真に直接重ねる字幕・全20枚",
   "image_count": 20,
   "initial_mode": "wait_for_explicit_generate_command",
   "bot_instruction": "common.md を読み（この段階では生成しない）、01.md〜20.md を順に読んで1ページ1枚ずつ、全20枚を縦長2:3（1080×1620px）で生成し、images/NN.jpg に保存する。最初の数枚で止めず、必ず20枚すべて作る。できあがったら、まず全ページをつなげた1枚の画像にして見せる。",
@@ -38,7 +38,7 @@
       "point": "「会いに来た」と言う客ほどツケがたまっている。銀座の売掛金は、まず担当とママがかぶる。1枚目でいちばん強く",
       "file": "01.md",
       "image": "images/01.jpg",
-      "generated": true
+      "generated": false
     },
     {
       "page": 2,
@@ -54,7 +54,8 @@
       "bottom": "ローン、あと24回",
       "point": "ママの着物は毎月新調で、1枚が車1台分。「形見」は営業用のひと言",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": false
     },
     {
       "page": 3,
@@ -70,7 +71,8 @@
       "bottom": "会社の受付は、もう知ってる",
       "point": "電話に出なくなった客には、昼に会社へ行く。銀座の集金はママの足",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": false
     },
     {
       "page": 4,
@@ -86,7 +88,8 @@
       "bottom": "客を何人、持ってく気だ",
       "point": "売れっ子がやめるとき、いちばんこわいのは客ごと連れていかれること。引き抜きは銀座の日常",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": false
     },
     {
       "page": 5,
@@ -102,7 +105,8 @@
       "bottom": "ご主人の好みは、私のほうが知ってる",
       "point": "酒の濃さ、きらいな食べ物、きげんの直し方。本妻より長く客を見ているのがママ",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": false
     },
     {
       "page": 6,
@@ -118,7 +122,8 @@
       "bottom": "ツケ120万が、香典になった",
       "point": "亡くなった客の売掛金は、遺族には請求しにくい。悲しみと赤字がいっしょに来る（故人を笑わない。ママのふところの話）",
       "file": "06.md",
-      "image": "images/06.jpg"
+      "image": "images/06.jpg",
+      "generated": false
     },
     {
       "page": 7,
@@ -134,7 +139,8 @@
       "bottom": "あんたの部長と、同級生",
       "point": "部長を新人のころから知っている。若い客の出世も左遷も、ママは先に聞いている",
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "generated": false
     },
     {
       "page": 8,
@@ -150,7 +156,8 @@
       "bottom": "今週、すし5回目",
       "point": "同伴は客の好きな店へ行く。みんな、すしが好き。月曜から金曜まで、すし",
       "file": "08.md",
-      "image": "images/08.jpg"
+      "image": "images/08.jpg",
+      "generated": false
     },
     {
       "page": 9,
@@ -166,7 +173,8 @@
       "bottom": "肝臓の数値、3けた",
       "point": "30年、毎晩飲むのが仕事。ママの闇は、体の中にもある",
       "file": "09.md",
-      "image": "images/09.jpg"
+      "image": "images/09.jpg",
+      "generated": false
     },
     {
       "page": 10,
@@ -182,7 +190,8 @@
       "bottom": "オチまで、言える",
       "point": "客の武勇伝は一字一句おぼえている。おどろく場所まで決まっている",
       "file": "10.md",
-      "image": "images/10.jpg"
+      "image": "images/10.jpg",
+      "generated": false
     },
     {
       "page": 11,
@@ -198,7 +207,8 @@
       "bottom": "前払いの30万、返せ",
       "point": "入店祝いの前払いとドレス代を持ったまま、消える子がいる。追いかけるのもママ",
       "file": "11.md",
-      "image": "images/11.jpg"
+      "image": "images/11.jpg",
+      "generated": false
     },
     {
       "page": 12,
@@ -214,7 +224,8 @@
       "bottom": "来月から、切られるぞそれ",
       "point": "その会社の役員も、この店の客。接待費が切られる話は、本人より先にママが聞いている",
       "file": "12.md",
-      "image": "images/12.jpg"
+      "image": "images/12.jpg",
+      "generated": false
     },
     {
       "page": 13,
@@ -230,7 +241,8 @@
       "bottom": "30年、同じ手で断ってる",
       "point": "「あしたの朝、早いの」でタクシーに乗せる。22歳から同じ手",
       "file": "13.md",
-      "image": "images/13.jpg"
+      "image": "images/13.jpg",
+      "generated": false
     },
     {
       "page": 14,
@@ -246,7 +258,8 @@
       "bottom": "家賃180万、花代40万",
       "point": "家賃、女の子の日給、花、氷、着物。店を開けるだけで、毎月お金が消えていく",
       "file": "14.md",
-      "image": "images/14.jpg"
+      "image": "images/14.jpg",
+      "generated": false
     },
     {
       "page": 15,
@@ -262,7 +275,8 @@
       "bottom": "先週の子と、ちがう",
       "point": "だれがだれを連れてきたか、ママは全部おぼえていて、全部だまっている",
       "file": "15.md",
-      "image": "images/15.jpg"
+      "image": "images/15.jpg",
+      "generated": false
     },
     {
       "page": 16,
@@ -278,7 +292,8 @@
       "bottom": "父親の愛人、全員知ってる",
       "point": "親子2代で通う店。息子が知らない父親の30年を、ママだけが知っている",
       "file": "16.md",
-      "image": "images/16.jpg"
+      "image": "images/16.jpg",
+      "generated": false
     },
     {
       "page": 17,
@@ -294,7 +309,8 @@
       "bottom": "帯を取ると、湿布だらけ",
       "point": "着物と帯で毎晩6時間。こしと肩は湿布だらけ。家では、だれにも見せない顔",
       "file": "17.md",
-      "image": "images/17.jpg"
+      "image": "images/17.jpg",
+      "generated": false
     },
     {
       "page": 18,
@@ -310,7 +326,8 @@
       "bottom": "寝るの、朝4時だぞ",
       "point": "閉店は午前1時、片づけて帰って寝るのは4時。接待ゴルフは、2時間寝て行く",
       "file": "18.md",
-      "image": "images/18.jpg"
+      "image": "images/18.jpg",
+      "generated": false
     },
     {
       "page": 19,
@@ -326,7 +343,8 @@
       "bottom": "やめたら、ツケが回収できない",
       "point": "やめた日に、売掛金はただの紙になる。引退できない本当の理由",
       "file": "19.md",
-      "image": "images/19.jpg"
+      "image": "images/19.jpg",
+      "generated": false
     },
     {
       "page": 20,
@@ -342,7 +360,8 @@
       "bottom": "……次も、ツケでいいわよ",
       "point": "1枚目の客が、380万をそろえて持ってきた。払う客は、また来てほしい客。目に光がもどる",
       "file": "20.md",
-      "image": "images/20.jpg"
+      "image": "images/20.jpg",
+      "generated": false
     }
   ],
   "title_candidates": [
@@ -355,8 +374,8 @@
     "銀座のママの本音。\n\n↑お客さまに言うこと\n↓心の声",
     "「ママに会いに来たよ」\n\nママ（先月のツケ、380万な）"
   ],
-  "memo": "52歳の銀座のママの、客に言う笑顔のひと言（上）と本音（下）。1枚目は「まあ、うれしい♡」と光のない目元の大アップ「先月のツケ、380万な」。本音はお金・人・体の数字に寄せ、20枚目だけ1枚目と同じ構図で、ツケを全額払いに来た客に目の光がもどる。",
-  "status": "1枚目作成済み（全20枚）",
+  "memo": "52歳の銀座のママの、客に言う笑顔のひと言（上）と本音（下）。1枚目は「まあ、うれしい♡」と光のない目元の大アップ「先月のツケ、380万な」。本音はお金・人・体の数字に寄せ、20枚目だけ1枚目と同じ構図で、ツケを全額払いに来た客に目の光がもどる。 12/26に本人の指示で、漫画版から実写版に変更（吹き出しをやめ、写真に直接重ねる字幕に）。",
+  "status": "実写版の1〜5枚目を作成中",
   "fact_check": [
     {
       "page": "全体",
@@ -366,14 +385,11 @@
     }
   ],
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/422/",
-  "cover": "422/images/01.jpg",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
   "img_gen_note": "ChatGPTで1枚目を作成。",
   "generator": "ChatGPT",
   "image_note": "ChatGPTで1枚目を作成。",
-  "generated_pages": [
-    1
-  ]
+  "generated_pages": []
 }
