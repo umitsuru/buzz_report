@@ -238,7 +238,8 @@
       "age": 40,
       "point": "40歳、立場が逆転しはじめる。疲れている妻にとって、早いことは長所になった。",
       "file": "12.md",
-      "image": "images/12.jpg"
+      "image": "images/12.jpg",
+      "generated": true
     },
     {
       "page": 13,
@@ -255,7 +256,8 @@
       "age": 43,
       "point": "早い男は疲れが残らない。遅い男は、43歳の体が次の日までもたない。",
       "file": "13.md",
-      "image": "images/13.jpg"
+      "image": "images/13.jpg",
+      "generated": true
     },
     {
       "page": 14,
@@ -272,7 +274,8 @@
       "age": 45,
       "point": "早い男は、ドラマの続きに間に合う。遅い男は、見るつもりだった映画を丸ごと1本見のがす。",
       "file": "14.md",
-      "image": "images/14.jpg"
+      "image": "images/14.jpg",
+      "generated": true
     },
     {
       "page": 15,
@@ -289,7 +292,8 @@
       "age": 48,
       "point": "性格まで同じだった。早い男は何でもすぐ終わる。遅い男は、別れるのにも時間がかかる。",
       "file": "15.md",
-      "image": "images/15.jpg"
+      "image": "images/15.jpg",
+      "generated": true
     },
     {
       "page": 16,
@@ -306,7 +310,8 @@
       "age": 50,
       "point": "元気になる薬は、時間までは変えてくれない。遅い男が元気になると、相手のほうが困る。",
       "file": "16.md",
-      "image": "images/16.jpg"
+      "image": "images/16.jpg",
+      "generated": true
     },
     {
       "page": 17,
@@ -388,7 +393,7 @@
     "「え、もう？」\n「え、まだ？」\n\nどっちの人生が幸せか。"
   ],
   "memo": "夜が早い男と遅い男の20歳〜70歳を、正方形の上下2写真と字幕1行ずつでくらべる20枚。1枚目は「え、もう？」／「え、まだ？」。若いころは早い男が笑われるが、となりの部屋からの苦情（32歳）と40歳の妻の返事から立場が入れかわり、最後は「え、もう40年？」／「え、まだ婚活？」で1枚目に返る。夜の場面そのものは描かず、相手の顔・時計・薬・友だち・医者で見せる。",
-  "status": "1〜11枚目作成済み",
+  "status": "1〜16枚目作成済み",
   "fact_check": [
     {
       "claim": "事実確認が必要な数字・医学の説明は入れていない",
@@ -401,9 +406,9 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜11枚目作成済み。",
+  "img_gen_note": "ChatGPTで1〜16枚目作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜11枚目作成済み。",
+  "image_note": "ChatGPTで1〜16枚目作成済み。",
   "generated_pages": [
     1,
     2,
@@ -415,6 +420,11 @@
     8,
     9,
     10,
-    11
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
   ]
 }
