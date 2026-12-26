@@ -308,7 +308,7 @@
       "generated": true
     }
   ],
-  "status": "全19枚（2〜16枚目まで描き直し済み）",
+  "status": "全19枚作成済み",
   "generated_pages": [
     1,
     2,
@@ -333,7 +333,7 @@
   "img_gen": "mix",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで2〜16枚目を描き直し。旧版はimages/old_v4/に保存。",
+  "img_gen_note": "ChatGPTで2〜19枚目を描き直し。旧版はimages/old_v4/に保存。",
   "img_by": [
     {
       "ai": "ChatGPT",
