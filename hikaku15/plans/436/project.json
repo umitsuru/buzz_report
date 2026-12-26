@@ -333,7 +333,7 @@
   "img_gen": "mix",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで2〜19枚目を描き直し。旧版はimages/old_v4/に保存。",
+  "img_gen_note": "ChatGPTで2〜19枚目を描き直し。旧版はimages/old_v4/に保存。2・3・5・6・7・8・9・13枚目を正方形で再作成し、直前の版はimages/old_v5/に保存。",
   "img_by": [
     {
       "ai": "ChatGPT",
