@@ -16636,7 +16636,7 @@
     "img_gen": "chatgpt",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+    "img_gen_note": "ChatGPTで1〜5枚目作成済み。",
     "img_by": [
       {
         "ai": "ChatGPT",
