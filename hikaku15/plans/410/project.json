@@ -162,7 +162,7 @@
       "point": "新婚3か月なのに、札は5か月前。入籍より前から、1回もない。",
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 7,
@@ -186,7 +186,7 @@
       "point": "仲が悪いはずの両親が、そろって「昨夜」。子どもがいちばん知りたくない情報。 夫は手前に少し入るだけで、札は出さない。",
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 8,
@@ -208,7 +208,7 @@
       "point": "夜ふかしを注意する先生の頭に「きょう 午前3時」。クマの理由が分かる。",
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 9,
@@ -230,7 +230,7 @@
       "point": "ありがたい話が、頭の上の2文字で何も入ってこない。",
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 10,
@@ -252,7 +252,7 @@
       "point": "うそは言っていない。彼氏は、いない。",
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 11,
@@ -504,20 +504,25 @@
     "頭の上に『最後にした日』が出る世界。\nいちばん見たくなかったのは、実家の両親の「昨夜」。"
   ],
   "memo": "手本No.393（情報札の上下写真）の形で、札を「最後にした日」1種類にしぼった。36歳の夫（4か月前）と妻（3日前）の日付が合わない話を1枚目・16〜20枚目の軸にして、あいだの2〜15枚目は単発ネタ。オチは19枚目「夫婦は もう1年 していない」→「あなたの4か月前も 私じゃない」で、二人とも相手は別の人という両成敗。20枚目は1枚目の朝に戻り「今夜 残業」「私も 女子会」。夫の札は7・17枚目だけ出さない（頭の上が画面の外）。12枚目は妻が紺色のコートで出る。 12/26に本人の指示で、左はしの縦の帯をやめ、各写真の左上の札に変更（写真は横はばいっぱい）。",
-  "status": "1〜5枚目作成済み",
+  "status": "1〜10枚目作成済み",
   "fact_check": "事実確認が必要な内容なし（すべて架空の設定）。Web検索は使っていない。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/410/",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜5枚目作成済み。",
+  "img_gen_note": "ChatGPTで1〜10枚目作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜5枚目作成済み。",
+  "image_note": "ChatGPTで1〜10枚目作成済み。",
   "generated_pages": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
   ]
 }
