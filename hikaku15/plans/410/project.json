@@ -392,7 +392,7 @@
       "point": "妻を疑っていた夫の「4か月前」は、大阪出張の夜。家ではない。",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 17,
@@ -418,7 +418,7 @@
       "point": "妻と同じ「3日前」をさがしたら、3人もいた。だれも信じられない。 夫は手前に横顔だけで、札は出さない。",
       "file": "17.md",
       "image": "images/17.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 18,
@@ -442,7 +442,7 @@
       "point": "1日がまんした夫が、ついに聞く。",
       "file": "18.md",
       "image": "images/18.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 19,
@@ -466,7 +466,7 @@
       "point": "種明かし。夫婦どうしでは1年していない。だから妻の「3日前」も夫の「4か月前」も、相手は別の人。責めていた夫も同じことをしていた。",
       "file": "19.md",
       "image": "images/19.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 20,
@@ -490,7 +490,7 @@
       "point": "1枚目と同じ朝に戻る。札は合わないまま、2人とも目を合わせずに今夜の「予定」だけ言う。どちらも行き先は聞かない。",
       "file": "20.md",
       "image": "images/20.jpg",
-      "generated": false
+      "generated": true
     }
   ],
   "title_candidates": [
@@ -504,15 +504,15 @@
     "頭の上に『最後にした日』が出る世界。\nいちばん見たくなかったのは、実家の両親の「昨夜」。"
   ],
   "memo": "手本No.393（情報札の上下写真）の形で、札を「最後にした日」1種類にしぼった。36歳の夫（4か月前）と妻（3日前）の日付が合わない話を1枚目・16〜20枚目の軸にして、あいだの2〜15枚目は単発ネタ。オチは19枚目「夫婦は もう1年 していない」→「あなたの4か月前も 私じゃない」で、二人とも相手は別の人という両成敗。20枚目は1枚目の朝に戻り「今夜 残業」「私も 女子会」。夫の札は7・17枚目だけ出さない（頭の上が画面の外）。12枚目は妻が紺色のコートで出る。 12/26に本人の指示で、左はしの縦の帯をやめ、各写真の左上の札に変更（写真は横はばいっぱい）。",
-  "status": "1〜15枚目作成済み",
+  "status": "全20枚作成済み",
   "fact_check": "事実確認が必要な内容なし（すべて架空の設定）。Web検索は使っていない。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/410/",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜15枚目作成済み。",
+  "img_gen_note": "ChatGPTで全20枚作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜15枚目作成済み。",
+  "image_note": "ChatGPTで全20枚作成済み。",
   "generated_pages": [
     1,
     2,
@@ -528,6 +528,11 @@
     12,
     13,
     14,
-    15
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ]
 }
