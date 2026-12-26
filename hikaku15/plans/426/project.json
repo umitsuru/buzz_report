@@ -240,7 +240,8 @@
       "bottom": "返事は 寝息",
       "point": "話し始めて3分。聞いていたのは最初の一言だけ。",
       "file": "12.md",
-      "image": "images/12.jpg"
+      "image": "images/12.jpg",
+      "generated": true
     },
     {
       "page": 13,
@@ -257,7 +258,8 @@
       "bottom": "引き出しに 保険証券",
       "point": "同じ引き出しの中身が、今夜のための物から、もしもの時のための物に変わる。",
       "file": "13.md",
-      "image": "images/13.jpg"
+      "image": "images/13.jpg",
+      "generated": true
     },
     {
       "page": 14,
@@ -274,7 +276,8 @@
       "bottom": "今日って 何の日だっけ",
       "point": "10回目の結婚記念日。2人そろって忘れているので、けんかにもならない。",
       "file": "14.md",
-      "image": "images/14.jpg"
+      "image": "images/14.jpg",
+      "generated": true
     },
     {
       "page": 15,
@@ -291,7 +294,8 @@
       "bottom": "かかとで 起こされた",
       "point": "起こし方は、口からかかとへ。妻はふり向きもしない。",
       "file": "15.md",
-      "image": "images/15.jpg"
+      "image": "images/15.jpg",
+      "generated": true
     },
     {
       "page": 16,
@@ -308,7 +312,8 @@
       "bottom": "寝言は 「すみません部長」",
       "point": "夢に出てくる相手が、妻から部長になった。妻は怒らず、ただ気の毒がる。",
       "file": "16.md",
-      "image": "images/16.jpg"
+      "image": "images/16.jpg",
+      "generated": true
     },
     {
       "page": 17,
@@ -390,16 +395,16 @@
     "1年目「今夜は寝かせないよ」\n10年目「絶対に起こさないで」"
   ],
   "memo": "上下型（手本No.383の形を正方形・帯なしにしたもの）。同じ夫婦・同じ寝室で、物（キャンドル→耳せんと胃薬、引き出しの中身）と距離と言葉が10年でどう変わるかを単発20本で見せる。夜のことは「月に20回／年に2回（盆と正月）」「0.01ミリ」など言葉と数字だけで、絵にはしない。20枚目は1枚目と同じ構図で、「寝かせない」と言う側が妻に入れかわる（理由は家計）。",
-  "status": "1〜11枚目作成済み",
+  "status": "1〜16枚目作成済み",
   "fact_check": "Web検索なし。回数（月に20回、年に2回）や年数（鍵は3年前に壊れた）は架空の夫婦の設定で、統計として示していない。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/426/",
   "cover": "426/images/01.jpg",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜11枚目作成済み。",
+  "img_gen_note": "ChatGPTで1〜16枚目作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜11枚目作成済み。",
+  "image_note": "ChatGPTで1〜16枚目作成済み。",
   "generated_pages": [
     1,
     2,
@@ -411,6 +416,11 @@
     8,
     9,
     10,
-    11
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
   ]
 }
