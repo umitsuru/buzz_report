@@ -5,7 +5,7 @@
   "gafu_id": "オリジナル",
   "style_name": "本物のLINEに近いダークモードのトーク画面（No.398・No.403の写真なし版と同じ縮尺・色）",
   "status": "全20枚作成済み",
-  "memo": "1枚ごとに完結する単発20本。夫がAIの文をコピペして送り、ごまかしたつもりが1か所だけ消し忘れていて（「真由子】へ」「（妻用）」「この回答は役に立ちましたか？」など）、妻に短く突っこまれる。最後は妻も「健太】へ」。12/26夜に本人の指示で、続きものの前の版（全16枚・images/old_v1、old_v1_md）から作り直した。",
+  "memo": "1枚ごとに完結する単発20本。夫が、AIに書いてもらった文をコピペして送り、ふつうのLINEの文に消し忘れが1か所だけ残っている（「真由子】へ」「（妻用）」「※ホテルの件には触れていません」など）。妻が残った所だけを短く突っこむ。貼った文は必ず1つの吹き出しにまとめる。最後は妻も「健太】へ」。12/26夜、本人の指示で2回作り直した（続きもの版＝old_v1、1回目の単発版＝old_v2）。",
   "created": "2026-12-26",
   "maker": "claude",
   "acc": "うみつる",
@@ -71,7 +71,7 @@
     {
       "page": 3,
       "label": "3/20",
-      "title": "役に立ちましたか？",
+      "title": "※ホテルの件には",
       "file": "03.md",
       "image": "images/03.jpg",
       "generated": true
@@ -79,7 +79,7 @@
     {
       "page": 4,
       "label": "4/20",
-      "title": "ご要望にはお応えできません",
+      "title": "（ここに思い出を1つ）",
       "file": "04.md",
       "image": "images/04.jpg",
       "generated": true
@@ -87,7 +87,7 @@
     {
       "page": 5,
       "label": "5/20",
-      "title": "妻のセリフまで",
+      "title": "機嫌が直ったら",
       "file": "05.md",
       "image": "images/05.jpg",
       "generated": true
@@ -95,7 +95,7 @@
     {
       "page": 6,
       "label": "6/20",
-      "title": "なぜなら",
+      "title": "案3（いちばん無難）",
       "file": "06.md",
       "image": "images/06.jpg",
       "generated": true
@@ -103,7 +103,7 @@
     {
       "page": 7,
       "label": "7/20",
-      "title": "一般的に",
+      "title": "※名前は変えてください",
       "file": "07.md",
       "image": "images/07.jpg",
       "generated": true
@@ -111,7 +111,7 @@
     {
       "page": 8,
       "label": "8/20",
-      "title": "自然な言い訳を3つ",
+      "title": "**世界一きれい**",
       "file": "08.md",
       "image": "images/08.jpg",
       "generated": true
@@ -119,7 +119,7 @@
     {
       "page": 9,
       "label": "9/20",
-      "title": "0時ちょうどに送ると",
+      "title": "信ぴょう性：中",
       "file": "09.md",
       "image": "images/09.jpg",
       "generated": true
@@ -127,7 +127,7 @@
     {
       "page": 10,
       "label": "10/20",
-      "title": "貴重なご意見",
+      "title": "言い訳っぽくならないように",
       "file": "10.md",
       "image": "images/10.jpg",
       "generated": true
@@ -135,7 +135,7 @@
     {
       "page": 11,
       "label": "11/20",
-      "title": "AとB",
+      "title": "〇〇",
       "file": "11.md",
       "image": "images/11.jpg",
       "generated": true
@@ -143,7 +143,7 @@
     {
       "page": 12,
       "label": "12/20",
-      "title": "考えられる理由は3つ",
+      "title": "もっと短くもできます",
       "file": "12.md",
       "image": "images/12.jpg",
       "generated": true
@@ -151,7 +151,7 @@
     {
       "page": 13,
       "label": "13/20",
-      "title": "私は医師ではありません",
+      "title": "AとB",
       "file": "13.md",
       "image": "images/13.jpg",
       "generated": true
@@ -159,7 +159,7 @@
     {
       "page": 14,
       "label": "14/20",
-      "title": "〇〇ちゃん",
+      "title": "やり直す",
       "file": "14.md",
       "image": "images/14.jpg",
       "generated": true
@@ -167,7 +167,7 @@
     {
       "page": 15,
       "label": "15/20",
-      "title": "やり直す",
+      "title": "と送ると自然です",
       "file": "15.md",
       "image": "images/15.jpg",
       "generated": true
@@ -183,7 +183,7 @@
     {
       "page": 17,
       "label": "17/20",
-      "title": "彼女向け",
+      "title": "母にも妻にも使える",
       "file": "17.md",
       "image": "images/17.jpg",
       "generated": true
@@ -191,7 +191,7 @@
     {
       "page": 18,
       "label": "18/20",
-      "title": "信ぴょう性：中",
+      "title": "件名：昨夜の件",
       "file": "18.md",
       "image": "images/18.jpg",
       "generated": true
@@ -199,7 +199,7 @@
     {
       "page": 19,
       "label": "19/20",
-      "title": "真由子様",
+      "title": "ご要望にはお応えできません",
       "file": "19.md",
       "image": "images/19.jpg",
       "generated": true
