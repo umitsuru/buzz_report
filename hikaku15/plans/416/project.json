@@ -267,7 +267,8 @@
         "字幕：夫は節約のために　家事を覚えた"
       ],
       "file": "17.md",
-      "image": "images/17.jpg"
+      "image": "images/17.jpg",
+      "generated": true
     },
     {
       "page": 18,
@@ -281,7 +282,8 @@
         "字幕：請求書は　逆向きになった"
       ],
       "file": "18.md",
-      "image": "images/18.jpg"
+      "image": "images/18.jpg",
+      "generated": true
     },
     {
       "page": 19,
@@ -296,7 +298,8 @@
         "字幕：半分ずつやると　請求は消えた"
       ],
       "file": "19.md",
-      "image": "images/19.jpg"
+      "image": "images/19.jpg",
+      "generated": true
     },
     {
       "page": 20,
@@ -309,7 +312,8 @@
         "字幕：1年後　焼肉は妻のおごり／夫はもう何も言えない"
       ],
       "file": "20.md",
-      "image": "images/20.jpg"
+      "image": "images/20.jpg",
+      "generated": true
     }
   ],
   "title_candidates": [
@@ -331,16 +335,16 @@
     "月末": "83,000＋30,000−70,000＝43,000円",
     "不足": "43,000−こづかい30,000＝13,000円＝風呂そうじ200×65回"
   },
-  "status": "1〜16枚目作成済み",
+  "status": "全20枚作成済み",
   "fact_check": "事実の確認が必要な内容はなし（すべて架空の家庭の金額）。Web検索はしていない。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/416/",
   "cover": "416/images/01.jpg",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜16枚目作成済み。",
+  "img_gen_note": "ChatGPTで全20枚作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜16枚目作成済み。",
+  "image_note": "ChatGPTで全20枚作成済み。",
   "generated_pages": [
     1,
     2,
@@ -357,6 +361,10 @@
     13,
     14,
     15,
-    16
+    16,
+    17,
+    18,
+    19,
+    20
   ]
 }
