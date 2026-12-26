@@ -150,7 +150,8 @@
       "bottom": "パックのまま 就寝",
       "point": "1年目は寝顔まで作っていた。10年目は白い顔のまま朝をむかえる。",
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "generated": true
     },
     {
       "page": 8,
@@ -167,7 +168,8 @@
       "bottom": "寝る前に 育毛剤",
       "point": "気にする場所が、口から頭に移った。",
       "file": "08.md",
-      "image": "images/08.jpg"
+      "image": "images/08.jpg",
+      "generated": true
     },
     {
       "page": 9,
@@ -184,7 +186,8 @@
       "bottom": "マットレスは 腰で選んだ",
       "point": "選ぶ基準が、2人の好みから腰に変わる。30代後半の「わかる」。",
       "file": "09.md",
-      "image": "images/09.jpg"
+      "image": "images/09.jpg",
+      "generated": true
     },
     {
       "page": 10,
@@ -201,7 +204,8 @@
       "bottom": "豆電球で 生存確認",
       "point": "明かりの役目が、ムードづくりから「息してる？」に変わる。",
       "file": "10.md",
-      "image": "images/10.jpg"
+      "image": "images/10.jpg",
+      "generated": true
     },
     {
       "page": 11,
@@ -218,7 +222,8 @@
       "bottom": "最後に洗ったの いつ？",
       "point": "2人とも思い出せない。思い出せないことが答え。",
       "file": "11.md",
-      "image": "images/11.jpg"
+      "image": "images/11.jpg",
+      "generated": true
     },
     {
       "page": 12,
@@ -385,22 +390,27 @@
     "1年目「今夜は寝かせないよ」\n10年目「絶対に起こさないで」"
   ],
   "memo": "上下型（手本No.383の形を正方形・帯なしにしたもの）。同じ夫婦・同じ寝室で、物（キャンドル→耳せんと胃薬、引き出しの中身）と距離と言葉が10年でどう変わるかを単発20本で見せる。夜のことは「月に20回／年に2回（盆と正月）」「0.01ミリ」など言葉と数字だけで、絵にはしない。20枚目は1枚目と同じ構図で、「寝かせない」と言う側が妻に入れかわる（理由は家計）。",
-  "status": "1〜6枚目作成済み",
+  "status": "1〜11枚目作成済み",
   "fact_check": "Web検索なし。回数（月に20回、年に2回）や年数（鍵は3年前に壊れた）は架空の夫婦の設定で、統計として示していない。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/426/",
   "cover": "426/images/01.jpg",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜6枚目作成済み。",
+  "img_gen_note": "ChatGPTで1〜11枚目作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜6枚目作成済み。",
+  "image_note": "ChatGPTで1〜11枚目作成済み。",
   "generated_pages": [
     1,
     2,
     3,
     4,
     5,
-    6
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
   ]
 }
