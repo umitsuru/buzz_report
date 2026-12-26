@@ -42,7 +42,7 @@
       "point": "この世界の決まりと、主人公の悩みが1枚で分かるページ。夫は4か月前、妻は3日前。合わない。",
       "file": "01.md",
       "image": "images/01.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 2,
@@ -68,7 +68,7 @@
       "point": "全員の頭の上に日付が出ている世界。「今朝」の人が、いちばん気まずい。",
       "file": "02.md",
       "image": "images/02.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 3,
@@ -90,7 +90,7 @@
       "point": "えらそうな夫婦論の真上に「11年前」。本当に会話しかしていない。",
       "file": "03.md",
       "image": "images/03.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 4,
@@ -114,7 +114,7 @@
       "point": "きょうの分は時刻まで出る。同じ昼休みの同じ時刻が、2人の頭にならぶ。",
       "file": "04.md",
       "image": "images/04.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 5,
@@ -140,7 +140,7 @@
       "point": "「全然よ〜」は、3人のうち2人がうそ。本当の1人だけが、笑えなくなっている。",
       "file": "05.md",
       "image": "images/05.jpg",
-      "generated": false
+      "generated": true
     },
     {
       "page": 6,
@@ -504,14 +504,20 @@
     "頭の上に『最後にした日』が出る世界。\nいちばん見たくなかったのは、実家の両親の「昨夜」。"
   ],
   "memo": "手本No.393（情報札の上下写真）の形で、札を「最後にした日」1種類にしぼった。36歳の夫（4か月前）と妻（3日前）の日付が合わない話を1枚目・16〜20枚目の軸にして、あいだの2〜15枚目は単発ネタ。オチは19枚目「夫婦は もう1年 していない」→「あなたの4か月前も 私じゃない」で、二人とも相手は別の人という両成敗。20枚目は1枚目の朝に戻り「今夜 残業」「私も 女子会」。夫の札は7・17枚目だけ出さない（頭の上が画面の外）。12枚目は妻が紺色のコートで出る。 12/26に本人の指示で、左はしの縦の帯をやめ、各写真の左上の札に変更（写真は横はばいっぱい）。",
-  "status": "1〜20枚目を作成中",
+  "status": "1〜5枚目作成済み",
   "fact_check": "事実確認が必要な内容なし（すべて架空の設定）。Web検索は使っていない。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/410/",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "img_gen_note": "ChatGPTで1〜5枚目作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1枚目を作成。",
-  "generated_pages": []
+  "image_note": "ChatGPTで1〜5枚目作成済み。",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
 }
