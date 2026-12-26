@@ -148,7 +148,8 @@
       "age": 28,
       "point": "理由は正反対なのに、ベンチに残された顔は同じ。早い男はこの彼女とはここで終わり、2年後に別の人と結婚する。",
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "generated": true
     },
     {
       "page": 8,
@@ -165,7 +166,8 @@
       "age": 30,
       "point": "早い男の新婚旅行は予定どおり。遅い男は5泊して、朝食を1回も食べていない。",
       "file": "08.md",
-      "image": "images/08.jpg"
+      "image": "images/08.jpg",
+      "generated": true
     },
     {
       "page": 9,
@@ -182,7 +184,8 @@
       "age": 32,
       "point": "早い男は、壁のうすいアパートでも近所と仲よし。遅い男は、となりから3回言われて住めなくなった。ここから少しずつ立場が変わる。",
       "file": "09.md",
-      "image": "images/09.jpg"
+      "image": "images/09.jpg",
+      "generated": true
     },
     {
       "page": 10,
@@ -199,7 +202,8 @@
       "age": 35,
       "point": "同じ夜、同じ姿勢、同じ真剣さ。調べていることだけが正反対。おたがいが、相手になりたい。",
       "file": "10.md",
-      "image": "images/10.jpg"
+      "image": "images/10.jpg",
+      "generated": true
     },
     {
       "page": 11,
@@ -216,7 +220,8 @@
       "age": 38,
       "point": "同じ棚の前で、えらぶ物が逆。どちらも、レジに持っていく顔は同じ。",
       "file": "11.md",
-      "image": "images/11.jpg"
+      "image": "images/11.jpg",
+      "generated": true
     },
     {
       "page": 12,
@@ -383,7 +388,7 @@
     "「え、もう？」\n「え、まだ？」\n\nどっちの人生が幸せか。"
   ],
   "memo": "夜が早い男と遅い男の20歳〜70歳を、正方形の上下2写真と字幕1行ずつでくらべる20枚。1枚目は「え、もう？」／「え、まだ？」。若いころは早い男が笑われるが、となりの部屋からの苦情（32歳）と40歳の妻の返事から立場が入れかわり、最後は「え、もう40年？」／「え、まだ婚活？」で1枚目に返る。夜の場面そのものは描かず、相手の顔・時計・薬・友だち・医者で見せる。",
-  "status": "1〜6枚目作成済み",
+  "status": "1〜11枚目作成済み",
   "fact_check": [
     {
       "claim": "事実確認が必要な数字・医学の説明は入れていない",
@@ -396,15 +401,20 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜6枚目作成済み。",
+  "img_gen_note": "ChatGPTで1〜11枚目作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜6枚目作成済み。",
+  "image_note": "ChatGPTで1〜11枚目作成済み。",
   "generated_pages": [
     1,
     2,
     3,
     4,
     5,
-    6
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
   ]
 }
