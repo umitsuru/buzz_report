@@ -123,7 +123,8 @@
         "字幕：義母の電話は　40分で1000円"
       ],
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "generated": true
     },
     {
       "page": 8,
@@ -137,7 +138,8 @@
         "字幕：夫も　請求書を出した"
       ],
       "file": "08.md",
-      "image": "images/08.jpg"
+      "image": "images/08.jpg",
+      "generated": true
     },
     {
       "page": 9,
@@ -150,7 +152,8 @@
         "字幕：飯は　妻の金だった"
       ],
       "file": "09.md",
-      "image": "images/09.jpg"
+      "image": "images/09.jpg",
+      "generated": true
     },
     {
       "page": 10,
@@ -164,7 +167,8 @@
         "字幕：請求したら　請求が増えた"
       ],
       "file": "10.md",
-      "image": "images/10.jpg"
+      "image": "images/10.jpg",
+      "generated": true
     },
     {
       "page": 11,
@@ -177,7 +181,8 @@
         "字幕：終電のあとの迎え　2000円"
       ],
       "file": "11.md",
-      "image": "images/11.jpg"
+      "image": "images/11.jpg",
+      "generated": true
     },
     {
       "page": 12,
@@ -321,22 +326,27 @@
     "月末": "83,000＋30,000−70,000＝43,000円",
     "不足": "43,000−こづかい30,000＝13,000円＝風呂そうじ200×65回"
   },
-  "status": "1〜6枚目作成済み",
+  "status": "1〜11枚目作成済み",
   "fact_check": "事実の確認が必要な内容はなし（すべて架空の家庭の金額）。Web検索はしていない。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/416/",
   "cover": "416/images/01.jpg",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜6枚目作成済み。",
+  "img_gen_note": "ChatGPTで1〜11枚目作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜6枚目作成済み。",
+  "image_note": "ChatGPTで1〜11枚目作成済み。",
   "generated_pages": [
     1,
     2,
     3,
     4,
     5,
-    6
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
   ]
 }
