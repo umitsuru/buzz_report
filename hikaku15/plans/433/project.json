@@ -14,7 +14,7 @@
   "aspect_ratio": "1:1",
   "format": "aruaru",
   "format_name": "正方形1:1・白い見出し＋ひと言・１枚１場面・全20枚",
-  "status": "1〜10枚目作成済み",
+  "status": "1〜15枚目作成済み",
   "memo": "No.326「泊まりに来る前の1時間」の続きの気持ちで、彼が帰った直後から夜までを時間の見出しで進める。全部ひとりの場面で、20枚目だけ彼の側を見せて1枚目に返す。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/433/",
   "image_count": 20,
@@ -336,13 +336,18 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
   ],
   "cover": "433/images/01.jpg",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜10枚目を作成。",
+  "img_gen_note": "ChatGPTで1〜15枚目を作成。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜10枚目を作成。"
+  "image_note": "ChatGPTで1〜15枚目を作成。"
 }
