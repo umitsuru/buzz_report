@@ -210,7 +210,8 @@
       "bottom": "全員 言いわけが「残業」だった",
       "point": "つかまる人の言いわけは、みんな同じ。だからつかまる。",
       "file": "12.md",
-      "image": "images/12.jpg"
+      "image": "images/12.jpg",
+      "generated": true
     },
     {
       "page": 13,
@@ -225,7 +226,8 @@
       "bottom": "誘われた時しか 使えない",
       "point": "オートマ限定のようなもの。安いけれど、自分からは何もできない。出番は来ない。",
       "file": "13.md",
-      "image": "images/13.jpg"
+      "image": "images/13.jpg",
+      "generated": true
     },
     {
       "page": 14,
@@ -240,7 +242,8 @@
       "bottom": "母（72）は 更新に行った",
       "point": "やめるのは父だけ。母はまだまだ現役。",
       "file": "14.md",
-      "image": "images/14.jpg"
+      "image": "images/14.jpg",
+      "generated": true
     },
     {
       "page": 15,
@@ -255,7 +258,8 @@
       "bottom": "ペーパーだった（相手ゼロ）",
       "point": "無事故の理由は、一度も乗っていないから。ゴールドの大半はこれ。",
       "file": "15.md",
-      "image": "images/15.jpg"
+      "image": "images/15.jpg",
+      "generated": true
     },
     {
       "page": 16,
@@ -270,7 +274,8 @@
       "bottom": "出したのは 浮気免許だった",
       "point": "財布に2枚入れておくから、こうなる。一度も使っていないのに。",
       "file": "16.md",
-      "image": "images/16.jpg"
+      "image": "images/16.jpg",
+      "generated": true
     },
     {
       "page": 17,
@@ -344,16 +349,16 @@
     "ゴールド免許の大半は、ペーパーです。"
   ],
   "memo": "運転免許のしくみ（学科・仮免・路上・点数・免停・更新・ゴールド・限定）を、そのまま浮気に置きかえた20枚。1〜8枚目は夫の教習、9〜16枚目は部長・同期・課長・両親の小ネタ、17〜20枚目は試験官の妻で落とす。最後は妻のゴールド免許で、無免許でつかまる1枚目に返す。",
-  "status": "1〜11枚目作成済み",
+  "status": "1〜16枚目作成済み",
   "fact_check": [],
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/427/",
   "cover": "427/images/01.jpg",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜11枚目作成済み。",
+  "img_gen_note": "ChatGPTで1〜16枚目作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜11枚目作成済み。",
+  "image_note": "ChatGPTで1〜16枚目作成済み。",
   "generated_pages": [
     1,
     2,
@@ -365,6 +370,11 @@
     8,
     9,
     10,
-    11
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
   ]
 }
