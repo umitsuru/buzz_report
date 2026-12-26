@@ -266,7 +266,8 @@
       "winner": "どっちも負け",
       "point": "きょうだいの恋人がらみの、大人の毒。妹のせいではない",
       "file": "11.md",
-      "image": "images/11.jpg"
+      "image": "images/11.jpg",
+      "generated": true
     },
     {
       "page": 12,
@@ -287,7 +288,8 @@
       "winner": "上の勝ち",
       "point": "1枚目の写真の差が、孫の代でもくり返される",
       "file": "12.md",
-      "image": "images/12.jpg"
+      "image": "images/12.jpg",
+      "generated": true
     },
     {
       "page": 13,
@@ -308,7 +310,8 @@
       "winner": "上の勝ち（？）",
       "point": "全部背負う長女と、何も知らされない末っ子。信用の差",
       "file": "13.md",
-      "image": "images/13.jpg"
+      "image": "images/13.jpg",
+      "generated": true
     },
     {
       "page": 14,
@@ -329,7 +332,8 @@
       "winner": "下の勝ち",
       "point": "長女の3万が、親を通って末っ子に流れている",
       "file": "14.md",
-      "image": "images/14.jpg"
+      "image": "images/14.jpg",
+      "generated": true
     },
     {
       "page": 15,
@@ -350,7 +354,8 @@
       "winner": "下の勝ち",
       "point": "ほめ言葉は長女に、お金は末っ子に",
       "file": "15.md",
-      "image": "images/15.jpg"
+      "image": "images/15.jpg",
+      "generated": true
     },
     {
       "page": 16,
@@ -469,7 +474,7 @@
     "長女「親に仕送り、月3万」\n末っ子「親から仕送り、月3万」\n\nあなたはどっち？"
   ],
   "memo": "5歳ちがいの姉妹を、ゆるい真顔の絵（No.158の絵柄）で上下にならべる20枚。子ども時代は写真・服・門限のおだやかな差にとどめ、大人になってからの毒（元彼の「妹、かわいいね」、親への仕送りが末っ子に流れる、年2回来る末っ子のほうが父に喜ばれる、介護10年で遺産は半分）を多めにした。最後は長女「次は、末っ子に生まれたい」、末っ子「一度くらい、頼られてみたかった」。",
-  "status": "1〜10枚目作成済み",
+  "status": "1〜15枚目作成済み",
   "fact_check": [
     {
       "claim": "19枚目「介護10年。遺産は、きっちり半分」「きょうだいは平等でしょ？」",
@@ -487,9 +492,9 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜10枚目作成済み。",
+  "img_gen_note": "ChatGPTで1〜15枚目作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜10枚目作成済み。",
+  "image_note": "ChatGPTで1〜15枚目作成済み。",
   "generated_pages": [
     1,
     2,
@@ -500,7 +505,12 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
   ],
   "revised": "2026-12-25 見直し：黒い帯と白い四角をなくして絵を広げ、人物を大きく、線と色をこくする形に変更（1〜5枚目は作り直し）。18枚目の書き込みを「私の誕生日」に。"
 }
