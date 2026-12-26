@@ -310,5 +310,20 @@
     3,
     4,
     5
-  ]
+  ],
+  "img_gen": "mix",
+  "img_ext": "jpg",
+  "img_gen_src": "記録",
+  "img_gen_note": "12/26に1〜5枚目をGeminiで作り直し（前のChatGPT版は images/old_v1）。上の語りの文字はClaudeが細い字にそろえた。",
+  "img_by": [
+    {
+      "ai": "Gemini",
+      "role": "絵・セリフ"
+    },
+    {
+      "ai": "Claude",
+      "role": "上の語りの文字"
+    }
+  ],
+  "cover": "436/images/01.jpg"
 }
