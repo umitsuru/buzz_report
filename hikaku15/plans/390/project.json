@@ -376,7 +376,8 @@
       "winner": "上の負け",
       "point": "連絡が全部来る長女と、スタンプ1個の末っ子",
       "file": "16.md",
-      "image": "images/16.jpg"
+      "image": "images/16.jpg",
+      "generated": true
     },
     {
       "page": 17,
@@ -397,7 +398,8 @@
       "winner": "下の勝ち",
       "point": "毎日来る長女より、たまに来る末っ子のほうが喜ばれる",
       "file": "17.md",
-      "image": "images/17.jpg"
+      "image": "images/17.jpg",
+      "generated": true
     },
     {
       "page": 18,
@@ -418,7 +420,8 @@
       "winner": "引き分け",
       "point": "通帳の場所は長女に、暗証番号は末っ子に。しかも番号は末っ子の誕生日",
       "file": "18.md",
-      "image": "images/18.jpg"
+      "image": "images/18.jpg",
+      "generated": true
     },
     {
       "page": 19,
@@ -439,7 +442,8 @@
       "winner": "上の負け",
       "point": "10年の介護と、半分こ。どちらの言い分にも引用がつく",
       "file": "19.md",
-      "image": "images/19.jpg"
+      "image": "images/19.jpg",
+      "generated": true
     },
     {
       "page": 20,
@@ -460,7 +464,8 @@
       "winner": "引き分け（読む人が決める）",
       "point": "長女は楽をしたかった、末っ子は信用されたかった。どっちが幸せかは言わない",
       "file": "20.md",
-      "image": "images/20.jpg"
+      "image": "images/20.jpg",
+      "generated": true
     }
   ],
   "title_candidates": [
@@ -474,7 +479,7 @@
     "長女「親に仕送り、月3万」\n末っ子「親から仕送り、月3万」\n\nあなたはどっち？"
   ],
   "memo": "5歳ちがいの姉妹を、ゆるい真顔の絵（No.158の絵柄）で上下にならべる20枚。子ども時代は写真・服・門限のおだやかな差にとどめ、大人になってからの毒（元彼の「妹、かわいいね」、親への仕送りが末っ子に流れる、年2回来る末っ子のほうが父に喜ばれる、介護10年で遺産は半分）を多めにした。最後は長女「次は、末っ子に生まれたい」、末っ子「一度くらい、頼られてみたかった」。",
-  "status": "1〜15枚目作成済み",
+  "status": "全20枚作成済み",
   "fact_check": [
     {
       "claim": "19枚目「介護10年。遺産は、きっちり半分」「きょうだいは平等でしょ？」",
@@ -492,9 +497,9 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜15枚目作成済み。",
+  "img_gen_note": "ChatGPTで全20枚作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜15枚目作成済み。",
+  "image_note": "ChatGPTで全20枚作成済み。",
   "generated_pages": [
     1,
     2,
@@ -510,7 +515,12 @@
     12,
     13,
     14,
-    15
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "revised": "2026-12-25 見直し：黒い帯と白い四角をなくして絵を広げ、人物を大きく、線と色をこくする形に変更（1〜5枚目は作り直し）。18枚目の書き込みを「私の誕生日」に。"
 }
