@@ -58,7 +58,8 @@
       "age": 20,
       "point": "早い男は、お湯を入れた3分に負けた。遅い男は、始発電車に負けた。どちらも時計に負けている。",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -75,7 +76,8 @@
       "age": 21,
       "point": "ムードのために流した音楽が、時計のかわりになる。早い男は1曲もたない。遅い男は、アルバムが3周する。",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -92,7 +94,8 @@
       "age": 22,
       "point": "早い男は自分が数えて耐える。遅い男の夜は、彼女のほうが数えて耐える。",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -109,7 +112,8 @@
       "age": 24,
       "point": "早い男は時間があまる。遅い男はお金が足りない。同じ「休憩2時間」の使い方。",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -126,7 +130,8 @@
       "age": 26,
       "point": "早い男は笑われる。遅い男は本気で悩んでいるのに、だれにも同情されない。",
       "file": "06.md",
-      "image": "images/06.jpg"
+      "image": "images/06.jpg",
+      "generated": true
     },
     {
       "page": 7,
@@ -378,7 +383,7 @@
     "「え、もう？」\n「え、まだ？」\n\nどっちの人生が幸せか。"
   ],
   "memo": "夜が早い男と遅い男の20歳〜70歳を、正方形の上下2写真と字幕1行ずつでくらべる20枚。1枚目は「え、もう？」／「え、まだ？」。若いころは早い男が笑われるが、となりの部屋からの苦情（32歳）と40歳の妻の返事から立場が入れかわり、最後は「え、もう40年？」／「え、まだ婚活？」で1枚目に返る。夜の場面そのものは描かず、相手の顔・時計・薬・友だち・医者で見せる。",
-  "status": "1枚目作成済み（全20枚）",
+  "status": "1〜6枚目作成済み",
   "fact_check": [
     {
       "claim": "事実確認が必要な数字・医学の説明は入れていない",
@@ -391,10 +396,15 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "img_gen_note": "ChatGPTで1〜6枚目作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1枚目を作成。",
+  "image_note": "ChatGPTで1〜6枚目作成済み。",
   "generated_pages": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
   ]
 }
