@@ -50,7 +50,8 @@
       "bottom": "前にならんでいたのは 部長",
       "point": "いちばん会いたくない人が、同じ列にいる。どちらも何も言えない。",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -65,7 +66,8 @@
       "bottom": "画面を下にふせる人は 落第",
       "point": "ふせて置くのがいちばん怪しい、という全員が知っている話を、学科として教わる。",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -80,7 +82,8 @@
       "bottom": "2週間 おじさん20人と相部屋",
       "point": "浮気の免許を取りに来たのに、2週間ずっと男だけ。安いのには理由がある。",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -95,7 +98,8 @@
       "bottom": "理由：顔に ぜんぶ出る",
       "point": "運転でいう視力検査。うそがつけない顔は、そもそも向いていない。",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -110,7 +114,8 @@
       "bottom": "○を付けた男 全員落ちた",
       "point": "ひっかけ問題。正解は×だと、経験者だけが知っている。",
       "file": "06.md",
-      "image": "images/06.jpg"
+      "image": "images/06.jpg",
+      "generated": true
     },
     {
       "page": 7,
@@ -334,17 +339,22 @@
     "ゴールド免許の大半は、ペーパーです。"
   ],
   "memo": "運転免許のしくみ（学科・仮免・路上・点数・免停・更新・ゴールド・限定）を、そのまま浮気に置きかえた20枚。1〜8枚目は夫の教習、9〜16枚目は部長・同期・課長・両親の小ネタ、17〜20枚目は試験官の妻で落とす。最後は妻のゴールド免許で、無免許でつかまる1枚目に返す。",
-  "status": "1枚目作成済み（全20枚）",
+  "status": "1〜6枚目作成済み",
   "fact_check": [],
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/427/",
   "cover": "427/images/01.jpg",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "img_gen_note": "ChatGPTで1〜6枚目作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1枚目を作成。",
+  "image_note": "ChatGPTで1〜6枚目作成済み。",
   "generated_pages": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
   ]
 }
