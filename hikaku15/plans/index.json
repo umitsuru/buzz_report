@@ -14094,7 +14094,7 @@
     "aspect_ratio": "9:16",
     "format": "photo",
     "format_name": "縦9:16・実写のうみつるが家電を紹介・20位から1位（写真の下に特徴と使った人の声）",
-    "status": "全20枚作成済み",
+    "status": "投稿済み",
     "memo": "本当に売っている家電20個を独自の順位で紹介。ひと言は体験談ではなく、商品の特徴＋軽いツッコミ。",
     "pages": 20,
     "planned_pages": 20,
@@ -14156,7 +14156,17 @@
         "ai": "Claude",
         "role": "順位・文字"
       }
-    ]
+    ],
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-26T09:16:05+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmy3o3rz51o8ppc088lfawgsj",
+      "url": "https://x.com/umitsuru_fire/status/2136617005868306722",
+      "text": "今年買ってよかった家電ベスト20",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 347,
