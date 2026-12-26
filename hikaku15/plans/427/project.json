@@ -290,7 +290,8 @@
       "bottom": "試験官が 妻だった",
       "point": "最後の関門は、いちばんごまかせない相手。",
       "file": "17.md",
-      "image": "images/17.jpg"
+      "image": "images/17.jpg",
+      "generated": true
     },
     {
       "page": 18,
@@ -305,7 +306,8 @@
       "bottom": "合格率は 3％",
       "point": "百人中三人しか通さない。家でうそを見ぬいてきた年数が、そのまま経験。",
       "file": "18.md",
-      "image": "images/18.jpg"
+      "image": "images/18.jpg",
+      "generated": true
     },
     {
       "page": 19,
@@ -320,7 +322,8 @@
       "bottom": "目が泳いだ回数 47回で不合格",
       "point": "質問はたった1つ。それで47回。",
       "file": "19.md",
-      "image": "images/19.jpg"
+      "image": "images/19.jpg",
+      "generated": true
     },
     {
       "page": 20,
@@ -335,7 +338,8 @@
       "bottom": "妻は ゴールド免許だった",
       "point": "1枚目で無免許でつかまった夫と、ずっと無事故の妻。うまい人ほど、つかまらない。",
       "file": "20.md",
-      "image": "images/20.jpg"
+      "image": "images/20.jpg",
+      "generated": true
     }
   ],
   "title_candidates": [
@@ -349,16 +353,16 @@
     "ゴールド免許の大半は、ペーパーです。"
   ],
   "memo": "運転免許のしくみ（学科・仮免・路上・点数・免停・更新・ゴールド・限定）を、そのまま浮気に置きかえた20枚。1〜8枚目は夫の教習、9〜16枚目は部長・同期・課長・両親の小ネタ、17〜20枚目は試験官の妻で落とす。最後は妻のゴールド免許で、無免許でつかまる1枚目に返す。",
-  "status": "1〜16枚目作成済み",
+  "status": "全20枚作成済み",
   "fact_check": [],
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/427/",
   "cover": "427/images/01.jpg",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜16枚目作成済み。",
+  "img_gen_note": "ChatGPTで全20枚作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜16枚目作成済み。",
+  "image_note": "ChatGPTで全20枚作成済み。",
   "generated_pages": [
     1,
     2,
@@ -375,6 +379,10 @@
     13,
     14,
     15,
-    16
+    16,
+    17,
+    18,
+    19,
+    20
   ]
 }
