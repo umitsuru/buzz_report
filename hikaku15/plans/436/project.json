@@ -68,7 +68,8 @@
         "3年、してないぞ…？"
       ],
       "file": "01.md",
-      "image": "images/01.jpg"
+      "image": "images/01.jpg",
+      "generated": true
     },
     {
       "page": 2,
@@ -81,7 +82,8 @@
         "してない。…してないはず"
       ],
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -92,7 +94,8 @@
         "女は産むと変わるって、本当だな"
       ],
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -104,7 +107,8 @@
         "お風呂も40分、トイレも40分"
       ],
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -116,7 +120,8 @@
         "て、天気予報、見てた"
       ],
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -128,7 +133,8 @@
         "7週前の土曜…この日だ"
       ],
       "file": "06.md",
-      "image": "images/06.jpg"
+      "image": "images/06.jpg",
+      "generated": true
     },
     {
       "page": 7,
@@ -140,7 +146,8 @@
         "ゆっくりしてきて"
       ],
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "generated": true
     },
     {
       "page": 8,
@@ -151,7 +158,8 @@
         "してないのに、俺の子…？"
       ],
       "file": "08.md",
-      "image": "images/08.jpg"
+      "image": "images/08.jpg",
+      "generated": true
     },
     {
       "page": 9,
@@ -163,7 +171,8 @@
         "まさか、あれでできるとはね"
       ],
       "file": "09.md",
-      "image": "images/09.jpg"
+      "image": "images/09.jpg",
+      "generated": true
     },
     {
       "page": 10,
@@ -174,7 +183,8 @@
         "1対0で、負けた…"
       ],
       "file": "10.md",
-      "image": "images/10.jpg"
+      "image": "images/10.jpg",
+      "generated": true
     },
     {
       "page": 11,
@@ -187,7 +197,8 @@
         "7週だろ。7週前だ！"
       ],
       "file": "11.md",
-      "image": "images/11.jpg"
+      "image": "images/11.jpg",
+      "generated": true
     },
     {
       "page": 12,
@@ -200,7 +211,8 @@
         "最後の生理の日から数えるの"
       ],
       "file": "12.md",
-      "image": "images/12.jpg"
+      "image": "images/12.jpg",
+      "generated": true
     },
     {
       "page": 13,
@@ -213,7 +225,8 @@
         "結婚記念日…"
       ],
       "file": "13.md",
-      "image": "images/13.jpg"
+      "image": "images/13.jpg",
+      "generated": true
     },
     {
       "page": 14,
@@ -225,7 +238,8 @@
         "…ノーカン？"
       ],
       "file": "14.md",
-      "image": "images/14.jpg"
+      "image": "images/14.jpg",
+      "generated": true
     },
     {
       "page": 15,
@@ -237,7 +251,8 @@
         "い、いいの！？"
       ],
       "file": "15.md",
-      "image": "images/15.jpg"
+      "image": "images/15.jpg",
+      "generated": true
     },
     {
       "page": 16,
@@ -250,7 +265,8 @@
         "…ごめん"
       ],
       "file": "16.md",
-      "image": "images/16.jpg"
+      "image": "images/16.jpg",
+      "generated": true
     },
     {
       "page": 17,
@@ -262,7 +278,8 @@
         "はいはい、ノーカンね"
       ],
       "file": "17.md",
-      "image": "images/17.jpg"
+      "image": "images/17.jpg",
+      "generated": true
     },
     {
       "page": 18,
@@ -275,7 +292,8 @@
         "あなたの3秒のこと"
       ],
       "file": "18.md",
-      "image": "images/18.jpg"
+      "image": "images/18.jpg",
+      "generated": true
     },
     {
       "page": 19,
@@ -288,7 +306,8 @@
         "…知ってたの？"
       ],
       "file": "19.md",
-      "image": "images/19.jpg"
+      "image": "images/19.jpg",
+      "generated": true
     },
     {
       "page": 20,
@@ -300,29 +319,49 @@
         "『瞬』だけは、やめてね"
       ],
       "file": "20.md",
-      "image": "images/20.jpg"
+      "image": "images/20.jpg",
+      "generated": true
     }
   ],
-  "status": "1〜5枚目作成済み",
+  "status": "全20枚作成済み",
   "generated_pages": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
   "img_gen": "mix",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "12/26に1〜5枚目をGeminiで作り直し（前のChatGPT版は images/old_v1）。上の語りの文字はClaudeが細い字にそろえた。",
+  "img_gen_note": "1枚目はChatGPT。その絵柄を見本に、2〜20枚目をGeminiで作成（12/26）。5枚目の語りの文字、2・6・8・15・19枚目の小さな直しはClaude。",
   "img_by": [
     {
+      "ai": "ChatGPT",
+      "role": "1枚目"
+    },
+    {
       "ai": "Gemini",
-      "role": "絵・セリフ"
+      "role": "2枚目から"
     },
     {
       "ai": "Claude",
-      "role": "上の語りの文字"
+      "role": "小さな直し"
     }
   ],
   "cover": "436/images/01.jpg"

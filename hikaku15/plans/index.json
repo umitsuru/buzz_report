@@ -19289,20 +19289,24 @@
       "名前"
     ],
     "style_name": "ゆるい手描き線画のマンガ（No.64・No.72・No.350と同じ）",
-    "status": "1〜5枚目作成済み",
+    "status": "全20枚作成済み",
     "gafu_id": "No.112（No.64・72・350・369と同じ画風）",
     "img_gen": "mix",
     "img_ext": "jpg",
     "img_gen_src": "記録",
-    "img_gen_note": "12/26に1〜5枚目をGeminiで作り直し（前のChatGPT版は images/old_v1）。上の語りの文字はClaudeが細い字にそろえた。",
+    "img_gen_note": "1枚目はChatGPT。その絵柄を見本に、2〜20枚目をGeminiで作成（12/26）。5枚目の語りの文字、2・6・8・15・19枚目の小さな直しはClaude。",
     "img_by": [
       {
+        "ai": "ChatGPT",
+        "role": "1枚目"
+      },
+      {
         "ai": "Gemini",
-        "role": "絵・セリフ"
+        "role": "2枚目から"
       },
       {
         "ai": "Claude",
-        "role": "上の語りの文字"
+        "role": "小さな直し"
       }
     ],
     "generated_pages": [
@@ -19310,7 +19314,22 @@
       2,
       3,
       4,
-      5
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
     ],
     "cover": "436/images/01.jpg"
   },
