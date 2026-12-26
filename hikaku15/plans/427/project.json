@@ -130,7 +130,8 @@
       "bottom": "仮免中は 教官が同席する",
       "point": "仮免は一人で乗れない。デートにもずっと教官がついてくる。",
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "generated": true
     },
     {
       "page": 8,
@@ -145,7 +146,8 @@
       "bottom": "「会いたい」で 教官がブレーキ",
       "point": "助手席の教官がブレーキをふむ、あれ。重い一言は送る前に止められる。",
       "file": "08.md",
-      "image": "images/08.jpg"
+      "image": "images/08.jpg",
+      "generated": true
     },
     {
       "page": 9,
@@ -160,7 +162,8 @@
       "bottom": "胸に 若葉マークを付ける",
       "point": "取りたては義務。どれだけ慣れたふりをしても、初心者だと相手に丸わかり。",
       "file": "09.md",
-      "image": "images/09.jpg"
+      "image": "images/09.jpg",
+      "generated": true
     },
     {
       "page": 10,
@@ -175,7 +178,8 @@
       "bottom": "家とちがうシャンプー 2点",
       "point": "飲酒検問のかわりに、においの検問。出がけと帰りで、髪のにおいがちがう。",
       "file": "10.md",
-      "image": "images/10.jpg"
+      "image": "images/10.jpg",
+      "generated": true
     },
     {
       "page": 11,
@@ -190,7 +194,8 @@
       "bottom": "名前の呼びまちがい 一発免停",
       "point": "いちばん重い違反。言った瞬間に、もう警官が来ている。",
       "file": "11.md",
-      "image": "images/11.jpg"
+      "image": "images/11.jpg",
+      "generated": true
     },
     {
       "page": 12,
@@ -339,22 +344,27 @@
     "ゴールド免許の大半は、ペーパーです。"
   ],
   "memo": "運転免許のしくみ（学科・仮免・路上・点数・免停・更新・ゴールド・限定）を、そのまま浮気に置きかえた20枚。1〜8枚目は夫の教習、9〜16枚目は部長・同期・課長・両親の小ネタ、17〜20枚目は試験官の妻で落とす。最後は妻のゴールド免許で、無免許でつかまる1枚目に返す。",
-  "status": "1〜6枚目作成済み",
+  "status": "1〜11枚目作成済み",
   "fact_check": [],
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/427/",
   "cover": "427/images/01.jpg",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜6枚目作成済み。",
+  "img_gen_note": "ChatGPTで1〜11枚目作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜6枚目作成済み。",
+  "image_note": "ChatGPTで1〜11枚目作成済み。",
   "generated_pages": [
     1,
     2,
     3,
     4,
     5,
-    6
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
   ]
 }
