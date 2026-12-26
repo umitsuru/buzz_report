@@ -303,6 +303,12 @@
       "image": "images/20.jpg"
     }
   ],
-  "status": "原稿のみ（画像未生成）",
-  "generated_pages": []
+  "status": "1〜5枚目作成済み",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
 }
