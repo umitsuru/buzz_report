@@ -58,7 +58,8 @@
       "bottom": "弁当 35年で約8,000個",
       "point": "夫にとっては「うまかった」の一言。作った側は数で覚えている。年230個くらい×35年。",
       "file": "02.md",
-      "image": "images/02.jpg"
+      "image": "images/02.jpg",
+      "generated": true
     },
     {
       "page": 3,
@@ -75,7 +76,8 @@
       "bottom": "夫が買った花 35年で0本",
       "point": "花束は会社がくれたもの。夫が自分の金で買った花は、結婚35年で1本もない。",
       "file": "03.md",
-      "image": "images/03.jpg"
+      "image": "images/03.jpg",
+      "generated": true
     },
     {
       "page": 4,
@@ -92,7 +94,8 @@
       "bottom": "半分の1,000万 計算ずみ",
       "point": "夫は「俺の2,000万」。妻はもう半分に割ってある。",
       "file": "04.md",
-      "image": "images/04.jpg"
+      "image": "images/04.jpg",
+      "generated": true
     },
     {
       "page": 5,
@@ -109,7 +112,8 @@
       "bottom": "私の定年は いつですか",
       "point": "定年の日の夜に、もう明日の昼の注文。「でいい」と言う側は楽。夫の仕事は今日で終わったが、妻の仕事に定年はない。",
       "file": "05.md",
-      "image": "images/05.jpg"
+      "image": "images/05.jpg",
+      "generated": true
     },
     {
       "page": 6,
@@ -126,7 +130,8 @@
       "bottom": "友だちと 来月予約ずみ",
       "point": "旅行には行く。ただし夫とではない。",
       "file": "06.md",
-      "image": "images/06.jpg"
+      "image": "images/06.jpg",
+      "generated": true
     },
     {
       "page": 7,
@@ -378,7 +383,7 @@
     "夫「これからは二人で旅行だな」 妻「昼ごはんが年365回ふえる」"
   ],
   "memo": "夫60歳・妻58歳・結婚35年・勤続38年で数字をそろえた（弁当は年230個くらい×35年＝約8,000個）。下の字幕はなるべく数字にし、離婚届・年金分割・部屋の内見・妻の口座870万円と準備が進んでいることを単発で見せる。20枚目は1枚目の食卓に返し、「年365回」の1回目で限界、で落とす。 1〜19枚目はすべて定年の日の朝〜夜の場面にそろえ（5・10枚目は「明日の〜」と夜に言う形）、次の日は20枚目だけで字幕に「次の日の昼」と入れた。",
-  "status": "1枚目作成済み（全20枚）",
+  "status": "1〜6枚目作成済み",
   "fact_check": [
     {
       "item": "4枚目「半分の1,000万 計算ずみ」、16枚目「年金分割の相談」",
@@ -391,10 +396,15 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1枚目を作成。",
+  "img_gen_note": "ChatGPTで1〜6枚目作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1枚目を作成。",
+  "image_note": "ChatGPTで1〜6枚目作成済み。",
   "generated_pages": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
   ]
 }
