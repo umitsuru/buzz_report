@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / "posts"
 VIEW_LIMIT = 1_000_000
-KEEP_HANDLES = {"@pupupu_hakase"}  # 表示回数に関係なく残す投稿者（12/25 本人の指示）
+KEEP_HANDLES = set()  # 表示回数に関係なく残す投稿者（ぷぷぷ博士さんの例外は12/26に本人の指示で廃止）
 
 
 def candidates(root):

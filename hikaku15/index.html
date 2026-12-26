@@ -140,7 +140,6 @@
   const visiblePost = p => {
     const handle = (p?.raw?.author?.handle || '').toLowerCase();
     if (!p || p.raw?.own || OWN.has(handle)) return false;
-    if (handle === '@pupupu_hakase') return true;   // ぷぷぷ博士さんは表示回数に関係なく載せる
     const metrics = p?.raw?.metrics;
     const views = metrics?.views ?? metrics?.impressions;
     return Number.isFinite(views) && views > 1_000_000;
