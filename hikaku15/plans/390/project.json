@@ -156,7 +156,8 @@
       "winner": "下の勝ち",
       "point": "長女には一択、末っ子には「好きにして」",
       "file": "06.md",
-      "image": "images/06.jpg"
+      "image": "images/06.jpg",
+      "generated": true
     },
     {
       "page": 7,
@@ -177,7 +178,8 @@
       "winner": "下の勝ち",
       "point": "同じ父が、5年でここまでゆるむ",
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "generated": true
     },
     {
       "page": 8,
@@ -198,7 +200,8 @@
       "winner": "上の勝ち（人として）",
       "point": "あげる長女と、もらう末っ子。親はどちらにも甘い",
       "file": "08.md",
-      "image": "images/08.jpg"
+      "image": "images/08.jpg",
+      "generated": true
     },
     {
       "page": 9,
@@ -219,7 +222,8 @@
       "winner": "下の勝ち",
       "point": "母のはけ口になる長女と、何をしても許される末っ子",
       "file": "09.md",
-      "image": "images/09.jpg"
+      "image": "images/09.jpg",
+      "generated": true
     },
     {
       "page": 10,
@@ -240,7 +244,8 @@
       "winner": "引き分け",
       "point": "口を出されすぎる長女と、何も期待されていない末っ子",
       "file": "10.md",
-      "image": "images/10.jpg"
+      "image": "images/10.jpg",
+      "generated": true
     },
     {
       "page": 11,
@@ -464,7 +469,7 @@
     "長女「親に仕送り、月3万」\n末っ子「親から仕送り、月3万」\n\nあなたはどっち？"
   ],
   "memo": "5歳ちがいの姉妹を、ゆるい真顔の絵（No.158の絵柄）で上下にならべる20枚。子ども時代は写真・服・門限のおだやかな差にとどめ、大人になってからの毒（元彼の「妹、かわいいね」、親への仕送りが末っ子に流れる、年2回来る末っ子のほうが父に喜ばれる、介護10年で遺産は半分）を多めにした。最後は長女「次は、末っ子に生まれたい」、末っ子「一度くらい、頼られてみたかった」。",
-  "status": "1〜5枚目作成済み",
+  "status": "1〜10枚目作成済み",
   "fact_check": [
     {
       "claim": "19枚目「介護10年。遺産は、きっちり半分」「きょうだいは平等でしょ？」",
@@ -482,15 +487,20 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+  "img_gen_note": "ChatGPTで1〜10枚目作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜5枚目を作成。",
+  "image_note": "ChatGPTで1〜10枚目作成済み。",
   "generated_pages": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
   ],
   "revised": "2026-12-25 見直し：黒い帯と白い四角をなくして絵を広げ、人物を大きく、線と色をこくする形に変更（1〜5枚目は作り直し）。18枚目の書き込みを「私の誕生日」に。"
 }
