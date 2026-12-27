@@ -19174,7 +19174,7 @@
       "同じ3秒後｜彼も屁をこく"
     ],
     "style_name": "No.261のうみつる・つやのあるフルカラー青年漫画",
-    "status": "全20枚作成済み",
+    "status": "全20枚あり（10枚目を描き直し中）",
     "gafu_id": "No.261",
     "cover": "433/images/01.jpg",
     "img_gen": "chatgpt",
@@ -19627,7 +19627,7 @@
       "母の「持ってけ」"
     ],
     "style_name": "実写の上下比較（ぷぷぷ博士方式）。上は昭和40〜50年代の色あせたフィルム写真、下は今のスマホ写真。うみつる・やまつる本人は出ない",
-    "status": "全20枚作成済み",
+    "status": "投稿済み",
     "gafu_id": "photo",
     "img_by": [
       {
@@ -19636,7 +19636,17 @@
       }
     ],
     "img_gen": "chatgpt",
-    "img_gen_src": "記録"
+    "img_gen_src": "記録",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-27T17:59:29+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmy5m8uqf0lqioy07r6vjdvyr",
+      "url": "https://x.com/yamatsullu/status/2137111112843665656",
+      "text": "↑昭和の帰省ラッシュ\n↓令和の帰省ラッシュ",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 442,
