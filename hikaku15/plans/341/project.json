@@ -13,7 +13,7 @@
   "aspect_ratio": "2:3",
   "format": "compare",
   "format_name": "縦長・上下2段で同じ年齢を並べる・全20枚",
-  "status": "1〜10枚目作成済み",
+  "status": "1〜15枚目作成済み",
   "memo": "隠す母の息子（上）と隠さない母の娘（下）を0歳から80歳まで同じ年齢で並べる。隠してもバレている男たちと、隠さないので勝手に騒ぐ男たちを、子どもは真顔で見て育ち、大人になってからは「お世話になった」「恩人」「現場では」とぼかした下ネタに真顔でツッコむ。最後は1枚目と同じ窓口と産院に戻り、男は初めて人前で母を自慢し、女は静かな産院を少しさびしがる。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/341/",
   "made_by": "Claude（Fable 5.2）",
@@ -30,7 +30,12 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
   ],
   "width": 1200,
   "height": 1800,
@@ -527,7 +532,7 @@
       ],
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "男の一生",
         "age": "24歳",
@@ -570,7 +575,7 @@
       ],
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "男の一生",
         "age": "26歳",
@@ -616,7 +621,7 @@
       ],
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "男の一生",
         "age": "28歳",
@@ -661,7 +666,7 @@
       ],
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "男の一生",
         "age": "33歳",
@@ -705,7 +710,7 @@
       ],
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "男の一生",
         "age": "40歳",
@@ -947,7 +952,7 @@
       }
     }
   ],
-  "image_note": "ChatGPTで1〜10枚目作成済み。",
+  "image_note": "ChatGPTで1〜15枚目作成済み。",
   "rewritten": "2026-12-25",
   "initial_mode": "wait_for_explicit_generate_command",
   "title_candidates": [
@@ -966,6 +971,6 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜10枚目作成済み。",
+  "img_gen_note": "ChatGPTで1〜15枚目作成済み。",
   "generator": "ChatGPT"
 }
