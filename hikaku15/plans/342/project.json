@@ -12,7 +12,7 @@
   "aspect_ratio": "3:4",
   "format": "photo",
   "format_name": "縦3:4の写真（カップル3組）の上に文字の帯を足す・16の国と地域",
-  "status": "1〜15枚目作成済み",
+  "status": "全16枚作成済み",
   "memo": "1枚に1つの国・地域、その国のカップル3組（6人）と「平均〇〇人」を見せる。本人の「日本やアジアも入れてほしい」を受けて、デート回数版（欧米10か国）から経験人数版に作り直し。数字は2005年の Durex Global Sex Survey。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/342/",
   "made_by": "Claude",
@@ -36,7 +36,8 @@
     12,
     13,
     14,
-    15
+    15,
+    16
   ],
   "reference_posts": [
     "参考投稿No.368（国旗と国名・灰色の壁・1枚1か国の形だけ）"
@@ -732,12 +733,12 @@
       "title": "平均 14.5人",
       "file": "16.md",
       "image": "images/16.jpg",
-      "generated": false,
+      "generated": true,
       "photo_only": "images/photo/16.jpg",
       "note": "ヒジャブは中央の組の女性だけ。ふだん着のおしゃれとして、きれいに自然に描く。民族衣装やトルコ帽は使わない。"
     }
   ],
-  "image_note": "ChatGPTで1〜15枚目作成済み。",
+  "image_note": "ChatGPTで全16枚作成済み。",
   "img_ext": "jpg",
   "generator": "",
   "revised_by": "Claude Fable 5.2（2026-12-27・経験人数版）",
