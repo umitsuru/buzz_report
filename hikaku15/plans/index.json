@@ -19887,7 +19887,18 @@
       "小学校の入学式"
     ],
     "style_name": "実写・スマホで撮ったような日常の写真（顔のアップと大きな表情。帯・余白・吹き出しなし、字幕1行を写真に直接重ねる）",
-    "status": "全20枚完成",
-    "gafu_id": "photo"
+    "status": "投稿済み",
+    "gafu_id": "photo",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-27T18:49:49+09:00",
+      "via": "Chrome（引用ポスト）",
+      "postiz_id": null,
+      "url": "https://x.com/umitsuru_fire/status/2137123780527050811",
+      "text": "↑ヤンキーの子育て\n↓まじめ君の子育て",
+      "quote_of": "https://x.com/umitsuru_fire/status/2136674666571800901",
+      "impressions": null,
+      "impressions_at": null
+    }
   }
 ]
