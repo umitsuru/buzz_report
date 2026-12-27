@@ -12,7 +12,7 @@
   "aspect_ratio": "3:4",
   "format": "photo",
   "format_name": "縦3:4の写真（カップル3組）の上に文字の帯を足す・16の国と地域",
-  "status": "1〜10枚目作成済み",
+  "status": "1〜15枚目作成済み",
   "memo": "1枚に1つの国・地域、その国のカップル3組（6人）と「平均〇〇人」を見せる。本人の「日本やアジアも入れてほしい」を受けて、デート回数版（欧米10か国）から経験人数版に作り直し。数字は2005年の Durex Global Sex Survey。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/342/",
   "made_by": "Claude",
@@ -31,7 +31,12 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
   ],
   "reference_posts": [
     "参考投稿No.368（国旗と国名・灰色の壁・1枚1か国の形だけ）"
@@ -529,7 +534,7 @@
       "title": "平均 9.8人",
       "file": "11.md",
       "image": "images/11.jpg",
-      "generated": false,
+      "generated": true,
       "photo_only": "images/photo/11.jpg"
     },
     {
@@ -568,7 +573,7 @@
       "title": "平均 10.6人",
       "file": "12.md",
       "image": "images/12.jpg",
-      "generated": false,
+      "generated": true,
       "photo_only": "images/photo/12.jpg",
       "note": "民族衣装や合掌のポーズは使わない。"
     },
@@ -608,7 +613,7 @@
       "title": "平均 10.7人",
       "file": "13.md",
       "image": "images/13.jpg",
-      "generated": false,
+      "generated": true,
       "photo_only": "images/photo/13.jpg",
       "photo_reuse_from": "デート回数版の images/photo/04.jpg をそのまま使う（帯だけ作り直す）"
     },
@@ -648,7 +653,7 @@
       "title": "平均 11.8人",
       "file": "14.md",
       "image": "images/14.jpg",
-      "generated": false,
+      "generated": true,
       "photo_only": "images/photo/14.jpg"
     },
     {
@@ -687,7 +692,7 @@
       "title": "平均 13.3人",
       "file": "15.md",
       "image": "images/15.jpg",
-      "generated": false,
+      "generated": true,
       "photo_only": "images/photo/15.jpg",
       "note": "床に座る組があるので、立っている2組を基準に、6人を大きく写す。"
     },
@@ -732,7 +737,7 @@
       "note": "ヒジャブは中央の組の女性だけ。ふだん着のおしゃれとして、きれいに自然に描く。民族衣装やトルコ帽は使わない。"
     }
   ],
-  "image_note": "ChatGPTで1〜10枚目作成済み。",
+  "image_note": "ChatGPTで1〜15枚目作成済み。",
   "img_ext": "jpg",
   "generator": "",
   "revised_by": "Claude Fable 5.2（2026-12-27・経験人数版）",
