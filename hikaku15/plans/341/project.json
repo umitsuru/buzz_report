@@ -13,7 +13,7 @@
   "aspect_ratio": "2:3",
   "format": "compare",
   "format_name": "縦長・上下2段で同じ年齢を並べる・全20枚",
-  "status": "1〜5枚目作成済み",
+  "status": "1〜10枚目作成済み",
   "memo": "隠す母の息子（上）と隠さない母の娘（下）を0歳から80歳まで同じ年齢で並べる。隠してもバレている男たちと、隠さないので勝手に騒ぐ男たちを、子どもは真顔で見て育ち、大人になってからは「お世話になった」「恩人」「現場では」とぼかした下ネタに真顔でツッコむ。最後は1枚目と同じ窓口と産院に戻り、男は初めて人前で母を自慢し、女は静かな産院を少しさびしがる。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/341/",
   "made_by": "Claude（Fable 5.2）",
@@ -25,7 +25,12 @@
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
   ],
   "width": 1200,
   "height": 1800,
@@ -306,7 +311,7 @@
       ],
       "file": "06.md",
       "image": "images/06.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "男の一生",
         "age": "15歳",
@@ -351,7 +356,7 @@
       ],
       "file": "07.md",
       "image": "images/07.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "男の一生",
         "age": "17歳",
@@ -396,7 +401,7 @@
       ],
       "file": "08.md",
       "image": "images/08.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "男の一生",
         "age": "18歳",
@@ -438,7 +443,7 @@
       ],
       "file": "09.md",
       "image": "images/09.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "男の一生",
         "age": "20歳",
@@ -479,7 +484,7 @@
       ],
       "file": "10.md",
       "image": "images/10.jpg",
-      "generated": false,
+      "generated": true,
       "top": {
         "label": "男の一生",
         "age": "22歳",
@@ -942,7 +947,7 @@
       }
     }
   ],
-  "image_note": "ChatGPTで1〜5枚目を作成。",
+  "image_note": "ChatGPTで1〜10枚目作成済み。",
   "rewritten": "2026-12-25",
   "initial_mode": "wait_for_explicit_generate_command",
   "title_candidates": [
@@ -961,6 +966,6 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+  "img_gen_note": "ChatGPTで1〜10枚目作成済み。",
   "generator": "ChatGPT"
 }
