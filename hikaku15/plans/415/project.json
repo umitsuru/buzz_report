@@ -186,7 +186,8 @@
         "12/20"
       ],
       "file": "12.md",
-      "image": "images/12.jpg"
+      "image": "images/12.jpg",
+      "generated": true
     },
     {
       "page": 13,
@@ -199,7 +200,8 @@
         "13/20"
       ],
       "file": "13.md",
-      "image": "images/13.jpg"
+      "image": "images/13.jpg",
+      "generated": true
     },
     {
       "page": 14,
@@ -212,7 +214,8 @@
         "14/20"
       ],
       "file": "14.md",
-      "image": "images/14.jpg"
+      "image": "images/14.jpg",
+      "generated": true
     },
     {
       "page": 15,
@@ -225,7 +228,8 @@
         "15/20"
       ],
       "file": "15.md",
-      "image": "images/15.jpg"
+      "image": "images/15.jpg",
+      "generated": true
     },
     {
       "page": 16,
@@ -238,7 +242,8 @@
         "16/20"
       ],
       "file": "16.md",
-      "image": "images/16.jpg"
+      "image": "images/16.jpg",
+      "generated": true
     },
     {
       "page": 17,
@@ -304,7 +309,7 @@
     "初めて女性に見せたのは、ねんきん定期便でした。"
   ],
   "memo": "38歳の経理の男が、初めて夜のお店に電話する1日。題名は「お店に行った」だが、1枚目の字幕「店に行く勇気はなくて、家に呼んだ。」で、店には行けず自宅に呼んだ話だと最初に分かるようにした。敬語の予約、上司の名前、掃除3時間、スーツで正座、最後は2人で年金の話をして延長する。翌月は領収書の束を持ってきた彼女の確定申告を、料金を払ったうえで手伝うところで、1枚目の玄関に返す。",
-  "status": "1〜11枚目作成済み",
+  "status": "1〜16枚目作成済み",
   "fact_check": [
     {
       "item": "年金の金額・制度の中身には触れていない（「ねんきん定期便」「iDeCo」は名前だけ）。料金2万4千円・延長8千円は架空の設定。Web検索はしていない",
@@ -316,9 +321,9 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜11枚目作成済み。",
+  "img_gen_note": "ChatGPTで1〜16枚目作成済み。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜11枚目作成済み。",
+  "image_note": "ChatGPTで1〜16枚目作成済み。",
   "generated_pages": [
     1,
     2,
@@ -330,6 +335,11 @@
     8,
     9,
     10,
-    11
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
   ]
 }
