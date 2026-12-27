@@ -19290,7 +19290,7 @@
       "彼の名前を確認する"
     ],
     "style_name": "No.261のうみつる・つやのあるフルカラー青年漫画",
-    "status": "全20枚完成",
+    "status": "投稿済み",
     "gafu_id": "No.261",
     "cover": "435/images/01.jpg",
     "img_gen": "chatgpt",
@@ -19302,7 +19302,17 @@
         "ai": "ChatGPT",
         "role": ""
       }
-    ]
+    ],
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-28T07:39:50+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmy6fjxle0zmmoy07vek9amg9",
+      "url": "https://x.com/umitsuru_fire/status/2137317561687494749",
+      "text": "マチアプの初デート中、女がトイレでやってること20選",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 436,
