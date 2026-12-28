@@ -447,7 +447,15 @@
         "ai": "チャッピー",
         "role": ""
       }
-    ]
+    ],
+    "threads": {
+      "account": "umitsuru_ai",
+      "at": "2026-12-28T15:48:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmy6x1s1100iko407ujwlywwk",
+      "url": null,
+      "text": "結婚相談所でヤバい会員20選"
+    }
   },
   {
     "no": 13,
@@ -20177,7 +20185,11 @@
     "img_by": [
       {
         "ai": "ChatGPT",
-        "role": ""
+        "role": "画像"
+      },
+      {
+        "ai": "Claude",
+        "role": "まわりの文字を消す"
       }
     ],
     "img_gen": "chatgpt",
@@ -20204,7 +20216,11 @@
     "img_by": [
       {
         "ai": "ChatGPT",
-        "role": ""
+        "role": "画像"
+      },
+      {
+        "ai": "Claude",
+        "role": "まわりの文字を消す"
       }
     ],
     "img_gen": "chatgpt",
@@ -20231,7 +20247,11 @@
     "img_by": [
       {
         "ai": "ChatGPT",
-        "role": ""
+        "role": "画像"
+      },
+      {
+        "ai": "Claude",
+        "role": "まわりの文字を消す"
       }
     ],
     "img_gen": "chatgpt",
