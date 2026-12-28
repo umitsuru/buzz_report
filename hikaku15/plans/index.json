@@ -20533,7 +20533,15 @@
       "最優秀作"
     ],
     "style_name": "実写＋筆文字",
-    "status": "画像はまだ（ChatGPTで作成中）"
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ],
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "status": "全5枚作成済み"
   },
   {
     "no": 456,
