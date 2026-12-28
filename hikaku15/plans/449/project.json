@@ -1,0 +1,29 @@
+{
+  "plan_no": 449,
+  "folder": "449",
+  "project": "新聞の投書「夫の手帳に白黒の写真」",
+  "made_by": "Claude（Fable 5.2）",
+  "created": "2026-12-28",
+  "maker": "claude",
+  "acc": "うみつる",
+  "format_name": "1枚もの・新聞の投書欄",
+  "image_count": 1,
+  "planned_pages": 1,
+  "aspect_ratio": "1:1",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "fiction_notice": "すべて架空の創作",
+  "post_text_ideas": [
+    "夫の手帳から、白黒の小さな写真が落ちました。",
+    "投書欄を読んで、しばらく動けなかった。",
+    "怒らない奥さんの投書が、いちばん切なかった。"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/1",
+      "title": "夫の手帳に白黒の写真",
+      "file": "01.md",
+      "image": "images/01.jpg"
+    }
+  ]
+}

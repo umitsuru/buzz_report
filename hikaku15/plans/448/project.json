@@ -1,0 +1,29 @@
+{
+  "plan_no": 448,
+  "folder": "448",
+  "project": "新聞の投書「夫の下着に名前を書いた」",
+  "made_by": "Claude（Fable 5.2）",
+  "created": "2026-12-28",
+  "maker": "claude",
+  "acc": "うみつる",
+  "format_name": "1枚もの・新聞の投書欄",
+  "image_count": 1,
+  "planned_pages": 1,
+  "aspect_ratio": "1:1",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "fiction_notice": "すべて架空の創作",
+  "post_text_ideas": [
+    "三枚千円だった夫の下着が、一枚三千円になりました。",
+    "この奥さんの仕返し、平和なのに一番効くやつ。",
+    "新聞の投書欄で声を出して笑ってしまった。"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/1",
+      "title": "夫の下着に名前を書いた",
+      "file": "01.md",
+      "image": "images/01.jpg"
+    }
+  ]
+}
