@@ -564,14 +564,29 @@
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+  "img_gen_note": "ChatGPTで全20枚を作成。",
   "generator": "ChatGPT",
-  "image_note": "ChatGPTで1〜5枚目を作成。",
+  "image_note": "ChatGPTで全20枚を作成。",
   "generated_pages": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ]
 }
