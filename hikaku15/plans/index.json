@@ -14440,14 +14440,14 @@
     "folder": "348",
     "created": "2026-12-23",
     "maker": "claude",
-    "acc": "うみつる",
+    "acc": "やまつる",
     "similar": [
       346
     ],
     "aspect_ratio": "9:16",
     "format": "photo",
     "format_name": "縦9:16・実写のやまつるがラーメン店を紹介・20位から1位（写真の下に人気メニューと麺・スープ）",
-    "status": "全20枚完成（大きな店名札を追加済み）",
+    "status": "投稿済み",
     "memo": "本当にあるラーメンチェーン20店を、実写のやまつるが20位から1位まで紹介。ひと言は店の特徴＋軽いツッコミ。",
     "pages": 20,
     "style_name": "実写・友だちがスマホで撮ったさりげない一瞬（やまつる）",
@@ -14491,7 +14491,17 @@
         "ai": "ChatGPT",
         "role": "店名の札"
       }
-    ]
+    ],
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-29T08:46:46+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmy7xdh8i0d10pr07k8avv2i7",
+      "url": "https://x.com/yamatsullu/status/2137696793689305094",
+      "text": "おすすめのラーメンチェーン店ベスト20",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 349,
