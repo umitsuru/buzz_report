@@ -252,7 +252,8 @@ function postedHTML(p){const q=p.posted;if(!q)return '';
   const link=q.url?` <a href="${esc(q.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">ポストを開く</a>`:'';
   return `<span class="posted"><b>投稿済み</b>${q.deleted?'<span class="deleted">削除済み</span>':''}${esc(q.account||'')}・${fmtT(q.at)}<span class="imp">表示 ${fmtN(q.impressions)}</span>${q.impressions_at?`<span style="color:#999">（${fmtT(q.impressions_at)}時点）</span>`:''}${link}</span>${threadsHTML(p)}`}
 // スレッズにも投稿したもの：index.json の threads（account, at, url, text）。2026/12/28
-function threadsHTML(p){const t=p.threads;if(!t)return '';return `<span class="posted"><b>スレッズにも投稿済み</b>${esc(t.account||'')}・${fmtT(t.at)}${t.url?` <a href="${esc(t.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">開く</a>`:''}</span>`}
+function threadsHTML(p){return snsHTML(p.threads,'スレッズ')+snsHTML(p.instagram,'インスタ')}
+function snsHTML(t,name){if(!t)return '';return `<span class="posted"><b>${name}にも投稿済み</b>${esc(t.account||'')}・${fmtT(t.at)}${t.url?` <a href="${esc(t.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">開く</a>`:''}</span>`}
 let MILL=/[?&]m=1\b/.test(location.search);
 // 「100万以上」の並び：投稿日の新しい順（ふつう）／表示回数の多い順（&s=imp）。2026/12/19
 let MSORT=/[?&]s=imp\b/.test(location.search)?'imp':'date';
