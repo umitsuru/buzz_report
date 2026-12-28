@@ -243,6 +243,8 @@ function imgGenBadge(p){const g=p.img_gen;if(!g||g==='none')return '';const est=
   if(!by)return '<span class="ig unknown">🎨画像 記録なし</span>';
   return '<span class="igw" title="画像を作ったAI">🎨画像 '+by.map(b=>`<span class="ig ${AI_CLS[b.ai]||'unknown'}${est?' est':''}">${esc(b.ai)}${b.role?`<i>${esc(b.role)}</i>`:''}${est?'?':''}</span>`).join('')+'</span>'}
 function accBadge(p){if(!p.acc)return '';return `<span class="acc ${ACC_CLS[p.acc]||'both'}" title="向いているアカウント">${p.acc==='どちらでも'?'どちらでも':esc(p.acc)+(p.posted?'':'向け')}</span>`}
+// 「〇月〇日以降に投稿」の印：index.json の hold_until（日付）と hold_note（理由）。その日になると消える。2026/12/28
+function holdHTML(p){if(!p.hold_until||p.posted)return '';const d=new Date(p.hold_until+'T00:00:00+09:00');if(Date.now()>=d)return '';const [,m,dd]=p.hold_until.split('-');return `<span class="simw" style="color:#ffd400">⏳ ${+m}/${+dd}以降に${esc(p.acc||'')}で投稿${p.hold_note?'：'+esc(p.hold_note):''}</span>`}
 function textSrcHTML(p){const s=p.text_src;if(!s)return '';const a=p.posted?p.posted.account:p.acc;const bad=a&&a!=='どちらでも'&&a!==s.account;return `<span class="simw" style="${bad?'':'color:#9ad'}">${bad?'⚠ ':''}元はテキストNo.${s.no}（${esc(s.account)}で投稿）${bad?'：別アカウント':''}</span>`}
 function simHTML(p){if(!p.similar||!p.similar.length)return '';const hit=p.similar.map(n=>plans.find(x=>x.no===n)).filter(Boolean).map(x=>'No.'+x.no+(x.posted?'（'+esc(x.posted.account)+(x.posted.deleted?'・削除済み':'')+'）':''));return hit.length?`<span class="simw">⚠ 似ている：${hit.join('、')}</span>`:''}
 function postedHTML(p){const q=p.posted;if(!q)return '';
@@ -289,7 +291,7 @@ function renderList(){
   plansEl.innerHTML = shown.map(p=>`
     <button class="plan ${cur&&cur.no===p.no?'on':''}" data-no="${p.no}">
       <img src="${esc(p.folder)}/thumb.jpg" alt="" style="object-position:${p.format==='LINE'?'left top':'center top'}" loading="lazy" data-fb="${esc([p.images_stale?'':RAW+p.folder+'/thumb.jpg',cover(p)].filter(Boolean).join('|'))}" onerror="const q=(this.dataset.fb||'').split('|').filter(Boolean);if(q.length){this.dataset.fb=q.slice(1).join('|');this.src=q[0]}else{this.style.visibility='hidden';this.onerror=null}">
-      <span><b><span class="no">No.${p.no}</span>${accBadge(p)}${makerBadge(p)}${imgGenBadge(p)}${esc(p.title)}</b>${simHTML(p)}${textSrcHTML(p)} <span data-ed="${p.no}">${editorBadges(p.no)}</span>
+      <span><b><span class="no">No.${p.no}</span>${accBadge(p)}${makerBadge(p)}${imgGenBadge(p)}${esc(p.title)}</b>${holdHTML(p)}${simHTML(p)}${textSrcHTML(p)} <span data-ed="${p.no}">${editorBadges(p.no)}</span>
       <small>${isOther(p)?`画像のみ・${p.pages}枚・${esc(p.created)}`:`形式${esc(p.format||'')}・${esc(p.gafu_id||p.style_name)}・${p.pages}枚・${esc(p.aspect_ratio)}・${esc(p.created)}`}</small>
       ${p.posted?postedHTML(p):`<small>${esc(p.status||'')} <span class="pill" data-gc="${p.no}"></span></small>`}</span>
     </button>`).join('') || `<p class="msg">${tab==='botsu'?'ボツにした投稿案はありません。':tab==='done'?''+(MILL?'表示回数100万以上の投稿はまだありません。':'投稿済みの投稿案はまだありません。')+'':'この絞り込みに当てはまる投稿案はありません。'}</p>`;
@@ -351,7 +353,7 @@ async function open(no,push){
   const st=styles[cur.gafu_id];
   detail.innerHTML=backBar()+`
   <section class="detail">
-    <div class="dh"><h2><span class="no">No.${cur.no}</span>${accBadge(cur)}${makerBadge(cur)}${imgGenBadge(cur)}${esc(cur.title)}</h2>${simHTML(cur)}${textSrcHTML(cur)}${postedHTML(cur)}
+    <div class="dh"><h2><span class="no">No.${cur.no}</span>${accBadge(cur)}${makerBadge(cur)}${imgGenBadge(cur)}${esc(cur.title)}</h2>${holdHTML(cur)}${simHTML(cur)}${textSrcHTML(cur)}${postedHTML(cur)}
       <span>画風 <b>${esc(cur.gafu_id||'')}</b> ${esc(cur.style_name)}</span><span>形式<b>${esc(cur.format||'')}</b>（${esc(cur.format_name||(cur.format==='B'?'正方形1枚絵':cur.format==='C'?'1人ずつの人物図鑑1枚絵':'3:4・3コマ'))}）</span><span><b>${esc(cur.aspect_ratio)}</b>・${cur.pages}枚</span><span>${esc(cur.status||'')}</span>
       <span><a href="https://github.com/umitsuru/buzz_report/tree/main/hikaku15/plans/${esc(cur.folder)}" target="_blank" rel="noopener noreferrer">GitHubで開く</a></span></div>
     <div id="genslot"></div>
