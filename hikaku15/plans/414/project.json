@@ -134,7 +134,8 @@
       "top": "ゆっくり 脱がせる",
       "bottom": "3秒で はがす",
       "file": "06.md",
-      "image": "images/06.jpg"
+      "image": "images/06.jpg",
+      "generated": true
     },
     {
       "page": 7,
@@ -152,7 +153,8 @@
       "top": "明かり 暗くするね",
       "bottom": "全部つけて 髪の毛さがす",
       "file": "07.md",
-      "image": "images/07.jpg"
+      "image": "images/07.jpg",
+      "generated": true
     },
     {
       "page": 8,
@@ -170,7 +172,8 @@
       "top": "隣 誰もいないよね",
       "bottom": "います 2人います",
       "file": "08.md",
-      "image": "images/08.jpg"
+      "image": "images/08.jpg",
+      "generated": true
     },
     {
       "page": 9,
@@ -188,7 +191,8 @@
       "top": "お風呂 ゆっくり入ろ",
       "bottom": "風呂 4分でみがく",
       "file": "09.md",
-      "image": "images/09.jpg"
+      "image": "images/09.jpg",
+      "generated": true
     },
     {
       "page": 10,
@@ -206,7 +210,8 @@
       "top": "一緒に 入っちゃう？",
       "bottom": "その部屋の前 忍び足",
       "file": "10.md",
-      "image": "images/10.jpg"
+      "image": "images/10.jpg",
+      "generated": true
     },
     {
       "page": 11,
@@ -224,7 +229,8 @@
       "top": "髪 乾かしてあげる",
       "bottom": "髪 1本も残さない",
       "file": "11.md",
-      "image": "images/11.jpg"
+      "image": "images/11.jpg",
+      "generated": true
     },
     {
       "page": 12,
@@ -242,7 +248,8 @@
       "top": "汗 かいちゃったね",
       "bottom": "こっちは 2部屋ぶんの汗",
       "file": "12.md",
-      "image": "images/12.jpg"
+      "image": "images/12.jpg",
+      "generated": true
     },
     {
       "page": 13,
@@ -260,7 +267,8 @@
       "top": "ポテト もう来た",
       "bottom": "置いて押して 逃げた",
       "file": "13.md",
-      "image": "images/13.jpg"
+      "image": "images/13.jpg",
+      "generated": true
     },
     {
       "page": 14,
@@ -278,7 +286,8 @@
       "top": "はい あーん",
       "bottom": "晩ごはん 立って30秒",
       "file": "14.md",
-      "image": "images/14.jpg"
+      "image": "images/14.jpg",
+      "generated": true
     },
     {
       "page": 15,
@@ -296,7 +305,8 @@
       "top": "ねえ こっち向いて",
       "bottom": "そっち もっと引いて",
       "file": "15.md",
-      "image": "images/15.jpg"
+      "image": "images/15.jpg",
+      "generated": true
     },
     {
       "page": 16,
@@ -314,7 +324,8 @@
       "top": "電気 消すね",
       "bottom": "ランプついた 次302",
       "file": "16.md",
-      "image": "images/16.jpg"
+      "image": "images/16.jpg",
+      "generated": true
     },
     {
       "page": 17,
@@ -332,7 +343,8 @@
       "top": "時間 止まればいいのに",
       "bottom": "1部屋15分 止まれない",
       "file": "17.md",
-      "image": "images/17.jpg"
+      "image": "images/17.jpg",
+      "generated": true
     },
     {
       "page": 18,
@@ -350,7 +362,8 @@
       "top": "まだ 帰りたくない",
       "bottom": "まだ帰れない あと3時間",
       "file": "18.md",
-      "image": "images/18.jpg"
+      "image": "images/18.jpg",
+      "generated": true
     },
     {
       "page": 19,
@@ -368,7 +381,8 @@
       "top": "延長は また今度ね",
       "bottom": "精算きた 6部屋目いくよ",
       "file": "19.md",
-      "image": "images/19.jpg"
+      "image": "images/19.jpg",
+      "generated": true
     },
     {
       "page": 20,
@@ -386,7 +400,8 @@
       "top": "誰にも 会わなかったね",
       "bottom": "会わないよう 5部屋走った",
       "file": "20.md",
-      "image": "images/20.jpg"
+      "image": "images/20.jpg",
+      "generated": true
     }
   ],
   "cleaning_schedule": [
@@ -434,7 +449,7 @@
     "誰にも会わなかった2時間の、壁1枚向こう。"
   ],
   "memo": "依頼主の指摘で全20枚を書き直した。右上は本当の時刻（21:00〜23:00、上下同じ）にし、上の二人の行動が原因で下が動く／壁1枚となりで同時に起きている形にそろえた。清掃は2人1組・1部屋15分で、2時間に5部屋（304→306→203→302→201）、23:00に6部屋目の305へ入る計算。1枚目「誰にも 会いませんように」を20枚目「誰にも 会わなかったね／会わないよう 5部屋走った」で返す。",
-  "status": "1〜5枚目作成済み",
+  "status": "全20枚作成済み",
   "fact_check": [
     {
       "item": "清掃は2人1組、1部屋の時間",
@@ -468,13 +483,28 @@
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
-  "image_note": "ChatGPTで1〜5枚目を作成。",
+  "image_note": "ChatGPTで全20枚を作成。",
   "cover": "414/images/01.jpg",
   "img_gen": "chatgpt",
   "img_ext": "jpg",
   "img_gen_src": "記録",
-  "img_gen_note": "ChatGPTで1〜5枚目を作成。",
+  "img_gen_note": "ChatGPTで全20枚を作成。",
   "generator": "ChatGPT"
 }
