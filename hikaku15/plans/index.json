@@ -20558,7 +20558,7 @@
     ],
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "status": "全10枚作成済み",
+    "status": "全10枚完成",
     "cover": "457/images/01.jpg"
   },
   {
@@ -20600,12 +20600,17 @@
     "img_by": [
       {
         "ai": "ChatGPT",
-        "role": ""
+        "role": "絵とセリフ"
+      },
+      {
+        "ai": "Claude",
+        "role": "帯とページ番号"
       }
     ],
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "status": "1〜3枚目の絵とセリフ作成済み（本人確認待ち）"
+    "status": "1〜3枚目作成済み",
+    "cover": "456/images/01.jpg"
   },
   {
     "no": 455,
