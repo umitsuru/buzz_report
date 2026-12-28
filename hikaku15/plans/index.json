@@ -20724,7 +20724,7 @@
     "aspect_ratio": "4:5",
     "format": "rikon_symbol",
     "format_name": "4:5・1枚にひと言1つ・象徴的な1シーン＋3行・20枚",
-    "status": "画像を作成中（Gemini）",
+    "status": "全20枚完成（Gemini）",
     "maker": "gemini",
     "generator": "gemini",
     "acc": "うみつる",
@@ -20756,6 +20756,11 @@
       "たまには飲みましょ",
       "無理しなくていいのよ",
       "30年後のわたし"
+    ],
+    "img_by": [
+      {
+        "ai": "Gemini"
+      }
     ]
   }
 ]
