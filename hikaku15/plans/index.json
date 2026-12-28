@@ -20667,7 +20667,7 @@
   {
     "no": 458,
     "folder": "458",
-    "title": "非モテ童貞の男が子育てした件",
+    "title": "非モテ童貞男が子育てした話。",
     "pages": 20,
     "aspect_ratio": "1:1",
     "format": "kosodate_2koma",
@@ -20711,7 +20711,18 @@
     ],
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
-    "status": "全20枚完成"
+    "status": "投稿済み",
+    "title_old": "非モテ童貞の男が子育てした件",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-29T08:15:11+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmy7w9b5z0buqmx0715ko7m95",
+      "url": "https://x.com/umitsuru_fire/status/2137688844371661254",
+      "text": "非モテ童貞男が子育てした話。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 459,
