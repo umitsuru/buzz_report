@@ -18,24 +18,7 @@
 
 - [岸和田市「残骨灰の取り扱いについて」](https://www.city.kishiwada.lg.jp/page/21-saijyou.html)
 
-## 03　消えた予約枠
-
-下帯　空いた枠を一度閉じて、不正を防ぐ。
-
-資料の要点　横浜市営斎場では、不正予約防止のため同じ枠の再予約を３０分間止める。
-
-- [横浜市「市営斎場のご案内」](https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/saijo/saijo/saijou.html)
-
-## 04　同じ炉で４倍以上
-
-下帯　料金の決め手は、故人の住所。
-
-資料の要点　横浜市営の大人の火葬料は原則、故人が市内なら１万２千円、市外なら５万円。
-
-- [横浜市斎場条例 別表第2・第2の2](https://cgi.city.yokohama.lg.jp/somu/reiki/reiki_honbun/g202RG00000801.html?id=j6_k1)
-- [横浜市「市営斎場のご案内」](https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/saijo/saijo/saijou.html)
-
-## 05　友引なのに開いてる
+## 03　友引なのに開いてる
 
 下帯　混み合う冬は、友引も開ける斎場がある。
 
@@ -43,7 +26,7 @@
 
 - [さいたま市「令和8年度休業日火葬（友引火葬）の試験的実施」](https://www.city.saitama.lg.jp/007/008/003/p100500.html)
 
-## 06　葬儀社なしの予約
+## 04　葬儀社なしの予約
 
 下帯　棺と車の手配は、ご家族の手で。
 
@@ -51,7 +34,7 @@
 
 - [横浜市「葬祭業者を利用せず、個人で葬儀及び火葬を行いたい」](https://www.city.yokohama.lg.jp/faq/kukyoku/kenko/kankyo-sisaku/20211014163308993.html)
 
-## 07　お棺のサイズ違い
+## 05　お棺のサイズ違い
 
 下帯　空いている炉に、棺が入らないことも。
 
@@ -59,7 +42,7 @@
 
 - [岡崎市「岡崎市斎場（火葬場）概要」最大柩寸法](https://www.city.okazaki.lg.jp/kurashi/fukou/1012351/1004515/1004516.html)
 
-## 08　最後に会える場所
+## 06　最後に会える場所
 
 下帯　出棺前が、最後のお別れになることも。
 
@@ -67,7 +50,7 @@
 
 - [御坊市「斎場の使用についてお願い」](https://www.city.gobo.lg.jp/kurasi/saizyo/1382939161513.html)
 
-## 09　三途の川の渡し賃
+## 07　三途の川の渡し賃
 
 下帯　三途の川の渡し賃は、紙に刷った六文銭。
 
@@ -75,7 +58,7 @@
 
 - [多度津町「おくやみハンドブック」副葬品について](https://www.town.tadotsu.kagawa.jp/material/files/group/6/okuyami2.pdf#page=3)
 
-## 10　最後のメロン
+## 08　最後のメロン
 
 下帯　お棺にそっと、好物をひと切れ。
 
@@ -83,7 +66,7 @@
 
 - [三木市「みきやま斎場をご利用されるみなさまへ」](https://www.city.miki.lg.jp/uploaded/attachment/56041.pdf#page=1)
 
-## 11　先に伝えてほしいこと
+## 09　先に伝えてほしいこと
 
 下帯　熱で破裂するおそれも。事前にご一報を。
 
@@ -92,7 +75,7 @@
 - [つくば市「副葬品についてのお願い」](https://www.city.tsukuba.lg.jp/material/files/group/38/hukusouhinn2023.pdf#page=1)
 - [三木市「みきやま斎場をご利用されるみなさまへ」](https://www.city.miki.lg.jp/uploaded/attachment/56041.pdf#page=1)
 
-## 12　お辞儀の練習
+## 10　お辞儀の練習
 
 下帯　霊柩車を迎える一礼にも、練習がある。
 
@@ -100,7 +83,7 @@
 
 - [北九州市「西部斎場」火葬準備、火葬、収骨業務の仕様書](https://www.city.kitakyushu.lg.jp/files/000937754.pdf#page=8)
 
-## 13　喪主が預かる鍵
+## 11　喪主が預かる鍵
 
 下帯　ボタンを押したら、鍵は喪主の手へ。
 
@@ -108,7 +91,7 @@
 
 - [北九州市「西部斎場」火葬準備、火葬、収骨業務の仕様書](https://www.city.kitakyushu.lg.jp/files/000937754.pdf#page=8)
 
-## 14　ご家族が気づいた
+## 12　ご家族が気づいた
 
 下帯　取り違えに気づいたきっかけは、名札。
 
@@ -116,7 +99,7 @@
 
 - [つくば市「市営火葬場における収骨取り違えについて」2025年3月4日](https://www.city.tsukuba.lg.jp/material/files/group/177/20250304_No177.pdf#page=1)
 
-## 15　お心付けの封筒
+## 13　お心付けの封筒
 
 下帯　封筒には触れず、深く一礼。
 
@@ -124,7 +107,7 @@
 
 - [平川市「火葬場の使用」](https://www.city.hirakawa.lg.jp/kurashi/sumai/saijou/kasouba.html)
 
-## 16　骨壺の落とし穴
+## 14　骨壺の落とし穴
 
 下帯　骨壺を選ぶ前に、お墓の寸法を。
 
@@ -132,7 +115,7 @@
 
 - [呉市「残骨灰の取扱いについて」](https://www.city.kure.lg.jp/soshiki/18/zankotsubai.html)
 
-## 17　明日では遅い書類
+## 15　明日では遅い書類
 
 下帯　分骨の希望は、当日の受付で。
 
@@ -140,7 +123,7 @@
 
 - [横浜市「市営斎場のご案内」](https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/saijo/saijo/saijou.html)
 
-## 18　返ってきた許可証
+## 16　返ってきた許可証
 
 下帯　朝の許可証が、帰りには火葬の証明に。
 
@@ -148,7 +131,7 @@
 
 - [横浜市「市営斎場のご案内」](https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/saijo/saijo/saijou.html)
 
-## 19　誰も迎えに来ない
+## 17　誰も迎えに来ない
 
 下帯　お迎えを待つ間も、ご遺骨はここに。
 
@@ -156,7 +139,7 @@
 
 - [出水市議会「令和5年第3回定例会・第2日」引取手のない遺骨に関する市答弁](https://www.city.kagoshima-izumi.lg.jp/gikai/gijiroku/detail/467/48586)
 
-## 20　お迎えの日
+## 18　お迎えの日
 
 下帯　ようやく、ご家族と一緒に帰れる。
 
