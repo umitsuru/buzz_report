@@ -1,0 +1,38 @@
+{
+  "id": "2137084643006730693",
+  "url": "https://x.com/bboczeng/status/2137084643006730693",
+  "collected_at": "2026-12-28T16:00:00+09:00",
+  "author": {
+    "name": "勃勃OC",
+    "handle": "@bboczeng",
+    "followers": 227652
+  },
+  "posted_at": "2026-12-27T16:14:18+09:00",
+  "metrics": {
+    "views": 1138731,
+    "likes": 6328,
+    "reposts": 533,
+    "quotes": 145,
+    "replies": 66,
+    "bookmarks": 2359
+  },
+  "text": "🇯🇵 Japan version",
+  "thread": [
+    {
+      "id": "2137084643006730693",
+      "text": "🇯🇵 Japan version",
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg"
+      ]
+    }
+  ],
+  "image_count": 6,
+  "top_replies": [],
+  "top_quotes": [],
+  "note": "画像6枚はすべて元投稿に添付されている（API の attachments に6件、すべて写真・JPEG。サイズは 02.jpg が 940×1672、他5枚が 941×1672 の縦長）。各画像は4分割の写真（住居外観・室内・移動手段・食事）で、中央に以下の表記がある。01.jpg「日本 | Lower class」、02.jpg「日本 | Lower middle class」、03.jpg「日本 | Middle class」、04.jpg「日本 | Upper middle class」、05.jpg「日本 | Lower upper class」、06.jpg「日本 | Upper class」。投稿者本人のセルフリプはない（conversation_id:2137084643006730693 from:bboczeng で確認）。引用先投稿 2136855557214540281（@4vmrv「🇺🇸 USA version」）に添付された画像6枚は引用元の画像のため含めていない。本文は display_text_range（0〜16）の範囲で、末尾の画像リンク https://t.co/sx6SdUc5IJ と引用リンク https://t.co/Ee5C7yK6V2 は除いた（lang は en）。今回は返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-28 16:00頃 JST 時点。画像6枚（8枚未満）。英語の投稿（lang: en）。動画なし。"
+}
