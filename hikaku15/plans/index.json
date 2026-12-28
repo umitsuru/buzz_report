@@ -20480,11 +20480,15 @@
     "gafu_id": "オリジナル",
     "style_name": "少し色気のある、つやっぽい大人向けカラー青年漫画（No.107・No.112・No.416と同じ画風）",
     "pages": 20,
-    "status": "1〜3枚目作成済み",
+    "status": "4〜20枚目を依頼ずみ",
     "img_by": [
       {
         "ai": "ChatGPT",
-        "role": ""
+        "role": "絵とセリフ"
+      },
+      {
+        "ai": "Claude",
+        "role": "帯とページ番号"
       }
     ],
     "img_gen": "chatgpt",
@@ -20518,7 +20522,7 @@
     "similar": [],
     "aspect_ratio": "1:1",
     "format": "story_secret",
-    "format_name": "正方形1:1・1枚1場面・吹き出しだけで進む（帯なし・ページ番号なし）・全20枚",
+    "format_name": "正方形1:1・1枚1場面・吹き出しだけで進む（下の白い帯に1行の説明＋右上にページ番号）・全20枚",
     "cover": "452/images/01.jpg"
   },
   {
