@@ -20321,7 +20321,7 @@
     ],
     "style_name": "スマホで撮ったような実写の4分割",
     "gafu_id": "photo",
-    "status": "全6枚作成済み",
+    "status": "全6枚完成",
     "img_by": [
       {
         "ai": "ChatGPT",
@@ -20329,6 +20329,7 @@
       }
     ],
     "img_gen": "chatgpt",
-    "img_gen_src": "記録"
+    "img_gen_src": "記録",
+    "cover": "450/images/01.jpg"
   }
 ]
