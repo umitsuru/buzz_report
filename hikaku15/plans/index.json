@@ -20279,5 +20279,37 @@
     ],
     "img_gen": "chatgpt",
     "img_gen_src": "記録"
+  },
+  {
+    "no": 450,
+    "folder": "450",
+    "title": "階級で見るヤンキーの暮らし（6枚）",
+    "pages": 6,
+    "aspect_ratio": "9:16",
+    "format": "kaikyu_4bunkatsu_photo",
+    "format_name": "縦長9:16・実写4分割（家・部屋・乗り物・食事）・全6枚",
+    "acc": "うみつる",
+    "memo": "本人の依頼（12/28）：参考投稿No.924「Japan version」（階級ごとの暮らし）を、全部ヤンキーバージョンで。形だけ借り、写す物は全部変えた。",
+    "maker": "claude",
+    "created": "2026-12-28",
+    "page_labels": [
+      "Lower class",
+      "Lower middle class",
+      "Middle class",
+      "Upper middle class",
+      "Lower upper class",
+      "Upper class"
+    ],
+    "style_name": "スマホで撮ったような実写の4分割",
+    "gafu_id": "photo",
+    "status": "画像はまだ（ChatGPTで作成中）",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ],
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録"
   }
 ]

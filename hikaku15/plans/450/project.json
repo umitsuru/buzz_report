@@ -1,0 +1,90 @@
+{
+  "plan_no": 450,
+  "folder": "450",
+  "project": "階級で見るヤンキーの暮らし（6枚）",
+  "made_by": "Claude（Fable 5.2）",
+  "created": "2026-12-28",
+  "maker": "claude",
+  "acc": "うみつる",
+  "reference_posts": [
+    "参考投稿No.924（形だけ）"
+  ],
+  "image_count": 6,
+  "planned_pages": 6,
+  "aspect_ratio": "9:16",
+  "initial_mode": "wait_for_explicit_generate_command",
+  "fiction_notice": "架空の家・人物の創作",
+  "post_text_ideas": [
+    "🇯🇵 ヤンキー version",
+    "階級で見るヤンキーの暮らし。\n最後の1枚、結局そこに戻るんかい。",
+    "みんなの地元は何枚目が一番多い？"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/6",
+      "title": "Lower class",
+      "file": "01.md",
+      "image": "images/01.jpg",
+      "texts": [
+        "ヤンキー | Lower class"
+      ],
+      "point": "家は小さいのに洗車道具だけ新品で、香水は10本ある。金をかける場所がもう決まっている。"
+    },
+    {
+      "page": 2,
+      "label": "2/6",
+      "title": "Lower middle class",
+      "file": "02.md",
+      "image": "images/02.jpg",
+      "texts": [
+        "ヤンキー | Lower middle class"
+      ],
+      "point": "子どもの乗り物まで黒い高級SUV風。親の趣味が、もう次の世代に受けつがれている。"
+    },
+    {
+      "page": 3,
+      "label": "3/6",
+      "title": "Middle class",
+      "file": "03.md",
+      "image": "images/03.jpg",
+      "texts": [
+        "ヤンキー | Middle class"
+      ],
+      "point": "家を建てても色は黒、車は白パールの大型ミニバン。表札は家族にも読めない。"
+    },
+    {
+      "page": 4,
+      "label": "4/6",
+      "title": "Upper middle class",
+      "file": "04.md",
+      "image": "images/04.jpg",
+      "texts": [
+        "ヤンキー | Upper middle class"
+      ],
+      "point": "社長になっても、財布とカギはテーブルの上に出して置く。家には自分専用のパチスロ台。"
+    },
+    {
+      "page": 5,
+      "label": "5/6",
+      "title": "Lower upper class",
+      "file": "05.md",
+      "image": "images/05.jpg",
+      "texts": [
+        "ヤンキー | Lower upper class"
+      ],
+      "point": "家に3mの水槽があっても、その前でやるのはカラオケ。高級焼肉でもメロンソーダ。"
+    },
+    {
+      "page": 6,
+      "label": "6/6",
+      "title": "Upper class",
+      "file": "06.md",
+      "image": "images/06.jpg",
+      "texts": [
+        "ヤンキー | Upper class"
+      ],
+      "point": "何億かせいでも地元の田んぼから出ず、スーパーカーは土足禁止、晩めしは結局コンビニ前の車止め。"
+    }
+  ]
+}
