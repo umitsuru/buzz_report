@@ -21067,7 +21067,7 @@
       "今度な（2回目）"
     ],
     "style_name": "ゆるい手描き線画のマンガ（No.436・No.381・No.350と同じ）",
-    "status": "全20枚完成",
+    "status": "ボツ",
     "img_by": [
       {
         "ai": "ChatGPT",
@@ -21077,7 +21077,9 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_ext": "jpg",
-    "cover": "463/images/01.jpg"
+    "cover": "463/images/01.jpg",
+    "botsu": true,
+    "botsu_at": "2026-12-29"
   },
   {
     "no": 464,
