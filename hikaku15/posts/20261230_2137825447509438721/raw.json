@@ -1,0 +1,52 @@
+{
+  "id": "2137825447509438721",
+  "url": "https://x.com/pupupu_hakase/status/2137825447509438721",
+  "collected_at": "2026-12-30T08:30:18+09:00",
+  "author": {
+    "name": "ぷぷぷ博士",
+    "handle": "@pupupu_hakase",
+    "followers": 3605
+  },
+  "posted_at": "2026-12-29T17:18:00+09:00",
+  "metrics": {
+    "views": 2618677,
+    "likes": 7261,
+    "reposts": 124,
+    "quotes": 198,
+    "replies": 38,
+    "bookmarks": 964
+  },
+  "text": "↑推薦で大学に入った子\n↓一般で大学に入った子",
+  "thread": [
+    {
+      "id": "2137825447509438721",
+      "text": "↑推薦で大学に入った子\n↓一般で大学に入った子",
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg",
+        "10.jpg",
+        "11.jpg",
+        "12.jpg",
+        "13.jpg",
+        "14.jpg",
+        "15.jpg",
+        "16.jpg",
+        "17.jpg",
+        "18.jpg",
+        "19.jpg",
+        "20.jpg"
+      ]
+    }
+  ],
+  "image_count": 20,
+  "top_replies": [],
+  "top_quotes": [],
+  "note": "画像20枚はすべて元投稿1件に添付されている（API の attachments に20件、すべて写真）。投稿者本人のセルフリプに画像はなかった。返信と引用は取得していない（top_replies と top_quotes は空）。本文は末尾の画像リンクを除いたもの。動画なし。"
+}
