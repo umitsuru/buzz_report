@@ -19746,7 +19746,7 @@
     "aspect_ratio": "4:5",
     "format": "gekiga_2koma_story",
     "format_name": "縦長4:5（1200×1500）・上下2コマ＋いちばん下に白地の太い一文・左上に場面の札・右上にn/20・全20枚の続きもの",
-    "acc": "やまつる",
+    "acc": "うみつる",
     "similar": [
       380,
       379,
@@ -19781,7 +19781,7 @@
       "結び目"
     ],
     "style_name": "線のこまかい劇画タッチのフルカラー青年漫画。顔と表情を大きく。主人公のヤンキーは権田（32歳、黒髪の短いリーゼント、白地に金ラインのジャージ。現場では白いヘルメットと紺の作業服）。語り手は商社の会社員・真鍋。うみつるは出ない",
-    "status": "全20枚作成済み",
+    "status": "投稿済み",
     "gafu_id": "photo",
     "img_by": [
       {
@@ -19792,7 +19792,17 @@
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_ext": "jpg",
-    "cover": "438/images/01.jpg"
+    "cover": "438/images/01.jpg",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-29T11:13:02+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmy82lmxt0fi2pr07dp9hedw2",
+      "url": "https://x.com/umitsuru_fire/status/2137733600011272259",
+      "text": "同窓会に行ったら、ヤンキーが一番稼いでた話",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 440,
