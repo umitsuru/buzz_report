@@ -21184,7 +21184,12 @@
     ],
     "style_name": "つやのある大人向けカラー漫画（No.361と同じ画風）",
     "status": "全20枚完成",
-    "img_by": "ChatGPT",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ],
     "img_gen": "chatgpt",
     "img_gen_src": "記録",
     "img_ext": "jpg",
