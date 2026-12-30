@@ -483,8 +483,11 @@
       try { const r = await fetch(REL + '/numbers.json', {cache: 'default'}); if (r.ok) fixed = (await r.json()).numbers || {}; } catch (e) {}
       const numberAll = () => {
         let mx = Math.max(0, ...Object.values(fixed));
+        // 一度消した投稿が別の収集日で入れ直されても、同じ元投稿IDなら前の番号を使う
+        const byId = {};
+        Object.entries(fixed).forEach(([f, n]) => { byId[f.split('_').pop()] = n; });
         posts.slice().sort((x, y) => (x.raw.collected_at || '').localeCompare(y.raw.collected_at || '') || x.folder.localeCompare(y.folder))
-          .forEach(p => { p.no = fixed[p.folder] || ++mx; });
+          .forEach(p => { p.no = fixed[p.folder] || byId[p.folder.split('_').pop()] || ++mx; });
         // 新着順の先頭50件を全体から選ぶ。並べ替え・絞り込みで対象を変えない。
         recent = new Set(posts.slice().sort((x, y) => y.no - x.no).slice(0, FULL_PREVIEWS));
       };

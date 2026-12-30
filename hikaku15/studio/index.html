@@ -204,7 +204,7 @@ async function folders(){
     // 番号は「参考投稿」ページと同じ：集めた順（collected_at → フォルダ名）
     let fixed={};try{const r=await fetch('../posts/numbers.json',{cache:'default'});if(r.ok)fixed=(await r.json()).numbers||{}}catch(e){}
     let mx=Math.max(0,...Object.values(fixed));
-    posts.slice().sort((a,b)=>(a.raw.collected_at||'').localeCompare(b.raw.collected_at||'')||a.folder.localeCompare(b.folder)).forEach(p=>{p.no=fixed[p.folder]||++mx});
+    const byId={};Object.entries(fixed).forEach(([f,n])=>{byId[f.split('_').pop()]=n});posts.slice().sort((a,b)=>(a.raw.collected_at||'').localeCompare(b.raw.collected_at||'')||a.folder.localeCompare(b.folder)).forEach(p=>{p.no=fixed[p.folder]||byId[p.folder.split('_').pop()]||++mx});
     posts=posts.filter(p=>p.files.length);
     renderPosts();
   }catch(e){$('grid').innerHTML='<p class="msg">投稿を読み込めませんでした。少し時間をおいて開き直してください。</p>'}
