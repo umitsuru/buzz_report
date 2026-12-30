@@ -19,10 +19,10 @@
   "project": "ちょっぴり大人な３コマ漫画（第３回）",
   "created": "2026-12-29",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/460/",
-  "format_name": "縦長9:16・タイトル枠＋上中下3コマ・1枚1本・全12枚",
-  "image_count": 27,
-  "planned_pages": 27,
-  "status": "1〜12枚目は完成。追加15本（13〜27）の画像待ち。あとで本人が選ぶ",
+  "format_name": "縦長9:16・タイトル枠＋上中下3コマ・1枚1本・全20枚",
+  "image_count": 20,
+  "planned_pages": 20,
+  "status": "全20枚完成（27本から20本を採用）",
   "similar": [
     272,
     299,
@@ -45,7 +45,7 @@
     {
       "page": 1,
       "title": "お姫様",
-      "label": "1/12",
+      "label": "1/20",
       "file": "01.md",
       "image": "images/01.jpg",
       "generated": false,
@@ -74,7 +74,7 @@
     {
       "page": 2,
       "title": "お忍び",
-      "label": "2/12",
+      "label": "2/20",
       "file": "02.md",
       "image": "images/02.jpg",
       "generated": false,
@@ -99,7 +99,7 @@
     {
       "page": 3,
       "title": "くらべっこ",
-      "label": "3/12",
+      "label": "3/20",
       "file": "03.md",
       "image": "images/03.jpg",
       "generated": false,
@@ -129,7 +129,7 @@
     {
       "page": 4,
       "title": "三人目",
-      "label": "4/12",
+      "label": "4/20",
       "file": "04.md",
       "image": "images/04.jpg",
       "generated": false,
@@ -167,7 +167,7 @@
     {
       "page": 5,
       "title": "残業帰り",
-      "label": "5/12",
+      "label": "5/20",
       "file": "05.md",
       "image": "images/05.jpg",
       "generated": false,
@@ -196,7 +196,7 @@
     {
       "page": 6,
       "title": "俺、Sだから",
-      "label": "6/12",
+      "label": "6/20",
       "file": "06.md",
       "image": "images/06.jpg",
       "generated": false,
@@ -230,7 +230,7 @@
     {
       "page": 7,
       "title": "思い出の場所",
-      "label": "7/12",
+      "label": "7/20",
       "file": "07.md",
       "image": "images/07.jpg",
       "generated": false,
@@ -264,7 +264,7 @@
     {
       "page": 8,
       "title": "二軒目",
-      "label": "8/12",
+      "label": "8/20",
       "file": "08.md",
       "image": "images/08.jpg",
       "generated": false,
@@ -293,7 +293,7 @@
     {
       "page": 9,
       "title": "自己申告",
-      "label": "9/12",
+      "label": "9/20",
       "file": "09.md",
       "image": "images/09.jpg",
       "generated": false,
@@ -327,7 +327,7 @@
     {
       "page": 10,
       "title": "何人目",
-      "label": "10/12",
+      "label": "10/20",
       "file": "10.md",
       "image": "images/10.jpg",
       "generated": false,
@@ -365,7 +365,7 @@
     {
       "page": 11,
       "title": "好きなタイプ",
-      "label": "11/12",
+      "label": "11/20",
       "file": "11.md",
       "image": "images/11.jpg",
       "generated": false,
@@ -398,10 +398,58 @@
     },
     {
       "page": 12,
+      "title": "給湯室",
+      "label": "12/20",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "title": "家計簿",
+      "label": "13/20",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "title": "湯けむり",
+      "label": "14/20",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "title": "鉢合わせ",
+      "label": "15/20",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "title": "寝言",
+      "label": "16/20",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "title": "席次表",
+      "label": "17/20",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "title": "お買い得",
+      "label": "18/20",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "title": "耳打ち",
+      "label": "19/20",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
       "title": "律儀な彼",
-      "label": "12/12",
-      "file": "12.md",
-      "image": "images/12.jpg",
+      "label": "20/20",
+      "file": "20.md",
+      "image": "images/20.jpg",
       "generated": false,
       "koma1": "男性（上は25歳、中・下は28歳。黒髪のスポーツ刈り）、女性（中・下は29歳。栗色のロング）、父58歳（グレーの角刈り）。3年前、実家の和室。紺のスーツで正座する彼に、腕組みした父がすごむ。",
       "koma2": "結婚式場。白いウェディングドレスの娘が、涙ぐむ黒い礼服の父に話しかける。",
@@ -437,96 +485,6 @@
         ]
       ],
       "point": "父との約束を守りすぎて、娘が結婚式で解禁をお願いしている"
-    },
-    {
-      "page": 13,
-      "title": "給湯室",
-      "label": "13/27",
-      "file": "13.md"
-    },
-    {
-      "page": 14,
-      "title": "家計簿",
-      "label": "14/27",
-      "file": "14.md"
-    },
-    {
-      "page": 15,
-      "title": "湯けむり",
-      "label": "15/27",
-      "file": "15.md"
-    },
-    {
-      "page": 16,
-      "title": "鉢合わせ",
-      "label": "16/27",
-      "file": "16.md"
-    },
-    {
-      "page": 17,
-      "title": "引っ越し",
-      "label": "17/27",
-      "file": "17.md"
-    },
-    {
-      "page": 18,
-      "title": "どっち？",
-      "label": "18/27",
-      "file": "18.md"
-    },
-    {
-      "page": 19,
-      "title": "再診",
-      "label": "19/27",
-      "file": "19.md"
-    },
-    {
-      "page": 20,
-      "title": "初対面",
-      "label": "20/27",
-      "file": "20.md"
-    },
-    {
-      "page": 21,
-      "title": "寝言",
-      "label": "21/27",
-      "file": "21.md"
-    },
-    {
-      "page": 22,
-      "title": "海帰り",
-      "label": "22/27",
-      "file": "22.md"
-    },
-    {
-      "page": 23,
-      "title": "席次表",
-      "label": "23/27",
-      "file": "23.md"
-    },
-    {
-      "page": 24,
-      "title": "出張延長",
-      "label": "24/27",
-      "file": "24.md"
-    },
-    {
-      "page": 25,
-      "title": "お買い得",
-      "label": "25/27",
-      "file": "25.md"
-    },
-    {
-      "page": 26,
-      "title": "耳打ち",
-      "label": "26/27",
-      "file": "26.md"
-    },
-    {
-      "page": 27,
-      "title": "同窓会",
-      "label": "27/27",
-      "file": "27.md"
     }
   ],
   "generated_pages": [
