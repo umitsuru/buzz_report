@@ -14,6 +14,6 @@
 |:---:|:---:|:---:|:---:|:---:|
 | [![付き添いのお母様](images/11.jpg)](images/11.jpg) | [![ひと回り下の彼](images/12.jpg)](images/12.jpg) | [![やっぱり、やめます](images/13.jpg)](images/13.jpg) | [![待合の部長](images/14.jpg)](images/14.jpg) | [![元カレの結婚式](images/15.jpg)](images/15.jpg) |
 
-| [消せない写真](16.md) | [先生のひと言](17.md) | [最後の一枚](18.md) | [あと5分](19.md) | [受付の内緒](20.md) |
+| [消せない写真](16.md) | [先生のひと言](17.md) | [最後の一枚](18.md) | [今月のパパ](19.md) | [受付の内緒](20.md) |
 |:---:|:---:|:---:|:---:|:---:|
-| [![消せない写真](images/16.jpg)](images/16.jpg) | [![先生のひと言](images/17.jpg)](images/17.jpg) | [![最後の一枚](images/18.jpg)](images/18.jpg) | [![あと5分](images/19.jpg)](images/19.jpg) | [![受付の内緒](images/20.jpg)](images/20.jpg) |
+| [![消せない写真](images/16.jpg)](images/16.jpg) | [![先生のひと言](images/17.jpg)](images/17.jpg) | [![最後の一枚](images/18.jpg)](images/18.jpg) | [![今月のパパ](images/19.jpg)](images/19.jpg) | [![受付の内緒](images/20.jpg)](images/20.jpg) |
