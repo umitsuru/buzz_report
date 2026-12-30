@@ -147,7 +147,7 @@ async function getJSON(u){const r=await fetch(u,{cache:/index\.json$/.test(u)?'n
 // サイトへの反映は push のあと5〜9分かかるので、まだ届いていないファイルは GitHub の原本から読む
 const RAW='https://raw.githubusercontent.com/umitsuru/buzz_report/main/hikaku15/plans/';
 const rawOf=u=>RAW+String(u).replace(/^\.\//,'');
-async function getText(u){let r=await fetch(u);if(!r.ok)r=await fetch(rawOf(u));if(!r.ok)throw new Error(u+' '+r.status);return r.text()}
+async function getText(u){let r=await fetch(rawOf(u),{cache:'no-cache'}).catch(()=>({ok:false}));if(!r.ok)r=await fetch(u);if(!r.ok)throw new Error(u+' '+r.status);return r.text()}
 
 async function copy(text){
   try{await navigator.clipboard.writeText(text);return true}catch(e){}
@@ -158,16 +158,21 @@ function flash(b, ok, label){b.textContent=ok?'コピーしました':'コピー
 
 const pad2=n=>String(n).padStart(2,'0');
 const imgCache={};
+const isFresh=p=>!p.posted&&!p.botsu&&Date.now()-Date.parse(p.created)<4*864e5;
 // 画像の有無は、開いた投稿案の分だけ調べる。全ページそろったときだけ、この端末に10分間おぼえておく
 const IMG_TTL=10*60*1000;
 function imgSaved(p){try{const v=JSON.parse(sessionStorage.getItem('img:'+p.folder)||'null');if(v&&Date.now()-v.t<IMG_TTL&&v.r.length===p.pages)return v.r}catch(e){}return null}
 async function genImages(p,force){
   if(!force&&imgCache[p.no])return imgCache[p.no];
   if(p.images_stale) return imgCache[p.no]=Array(p.pages).fill(null);
-  const saved=force?null:imgSaved(p); if(saved)return imgCache[p.no]=saved;
+  const saved=force||isFresh(p)?null:imgSaved(p); if(saved)return imgCache[p.no]=saved;
   // 全ページを同時に確かめる。サイトにまだなければ GitHub の原本を見る。通信の一時的な失敗は、少し待って1回だけやり直す
   const has=async u=>{for(let k=0;k<2;k++){if(k)await new Promise(z=>setTimeout(z,600));try{const x=await fetch(u,{method:'HEAD',cache:'no-store'});if(x.ok)return true;if(x.status===404)return false}catch(e){}}return false};
-  const r=await Promise.all(Array.from({length:p.pages},async(_,i)=>{const u=`./${p.folder}/images/${pad2(i+1)}.${p.img_ext||'jpg'}`;return await has(u)?u:await has(rawOf(u))?rawOf(u):null}));
+  // 作ったばかりの案（投稿前・4日以内）は、直した画像がすぐ出るように GitHub の原本を先に見る（サイトの公開は10分ほど遅れるため）
+  const fresh=isFresh(p),tick='?t='+Math.floor(Date.now()/60000);
+  const r=await Promise.all(Array.from({length:p.pages},async(_,i)=>{const u=`./${p.folder}/images/${pad2(i+1)}.${p.img_ext||'jpg'}`;
+    if(fresh&&await has(rawOf(u)+tick))return rawOf(u)+tick;
+    return await has(u)?u:await has(rawOf(u))?rawOf(u):null}));
   // 未作成のページがあるときは覚えておかない（次に開いたとき、もう一度確かめる）
   if(r.every(Boolean)){try{sessionStorage.setItem('img:'+p.folder,JSON.stringify({t:Date.now(),r}))}catch(e){}}
   return imgCache[p.no]=r;
@@ -301,7 +306,7 @@ function renderList(){
 
 function command(from, to){
   const p=cur, nums=[]; for(let i=from;i<=to;i++)nums.push(i);
-  const pad=n=>String(n).padStart(2,'0'), base=BASE+p.folder+'/';
+  const pad=n=>String(n).padStart(2,'0'), base=RAW+p.folder+'/';
   const range = from===to ? `${from}枚目` : (from===1&&to===p.pages ? `全${p.pages}枚` : `${from}〜${to}枚目`);
   return `投稿案No.${p.no}「${p.title}」の${range}を作ってください。
 

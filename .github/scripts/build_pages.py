@@ -71,6 +71,9 @@ def build(root):
             path = rel / name
             if path == index or path in CATALOG:
                 continue
+            # Cloudflare の上限（1回に2万ファイル）を超えないよう、指示文は公開しない。ページは GitHub の原本を読む
+            if rel.parts[:2] == PLANS.parts and (name.endswith((".md", ".py", ".txt")) or name == ".gitkeep"):
+                continue
             if hidden_dirs.intersection(rel.parents) and path not in covers:
                 continue
             src = root / path
@@ -83,7 +86,10 @@ def build(root):
     page = out / PLANS / "index.html"
     html = page.read_text(encoding="utf-8")
     page.write_text(html.replace("__VER__", hashlib.sha256(html.encode()).hexdigest()[:12], 1), encoding="utf-8")
-    print(f"公開ファイル数: {sum(p.is_file() for p in out.rglob('*'))}")
+    total = sum(p.is_file() for p in out.rglob('*'))
+    print(f"公開ファイル数: {total}（上限 20000）")
+    if total > 19000:
+        print(f"::warning::公開ファイル数が {total} です。上限 20000 に近いので、減らしてください")
 
 
 if __name__ == "__main__":
