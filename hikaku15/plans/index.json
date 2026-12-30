@@ -22346,10 +22346,21 @@
       "これも、ただの紙"
     ],
     "style_name": "ゆるい手描き線画のマンガ（No.64・No.72・No.350・No.381・No.436と同じ）",
-    "status": "原稿完成・画像を作成中（ChatGPT）",
+    "status": "全20枚完成",
     "gafu_id": "No.112（No.64・72・350・369と同じ画風）",
     "text_src": {
       "no": 367
-    }
+    },
+    "img_gen": "chatgpt",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ],
+    "img_gen_src": "記録",
+    "img_ext": "jpg",
+    "cover": "484/images/01.jpg",
+    "img_gen_note": "12/30 ChatGPTで全20枚作成。"
   }
 ]
