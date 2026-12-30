@@ -19583,7 +19583,7 @@
       "「来年は誰か連れてきな」を断る"
     ],
     "style_name": "No.261のうみつる・つやのあるフルカラー青年漫画",
-    "status": "全20枚完成",
+    "status": "投稿済み",
     "gafu_id": "No.261",
     "cover": "434/images/01.jpg",
     "img_gen": "chatgpt",
@@ -19595,7 +19595,17 @@
         "ai": "ChatGPT",
         "role": ""
       }
-    ]
+    ],
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-30T17:59:34+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmy9wkhm400tglm07d7f9k5th",
+      "url": "https://x.com/umitsuru_fire/status/2138198298536062980",
+      "text": "正月に実家へ帰った30代の女が、やってること20選",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 435,
