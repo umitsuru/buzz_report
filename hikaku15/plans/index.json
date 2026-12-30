@@ -20976,9 +20976,17 @@
       "自己申告",
       "何人目",
       "好きなタイプ",
+      "給湯室",
+      "家計簿",
+      "湯けむり",
+      "鉢合わせ",
+      "寝言",
+      "席次表",
+      "お買い得",
+      "耳打ち",
       "律儀な彼"
     ],
-    "status": "全20枚完成（27本から20本を採用）",
+    "status": "投稿済み",
     "img_by": [
       {
         "ai": "ChatGPT",
@@ -20992,7 +21000,18 @@
     "img_gen": "mix",
     "img_gen_src": "記録",
     "img_ext": "jpg",
-    "cover": "460/images/01.jpg"
+    "cover": "460/images/01.jpg",
+    "posted": {
+      "account": "やまつる",
+      "at": "2026-12-30T11:58:54+09:00",
+      "via": "Chrome（引用ポスト）",
+      "postiz_id": null,
+      "url": "https://x.com/yamatsullu/status/2138107531474149625",
+      "text": "ちょっぴり大人な３コマ漫画（第３回）",
+      "quote_of": "https://x.com/yamatsullu/status/2136670946610307535",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 461,
