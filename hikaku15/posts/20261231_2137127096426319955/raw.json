@@ -1,0 +1,52 @@
+{
+  "id": "2137127096426319955",
+  "url": "https://x.com/pupupu_hakase/status/2137127096426319955",
+  "collected_at": "2026-12-31T08:35:10+09:00",
+  "author": {
+    "name": "ぷぷぷ博士",
+    "handle": "@pupupu_hakase",
+    "followers": 3745
+  },
+  "posted_at": "2026-12-27T19:03:00+09:00",
+  "metrics": {
+    "views": 1701945,
+    "likes": 1992,
+    "reposts": 24,
+    "quotes": 6,
+    "replies": 3,
+    "bookmarks": 215
+  },
+  "text": "↑結婚式に呼んだ人\n↓呼ばれた人",
+  "thread": [
+    {
+      "id": "2137127096426319955",
+      "text": "↑結婚式に呼んだ人\n↓呼ばれた人",
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg",
+        "10.jpg",
+        "11.jpg",
+        "12.jpg",
+        "13.jpg",
+        "14.jpg",
+        "15.jpg",
+        "16.jpg",
+        "17.jpg",
+        "18.jpg",
+        "19.jpg",
+        "20.jpg"
+      ]
+    }
+  ],
+  "image_count": 20,
+  "top_replies": [],
+  "top_quotes": [],
+  "note": "画像20枚はすべて元投稿1件に添付されている（API の attachments に20件、すべて写真）。投稿者本人のセルフリプに画像はなかった。返信と引用は取得していない（top_replies と top_quotes は空）。本文は末尾の画像リンクを除いたもの。動画なし。"
+}
