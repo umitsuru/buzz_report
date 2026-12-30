@@ -21217,7 +21217,7 @@
   {
     "no": 465,
     "folder": "465",
-    "title": "「終わったら、大事な話がある」と夫に言われた",
+    "title": "最中に「終わったら、大事な話がある」と夫に言われた。",
     "created": "2026-12-29",
     "pages": 20,
     "aspect_ratio": "2:3",
@@ -21257,7 +21257,7 @@
       "今言って"
     ],
     "style_name": "つやのある大人向けカラー漫画（No.361と同じ画風）",
-    "status": "全20枚完成",
+    "status": "投稿済み",
     "img_by": [
       {
         "ai": "ChatGPT",
@@ -21271,7 +21271,18 @@
     "img_gen": "mix",
     "img_gen_src": "記録",
     "img_ext": "jpg",
-    "cover": "465/images/01.jpg"
+    "cover": "465/images/01.jpg",
+    "title_old": "「終わったら、大事な話がある」と夫に言われた",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-30T09:40:44+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmy9eqxsp0klqnw07ooxcybat",
+      "url": "https://x.com/umitsuru_fire/status/2138072761528410201",
+      "text": "最中に「終わったら、大事な話がある」と夫に言われた。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 466,
