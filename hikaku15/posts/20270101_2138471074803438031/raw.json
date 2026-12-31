@@ -1,0 +1,51 @@
+{
+  "id": "2138471074803438031",
+  "url": "https://x.com/i_have_a_pun/status/2138471074803438031",
+  "collected_at": "2027-01-01T08:40:19+09:00",
+  "author": {
+    "name": "ぷん",
+    "handle": "@i_have_a_pun",
+    "followers": 483605
+  },
+  "posted_at": "2026-12-31T12:03:29+09:00",
+  "metrics": {
+    "views": 1890554,
+    "likes": 3776,
+    "reposts": 208,
+    "quotes": 13,
+    "replies": 34,
+    "bookmarks": 1026
+  },
+  "text": "18歳で妊娠した女の一生\n45歳で妊娠した女の一生",
+  "thread": [
+    {
+      "id": "2138471074803438031",
+      "text": "18歳で妊娠した女の一生\n45歳で妊娠した女の一生",
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg",
+        "10.jpg",
+        "11.jpg",
+        "12.jpg",
+        "13.jpg",
+        "14.jpg",
+        "15.jpg",
+        "16.jpg",
+        "17.jpg",
+        "18.jpg",
+        "19.jpg"
+      ]
+    }
+  ],
+  "image_count": 19,
+  "top_replies": [],
+  "top_quotes": [],
+  "note": "画像19枚はすべて元投稿1件に添付されている（API の attachments に19件、すべて写真）。投稿者本人のセルフリプに画像はなかった。返信と引用は取得していない（top_replies と top_quotes は空）。本文は末尾の画像リンクを除いたもの。動画なし。"
+}
