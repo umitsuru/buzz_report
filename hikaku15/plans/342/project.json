@@ -13,7 +13,7 @@
   "format": "photo",
   "format_name": "縦3:4の写真（カップル3組）の上に文字の帯を足す・16の国と地域",
   "status": "全16枚作成済み",
-  "memo": "1枚に1つの国・地域、その国のカップル3組（6人）と「平均〇〇人」を見せる。本人の「日本やアジアも入れてほしい」を受けて、デート回数版（欧米10か国）から経験人数版に作り直し。数字は2005年の Durex Global Sex Survey。",
+  "memo": "1枚に1つの国・地域、その国のカップル3組（6人）と「男性 平均〇人・女性 平均〇人」を見せる。12/31に本人の指示で男女別に変更し、ひと言の札を外した。数字は2006年の Durex Sexual Wellbeing Global Survey（Wylie 2009の論文の表8）。この調査にないベトナム・インドネシア・台湾・トルコを、ブラジル・ギリシャ・ロシア・オーストリアに入れかえ。男性の少ない順。前の版（2005年の調査・平均だけ）は old_v7。",
   "base_url": "https://buzz-report.pages.dev/hikaku15/plans/342/",
   "made_by": "Claude",
   "writer": "Claude Fable 5.2",
@@ -134,7 +134,7 @@
         }
       ],
       "label": "インド",
-      "title": "平均 3.0人",
+      "title": "中国　男4・女2",
       "file": "01.md",
       "image": "images/01.jpg",
       "generated": true,
@@ -174,7 +174,7 @@
         }
       ],
       "label": "中国",
-      "title": "平均 3.1人",
+      "title": "インド　男6・女2",
       "file": "02.md",
       "image": "images/02.jpg",
       "generated": true,
@@ -214,7 +214,7 @@
         }
       ],
       "label": "ベトナム",
-      "title": "平均 3.2人",
+      "title": "シンガポール　男8・女3",
       "file": "03.md",
       "image": "images/03.jpg",
       "generated": true,
@@ -254,7 +254,7 @@
         }
       ],
       "label": "香港",
-      "title": "平均 3.7人",
+      "title": "タイ　男12・女2",
       "file": "04.md",
       "image": "images/04.jpg",
       "generated": true,
@@ -294,7 +294,7 @@
         }
       ],
       "label": "インドネシア",
-      "title": "平均 5.1人",
+      "title": "アメリカ　男13・女9",
       "file": "05.md",
       "image": "images/05.jpg",
       "generated": true,
@@ -334,7 +334,7 @@
         }
       ],
       "label": "ドイツ",
-      "title": "平均 5.8人",
+      "title": "香港　男14・女4",
       "file": "06.md",
       "image": "images/06.jpg",
       "generated": true,
@@ -373,7 +373,7 @@
         }
       ],
       "label": "台湾",
-      "title": "平均 6.6人",
+      "title": "日本　男14・女8",
       "file": "07.md",
       "image": "images/07.jpg",
       "generated": true,
@@ -413,7 +413,7 @@
         }
       ],
       "label": "シンガポール",
-      "title": "平均 7.2人",
+      "title": "イギリス　男16・女10",
       "file": "08.md",
       "image": "images/08.jpg",
       "generated": true,
@@ -453,7 +453,7 @@
         }
       ],
       "label": "フランス",
-      "title": "平均 8.1人",
+      "title": "フランス　男17・女7",
       "file": "09.md",
       "image": "images/09.jpg",
       "generated": true,
@@ -493,7 +493,7 @@
         }
       ],
       "label": "イギリス",
-      "title": "平均 9.8人",
+      "title": "ドイツ　男17・女9",
       "file": "10.md",
       "image": "images/10.jpg",
       "generated": true,
@@ -532,7 +532,7 @@
         }
       ],
       "label": "日本",
-      "title": "平均 10.2人",
+      "title": "イタリア　男19・女7",
       "file": "11.md",
       "image": "images/11.jpg",
       "generated": true,
@@ -571,7 +571,7 @@
         }
       ],
       "label": "タイ",
-      "title": "平均 10.6人",
+      "title": "オーストラリア　男25・女10",
       "file": "12.md",
       "image": "images/12.jpg",
       "generated": true,
@@ -611,7 +611,7 @@
         }
       ],
       "label": "アメリカ",
-      "title": "平均 10.7人",
+      "title": "ブラジル　男27・女11",
       "file": "13.md",
       "image": "images/13.jpg",
       "generated": true,
@@ -651,7 +651,7 @@
         }
       ],
       "label": "イタリア",
-      "title": "平均 11.8人",
+      "title": "ギリシャ　男28・女10",
       "file": "14.md",
       "image": "images/14.jpg",
       "generated": true,
@@ -690,7 +690,7 @@
         }
       ],
       "label": "オーストラリア",
-      "title": "平均 13.3人",
+      "title": "ロシア　男28・女17",
       "file": "15.md",
       "image": "images/15.jpg",
       "generated": true,
@@ -730,7 +730,7 @@
         }
       ],
       "label": "トルコ",
-      "title": "平均 14.5人",
+      "title": "オーストリア　男29・女17",
       "file": "16.md",
       "image": "images/16.jpg",
       "generated": true,
