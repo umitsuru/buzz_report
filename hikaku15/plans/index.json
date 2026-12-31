@@ -22316,7 +22316,7 @@
   {
     "no": 483,
     "folder": "483",
-    "title": "純白のドレスに、生理が来た花嫁の話。",
+    "title": "結婚式で急に生理がきた花嫁の話。",
     "created": "2026-12-30",
     "pages": 20,
     "aspect_ratio": "4:5",
@@ -22352,7 +22352,7 @@
       "かけ返し"
     ],
     "style_name": "アニメ塗りの明るいフルカラーのギャグ寄り漫画（見本 No.467。くっきりした黒い線、大げさな表情）。語り手は花嫁の真帆（29歳、栗色のシニヨン、純白のドレス→お色直しはワインレッド）。新郎の航（31歳、黒い七三、銀ぶちの丸メガネ、グレーのタキシード）。うみつるは出ない",
-    "status": "全20枚完成",
+    "status": "投稿済み",
     "img_gen": "chatgpt",
     "img_by": [
       {
@@ -22363,7 +22363,18 @@
     "img_gen_src": "記録",
     "img_ext": "jpg",
     "cover": "483/images/01.jpg",
-    "img_gen_note": "12/30 ChatGPTで全20枚作成。"
+    "img_gen_note": "12/30 ChatGPTで全20枚作成。",
+    "title_old": "純白のドレスに、生理が来た花嫁の話。",
+    "posted": {
+      "account": "うみつる",
+      "at": "2026-12-31T12:23:00+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmyazzvyl06v7qo07ybew3r96",
+      "url": "https://x.com/umitsuru_fire/status/2138476076657434645",
+      "text": "結婚式で急に生理がきた花嫁の話。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 484,
