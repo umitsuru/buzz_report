@@ -35,7 +35,7 @@ open(d+'/common.md','w').write(f'''# 共通設定：{m['title']}
 F=f'LINEのトーク画面（ダークモード）・文字と絵文字とスタンプだけ・{N}枚'
 q=R+'index.json';I=json.load(open(q));LL=I['plans'] if isinstance(I,dict) else I
 LL[:]=[x for x in LL if x['no']!=n]
-b=dict(title=m['title'],gafu_id='オリジナル',style_name='本物のLINEに近いダークモードのトーク画面（No.398・No.403の写真なし版と同じ縮尺・色）',pages=N,status=f'全{N}枚作成済み',memo=m['memo'],page_labels=[t for t,_ in P],created='2026-12-26',maker='claude',acc='うみつる',similar=m['similar'],aspect_ratio='可変（上下をトリミング）',format='LINE',format_name=F,cover=f'{n}/images/01.jpg',img_gen='claude',img_gen_src='記録',img_gen_note='トーク画面・文字はClaudeが描画。',generated_pages=list(range(1,N+1)),img_by=[{'ai':'Claude','role':'LINE画面'}])
+b=dict(title=m['title'],gafu_id='オリジナル',style_name='本物のLINEに近いダークモードのトーク画面（No.398・No.403の写真なし版と同じ縮尺・色）',pages=N,status=f'全{N}枚作成済み',memo=m['memo'],page_labels=[t for t,_ in P],created=m.get('created','2026-12-31'),maker='claude',acc='うみつる',similar=m['similar'],aspect_ratio='可変（上下をトリミング）',format='LINE',format_name=F,cover=f'{n}/images/01.jpg',img_gen='claude',img_gen_src='記録',img_gen_note='トーク画面・文字はClaudeが描画。',generated_pages=list(range(1,N+1)),img_by=[{'ai':'Claude','role':'LINE画面'}])
 LL.append({'no':n,'folder':str(n),**b})
 json.dump(I,open(q,'w'),indent=2,ensure_ascii=False);open(q,'a').write('\n')
 p={'plan_no':n,'folder':str(n),'project':m['title'],**{k:v for k,v in b.items() if k not in('title','pages','page_labels')},'image_count':N,'bot_instruction':'画像はClaudeが描画済み。画像AIで作り直さない。','fiction_notice':'架空の創作。登場人物は全員成人。','pages':[{'page':k,'label':f'{k}/{N}','title':t,'file':f'{k:02d}.md','image':f'images/{k:02d}.jpg','generated':True} for k,(t,_) in enumerate(P,1)]}

@@ -1,0 +1,200 @@
+{
+  "plan_no": 500,
+  "folder": "500",
+  "project": "大晦日、夫から「急な仕事で正月も帰れない」とLINEが来た",
+  "gafu_id": "オリジナル",
+  "style_name": "本物のLINEに近いダークモードのトーク画面（No.398・No.403の写真なし版と同じ縮尺・色）",
+  "status": "全18枚作成済み",
+  "memo": "12/31に本人の依頼で作成。大晦日の「急な仕事」。妻が一つ聞くたびに夫の言い訳が増え、前の言い訳とぶつかる。最後は「置きパンツ」3枚だけが家に残る（終わり方は本人がCを選択。A カードを止める・B そっくり返す は選ばれなかった）。",
+  "created": "2026-12-31",
+  "maker": "claude",
+  "acc": "うみつる",
+  "similar": [
+    399,
+    16,
+    15,
+    444
+  ],
+  "aspect_ratio": "可変（上下をトリミング）",
+  "format": "LINE",
+  "format_name": "LINEのトーク画面（ダークモード）・文字と絵文字とスタンプだけ・18枚",
+  "cover": "500/images/01.jpg",
+  "img_gen": "claude",
+  "img_gen_src": "記録",
+  "img_gen_note": "トーク画面・文字はClaudeが描画。",
+  "generated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "img_by": [
+    {
+      "ai": "Claude",
+      "role": "LINE画面"
+    }
+  ],
+  "image_count": 18,
+  "bot_instruction": "画像はClaudeが描画済み。画像AIで作り直さない。",
+  "fiction_notice": "架空の創作。登場人物は全員成人。",
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/18",
+      "title": "急なのに？",
+      "file": "01.md",
+      "image": "images/01.jpg",
+      "generated": true
+    },
+    {
+      "page": 2,
+      "label": "2/18",
+      "title": "置きパンツ",
+      "file": "02.md",
+      "image": "images/02.jpg",
+      "generated": true
+    },
+    {
+      "page": 3,
+      "label": "3/18",
+      "title": "…謝る係",
+      "file": "03.md",
+      "image": "images/03.jpg",
+      "generated": true
+    },
+    {
+      "page": 4,
+      "label": "4/18",
+      "title": "日本語。気持ちは伝わる",
+      "file": "04.md",
+      "image": "images/04.jpg",
+      "generated": true
+    },
+    {
+      "page": 5,
+      "label": "5/18",
+      "title": "じゃあ電話かわって",
+      "file": "05.md",
+      "image": "images/05.jpg",
+      "generated": true
+    },
+    {
+      "page": 6,
+      "label": "6/18",
+      "title": "みんな帰れるんだね",
+      "file": "06.md",
+      "image": "images/06.jpg",
+      "generated": true
+    },
+    {
+      "page": 7,
+      "label": "7/18",
+      "title": "えび天2本",
+      "file": "07.md",
+      "image": "images/07.jpg",
+      "generated": true
+    },
+    {
+      "page": 8,
+      "label": "8/18",
+      "title": "テレビないんだよね",
+      "file": "08.md",
+      "image": "images/08.jpg",
+      "generated": true
+    },
+    {
+      "page": 9,
+      "label": "9/18",
+      "title": "お風呂わいたよ〜",
+      "file": "09.md",
+      "image": "images/09.jpg",
+      "generated": true
+    },
+    {
+      "page": 10,
+      "label": "10/18",
+      "title": "なんで知ってんの",
+      "file": "10.md",
+      "image": "images/10.jpg",
+      "generated": true
+    },
+    {
+      "page": 11,
+      "label": "11/18",
+      "title": "ハワイに帰った",
+      "file": "11.md",
+      "image": "images/11.jpg",
+      "generated": true
+    },
+    {
+      "page": 12,
+      "label": "12/18",
+      "title": "ご予約確認書",
+      "file": "12.md",
+      "image": "images/12.jpg",
+      "generated": true
+    },
+    {
+      "page": 13,
+      "label": "13/18",
+      "title": "大人2名 3泊",
+      "file": "13.md",
+      "image": "images/13.jpg",
+      "generated": true
+    },
+    {
+      "page": 14,
+      "label": "14/18",
+      "title": "それ接待",
+      "file": "14.md",
+      "image": "images/14.jpg",
+      "generated": true
+    },
+    {
+      "page": 15,
+      "label": "15/18",
+      "title": "働き者だね",
+      "file": "15.md",
+      "image": "images/15.jpg",
+      "generated": true
+    },
+    {
+      "page": 16,
+      "label": "16/18",
+      "title": "急な仕事は？",
+      "file": "16.md",
+      "image": "images/16.jpg",
+      "generated": true
+    },
+    {
+      "page": 17,
+      "label": "17/18",
+      "title": "まだ1人残ってるよ",
+      "file": "17.md",
+      "image": "images/17.jpg",
+      "generated": true
+    },
+    {
+      "page": 18,
+      "label": "18/18",
+      "title": "置きパンツ、3枚",
+      "file": "18.md",
+      "image": "images/18.jpg",
+      "generated": true
+    }
+  ]
+}
