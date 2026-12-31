@@ -7,7 +7,7 @@ BG=(148,172,214);GR=(141,226,120);WH=(255,255,255);SUB=(74,92,128);T=F(60);TM=F(
 LH=78;PAD=26
 def pages(n):
     P=[]
-    for l in open(f'/home/claude/work/new/{n}/raw.txt').read().strip().split('\n'):
+    for l in open(f'/home/claude/buzz_report/hikaku15/plans/{n}/raw.txt').read().strip().split('\n'):
         l=l.rstrip()
         if not l:continue
         if l[0]=='#':P.append((l[1:].strip(),[]));continue
@@ -23,8 +23,8 @@ def phone(sz,col):
     q=Image.new('L',(320,320),0);d=ImageDraw.Draw(q);d.arc((32,-224,544,288),95,175,fill=255,width=68);d.ellipse((24,16,120,120),fill=255);d.ellipse((200,200,304,296),fill=255)
     q=q.resize((sz,sz),Image.LANCZOS);c=Image.new('RGBA',(sz,sz),col+(255,));c.putalpha(q);return c
 IC=icon()
-def draw(L):
-    im=Image.new('RGB',(W,H),BG);d=ImageDraw.Draw(im)
+def draw(L,trim=False):
+    H=1920*S;im=Image.new('RGB',(W,H),BG);d=ImageDraw.Draw(im)
     def run(y,go):
         prev=None
         for j,(k,t,x) in enumerate(L):
@@ -63,8 +63,10 @@ def draw(L):
         return y
     h=run(0,False)
     if h>H-60*S:print('高さ',L[0],h/S)
-    run((H-h)//2,True);return im.resize((1536,1920),Image.LANCZOS)
+    if trim:  # 上下の余白を切って、メッセージのすぐ外まで
+        H=h+2*36*S;im=Image.new('RGB',(W,H),BG);d=ImageDraw.Draw(im)
+    run((H-h)//2,True);return im.resize((1536,H//S),Image.LANCZOS)
 if __name__=='__main__':
     n=sys.argv[1];o=f'/home/claude/work/x{n}';os.makedirs(o,exist_ok=True)
-    for k,(t,L) in enumerate(pages(n),1):draw(L).save(f'{o}/{k:02d}.jpg',quality=93,subsampling=0)
+    for k,(t,L) in enumerate(pages(n),1):draw(L,k>1).save(f'{o}/{k:02d}.jpg',quality=93,subsampling=0)
     print(k)
