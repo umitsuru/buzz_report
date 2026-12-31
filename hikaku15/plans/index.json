@@ -23184,9 +23184,20 @@
       "似合う？"
     ],
     "style_name": "白い背景・太めのやわらかい線・点の目・平らな淡い色のカラー漫画（No.494と同じ。参考投稿No.932の系統）",
-    "status": "原稿完成・画像を作成中（ChatGPT）",
+    "status": "全40枚完成",
     "gafu_id": "参考投稿No.932の系統（白い背景・やわらかい線・点の目）",
-    "ref_post": 932
+    "ref_post": 932,
+    "img_gen": "chatgpt",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ],
+    "img_gen_src": "記録",
+    "img_ext": "jpg",
+    "cover": "498/images/01.jpg",
+    "img_gen_note": "12/31 ChatGPTで全40枚作成。"
   },
   {
     "no": 499,
