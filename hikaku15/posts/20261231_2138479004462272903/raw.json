@@ -1,0 +1,52 @@
+{
+  "id": "2138479004462272903",
+  "url": "https://x.com/aiko1129_X/status/2138479004462272903",
+  "collected_at": "2026-12-31T19:26:12+09:00",
+  "author": {
+    "name": "あい子",
+    "handle": "@aiko1129_X",
+    "followers": 19388
+  },
+  "posted_at": "2026-12-31T12:35:00+09:00",
+  "metrics": {
+    "views": 2562863,
+    "likes": 3132,
+    "reposts": 88,
+    "quotes": 46,
+    "replies": 46,
+    "bookmarks": 596
+  },
+  "text": "幼馴染にLINEでヤラレました。",
+  "thread": [
+    {
+      "id": "2138479004462272903",
+      "text": "幼馴染にLINEでヤラレました。",
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg",
+        "10.jpg",
+        "11.jpg",
+        "12.jpg",
+        "13.jpg",
+        "14.jpg",
+        "15.jpg",
+        "16.jpg",
+        "17.jpg",
+        "18.jpg",
+        "19.jpg",
+        "20.jpg"
+      ]
+    }
+  ],
+  "image_count": 20,
+  "top_replies": [],
+  "top_quotes": [],
+  "note": "画像20枚はすべて元投稿に添付されている（API の attachments に20件、すべて写真・JPEG。サイズは20枚とも 2160×2700 の縦長）。LINE のトーク画面形式の画像。01.jpg は、相手の『「好き」って10回言って』に対して「好き」を10回送り、相手が「俺も」と返す内容。20.jpg は「7/20(月)」の会話で、最後は「もてあそばれたのに好きになっちゃったじゃん」。投稿者本人のセルフリプは見つからなかった（conversation_id:2138479004462272903 from:aiko1129_x で確認）。引用している投稿はない。宣伝の表記はない（paid_partnership は false）。本文は display_text_range（0〜16）の範囲で、末尾の画像リンク https://t.co/Xt3Tma7gfg は除いた（lang は ja）。今回は返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-31 19:25頃 JST 時点。動画なし。"
+}
