@@ -113,6 +113,7 @@
   .ref img{width:120px;height:80px;object-fit:cover;border-radius:8px}
   .msg{color:#999;text-align:center;padding:60px 10px}
   @media(max-width:600px){.ch{flex-wrap:wrap}.cp{width:100%}}
+.dh details.fmt{flex-basis:100%;font-size:13px;color:#777;margin-top:4px}.dh details.fmt summary{cursor:pointer;padding:6px 0}.dh details.fmt span{display:block;margin:2px 0}
 </style>
 </head>
 <body class="v-list">
@@ -299,7 +300,7 @@ function renderList(){
     <button class="plan ${cur&&cur.no===p.no?'on':''}" data-no="${p.no}">
       <img src="${esc(p.folder)}/thumb.jpg" alt="" style="object-position:${p.format==='LINE'?'left top':'center top'}" loading="lazy" data-fb="${esc([p.images_stale?'':RAW+p.folder+'/thumb.jpg',cover(p)].filter(Boolean).join('|'))}" onerror="const q=(this.dataset.fb||'').split('|').filter(Boolean);if(q.length){this.dataset.fb=q.slice(1).join('|');this.src=q[0]}else{this.style.visibility='hidden';this.onerror=null}">
       <span><b><span class="no">No.${p.no}</span>${accBadge(p)}${makerBadge(p)}${imgGenBadge(p)}${esc(p.title)}</b>${holdHTML(p)}${simHTML(p)}${textSrcHTML(p)} <span data-ed="${p.no}">${editorBadges(p.no)}</span>
-      <small>${isOther(p)?`画像のみ・${p.pages}枚・${esc(p.created)}`:`形式${esc(p.format||'')}・${esc(p.gafu_id||p.style_name)}・${p.pages}枚・${esc(p.aspect_ratio)}・${esc(p.created)}`}</small>
+      <small>${isOther(p)?`画像のみ・${p.pages}枚・${esc(p.created)}`:`${p.pages}枚・${esc(p.aspect_ratio)}・${esc(p.created)}`}</small>
       ${p.posted?postedHTML(p):`<small>${esc(p.status||'')} <span class="pill" data-gc="${p.no}"></span></small>`}</span>
     </button>`).join('') || `<p class="msg">${tab==='botsu'?'ボツにした投稿案はありません。':tab==='done'?''+(MILL?'表示回数100万以上の投稿はまだありません。':'投稿済みの投稿案はまだありません。')+'':'この絞り込みに当てはまる投稿案はありません。'}</p>`;
 }
@@ -361,8 +362,9 @@ async function open(no,push){
   detail.innerHTML=backBar()+`
   <section class="detail">
     <div class="dh"><h2><span class="no">No.${cur.no}</span>${accBadge(cur)}${makerBadge(cur)}${imgGenBadge(cur)}${esc(cur.title)}</h2>${holdHTML(cur)}${simHTML(cur)}${textSrcHTML(cur)}${postedHTML(cur)}
-      <span>画風 <b>${esc(cur.gafu_id||'')}</b> ${esc(cur.style_name)}</span><span>形式<b>${esc(cur.format||'')}</b>（${esc(cur.format_name||(cur.format==='B'?'正方形1枚絵':cur.format==='C'?'1人ずつの人物図鑑1枚絵':'3:4・3コマ'))}）</span><span><b>${esc(cur.aspect_ratio)}</b>・${cur.pages}枚</span><span>${esc(cur.status||'')}</span>
-      <span><a href="https://github.com/umitsuru/buzz_report/tree/main/hikaku15/plans/${esc(cur.folder)}" target="_blank" rel="noopener noreferrer">GitHubで開く</a></span></div>
+      <span><b>${esc(cur.aspect_ratio)}</b>・${cur.pages}枚</span><span>${esc(cur.status||'')}</span>
+      <span><a href="https://github.com/umitsuru/buzz_report/tree/main/hikaku15/plans/${esc(cur.folder)}" target="_blank" rel="noopener noreferrer">GitHubで開く</a></span>
+      <details class="fmt"><summary>詳細（画風・形式）</summary><span>画風 <b>${esc(cur.gafu_id||'')}</b> ${esc(cur.style_name)}</span><span>形式<b>${esc(cur.format||'')}</b>（${esc(cur.format_name||(cur.format==='B'?'正方形1枚絵':cur.format==='C'?'1人ずつの人物図鑑1枚絵':'3:4・3コマ'))}）</span></details></div>
     <div id="genslot"></div>
     ${cur.reference_note?`<p class="note">${esc(cur.reference_note)}</p>`:''}
     ${st?`<div class="ref"><img src="../studio/${esc(st.cover)}" alt="画風の参考" style="cursor:zoom-in" onclick="lbOpen([this.src],0)"><span>画風の参考：${esc(st.title)}（${esc(st.author||'')}）</span></div>`:(cur.cover?`<div class="ref"><img src="${esc(cover(cur))}" alt=""><span>${cur.reference_role==='composition'?'構成の参考':'画風の参考'}：${esc(cur.style_name)}<br><a href="../">参考投稿で見る</a></span></div>`:'')}
