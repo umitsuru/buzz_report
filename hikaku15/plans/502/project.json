@@ -1,0 +1,153 @@
+{
+  "plan_no": 502,
+  "folder": "502",
+  "project": "子どもが友達のメガネを壊した日。↑壊した家 ↓壊された家",
+  "gafu_id": "オリジナル",
+  "style_name": "スマホで撮ったような実写の上下比較（No.959の形・正方形）",
+  "status": "1〜5枚目を作成中",
+  "memo": "12/31に本人の依頼で作成。参考No.959の形。子どもが友達のメガネを壊した家と、壊された家を、同じ場面で上下にならべる。3年後に立場が逆転し、20枚目は5枚目を上下入れかえた絵で終わる。",
+  "created": "2026-12-31",
+  "maker": "claude",
+  "acc": "うみつる",
+  "similar": [],
+  "aspect_ratio": "1:1",
+  "format": "photo",
+  "format_name": "実写の上下比較・正方形・20枚",
+  "cover": "502/images/01.jpg",
+  "img_gen": "chatgpt",
+  "img_gen_src": "記録",
+  "img_by": [
+    {
+      "ai": "ChatGPT",
+      "role": "写真"
+    },
+    {
+      "ai": "Claude",
+      "role": "字幕・札"
+    }
+  ],
+  "image_count": 20,
+  "fiction_notice": "架空の創作。",
+  "pages": [
+    {
+      "page": 1,
+      "label": "1/20",
+      "title": "学校からの電話",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "label": "2/20",
+      "title": "最初に頭に浮かんだこと",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "label": "3/20",
+      "title": "帰ってきた子",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "label": "4/20",
+      "title": "連絡先",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "label": "5/20",
+      "title": "謝りの電話",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "label": "6/20",
+      "title": "値段",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "label": "7/20",
+      "title": "父の温度差",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "label": "8/20",
+      "title": "菓子折り",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "label": "9/20",
+      "title": "玄関で",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "label": "10/20",
+      "title": "レンズとレシート",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "label": "11/20",
+      "title": "保険をさがす",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "label": "12/20",
+      "title": "時価",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "label": "13/20",
+      "title": "翌朝",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "label": "14/20",
+      "title": "教室",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "label": "15/20",
+      "title": "ママ友のうわさ",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "label": "16/20",
+      "title": "参観日",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "label": "17/20",
+      "title": "子どもどうし",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "label": "18/20",
+      "title": "そのあと",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "label": "19/20",
+      "title": "3年後の電話",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "label": "20/20",
+      "title": "逆転",
+      "file": "20.md"
+    }
+  ]
+}

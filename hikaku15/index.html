@@ -138,9 +138,11 @@
   const OWN = new Set(['@umitsuru_fire', '@yamatsullu', '@soratsullu']);   // 自分の投稿は載せない
   const groupBar = document.getElementById('groups');
   let group = GROUPS.some(g => g[0] === location.hash.slice(1)) ? location.hash.slice(1) : 'all';
+  const KEEP = new Set(['2138379609225798052', '2138377082296307967', '2138471958509494322']);   // No.957・958・959（2026/12/31 本人の指示）
   const visiblePost = p => {
     const handle = (p?.raw?.author?.handle || '').toLowerCase();
     if (!p || p.raw?.own || OWN.has(handle)) return false;
+    if (KEEP.has(String(p.raw?.id || ''))) return true;   // 本人の指定で、100万以下でも出す投稿
     const metrics = p?.raw?.metrics;
     const views = metrics?.views ?? metrics?.impressions;
     return Number.isFinite(views) && views > 1_000_000;
