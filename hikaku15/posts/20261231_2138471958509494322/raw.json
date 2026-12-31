@@ -1,0 +1,52 @@
+{
+  "id": "2138471958509494322",
+  "url": "https://x.com/pupupu_hakase/status/2138471958509494322",
+  "collected_at": "2026-12-31T19:19:05+09:00",
+  "author": {
+    "name": "ぷぷぷ博士",
+    "handle": "@pupupu_hakase",
+    "followers": 3776
+  },
+  "posted_at": "2026-12-31T12:07:00+09:00",
+  "metrics": {
+    "views": 812221,
+    "likes": 4483,
+    "reposts": 73,
+    "quotes": 44,
+    "replies": 11,
+    "bookmarks": 432
+  },
+  "text": "修学旅行の班決めの記憶\n↑余った子\n↓入れた側の子",
+  "thread": [
+    {
+      "id": "2138471958509494322",
+      "text": "修学旅行の班決めの記憶\n↑余った子\n↓入れた側の子",
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg",
+        "10.jpg",
+        "11.jpg",
+        "12.jpg",
+        "13.jpg",
+        "14.jpg",
+        "15.jpg",
+        "16.jpg",
+        "17.jpg",
+        "18.jpg",
+        "19.jpg",
+        "20.jpg"
+      ]
+    }
+  ],
+  "image_count": 20,
+  "top_replies": [],
+  "top_quotes": [],
+  "note": "画像20枚はすべて元投稿に添付されている（API の attachments に20件、すべて写真・JPEG。サイズは20枚とも 1080×1080 の正方形）。01.jpg と 20.jpg は上下2段で、上が「余った子」、下が「入れた側」。01.jpg は上が「1人だけ まだ 座ってる」、下が「3秒で いつもの 3人」。20.jpg は上が『「1人の子 誘ったよ」』、下が『「余っちゃった」』。投稿者本人のセルフリプは見つからなかった（conversation_id:2138471958509494322 from:pupupu_hakase で確認）。引用している投稿はない。宣伝の表記はない（paid_partnership は false）。本文は display_text_range（0〜25）の範囲で、末尾の画像リンク https://t.co/II7kqXpFwZ は除いた（lang は ja）。今回は返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2026-12-31 19:18頃 JST 時点。表示回数 812,221 は 100万以下。動画なし。"
+}
