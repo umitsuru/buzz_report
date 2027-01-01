@@ -23569,7 +23569,7 @@
     "no": 503,
     "folder": "503",
     "pages": 20,
-    "status": "先に5枚を作成中",
+    "status": "5枚できた（残り15枚は確認待ち）",
     "style_name": "細い線のレトロなカラー漫画（No.488・490と同じ系統）",
     "title": "毛深すぎる女の一生",
     "aspect_ratio": "1:1",
@@ -23604,13 +23604,30 @@
       "年のほうが効いた",
       "同窓会",
       "すまんとは言わん"
+    ],
+    "cover": "503/images/01.jpg",
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ],
+    "img_ext": "jpg",
+    "generated_pages": [
+      1,
+      5,
+      7,
+      9,
+      11
     ]
   },
   {
     "no": 504,
     "folder": "504",
     "pages": 20,
-    "status": "先に5枚を作成中",
+    "status": "5枚できた（残り15枚は確認待ち）",
     "style_name": "細い線のレトロなカラー漫画（No.488・490と同じ系統）",
     "title": "身長が高すぎる女の一生",
     "aspect_ratio": "1:1",
@@ -23646,6 +23663,23 @@
       "54年目",
       "差は20のまま",
       "言ったな"
+    ],
+    "cover": "504/images/01.jpg",
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ],
+    "img_ext": "jpg",
+    "generated_pages": [
+      1,
+      4,
+      9,
+      11,
+      15
     ]
   }
 ]
