@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000">
+<title>キャラクターシート — スライド投稿ラボ</title>
+<style>
+  *{box-sizing:border-box;min-width:0}
+  html,body{margin:0;background:#000;color:#e6e6e6;font:15px/1.7 "Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif}
+  a{color:#9dc3f0}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 14px}
+  header{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.92);backdrop-filter:blur(6px);border-bottom:1px solid #222}
+  .top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:12px 0 10px}
+  h1{font-size:18px;margin:0;font-weight:700}
+  .site-nav{display:flex;gap:6px;flex-wrap:wrap}
+  .site-nav a{padding:6px 14px;border-radius:999px;border:1px solid #333;background:#151515;color:#ccc;text-decoration:none;font-size:13px}
+  .site-nav a.on{background:#e6e6e6;color:#000;border-color:#e6e6e6;font-weight:700}
+  .site-nav a.hl{background:#ffd400;color:#111;border-color:#ffd400;font-weight:900}
+  @media (max-width:480px){.site-nav{gap:3px;flex-wrap:nowrap}.site-nav a{padding:6px 7px;font-size:12px;white-space:nowrap}.site-nav .lg{display:none}}
+  main{padding:18px 0 80px}
+  .lead{color:#aaa;font-size:14px;margin:0 0 16px}
+  .card{background:#0d0d0d;border:1px solid #232323;border-radius:14px;padding:14px;margin:0 0 18px}
+  .id{display:inline-block;font-family:"Arial Black",Arial,sans-serif;font-size:18px;font-weight:900;line-height:1.25;background:#ffd400;color:#111;border-radius:7px;padding:1px 9px;margin-right:8px;vertical-align:middle}
+  h2{font-size:18px;margin:0 0 4px;color:#fff;line-height:1.5}
+  .use{color:#aaa;font-size:13px;margin:0 0 12px}
+  .sheets{display:grid;gap:12px}
+  figure{margin:0}
+  figure img{display:block;width:100%;height:auto;background:#fff;border-radius:10px}
+  figcaption{font-size:13px;color:#bbb;margin:4px 2px 0}
+  .smp{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:6px 0 0}
+  .smp img{width:100%;height:auto;border-radius:8px;display:block}
+  h3{font-size:14px;color:#ddd;margin:18px 0 6px}
+  dl{margin:0}dt{font-weight:700;color:#fff}dd{margin:0 0 8px;color:#bbb;font-size:14px}
+  .pal{display:flex;flex-wrap:wrap;gap:8px}
+  .pal span{display:block;width:34px;height:34px;border-radius:50%;border:1px solid #444}
+  button{font:inherit;font-size:14px;font-weight:700;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid #444;background:#1b1b1b;color:#eee;cursor:pointer}
+  pre{white-space:pre-wrap;word-break:break-word;background:#111;border:1px solid #222;border-radius:10px;padding:12px;font:13px/1.7 inherit;color:#ccc;max-height:60vh;overflow:auto}
+  details{margin-top:14px}summary{cursor:pointer;padding:8px 0;color:#9dc3f0}
+  .msg{color:#999;text-align:center;padding:60px 10px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <h1>スライド投稿ラボ</h1>
+    <nav class="site-nav" aria-label="サイト内">
+      <a href="../">参考投稿</a>
+      <a href="../plans/" class="hl">投稿案</a>
+      <a href="../plans/?posted">投稿済</a>
+      <a href="../plans/?botsu">ボツ</a>
+      <a href="./" class="on">キャラ<span class="lg">クターシート</span></a>
+      <a href="https://umitsuru.github.io/threads_buzz/">スレッズ</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <p class="lead">よく使う人物と画風の見本です。「C-01の夫婦で」と番号で伝えると、この見本どおりに作ります。画像を押すと大きく見られます。</p>
+  <div id="list"><p class="msg">読みこみ中…</p></div>
+</main>
+<script>
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const V='?v='+Math.floor(Date.now()/60000);
+(async()=>{
+  const box=document.getElementById('list');
+  try{
+    const L=await (await fetch('chara.json'+V)).json();
+    box.innerHTML=L.map(c=>`<section class="card" id="${esc(c.id)}">
+      <h2><span class="id">${esc(c.id)}</span>${esc(c.name)}</h2>
+      <p class="use">使いどころ：${esc(c.use)}<br>もとの投稿：<a href="../plans/#plan-${c.from}">No.${c.from} ${esc(c.from_title)}</a></p>
+      <div class="sheets">${c.images.map(([f,t])=>`<figure><a href="${esc(c.folder)}/${esc(f)}" target="_blank" rel="noopener"><img src="${esc(c.folder)}/${esc(f)}${V}" alt="${esc(t)}のシート" loading="lazy" onerror="this.closest('figure').hidden=true"></a><figcaption>${esc(t)}</figcaption></figure>`).join('')}</div>
+      <h3>もとの投稿の絵</h3>
+      <div class="smp">${c.samples.map(s=>`<a href="${esc(s)}" target="_blank" rel="noopener"><img src="${esc(s)}" alt="もとの投稿の絵" loading="lazy"></a>`).join('')}</div>
+      <h3>人物</h3><dl>${c.people.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>
+      <h3>使う色</h3><div class="pal">${c.colors.map(x=>`<span style="background:${esc(x)}" title="${esc(x)}"></span>`).join('')}</div>
+      <details data-f="${esc(c.folder)}"><summary>くわしい設定（AIに渡す文章）</summary><p><button type="button">コピーする</button></p><pre>読みこみ中…</pre></details>
+    </section>`).join('');
+    box.querySelectorAll('details').forEach(async d=>{const t=await (await fetch(d.dataset.f+'/sheet.md'+V)).text();d.querySelector('pre').textContent=t;const b=d.querySelector('button');b.onclick=async()=>{try{await navigator.clipboard.writeText(t);b.textContent='コピーしました'}catch(e){b.textContent='コピーできませんでした'}setTimeout(()=>b.textContent='コピーする',2000)}});
+    if(location.hash){const e=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(e)e.scrollIntoView()}
+  }catch(e){box.innerHTML='<p class="msg">読みこめませんでした。もう一度開いてください。</p>'}
+})();
+</script>
+</body>
+</html>
