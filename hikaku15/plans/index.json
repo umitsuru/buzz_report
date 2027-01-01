@@ -23913,10 +23913,10 @@
     "no": 507,
     "folder": "507",
     "pages": 20,
-    "status": "作成済み",
+    "status": "投稿予約",
     "style_name": "細い黒い線とハッチングの影、くすんだピンク・グレー・茶のカラー漫画（参考投稿No.963の系統）",
     "ref_post": 963,
-    "title": "シングルファザーの娘が18歳で結婚した件",
+    "title": "シングルファーザーの１８歳の娘が３５歳の美女と結婚した話。",
     "aspect_ratio": "1:1",
     "format": "fukidashi_2koma_story",
     "format_name": "正方形1:1・20枚（1枚目は1コマ、2〜20枚目は上下2コマ）・語りなし・吹き出しだけ",
@@ -23959,7 +23959,18 @@
         "role": ""
       }
     ],
-    "img_ext": "jpg"
+    "img_ext": "jpg",
+    "posted": {
+      "account": "うみつる",
+      "at": "2027-01-02T06:03:00+09:00",
+      "via": "postiz",
+      "postiz_id": "cmyd1wlva03jtmr08iebu9fr6",
+      "url": null,
+      "text": "シングルファーザーの１８歳の娘が３５歳の美女と結婚した話。",
+      "impressions": null,
+      "impressions_at": null
+    },
+    "title_old": "シングルファザーの娘が18歳で結婚した件"
   },
   {
     "no": 508,

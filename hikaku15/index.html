@@ -123,13 +123,14 @@
   let posts = [];
   let recent = new Set();
   let sortKey = 'new';
-  // 絞り込み：投稿者4人と、題材「ヤンキー系」。新しく集まった投稿も自動で入る
+  // 絞り込み：LINE形式、投稿者4人、題材「ヤンキー系」。新しく集まった投稿も自動で入る
   const by = h => p => (p.raw.author?.handle || '').toLowerCase() === h;
   const YANKEE = /ヤンキー|元ヤン|やんちゃだった|暴走族|特攻服|ヤン車/;
   const YANKEE_IDS = new Set([]);   // 本文に言葉がない投稿は、ここに投稿IDを足す
   const postText = p => [p.raw.text, ...(p.raw.thread || []).map(t => t.text)].join('\n');
   const GROUPS = [
     ['all', 'すべて', () => true],
+    ['line', 'LINE', p => p.line || /LINE|カップルのライン/.test(p.raw.text || '')],   // LINEのトーク画面の投稿。line は tools/make_bundle.py が画像の色で自動判定
     ['kiyo', 'きよ', by('@kiyo_money28')],
     ['pun', 'ぷん', by('@i_have_a_pun')],
     ['pupupu', 'ぷぷぷ博士', by('@pupupu_hakase')],
@@ -470,7 +471,7 @@
           const j = await b.json();
           loaded = (j.posts || []).map(x => {
             const theme = x.analysis ? ((x.analysis.match(/^#\s+(.+)$/m) || [])[1] || '').trim() : '';
-            return {folder: x.folder, base: `${REL}/${x.folder}/`, raw: x.raw, analysis: x.analysis, theme, date: x.folder.slice(0, 8), files: imageFiles(x.raw)};
+            return {folder: x.folder, base: `${REL}/${x.folder}/`, raw: x.raw, line: !!x.line, analysis: x.analysis, theme, date: x.folder.slice(0, 8), files: imageFiles(x.raw)};
           });
         }
       } catch (e) {}
