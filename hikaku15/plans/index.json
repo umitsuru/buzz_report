@@ -24535,9 +24535,17 @@
     ],
     "style_name": "ゆるい手描き線画のマンガ（投稿済みNo.350と同じ画風。人物と小物は別）",
     "gafu_id": "オリジナル",
-    "status": "画像を作成中",
+    "status": "全20枚完成",
     "img_ext": "jpg",
-    "cover": "516/images/01.jpg"
+    "cover": "516/images/01.jpg",
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 517,
@@ -24586,9 +24594,17 @@
     ],
     "style_name": "ゆるい手描き線画のマンガ（投稿済みNo.350と同じ画風。人物と小物は別）",
     "gafu_id": "オリジナル",
-    "status": "画像を作成中",
+    "status": "全20枚完成",
     "img_ext": "jpg",
-    "cover": "517/images/01.jpg"
+    "cover": "517/images/01.jpg",
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 518,
@@ -24633,9 +24649,17 @@
     ],
     "style_name": "ゆるい手描き線画のマンガ（投稿済みNo.350と同じ画風。人物と小物は別）",
     "gafu_id": "オリジナル",
-    "status": "画像を作成中",
+    "status": "全20枚完成",
     "img_ext": "jpg",
-    "cover": "518/images/01.jpg"
+    "cover": "518/images/01.jpg",
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 519,
