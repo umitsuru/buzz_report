@@ -1,4 +1,4 @@
-# 文字だけLINEの1枚目（4:5）。絵文字の図・灰色の知らせ（グループ名の変更）にも対応。 python3 line_hook.py 原稿.txt アイコン絵文字 出力.jpg
+# 文字だけLINEの1枚目（4:5）。絵文字の図・灰色の知らせ（グループ名の変更）にも対応。 （使い方は下）
 import sys,re
 from PIL import Image,ImageDraw,ImageFont
 S=2;W,H=1536*S,1920*S
@@ -22,9 +22,9 @@ def put(im,d,x,cy,l):
         if EM.match(c):
             e=emo(c,es(l)*.98 if grid(l) else 60*S);im.paste(e,(int(x+(es(l)-e.width)/2),int(cy-e.height/2)),e);x+=es(l)
         else:d.text((x,cy),c,font=T,fill=(17,17,17),anchor='lm');x+=T.getlength(c)
-def main(src,ic,out):
+def main(ic,lines,out,full):
     L=[]
-    for l in open(src).read().strip().split('\n')[1:]:
+    for l in lines:
         k,r=l.split(' ',1)
         if k in 'DN':L.append((k,'',r))
         else:t,x=r.split(' ',1);L.append((k,t,x))
@@ -60,6 +60,18 @@ def main(src,ic,out):
                 else:d.text((x1+16*S,y+bh-18*S),t,font=TM,fill=SUB,anchor='lm')
             y+=bh;prev=side
         return y
-    h=run(0,False,0);sp=max(-6,min(26,((H-150*S-h)/S)/max(1,len(L)-1)));h=run(0,False,sp);print(out,'高さ',h/S,'すき間',round(sp,1))
-    run((H-h)/2,True,sp);im.resize((1536,1920),Image.LANCZOS).save(out,quality=95)
-main(*sys.argv[1:4])
+    h=run(0,False,0)
+    if full:
+        sp=max(-6,min(26,((H-150*S-h)/S)/max(1,len(L)-1)));h=run(0,False,sp);hh=H
+    else:
+        sp=14;h=run(0,False,sp);hh=int(h+150*S)
+        im=Image.new('RGB',(W,hh),BG);d=ImageDraw.Draw(im)
+    run((hh-h)/2,True,sp);im.resize((1536,hh//S),Image.LANCZOS).save(out,quality=95);print(out,hh//S)
+# python3 line_hook.py 原稿.txt アイコン絵文字 出力フォルダ [4:5にするページ 例 1,20]  ほかのページは高さを中身に合わせる
+import os
+src,ic,od=sys.argv[1:4];fl=[int(x) for x in (sys.argv[4] if len(sys.argv)>4 else '1').split(',')];P=[]
+for l in open(src).read().strip().split('\n'):
+    if l.startswith('#'):P.append([])
+    elif l.strip():P[-1].append(l.rstrip())
+os.makedirs(od,exist_ok=True)
+for i,x in enumerate(P,1):main(ic,x,f'{od}/{i:02d}.jpg',i in fl)
