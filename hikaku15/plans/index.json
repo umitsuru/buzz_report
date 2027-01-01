@@ -23917,7 +23917,7 @@
     "no": 508,
     "folder": "508",
     "pages": 30,
-    "status": "30枚を作成中",
+    "status": "全30枚完成（本人が選ぶ）",
     "style_name": "丸い顔と点の目、手描きの黒い線と淡いベタ塗り",
     "title": "ちょっぴり大人な３コマ漫画（第４回・候補30本）",
     "aspect_ratio": "9:16",
@@ -23963,7 +23963,17 @@
       "決め手",
       "言い値",
       "現役"
-    ]
+    ],
+    "cover": "508/images/01.jpg",
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ],
+    "img_ext": "jpg"
   },
   {
     "no": 509,
