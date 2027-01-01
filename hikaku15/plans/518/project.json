@@ -1,0 +1,114 @@
+{
+  "plan_no": 518,
+  "folder": "518",
+  "project": "妻に内緒でEDの薬を飲んだら、毎回おかゆが出てきた",
+  "created": "2027-01-02",
+  "format_name": "正方形1:1・ゆるい手描き線画のマンガ・ナレーション＋吹き出し・20枚",
+  "image_count": 20,
+  "aspect_ratio": "1:1",
+  "bot_instruction": "common.mdと各NN.mdを読み、1枚ずつ生成してimages/NN.jpgに保存する。文字はすべて画像生成で描く。",
+  "generator": "chatgpt",
+  "memo": "350・381・382と同じ「内緒で〇〇したら」の型。本人が3本とも選んだ（2027/1/1）。薬で顔が赤くなるたび、妻にかぜと思われて看病される。減った8錠を「誰と8回？」と疑われるが、手帳の日付が看病の日とぴったり合う。オチは仲直りの夜に本物の熱38.5度。日付と錠数の表は draft.md。",
+  "pages": [
+    {
+      "page": 1,
+      "title": "おかゆ",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "title": "病院",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "title": "1錠1,500円",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "title": "1回目",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "title": "36度5分",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "title": "手帳",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "title": "2回目",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "title": "首にねぎ",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "title": "体温計3本",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "title": "ねぎ1箱",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "title": "脈",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "title": "鶴38羽",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "title": "119番",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "title": "赤丸8個",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "title": "見つけた",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "title": "誰と8回？",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "title": "手帳の8行",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "title": "ぴったり",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "title": "言ってよ",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "title": "本物の熱",
+      "file": "20.md"
+    }
+  ]
+}
