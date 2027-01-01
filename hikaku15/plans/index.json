@@ -16404,11 +16404,11 @@
   {
     "no": 380,
     "folder": "380",
-    "title": "清楚な同僚が「元ヤン」だとバレる瞬間20選",
+    "title": "清楚な同僚が「元ヤン」だとバレる瞬間。",
     "gafu_id": "オリジナル",
     "style_name": "細いペン線の白黒漫画＋時期ごとの1色（投稿済みNo.103・154と同じ画風）",
     "pages": 20,
-    "status": "全20枚完成",
+    "status": "投稿済み",
     "memo": "清楚な経理の白石さん（29歳）が、1ページに1つずつ元ヤンのボロを出し、すぐ清楚にもどってごまかす20選。①〜⑧は同僚のころ、⑨の「好きなら好きって言えや」から付き合い、夜・やきもち・すっぴん・実家と大人のネタを増やした。最後は結婚式の写真で「その白石さんが、今の嫁です」。",
     "page_labels": [
       "クレーム電話",
@@ -16455,7 +16455,18 @@
         "ai": "ChatGPT",
         "role": ""
       }
-    ]
+    ],
+    "title_old": "清楚な同僚が「元ヤン」だとバレる瞬間20選",
+    "posted": {
+      "account": "やまつる",
+      "at": "2027-01-01T09:09:24+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmyc8f0lb0ca5mr07gecpi9fw",
+      "url": "https://x.com/yamatsullu/status/2138789652081369094",
+      "text": "清楚な同僚が「元ヤン」だとバレる瞬間。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 381,
@@ -23077,7 +23088,7 @@
   {
     "no": 496,
     "folder": "496",
-    "title": "35年童貞の息子が、20歳のヤンキーを連れてきた件",
+    "title": "童貞歴３５年の息子が20歳のヤンキー彼女を連れてきた話。",
     "pages": 20,
     "aspect_ratio": "1:1",
     "format": "jikan_fuda_2koma_story",
@@ -23116,7 +23127,7 @@
       "35年待ったのよ"
     ],
     "style_name": "濃いめのペン線で表情が大きく動く、カラーの青年漫画（参考投稿No.943の系統。背景をていねいに描きこむ。1枚上下2コマ・左上に時間の札）",
-    "status": "全20枚完成",
+    "status": "投稿済み",
     "gafu_id": "参考投稿No.943の系統（新しい絵柄）",
     "ref_post": 943,
     "img_gen": "chatgpt",
@@ -23129,7 +23140,18 @@
     "img_gen_src": "記録",
     "img_ext": "jpg",
     "cover": "496/images/01.jpg",
-    "img_gen_note": "12/30 ChatGPTで全20枚作成。"
+    "img_gen_note": "12/30 ChatGPTで全20枚作成。",
+    "title_old": "35年童貞の息子が、20歳のヤンキーを連れてきた件",
+    "posted": {
+      "account": "うみつる",
+      "at": "2027-01-01T09:10:38+09:00",
+      "via": "Postiz",
+      "postiz_id": "cmyc8j4bp0cd1mr07s3tns40m",
+      "url": "https://x.com/umitsuru_fire/status/2138789961549619453",
+      "text": "童貞歴３５年の息子が20歳のヤンキー彼女を連れてきた話。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 497,
