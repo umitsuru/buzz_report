@@ -1,0 +1,114 @@
+{
+  "plan_no": 514,
+  "folder": "514",
+  "project": "セクシー女優の母のもとに生まれた子供。",
+  "created": "2027-01-01",
+  "format_name": "正方形1:1・上下比較のヘタウマ真顔漫画（S-14）・全20枚",
+  "image_count": 20,
+  "aspect_ratio": "1:1",
+  "bot_instruction": "common.mdと各NN.mdを読み、1枚ずつ生成してimages/NN.jpgに保存する。文字はすべて画像生成で描く。",
+  "generator": "chatgpt",
+  "memo": "No.341（縦長・劇画風）を、投稿済みNo.365と同じ絵柄（白い背景・細い黒線・真顔・色は1か所だけ）で作り直した版。本人の指示（2027/1/1）。見出し・順番・話は同じで、正方形に合わせてせりふを減らした（changes.md）。341とどちらか片方だけを投稿する。",
+  "pages": [
+    {
+      "page": 1,
+      "title": "誕生",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "title": "おでかけ",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "title": "運動会",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "title": "ママのしごと",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "title": "PTA",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "title": "三者面談",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "title": "17歳の夏",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "title": "18歳になった",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "title": "恋人を紹介",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "title": "就職",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "title": "ひとり暮らし",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "title": "結婚のあいさつ",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "title": "結婚式の受付",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "title": "披露宴",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "title": "記念写真",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "title": "新婚の悩み",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "title": "実家の大そうじ",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "title": "同窓会",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "title": "子供が生まれた",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "title": "母、おばあちゃんになる",
+      "file": "20.md"
+    }
+  ]
+}
