@@ -22,6 +22,12 @@ def put(im,d,x,cy,l):
         if EM.match(c):
             e=emo(c,es(l)*.98 if grid(l) else 60*S);im.paste(e,(int(x+(es(l)-e.width)/2),int(cy-e.height/2)),e);x+=es(l)
         else:d.text((x,cy),c,font=T,fill=(17,17,17),anchor='lm');x+=T.getlength(c)
+def icon(ic,z):
+    # アイコンは、絵文字か、画像ファイル（.jpg .png。まん中を正方形に切って丸くする）
+    if ic.lower().endswith(('.jpg','.png')):
+        p=Image.open(ic).convert('RGB');w=min(p.size);l,t=(p.width-w)//2,(p.height-w)//2
+        return p.crop((l,t,l+w,t+w)).resize((z,z),Image.LANCZOS)
+    q=Image.new('RGB',(z,z),(255,244,222));e=emo(ic,z*.62);q.paste(e,((z-e.width)//2,(z-e.height)//2),e);return q
 def main(ic,lines,out,full):
     L=[]
     for l in lines:
@@ -50,7 +56,7 @@ def main(ic,lines,out,full):
                     if side=='R':d.polygon([(x1-56*S,y+1*S),(x1+16*S,y-6*S),(x1-2*S,y+34*S),(x1-30*S,y+54*S)],fill=c)
                     else:d.polygon([(x0+56*S,y+1*S),(x0-16*S,y-6*S),(x0+2*S,y+34*S),(x0+30*S,y+54*S)],fill=c)
                     if side=='L':
-                        z=120*S;q=Image.new('RGB',(z,z),(255,244,222));e=emo(ic,z*.62);q.paste(e,((z-e.width)//2,(z-e.height)//2),e)
+                        z=120*S;q=icon(ic,z)
                         m=Image.new('L',(z,z),0);ImageDraw.Draw(m).ellipse((0,0,z-1,z-1),fill=255);im.paste(q,(36*S,int(y-6*S)),m)
                 d.rounded_rectangle((x0,y,x1,y+bh),min(52*S,bh/2),fill=c);cy=y+17*S
                 for l in ls:put(im,d,x0+40*S,cy+lh(l)/2,l);cy+=lh(l)
