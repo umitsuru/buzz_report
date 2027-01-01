@@ -1,0 +1,52 @@
+{
+  "id": "2138109067130483061",
+  "url": "https://x.com/gintancool/status/2138109067130483061",
+  "collected_at": "2027-01-02T08:40:00+09:00",
+  "author": {
+    "name": "ぎんたん",
+    "handle": "@gintancool",
+    "followers": 8467
+  },
+  "posted_at": "2026-12-30T12:05:00+09:00",
+  "metrics": {
+    "views": 3356761,
+    "likes": 6567,
+    "reposts": 108,
+    "quotes": 32,
+    "replies": 25,
+    "bookmarks": 1238
+  },
+  "text": "結婚するならどっちがいいのか…\n\n↑お笑い芸人\n↓バンドマン",
+  "thread": [
+    {
+      "id": "2138109067130483061",
+      "text": "結婚するならどっちがいいのか…\n\n↑お笑い芸人\n↓バンドマン",
+      "images": [
+        "01.png",
+        "02.png",
+        "03.png",
+        "04.png",
+        "05.png",
+        "06.png",
+        "07.png",
+        "08.png",
+        "09.png",
+        "10.png",
+        "11.png",
+        "12.png",
+        "13.png",
+        "14.png",
+        "15.png",
+        "16.png",
+        "17.png",
+        "18.png",
+        "19.png",
+        "20.png"
+      ]
+    }
+  ],
+  "image_count": 20,
+  "top_replies": [],
+  "top_quotes": [],
+  "note": "画像20枚はすべて元投稿1件に添付されている（API の attachments に20件、すべて写真）。投稿者本人のセルフリプに画像はなかった。返信と引用は取得していない（top_replies と top_quotes は空）。本文は末尾の画像リンクを除いたもの。動画なし。"
+}
