@@ -24810,7 +24810,7 @@
   {
     "no": 521,
     "folder": "521",
-    "title": "彼氏と正月に羽根つきをして、何回も顔にかけられた",
+    "title": "正月から彼氏に、何回も顔にかけられた話。",
     "created": "2027-01-02",
     "pages": 20,
     "aspect_ratio": "3:4",
@@ -24843,7 +24843,7 @@
     ],
     "style_name": "つやのある青年漫画ふうカラー（参考投稿No.971の画風）",
     "gafu_id": "No.971",
-    "status": "全20枚完成",
+    "status": "投稿済み",
     "img_ext": "jpg",
     "cover": "521/images/01.jpg",
     "img_gen": "chatgpt",
@@ -24853,7 +24853,18 @@
         "ai": "ChatGPT",
         "role": ""
       }
-    ]
+    ],
+    "title_old": "彼氏と正月に羽根つきをして、何回も顔にかけられた",
+    "posted": {
+      "account": "うみつる",
+      "at": "2027-01-02T15:47:45+09:00",
+      "via": "postiz",
+      "postiz_id": "cmye263030l8iqj061by5zvt6",
+      "url": "https://x.com/umitsuru_fire/status/2139252287214080505",
+      "text": "正月から彼氏に、何回も顔にかけられた話。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 522,
