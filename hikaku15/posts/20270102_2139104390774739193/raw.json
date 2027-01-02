@@ -1,0 +1,52 @@
+{
+  "id": "2139104390774739193",
+  "url": "https://x.com/junjun_zz_/status/2139104390774739193",
+  "collected_at": "2027-01-02T09:24:09+09:00",
+  "author": {
+    "name": "じゃんく",
+    "handle": "@junjun_zz_",
+    "followers": 266668
+  },
+  "posted_at": "2027-01-02T06:00:04+09:00",
+  "metrics": {
+    "views": 1473293,
+    "likes": 3626,
+    "reposts": 97,
+    "quotes": 11,
+    "replies": 12,
+    "bookmarks": 320
+  },
+  "text": "インフルで寝込んでた夫とのLINE",
+  "thread": [
+    {
+      "id": "2139104390774739193",
+      "text": "インフルで寝込んでた夫とのLINE",
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg",
+        "10.jpg",
+        "11.jpg",
+        "12.jpg",
+        "13.jpg",
+        "14.jpg",
+        "15.jpg",
+        "16.jpg",
+        "17.jpg",
+        "18.jpg",
+        "19.jpg",
+        "20.jpg"
+      ]
+    }
+  ],
+  "image_count": 20,
+  "top_replies": [],
+  "top_quotes": [],
+  "note": "画像20枚はすべて元投稿に添付されている（API の attachments に20件、すべて写真・JPEG。サイズは20枚とも 1200×800 の横長）。LINE のトーク画面形式の画像。01.jpg は、夫からの 20:41 のメッセージ「りこん」のみ。20.jpg は、夫が結婚という言葉を送り、「今度はなにが抜けてるの」という問いかけに、夫が「ぬけてない」「してよかった」と返して終わる。投稿者本人のセルフリプは見つからなかった（conversation_id:2139104390774739193 from:junjun_zz_ で確認。結果は元投稿のみで、次ページは result_count 0）。引用している投稿はない。宣伝の表記はない（paid_partnership は false）。本文は display_text_range（0〜17）の範囲で、末尾の画像リンク https://t.co/C6QtJy1OsV は除いた（lang は ja）。今回は返信と引用は取得していない（top_replies と top_quotes は空）。数字は 2027-01-02 09:23頃 JST 時点。動画なし。"
+}
