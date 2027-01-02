@@ -1,0 +1,115 @@
+{
+  "plan_no": 520,
+  "folder": "520",
+  "project": "夫がコンドーム1年分に当選した",
+  "created": "2027-01-02",
+  "format_name": "正方形1:1・C01の夫婦・語り＋吹き出し・20枚",
+  "image_count": 20,
+  "aspect_ratio": "1:1",
+  "bot_instruction": "common.mdと各NN.mdを読み、1枚ずつ生成してimages/NN.jpgに保存する。文字はすべて画像生成で描く。",
+  "generator": "chatgpt",
+  "character_sheet": "C01",
+  "memo": "テキスト投稿No.188（うみつる・332万表示）を、キャラクターシートC01（No.53の夫婦）で漫画にしたもの。本人の指示（2027/1/2）。前に同じ題でNo.10を作り、やまつるで投稿して削除ずみ。数の表は draft.md。",
+  "pages": [
+    {
+      "page": 1,
+      "title": "表紙",
+      "file": "01.md"
+    },
+    {
+      "page": 2,
+      "title": "小さい箱",
+      "file": "02.md"
+    },
+    {
+      "page": 3,
+      "title": "手紙",
+      "file": "03.md"
+    },
+    {
+      "page": 4,
+      "title": "1日1回",
+      "file": "04.md"
+    },
+    {
+      "page": 5,
+      "title": "寝落ち",
+      "file": "05.md"
+    },
+    {
+      "page": 6,
+      "title": "負けてない？",
+      "file": "06.md"
+    },
+    {
+      "page": 7,
+      "title": "在庫を減らそう",
+      "file": "07.md"
+    },
+    {
+      "page": 8,
+      "title": "腰",
+      "file": "08.md"
+    },
+    {
+      "page": 9,
+      "title": "読み上げ",
+      "file": "09.md"
+    },
+    {
+      "page": 10,
+      "title": "月末会議",
+      "file": "10.md"
+    },
+    {
+      "page": 11,
+      "title": "グラフ",
+      "file": "11.md"
+    },
+    {
+      "page": 12,
+      "title": "会社の返事",
+      "file": "12.md"
+    },
+    {
+      "page": 13,
+      "title": "アンケート",
+      "file": "13.md"
+    },
+    {
+      "page": 14,
+      "title": "棚卸し",
+      "file": "14.md"
+    },
+    {
+      "page": 15,
+      "title": "友達",
+      "file": "15.md"
+    },
+    {
+      "page": 16,
+      "title": "甥",
+      "file": "16.md"
+    },
+    {
+      "page": 17,
+      "title": "最終回",
+      "file": "17.md"
+    },
+    {
+      "page": 18,
+      "title": "年間成績",
+      "file": "18.md"
+    },
+    {
+      "page": 19,
+      "title": "最後の手紙",
+      "file": "19.md"
+    },
+    {
+      "page": 20,
+      "title": "2年目",
+      "file": "20.md"
+    }
+  ]
+}
