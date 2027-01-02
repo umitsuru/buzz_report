@@ -141,7 +141,9 @@
   const groupBar = document.getElementById('groups');
   let group = GROUPS.some(g => g[0] === location.hash.slice(1)) ? location.hash.slice(1) : 'all';
   const KEEP = new Set(['2138379609225798052', '2138377082296307967', '2138471958509494322']);   // No.957・958・959（2026/12/31 本人の指示）
+  const HIDE = new Set(['2138107811322081522', '2136752679003230552']);   // 本人の指示で非表示（No.975・976。2027/1/2）。データは残す
   const visiblePost = p => {
+    if (HIDE.has(String(p?.raw?.id || '')) || HIDE.has(String(p?.folder || '').split('_')[1])) return false;
     const handle = (p?.raw?.author?.handle || '').toLowerCase();
     if (!p || p.raw?.own || OWN.has(handle)) return false;
     if (KEEP.has(String(p.raw?.id || ''))) return true;   // 本人の指定で、100万以下でも出す投稿
