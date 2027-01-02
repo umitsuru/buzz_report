@@ -24624,7 +24624,7 @@
     ],
     "style_name": "ゆるい手描き線画のマンガ（投稿済みNo.350と同じ画風。人物と小物は別）",
     "gafu_id": "オリジナル",
-    "status": "全20枚完成",
+    "status": "ボツ",
     "img_ext": "jpg",
     "cover": "517/images/01.jpg",
     "img_gen": "chatgpt",
@@ -24634,7 +24634,9 @@
         "ai": "ChatGPT",
         "role": ""
       }
-    ]
+    ],
+    "botsu": true,
+    "botsu_at": "2027-01-02"
   },
   {
     "no": 518,
