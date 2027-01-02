@@ -24761,9 +24761,17 @@
     ],
     "style_name": "ゆるい線画の夫婦（キャラクターシートC01＝No.53と同じ）",
     "gafu_id": "オリジナル",
-    "status": "画像を作成中",
+    "status": "全20枚完成",
     "img_ext": "jpg",
-    "cover": "520/images/01.jpg"
+    "cover": "520/images/01.jpg",
+    "img_gen": "chatgpt",
+    "img_gen_src": "記録",
+    "img_by": [
+      {
+        "ai": "ChatGPT",
+        "role": ""
+      }
+    ]
   },
   {
     "no": 521,
@@ -24844,5 +24852,56 @@
     "status": "画像を作成中（まず1〜5枚目）",
     "img_ext": "jpg",
     "cover": "522/images/01.jpg"
+  },
+  {
+    "no": 523,
+    "folder": "523",
+    "title": "インフルで寝込んでる同期からのLINE",
+    "created": "2027-01-02",
+    "pages": 20,
+    "aspect_ratio": "可変",
+    "format": "LINE",
+    "format_name": "LINEのトーク画面・高さは中身に合わせる・20枚",
+    "style_name": "LINEのトーク画面（Claudeが描画）",
+    "gafu_id": "オリジナル",
+    "img_gen": "claude",
+    "img_by": [
+      {
+        "ai": "Claude",
+        "role": "LINE画面"
+      }
+    ],
+    "img_gen_src": "記録",
+    "acc": "うみつる",
+    "similar": [
+      519,
+      512
+    ],
+    "memo": "参考投稿No.977の型（本人の指示 2027/1/2）。付き合っていない同期から、熱のひらがなLINEで大胆な言葉が届く。翌朝ぜんぶ取り消し、36.6で送った「すき」だけ残る。",
+    "maker": "claude",
+    "page_labels": [
+      "ぬがせて",
+      "あってる",
+      "ばんざい",
+      "行けない",
+      "39.2",
+      "報告",
+      "ふとんに",
+      "さきっぽ",
+      "39.6",
+      "かっぷ",
+      "5ねん",
+      "おなじくらい",
+      "いらい",
+      "よやく",
+      "ねる",
+      "5:12",
+      "誤送信",
+      "1個だけ",
+      "36.6",
+      "ばんざいします"
+    ],
+    "status": "全20枚完成",
+    "cover": "523/images/01.jpg"
   }
 ]
