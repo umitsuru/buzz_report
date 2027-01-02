@@ -24681,7 +24681,7 @@
     ],
     "style_name": "ゆるい手描き線画のマンガ（投稿済みNo.350と同じ画風。人物と小物は別）",
     "gafu_id": "オリジナル",
-    "status": "全20枚完成",
+    "status": "投稿済み",
     "img_ext": "jpg",
     "cover": "518/images/01.jpg",
     "img_gen": "chatgpt",
@@ -24691,7 +24691,17 @@
         "ai": "ChatGPT",
         "role": ""
       }
-    ]
+    ],
+    "posted": {
+      "account": "やまつる",
+      "at": "2027-01-02T13:57:52+09:00",
+      "via": "postiz",
+      "postiz_id": "cmydy9hzy0jmxmr080950a3xh",
+      "url": "https://x.com/yamatsullu/status/2139224632888573956",
+      "text": "妻に内緒でEDの薬を飲んだら、毎回おかゆが出てきた",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 519,
