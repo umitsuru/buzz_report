@@ -24714,8 +24714,18 @@
       "私の番",
       "うん"
     ],
-    "status": "全13枚完成",
-    "cover": "519/images/01.jpg"
+    "status": "投稿済み",
+    "cover": "519/images/01.jpg",
+    "posted": {
+      "account": "うみつる",
+      "at": "2027-01-02T10:33:04+09:00",
+      "via": "postiz",
+      "postiz_id": "cmydqx95l0grwqj06ly3fl2ec",
+      "url": "https://x.com/umitsuru_fire/status/2139173093994065983",
+      "text": "「はい」しか返さない後輩に「私のこと好き？」と送ってみた話。",
+      "impressions": null,
+      "impressions_at": null
+    }
   },
   {
     "no": 520,
