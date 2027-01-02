@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000">
+<title>バズワード — スライド投稿ラボ</title>
+<style>
+  *{box-sizing:border-box;min-width:0}
+  html,body{margin:0;background:#000;color:#e6e6e6;font:15px/1.7 "Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif}
+  a{color:#9dc3f0}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 14px}
+  header{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.92);backdrop-filter:blur(6px);border-bottom:1px solid #222}
+  .top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:12px 0 10px}
+  h1{font-size:18px;margin:0;font-weight:700}
+  .site-nav{display:flex;gap:6px;flex-wrap:wrap}
+  .site-nav a{padding:6px 14px;border-radius:999px;border:1px solid #333;background:#151515;color:#ccc;text-decoration:none;font-size:13px}
+  .site-nav a.on{background:#e6e6e6;color:#000;border-color:#e6e6e6;font-weight:700}
+  .site-nav a.hl{background:#ffd400;color:#111;border-color:#ffd400;font-weight:900}
+  @media (max-width:480px){.site-nav{gap:3px;flex-wrap:nowrap}.site-nav a{padding:6px 5px;font-size:11px;white-space:nowrap}.site-nav .lg{display:none}}
+  main{padding:18px 0 80px}
+  .lead{color:#aaa;font-size:14px;margin:0 0 16px}
+  .card{background:#0d0d0d;border:1px solid #232323;border-radius:14px;padding:14px;margin:0 0 18px}
+  .id{display:inline-block;font-family:"Arial Black",Arial,sans-serif;font-size:18px;font-weight:900;line-height:1.25;background:#ffd400;color:#111;border-radius:7px;padding:1px 9px;margin-right:8px;vertical-align:middle}
+  h2{font-size:18px;margin:0 0 4px;color:#fff;line-height:1.5}
+  .use{color:#aaa;font-size:13px;margin:0 0 12px}
+  .sheets{display:grid;gap:12px}
+  figure{margin:0}
+  figure img{display:block;width:100%;height:auto;background:#fff;border-radius:10px}
+  figcaption{font-size:13px;color:#bbb;margin:4px 2px 0}
+  .smp{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:6px 0 0}
+  .smp img{width:100%;height:auto;border-radius:8px;display:block}
+  h3{font-size:14px;color:#ddd;margin:18px 0 6px}
+  dl{margin:0}dt{font-weight:700;color:#fff}dd{margin:0 0 8px;color:#bbb;font-size:14px}
+  .pal{display:flex;flex-wrap:wrap;gap:8px}
+  .pal span{display:block;width:34px;height:34px;border-radius:50%;border:1px solid #444}
+  button{font:inherit;font-size:14px;font-weight:700;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid #444;background:#1b1b1b;color:#eee;cursor:pointer}
+  pre{white-space:pre-wrap;word-break:break-word;background:#111;border:1px solid #222;border-radius:10px;padding:12px;font:13px/1.7 inherit;color:#ccc;max-height:60vh;overflow:auto}
+  details{margin-top:14px}summary{cursor:pointer;padding:8px 0;color:#9dc3f0}
+  .msg{color:#999;text-align:center;padding:60px 10px}
+  .ws{display:grid;gap:10px;margin:0 0 26px}
+  .w{background:#0d0d0d;border:1px solid #232323;border-radius:14px;padding:12px 14px}
+  .w b{font-size:20px;color:#fff;line-height:1.4}
+  .w p{margin:2px 0 0;color:#bbb;font-size:13px}
+  .w .e{margin-top:6px;font-size:13px;color:#aaa;line-height:1.6}
+  .w .m{color:#ffd400;font-weight:700;margin-left:4px}
+  .h{font-size:16px;margin:0 0 10px}
+  @media(min-width:760px){.ws{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <h1>スライド投稿ラボ</h1>
+    <nav class="site-nav" aria-label="サイト内">
+      <a href="../">参考投稿</a>
+      <a href="../plans/" class="hl">投稿案</a>
+      <a href="../plans/?posted">投稿済</a>
+      <a href="../plans/?botsu">ボツ</a>
+      <a href="../chara/">CS</a>
+      <a href="https://umitsuru.github.io/threads_buzz/">スレッズ</a>
+      <a href="./" class="on">バズワード</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <p class="lead">これをテーマにすると伸びやすい、という言葉のメモです。「〇〇をバズワードに入れて」「〇〇は消して」とClaudeに言えば直します。数字は、その言葉が題材の投稿の表示回数です（2027/1/2時点）。</p>
+  <h2 class="h">バズワード</h2><div class="ws" id="mine"><p class="msg">読みこみ中…</p></div>
+  <h2 class="h">Claudeの追加候補</h2><div class="ws" id="ideas"></div>
+</main>
+<script>
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+(async()=>{
+  try{
+    const J=await (await fetch('words.json?v='+Math.floor(Date.now()/60000))).json();
+    for(const k of ['mine','ideas'])document.getElementById(k).innerHTML=J[k].map(w=>`<div class="w"><b>${esc(w.word)}</b>${w.note?`<p>${esc(w.note)}</p>`:''}${(w.ex||[]).map(e=>`<div class="e">${esc(e.from)} ${e.from==='自分の投稿'?`<a href="../plans/#plan-${e.no}">No.${e.no}</a>`:`No.${e.no}`}「${esc(e.text)}」<span class="m">${e.man}万</span></div>`).join('')}</div>`).join('');
+  }catch(e){document.getElementById('mine').innerHTML='<p class="msg">読みこめませんでした。もう一度開いてください。</p>'}
+})();
+</script>
+</body>
+</html>
